@@ -1,11 +1,13 @@
 # Word lists and maps
 
-*Built 2026-12-24 under the rules in `12` section 7, which were committed before any map was drawn. **The test has not been run on these lists.** The maps show single words. No combined map or average has been made or looked at.*
+*Built 2026-12-24 under the rules in `12` section 7, which were committed before any map was drawn (one later amendment is marked there). **The test has not been run on these lists.** The maps show single words. No combined map or average has been made or looked at.*
 
 ## In short
 - **List A is ready: 62 forms in 31 languages**, from Grierson's 1928 questionnaire. 95% of the cells are known.
 - **List B (deśī words) is mapped but cannot be used as evidence yet:** 40 words in 13 languages. Which language "has" a word mostly reflects how thickly that language was recorded.
-- **62 forms can only reveal a strong second migration** (about 30% of forms carried). More words are needed for a weaker one.
+- **List S is ready: 15 sound patterns in 31 languages**, such as *ḷ*, *ṇ* and *v* > *b*. It passed its checks.
+- **List C has 71 more words, but must be read separately.** Its sources are modern and of two kinds, and both facts could imitate a split.
+- **Lists A and S together (77 forms) can only reveal a strong second migration** (about 30% of forms carried).
 
 ![Where each language is placed](studyC/results/list_locations.png)
 
@@ -121,7 +123,56 @@ Before touching real data, the model was given List A with every row shuffled, s
 
 So the earlier statement that about 100 forms are enough was too optimistic (`12` section 6).
 
-## 4. Getting more words
-Outside Grierson and Turner, 106 further meanings (*ant, ash, blood, bone, broom, rain, root, salt, snake* and so on) are recorded in at least 20 of the 31 languages, by modern surveys. They are thin for Kutchi, Gujarati, Assamese, Sindhi, Lahnda, Kumaoni, Garhwali. Those would have to come from dictionaries or speakers. Siddhant could supply Gujarati.
+## 4. List S: sound patterns
+**15 patterns in 31 languages**, Siddhant's idea. One sound change is one form, however many words show it. 31 patterns were tried; 16 are left out, mostly because fewer than 3 languages show them.
 
-**Files.** `studyC/results/`: `list_a_matrix.csv` (1 has it, 0 different word, -1 unknown), `list_a_turner_check.csv`, `list_b_matrix_13.csv`, `list_nodes.csv`, maps, `bayes_sim_scatter.txt`. `studyC/code/`: `list_columns.py`, `list_a_load.py`, `list_a_groups.py` (every grouping decision), `list_a_build.py`, `list_a_check.py`, `list_b_build.py`, `list_maps.py`, `list_dry_run.py`, `bayes_sim_scatter.py`.
+![List S](studyC/results/list_s_maps.png)
+
+**Checks**
+- **Against Turner's spellings:** 154 of 164 cells agree (94%).
+- ***ḷ* against the audio map (`08`):** 8 of 9 languages agree. The exception is Haryanvi, where the audio rests on 3 local speakers. Punjabi was mixed in the audio and was left out of this check.
+- **Shuffled data:** Lists A and S together give no false sign of two migrations (3 of 3 runs).
+
+**Too rare or too thinly recorded to use:** s > h at the start of a word, s > ś, old ś kept, ch > ts, double consonants kept, nd > nn, breath lost at the end (*hāt*) or in *gh, bh, dh*, ṛ > r, d > ḍ at the start, h- lost, ai > ē, l- > n-, r̥ > u, kṣ > ch, implosives.
+
+**Limits**
+1. **Fifteen patterns are fewer than fifteen independent clues.** Some exclude each other: a language that turned l into r cannot also show *ḷ* in the same word. "h lost" and "breath moved" both use "sister".
+2. Languages change sounds the same way independently more often than they pick the same word (`12`, rule S7).
+3. *ḷ* and l > r lean on modern sources. Only 10 of the 31 languages have two or more test words in Grierson.
+4. **Surti retroflexion is not in the list.** Grierson's Gujarati is standard, and only 2 languages show d > ḍ there. It needs audio, as do *ch* > *s/h* and breathy vowels.
+
+## 5. List C: more words
+**71 words in 31 languages.** 199 basic meanings that Grierson did not ask were tried. No meaning or word repeats List A. 80% of the cells are known. The words competing with each one are in [list_c_words.csv](studyC/results/list_c_words.csv).
+
+**Sources.** 21 languages: modern surveys collected in [Jambu](https://github.com/moli-mandala/data). The other 10 (Gujarati, Kutchi, Assamese, Sindhi, Lahnda, Kumaoni, Garhwali, Marathi, Konkani, Punjabi): [Kogan 2016](https://www.jolr.ru/article.php?id=190), topped up from Wiktionary's Swadesh lists, which often give no source. Exact sources: `list_c_sources.py`.
+
+**It must be read separately from Lists A and S.** Two of the three checks found a problem that could imitate a split (`12`, rule C6):
+
+| Check | Result | Verdict |
+|---|---|---|
+| Same word or different word? | Agrees with Kogan on 93.0% of 1,581 pairs, with Turner on 94.8% of 17,406 | Good |
+| Do the two kinds of source agree? (nine languages are in both) | Same answer in 81% of 262 cells; Maithili only 58%. Kogan alone has the word 32 times, the surveys alone 18 | **Problem:** the ten languages taken from lists are mostly along the rim of the map |
+| Have languages moved to Hindi's word since about 1900? | See below | **Problem** |
+
+**The Hindi shift.** 27 meanings are in both Grierson and today's surveys, for 20 languages. Of 102 cases where a language had a different word from Hindi around 1900, 44% now have Hindi's word. For comparison, 9% of the 335 that matched Hindi no longer do.
+
+| Where the language is spoken | Now has Hindi's word |
+|---|---|
+| Hindi is the main official language (15 languages) | 37 of 66 (56%) |
+| It is not (Bengali, Odia, Nepali, Kashmiri, Dogri) | 8 of 36 (22%) |
+
+- How similar a language was to Hindi in 1900 does **not** predict how much it shifted (rank correlation 0.09). This supports Siddhant's point that nearness to Hindi is no reason to assume a faster shift.
+- But the places where Hindi is official are mostly in the middle. So modern word lists make the middle look more alike than it was, and the rim more distinct.
+- **Treat this as a lead, not a result.** The official-language grouping was tried after seeing the rates for each language. Counting whole languages instead of single cells gives p = 0.02. Some of the change may come from different informants. Gujarati, Marathi, Punjabi and Assamese could not be checked.
+
+**Shuffled data:** no false sign of two migrations (3 of 3 runs). That does not remove the two problems above.
+
+![List C, 1 of 5](studyC/results/list_c_maps_1.png)
+![List C, 2 of 5](studyC/results/list_c_maps_2.png)
+![List C, 3 of 5](studyC/results/list_c_maps_3.png)
+![List C, 4 of 5](studyC/results/list_c_maps_4.png)
+![List C, 5 of 5](studyC/results/list_c_maps_5.png)
+
+**What it can do:** act as a second, separate look. Lists A and S together are 77 forms, still enough only for a strong second migration.
+
+**Files.** `studyC/results/`: `list_a_matrix.csv` (1 has it, 0 different word, -1 unknown), `list_a_turner_check.csv`, `list_b_matrix_13.csv`, `list_s_matrix.csv`, `list_c_matrix.csv`, `list_c_words.csv`, `list_nodes.csv`, maps, `bayes_sim_scatter.txt`. `studyC/code/`: `list_columns.py`, `list_a_load.py`, `list_a_groups.py` (every grouping decision), `list_a_build.py`, `list_a_check.py`, `list_b_build.py`, `list_s.py`, `list_s_check.py`, `list_c_meanings.txt`, `list_c_sources.py`, `list_c_load.py`, `list_c_groups.py`, `list_c_build.py`, `list_c_check.py`, `list_c_shift.py`, `list_maps.py`, `list_dry_run.py`, `bayes_sim_scatter.py`.

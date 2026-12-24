@@ -132,7 +132,7 @@ Siddhant asked for the lists and maps to be built without further simulations. T
 
 *List S: sound patterns (Siddhant's idea)*
 - **S1. One sound change = one form**, however many words show it.
-- **S2.** The patterns are every change that Grierson's words can test, from the handbooks and from Siddhant's notes. The full list is in `list_s.py`, including those that will turn out too rare.
+- **S2.** The patterns are every change that Grierson's words can test, from the handbooks and from Siddhant's notes. The full list is in `list_s.py`, including those that will turn out too rare. *Amended 2026-12-24, after the first count and before any map was drawn (written into this note afterwards): Grierson has too few words with l between vowels, so* l > r *and* ḷ *each got three extra test words from List C's sources: black, fruit, yellow.*
 - **S3.** Only words of the same descent count. A different word, a loan or an unclear spelling is skipped.
 - **S4. Has it:** at least 2/3 of the test words show it. *Lacks it:* at most 1/3. In between, or fewer than two test words where three or more exist: unknown. The same limits as rule 5 apply (3 with, 3 without, 20 known).
 - **S5.** A pattern that only repeats a List A form is dropped. *-ō* nouns (*ghōṛō*) are left out for this reason: they go with the *-ā* plural.
@@ -151,8 +151,8 @@ Siddhant asked for the lists and maps to be built without further simulations. T
 | Step | What | Depends on |
 |---|---|---|
 | A | ~~Build the rule-chosen list and its three-state maps~~ **Done** (`13`): 62 forms, 31 languages | |
-| A2 | Add more meanings, since 62 forms only reveal a strong second migration | `13` section 4 |
-| B | Run questions 1, 2 and 3a on it | A (A2 advised) |
+| A2 | ~~Add more forms~~ **Done** (`13`): 15 sound patterns (List S), 71 more words (List C) | |
+| B | Run questions 1, 2 and 3a: List A first, then A with S. List C on its own, and again with only its 21 survey languages (`13` section 5 says why) | A, A2 |
 | C | Search older texts of the in-between languages, Vedic and Ashokan first, only for forms that matter in B | B |
 | D | Arc study: dates and contact for each border | can start now |
 | E | 3b: links outside India, DNA, archaeology | only if B finds a split |

@@ -4,9 +4,9 @@ Written with language names hidden; the list was fixed before any count by langu
 import sys,re,unicodedata as U,numpy as np,pandas as pd; sys.path.insert(0,'code'); from list_a_load import load; from list_columns import COL
 V=list(COL)
 def norm(f):
-    f=re.sub(r'[⁰¹²³⁴-⁹0-9 ]','',f); d=U.normalize('NFD',f); out=''
+    f=re.sub(r'[⁰¹²³⁴-⁹0-9 ]','',f).replace('ñ','\ue000'); d=U.normalize('NFD',f); out=''
     for ch in d: out+= '~' if ch=='\u0303' else ch
-    return U.normalize('NFC',out)
+    return U.normalize('NFC',out).replace('\ue000','ñ')
 D='(?:~)?'
 T={
 'v>b':('old v- became b-',[(11,r'^b[iī]',r'^v[iīu]'),(33,r'^b[āa]~?[lrḷ]',r'^v[āa]~?[lrḷ]'),(75,r'^bʰ?a?h?a?ū$',r'^va(hu|u|ū)')]),
@@ -31,7 +31,7 @@ T={
 'ḍ>ṛ':('ḍ between vowels became ṛ or r',[(52,r'[ṛr]',r'ḍ'),(59,r'^k[uū]~?k+ʰ?[aăuĕ]?[ṛr]',r'^k[uū]~?k+[aăuĕ]?ḍ'),(125,r'^[dḍ]ʰ?(au|ō|o|əu)~?[ṛr]',r'^[dḍ]ʰ?(au|ō|ay)ḍ')]),
 'ṛ>r':('ṛ went on to plain r',[(52,r'r[āuăŭ]',r'[ṛḍ]'),(59,r'^k[uū]~?k+ʰ?[aăuĕ]?r',r'^k[uū]~?k+[aăuĕ]?[ṛḍ]'),(125,r'^[dḍ](au|ō)r$',r'^[dḍ]ʰ?(au|ō|o|ay|əu)~?[ṛḍ]'),(107,r'^nēr',r'^nēṛ|^neṛ')]),
 'd>ḍ':('d- at the start of the word became retroflex',[(10,r'^ḍ',r'^d'),(31,r'^ḍ',r'^d[aāã]'),(108,r'^ḍḍ?ū',r'^d[uū]r'),(124,r'^ḍ',r'^d')]),
-'h lost inside':('h between vowels lost (sister, iron, mouth)',[(38,r'^[ln](ō|o|oā|uvo|ōa|ōu|ōyā|ū~vō)$',r'^l[ouōū]h'),(72,r'^b(e|ē|ai|ɛ|ō)[nṇñ]',r'^b[aāeo]h'),(30,r'^m(ū~|ō~|au~)$',r'^mu~?h|^mū~h|^mau~h')]),
+'h lost inside':('h between vowels lost (sister, iron, mouth)',[(38,r'^[ln](ō|o|oā|uvo|ōa|ōu|ōyā|ū~vō)$',r'^l[ouōū]h'),(72,r'^b(e|ē|ai|ɛ|ō)[nṇñ](?!̥)',r'^b[aāeo]h'),(30,r'^m(ū~|ō~|au~)$',r'^mu~?h|^mū~h|^mau~h')]),
 'h moved':('breath moved to the front of the word (bhain)',[(72,r'^(bʰ(ai|ē|ɛ|ay|aĩ|ai~)[nṇ]|paiṇ)',r'^b[aāeoɛēō]i?[hnṇ]'),(53,r'^gʰ',r'^g[aā].*(dʰ|h|ḍʰ|ḍḍah)')]),
 'h- lost':('h- lost at the start of the word',[(26,r'^[aā]tt?ʰ?',r'^h'),(95,r'^arn|^aē~ṇ',r'^h')]),
 'au>ō':('a + u merged into ō (nine, hundred, who)',[(9,r'^n[ōɔo]~?$|^nōv$',r'^n[aā](u|o|v)'),(13,r'^[sś][ōɔo]$|^xo$',r'^sa(u|o|v)'),(111,r'^k[ōɔo][nṇ]$',r'^ka(u|va)')]),
@@ -54,3 +54,25 @@ def score(q,T=T):
             need=2 if len(L)>=3 else 1; m=np.mean(s) if len(s)>=need else np.nan; r.append(-1 if np.isnan(m) else 1 if m>=2/3-1e-9 else 0 if m<=1/3+1e-9 else -1); w.append(len(s))
         M[p]=r; W[p]=w
     return pd.DataFrame(M,index=V).T,pd.DataFrame(W,index=V).T
+
+# Extra test words from List C's sources, added 2026-12-24 after the first count and before any map: Grierson has too few words with l between vowels to reach 20 languages.
+X={'ḷ':[('black',r'^k[āa]ḷ',r'^k[āa][lr]'),('fruit',r'^[pf]ʰ?h?[aɔo]ḷ',r'^[pf]ʰ?h?[aɔo][lr]'),('yellow',r'^p[iī~].*ḷ',r'^p[iī~].*[lr]')],
+   'l>r':[('black',r'^k[āa]r',r'^k[āa][lḷ]'),('fruit',r'^[pf]ʰ?h?[aɔo]r',r'^[pf]ʰ?h?[aɔo][lḷ]'),('yellow',r'^p[iī~].*r',r'^p[iī~].*[lḷ]')]}
+def score_all(q):
+    """list S: Grierson's test words, plus the extra words for the two l patterns"""
+    M,W=score(q); d=pd.read_pickle('data/listc/raw_all.pkl'); d=d[d.kind!='kogancheck']; d=d.assign(n=d.form.map(norm)); q=q.assign(n=q.form.map(norm)); detail={}
+    for p,L in X.items():
+        for v in V:
+            s=[]
+            for k,a,b in T[p][1]:
+                y=[1 if re.search(a,f) else 0 for f in q[(q.v==v)&(q.k==k)].n if re.search(a,f) or re.search(b,f)]
+                if y: s.append(np.mean(y))
+            g=len(s)
+            for m,a,b in L:
+                y=[1 if re.search(a,f) else 0 for f in d[(d.v==v)&(d.meaning==m)].n if re.search(a,f) or re.search(b,f)]
+                if y: s.append(np.mean(y))
+            z=np.mean(s) if len(s)>=2 else np.nan; M.loc[p,v]=-1 if np.isnan(z) else 1 if z>=2/3-1e-9 else 0 if z<=1/3+1e-9 else -1; W.loc[p,v]=len(s); detail[p,v]=(g,len(s),z)
+    return M,W,detail
+if __name__=='__main__':
+    q=load(); M,W,D=score_all(q); k=(M>=0).sum(axis=1); h=(M==1).sum(axis=1); ok=(h>=3)&(k-h>=3)&(k>=20); print(ok.sum(),'patterns kept:',' | '.join(f'{p} {h[p]}/{k[p]}' for p in M.index if ok[p])); print('not kept:',' | '.join(f'{p} {h[p]}/{k[p]}' for p in M.index if not ok[p]))
+    O=M[ok]; O.insert(0,'title',[T[p][0] for p in O.index]); O.insert(0,'pattern',O.index); O.to_csv('results/list_s_matrix.csv',index=False)

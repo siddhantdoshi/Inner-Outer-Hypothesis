@@ -4,7 +4,7 @@ Do the Indo-Aryan languages at the edges of the region (such as Gujarati, Marath
 
 The idea goes back to Hoernle (1880) and Grierson, and is still disputed. This project tests it with recordings and transcripts of present-day speech, historical dictionaries, and explicit statistics.
 
-**Status (December 2026): work in progress, with no answer yet.** The first word list and its maps are built. The test has not been run on real language data.
+**Status (December 2026): work in progress, with no answer yet.** The word and sound lists and their maps are built. The test has not been run on real language data.
 
 ## Approach
 - **No groups are assumed.** Which languages count as "inner" or "outer", if any, is estimated from the data, with uncertainty. Published groupings are compared only at the end.
@@ -16,7 +16,8 @@ The idea goes back to Hoernle (1880) and Grierson, and is still disputed. This p
 The method and next steps are in [12-bayesian-method.md](12-bayesian-method.md).
 
 ## Findings so far
-- **Word maps:** [62 words and endings in 31 languages](13-word-lists-and-maps.md), chosen by rule from Grierson's 1928 questionnaire.
+- **Maps:** [62 words and endings, 15 sound patterns and 71 more words in 31 languages](13-word-lists-and-maps.md), all chosen by rule. The 71 come from modern sources and are kept separate.
+- **Shift to Hindi since about 1900:** in 44% of the cases where a language had a different word from Hindi, it now has Hindi's. The rate looks higher where Hindi is the official language (a lead, not a result).
 - **Simulations:** 62 forms can reveal a strong second migration but not a modest one. Reading a gap in a dictionary as "this language lacks the word" can create strong false evidence for two migrations.
 - **Retroflex *ḷ*, measured from audio:** nearly universal in the Gujarati, Marathi, Konkani and Odia samples, partial in Rajasthan and Punjab, and not found in Chhattisgarhi, Halbi or Bengali ([map and limits](08-retroflex-map.md)).
 - **"Leftover food", *eṭho*:** found in the west and the east, with only *jūṭhā* found in between. Whether west and east have the same word is open ([search](10-five-step-test.md)).
@@ -38,7 +39,7 @@ None of these settles the question on its own.
 | [09](09-ideas-and-credits.md) | Who contributed which idea |
 | [10](10-five-step-test.md), [11](11-verdicts-explained.md) | First test of 20 forms, and the evidence for each |
 | [12](12-bayesian-method.md) | **Current method, simulations and next steps** |
-| [13](13-word-lists-and-maps.md) | **Word lists and maps** |
+| [13](13-word-lists-and-maps.md) | **Word and sound lists, with maps** |
 | [studyC/code](studyC/code) | All scripts |
 | [studyC/results](studyC/results) | Tables, maps and simulation output |
 | [studyC/audio_check](studyC/audio_check) | Listening tests (pages and answers; recordings not included) |
@@ -63,6 +64,8 @@ Everything else needs the source data below, which is not in this repository. Th
 | [Project Vaani](https://huggingface.co/datasets/ARTPARK-IISc/Vaani) (IISc and ARTPARK, CC-BY-4.0) | Speech and transcripts. Example sentences in the result tables come from here |
 | [Jambu](https://github.com/moli-mandala/data) | Turner's *Comparative Dictionary of the Indo-Aryan Languages*, Grierson's 1928 comparative list, Sheth's Prakrit dictionary and other word lists |
 | [FineWeb-2](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2) | Web text, for word use and standard-language word lists |
+| [Kogan 2016](https://www.jolr.ru/article.php?id=190) | Basic word lists with same-descent decisions, for ten languages in List C |
+| Wiktionary Swadesh lists (CC-BY-SA) | Filling gaps in those ten languages |
 | Vashantor | Bengali dialect sentences, for checking the standard-speech filter |
 | [GeoNames](https://www.geonames.org/) (CC-BY) | Pincode locations |
 

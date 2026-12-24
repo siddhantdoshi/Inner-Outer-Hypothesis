@@ -1,0 +1,16 @@
+pattern,title,Sindhi,Kutchi,Gujarati,Marathi,Konkani,Odia,Bengali,Assamese,Maithili,Magahi,Bhojpuri,Awadhi,Bagheli,Chhattisgarhi,Bundeli,Braj,Kannauji,Haryanvi,Hindi-Urdu,Punjabi,Lahnda,Dogri,Kashmiri,Garhwali,Kumaoni,Nepali,Marwari,Dhundari,Malvi,Nimadi,Sadri
+v>b,old v- became b-,0,0,0,-1,-1,-1,-1,-1,1,1,1,1,1,-1,1,1,1,1,1,0,0,1,0,1,1,-1,1,1,0,1,-1
+s>h end,"s became h or was lost in ten, twenty, fifty",1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+l>r,l between vowels became r,1,1,0,0,0,0,0,0,1,1,1,1,-1,1,1,-1,-1,0,0,0,0,0,-1,0,0,0,0,0,0,0,1
+ḷ,l between vowels became retroflex ḷ,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,-1,0,-1,-1,0,0,1,1,-1,-1,0
+ṇ,n between vowels is retroflex ṇ,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,-1,1,1,0,1,1,-1,-1,0
+vowel lengthened,long vowel where Prakrit had a short vowel and a double consonant (hāth),0,0,1,1,1,1,1,1,1,1,1,-1,1,1,1,1,1,-1,1,0,0,0,0,1,1,1,1,1,1,1,1
+nasal added,nasal vowel added in eye and high,0,0,1,1,-1,1,1,-1,-1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,-1,-1,1,1,1,1,-1,-1
+nt>nd,"t, ch became voiced after a nasal (dand, panj)",1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0
+final vowel,"short vowel kept at the end of the word (hāthu, gharu)",1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,-1,0,0,0,0,0,-1,0,0,0,0,0,0,0,0
+cluster r,consonant + r kept at the start of the word,0,-1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,-1,0,0,0,0,0,0,0,0
+dv>b,two begins with b-,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0
+ḍ>ṛ,ḍ between vowels became ṛ or r,1,0,0,-1,-1,0,1,-1,1,1,1,1,1,1,1,-1,-1,1,1,1,1,1,-1,1,1,-1,1,-1,0,0,1
+h lost inside,"h between vowels lost (sister, iron, mouth)",-1,1,1,-1,-1,0,1,-1,0,0,0,0,0,0,1,0,0,-1,0,1,0,0,-1,-1,1,-1,1,-1,1,0,0
+h moved,breath moved to the front of the word (bhain),-1,-1,0,0,-1,-1,0,0,0,0,0,0,0,0,0,-1,0,-1,0,1,1,1,-1,0,0,0,0,1,0,0,0
+au>ō,"a + u merged into ō (nine, hundred, who)",0,1,1,-1,1,-1,1,1,-1,0,0,0,0,1,0,0,0,0,1,0,1,0,-1,0,0,-1,-1,0,-1,0,-1

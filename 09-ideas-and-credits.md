@@ -30,7 +30,8 @@
 | Rhymes and refrains as the parts of songs most likely to keep old forms | Claude | (standard) |
 | Use Project Vaani | Claude named it; you asked for it to be examined and got access | |
 | **Words marked deśī (not traceable to Sanskrit) as a source of old regional words** | You | Claude found Sheth's marked list and built the cleaned set (`12` section 9) |
-| **Use speech patterns as forms too, not only words** (retroflex l, Surti retroflexion and others) | You | A first count suggests at least 7 sound patterns can be scored from Grierson's answers; others need audio. Not built yet |
+| **Use speech patterns as forms too, not only words** (retroflex l, Surti retroflexion and others) | You | Built as List S: 15 patterns (`13`). Surti retroflexion and others still need audio |
+| Leave out word lists made by supporters of the Outer hypothesis (Zoller, Southworth) when adding words | Claude | |
 | Grierson's 1928 comparative list as the main list | Claude | Chosen because it has almost no gaps |
 | **Search for *eṭho* in the languages in between, instead of leaving it open** | You | Found in Malvi and Magahi; not in Awadhi or Chhattisgarhi (`10`) |
 | Web writing in Awadhi, Chhattisgarhi, Bhojpuri, Magahi and Maithili as evidence of word use | Claude | |
@@ -47,7 +48,8 @@
 | Those speakers share stock phrases and are probably a few people under many identities | Claude | Followed from your remark; confirmed by comparing voices |
 | **Speakers shift to Hindi because of prestige, schooling, jobs and lack of recognition, more so among the young** | You | Added to the design; Vaani cannot confirm the age pattern |
 | Shift to Hindi makes the middle uniform but cannot make the two edges alike | You | Corrected Claude |
-| No reason to think the middle shifts faster than the edges | You | Corrected Claude |
+| No reason to think the middle shifts faster than the edges | You | Corrected Claude. First data (`13` section 5): nearness to Hindi does not predict shift, but Hindi being the official language may |
+| Modern word lists may imitate a split: two kinds of source, and shift to Hindi since 1900 | Claude | Both found when checked; List C is kept separate |
 | Standard Gujarati and Bengali flatten their own dialects too | Both | Claude raised it; you confirmed and extended it |
 | Transcripts contain errors, so putting them in Latin script does not make them reliable | You | Sounds are now studied from audio |
 | **Marwari retroflex l is under-recorded in transcripts** | You | Confirmed; in Vaani it is written mostly as plain l |
