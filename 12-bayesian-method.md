@@ -120,6 +120,27 @@ Siddhant asked for the lists and maps to be built without further simulations. T
 7. **List B (deśī words)** uses the same three states, from Turner's descendants. "Lacks it" needs a different word recorded there for the same meaning. A word already in List A is left out of B. Words possibly from Dravidian or Munda are marked and kept apart. *Added 2026-12-24, before any map was drawn: List B covers only the 13 languages with 2,000 or more words in Turner, with at least 9 of the 13 known. Across all 31, the share of deśī words a language "has" follows the size of its Turner record (rank correlation 0.84), so thinly recorded languages would look as if they lacked them. List B is reported on its own and never pooled with List A.*
 8. **Grouping is checked** against Turner's own links wherever the database has them, and the disagreement rate is reported.
 
+**Lists C and S (added 2026-12-24, before any count by language or any map of them)**
+
+*List C: more words*
+- **C1. Meanings:** every basic meaning in the standard 207-word and 210-word survey lists that Grierson did not ask, minus modern goods and New World crops. No choosing by how a word looks.
+- **C2. One kind of source per language**, fixed in `list_c_sources.py`: 21 languages from surveys made inside their own region, 10 from Kogan's 2016 lists (words with expert "same descent" decisions) topped up from Wiktionary.
+- **C3. At most two words per language and meaning:** the one given in most places, and a second if at least a third of places give it. This stops a language with 30 surveyed villages from "having" more words than a language with one.
+- **C4. Excluded sources:** Zoller 2023 and Southworth 2005, because both argue for the Outer hypothesis and picked words for that purpose. Turner is not used to fill gaps, since it can only show that a word exists.
+- **C5.** Grouping, loans, choice of word and the three states follow rules 3 to 6. A word already in List A is dropped.
+- **C6. Three checks before List C is used:** (a) my groupings against Kogan's and Turner's; (b) *source effect*: nine languages are in both kinds of source, so how often do the two disagree, and in which direction? (c) *Hindi shift*: Grierson's answers (about 1900) against today's surveys for the same meanings. If (b) or (c) shows a difference that could imitate a split, List C is reported separately and not pooled.
+
+*List S: sound patterns (Siddhant's idea)*
+- **S1. One sound change = one form**, however many words show it.
+- **S2.** The patterns are every change that Grierson's words can test, from the handbooks and from Siddhant's notes. The full list is in `list_s.py`, including those that will turn out too rare.
+- **S3.** Only words of the same descent count. A different word, a loan or an unclear spelling is skipped.
+- **S4. Has it:** at least 2/3 of the test words show it. *Lacks it:* at most 1/3. In between, or fewer than two test words where three or more exist: unknown. The same limits as rule 5 apply (3 with, 3 without, 20 known).
+- **S5.** A pattern that only repeats a List A form is dropped. *-ō* nouns (*ghōṛō*) are left out for this reason: they go with the *-ā* plural.
+- **S6. Checks:** the same patterns scored from Turner's spellings, and *ḷ* against the audio map (`08`).
+- **S7.** Sounds change the same way independently more often than words do. List S is reported on its own first, then with the words.
+
+*What was seen beforehand:* a rough count of 11 sound patterns (totals only), and Grierson's forms with language names hidden.
+
 **Running the test**
 
 9. **Either group may be the one that changed.** Words found only in the middle count as much as words found only at the edges.
