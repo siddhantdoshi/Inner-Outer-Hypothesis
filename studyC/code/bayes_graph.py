@@ -13,7 +13,10 @@ def load():
     for s in Delaunay(P).simplices:
         for a,b in ((0,1),(1,2),(0,2)): E.add(tuple(sorted((int(s[a]),int(s[b])))))
     E=[(a,b) for a,b in sorted(E) if km(P[a,1],P[a,0],P[b,1],P[b,0])<650]
-    ix={n:i for i,n in enumerate(L.Name)}; E=sorted(set(E)|{tuple(sorted((ix[a],ix[b]))) for a,b in (('Marathi','Halbi'),('Marathi','Chhattisgarhi')) if a in ix and b in ix}); return L,E
+    ix={n:i for i,n in enumerate(L.Name)}; E=sorted(set(E)|{tuple(sorted((ix[a],ix[b]))) for a,b in (('Marathi','Halbi'),('Marathi','Chhattisgarhi')) if a in ix and b in ix})
+    if os.environ.get('OLDGRAPH')!='1': # added 2026-12-24 after the first real run: Assamese was left with no neighbour at all, so it is linked to the nearest language
+        for i in set(range(len(L)))-{k for e in E for k in e}: j=min((k for k in range(len(L)) if k!=i),key=lambda k:km(P[i,1],P[i,0],P[k,1],P[k,0])); E=sorted(E+[tuple(sorted((i,j)))])
+    return L,E
 if __name__=='__main__':
     L,E=load(); print(L.to_string()); print('missing',set(NAMES)-set(L.Name)); print(len(L),'nodes',len(E),'edges'); 
     for i,n in enumerate(L.Name): print(n,'-',', '.join(L.Name[b if a==i else a] for a,b in E if i in(a,b)))

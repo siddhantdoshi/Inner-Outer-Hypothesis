@@ -1,0 +1,9 @@
+A borders tighter: -0.38
+A borders looser: -0.54
+A split ignores neighbours: -0.76
+A split prefers neighbours more: 0.01
+A even belief about share: -0.98
+A groups keep 70%: -0.50
+A groups keep 90%: -0.85
+A without the five strongest (A: bull (ṣaṇḍá); A: dog (*kutta); A: far (dūrá); A: is (hai/āhē); A: deer (hariṇá)): -0.86
+A leaving out one language: Konkani -0.63, Sadri -0.62, Kashmiri -0.61, Hindi-Urdu -0.61, Haryanvi -0.61, Marwari -0.60, Garhwali -0.59, Kutchi -0.59, Sindhi -0.59, Bagheli -0.59, Marathi -0.58, Nepali -0.57, Dhundari -0.54, Assamese -0.54, Chhattisgarhi -0.52, Malvi -0.52, Awadhi -0.51, Gujarati -0.51, Odia -0.49, Kumaoni -0.48, Braj -0.48, Bhojpuri -0.47, Maithili -0.46, Nimadi -0.45, Magahi -0.44, Kannauji -0.41, Bundeli -0.40, Bengali -0.38, Dogri -0.36, Punjabi -0.35, Lahnda -0.19

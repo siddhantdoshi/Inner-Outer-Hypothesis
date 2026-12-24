@@ -4,7 +4,7 @@ Do the Indo-Aryan languages at the edges of the region (such as Gujarati, Marath
 
 The idea goes back to Hoernle (1880) and Grierson, and is still disputed. This project tests it with recordings and transcripts of present-day speech, historical dictionaries, and explicit statistics.
 
-**Status (December 2026): work in progress, with no answer yet.** The word and sound lists and their maps are built. The test has not been run on real language data.
+**Status (December 2026): first result, still in progress.** The first test finds no sign of a second migration and leans mildly to one. It cannot rule out an old split that has mostly worn away.
 
 ## Approach
 - **No groups are assumed.** Which languages count as "inner" or "outer", if any, is estimated from the data, with uncertainty. Published groupings are compared only at the end.
@@ -16,6 +16,7 @@ The idea goes back to Hoernle (1880) and Grierson, and is still disputed. This p
 The method and next steps are in [12-bayesian-method.md](12-bayesian-method.md).
 
 ## Findings so far
+- **One migration or two?** On 62 words and endings, two migrations are about 3 times less likely than one; with 15 sound patterns added, about 4 times. No inner or outer group emerges, and Grierson's and Southworth's maps fit no better than chance ([result and limits](14-test-results.md)).
 - **Maps:** [62 words and endings, 15 sound patterns and 71 more words in 31 languages](13-word-lists-and-maps.md), all chosen by rule. The 71 come from modern sources and are kept separate.
 - **Shift to Hindi since about 1900:** in 44% of the cases where a language had a different word from Hindi, it now has Hindi's. The rate looks higher where Hindi is the official language (a lead, not a result).
 - **Simulations:** 62 forms can reveal a strong second migration but not a modest one. Reading a gap in a dictionary as "this language lacks the word" can create strong false evidence for two migrations.
@@ -23,7 +24,7 @@ The method and next steps are in [12-bayesian-method.md](12-bayesian-method.md).
 - **"Leftover food", *eṭho*:** found in the west and the east, with only *jūṭhā* found in between. Whether west and east have the same word is open ([search](10-five-step-test.md)).
 - **"Is" in *chh-*** (*chhe*, *achhi*): shared by west and east today, but older records show it in the middle too ([evidence for 20 forms](11-verdicts-explained.md)).
 
-None of these settles the question on its own.
+None of these settles the question.
 
 ## What is where
 
@@ -40,6 +41,7 @@ None of these settles the question on its own.
 | [10](10-five-step-test.md), [11](11-verdicts-explained.md) | First test of 20 forms, and the evidence for each |
 | [12](12-bayesian-method.md) | **Current method, simulations and next steps** |
 | [13](13-word-lists-and-maps.md) | **Word and sound lists, with maps** |
+| [14](14-test-results.md) | **First result of the one-or-two test** |
 | [studyC/code](studyC/code) | All scripts |
 | [studyC/results](studyC/results) | Tables, maps and simulation output |
 | [studyC/audio_check](studyC/audio_check) | Listening tests (pages and answers; recordings not included) |

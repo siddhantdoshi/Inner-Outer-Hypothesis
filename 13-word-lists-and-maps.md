@@ -1,6 +1,6 @@
 # Word lists and maps
 
-*Built 2026-12-24 under the rules in `12` section 7, which were committed before any map was drawn (one later amendment is marked there). **The test has not been run on these lists.** The maps show single words. No combined map or average has been made or looked at.*
+*Built 2026-12-24 under the rules in `12` section 7, which were committed before any map was drawn (one later amendment is marked there). The maps show single words. The test on these lists is in `14`.*
 
 ## In short
 - **List A is ready: 62 forms in 31 languages**, from Grierson's 1928 questionnaire. 95% of the cells are known.

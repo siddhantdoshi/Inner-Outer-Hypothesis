@@ -1,0 +1,12 @@
+Grierson, 5% carried (4 of 77 forms), kept 80%: median 1.12, passed 100: 9 of 30, as low as the real value (-0.97): 0 of 30
+Grierson, 10% carried (8 of 77 forms), kept 80%: median 3.81, passed 100: 24 of 30, as low as the real value (-0.97): 0 of 30
+Grierson, 15% carried (12 of 77 forms), kept 80%: median 7.68, passed 100: 28 of 30, as low as the real value (-0.97): 0 of 30
+Grierson, 5% carried (4 of 77 forms), kept 65%: median -0.85, passed 100: 0 of 30, as low as the real value (-0.97): 6 of 30
+Grierson, 10% carried (8 of 77 forms), kept 65%: median -0.54, passed 100: 3 of 30, as low as the real value (-0.97): 2 of 30
+Grierson, 15% carried (12 of 77 forms), kept 65%: median -0.26, passed 100: 1 of 30, as low as the real value (-0.97): 1 of 30
+Southworth, 5% carried (4 of 77 forms), kept 80%: median 1.02, passed 100: 6 of 30, as low as the real value (-0.81): 0 of 30
+Southworth, 10% carried (8 of 77 forms), kept 80%: median 2.93, passed 100: 22 of 30, as low as the real value (-0.81): 0 of 30
+Southworth, 15% carried (12 of 77 forms), kept 80%: median 5.93, passed 100: 30 of 30, as low as the real value (-0.81): 0 of 30
+Southworth, 5% carried (4 of 77 forms), kept 65%: median -0.74, passed 100: 0 of 30, as low as the real value (-0.81): 14 of 30
+Southworth, 10% carried (8 of 77 forms), kept 65%: median -0.66, passed 100: 1 of 30, as low as the real value (-0.81): 7 of 30
+Southworth, 15% carried (12 of 77 forms), kept 65%: median -0.30, passed 100: 0 of 30, as low as the real value (-0.81): 9 of 30

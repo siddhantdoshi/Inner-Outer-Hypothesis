@@ -63,6 +63,7 @@
 | The deśī list leans towards Gujarati; shared words may be Dravidian or Munda loans | Claude | Checks planned |
 | Whether a language "has" a deśī word mostly reflects how well it was recorded | Claude | Rank correlation 0.94; the list is mapped but not used as evidence |
 | The model favoured two migrations on data with no geography | Claude | Found with shuffled data, then fixed (`13`) |
+| Assamese had no neighbours in the first real run | Claude | Claude's own slip; fixed and rerun (`14`) |
 
 ## 4. Methods
 
@@ -79,6 +80,7 @@
 | Test the method on simulated histories first; let it learn which borders are hard | Claude | You asked for a full account, which brought out where the test was too easy |
 | Choose each form by how many languages have it, never by where | Claude | |
 | **Build the real lists now, without more simulations** | You | Led to List A: 62 forms, 31 languages |
+| Read "two" as inner-outer only if the split has that shape; compare with one-migration worlds matched to the real lists; plant a known second migration to see what a "no" can rule out | Claude | Used in `14` |
 | Successive waves can overwrite earlier ones and leave false links | Claude | (standard) |
 | Compare boundaries using methods from hybrid zones in biology | Claude | Not used yet |
 | Write rules and predictions down before seeing results | Claude | (standard) |

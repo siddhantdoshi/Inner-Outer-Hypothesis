@@ -1,0 +1,3 @@
+AS Grierson: log10 BF -0.97, share 0.02; matched one-migration worlds median -1.00, highest 0.64, real beats 61 of 100
+AS Southworth: log10 BF -0.81, share 0.02; matched one-migration worlds median -0.94, highest 0.68, real beats 69 of 100
+AS East-west: log10 BF -0.85, share 0.02; matched one-migration worlds median -0.95, highest 0.18, real beats 66 of 100

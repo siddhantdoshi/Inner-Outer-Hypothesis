@@ -1,0 +1,9 @@
+C borders tighter: -0.62
+C borders looser: -0.71
+C split ignores neighbours: -0.55
+C split prefers neighbours more: -0.75
+C even belief about share: -1.16
+C groups keep 70%: -0.51
+C groups keep 90%: -0.90
+C without the five strongest (C: say (kathayati); C: wet (*abhyajyatē); C: many (bahutva); C: roof (*chatti); C: sand (*rētra)): -0.80
+C leaving out one language: Awadhi -0.74, Maithili -0.73, Braj -0.70, Marathi -0.68, Magahi -0.68, Hindi-Urdu -0.67, Nimadi -0.66, Kashmiri -0.66, Malvi -0.66, Dogri -0.64, Bengali -0.64, Assamese -0.64, Kumaoni -0.64, Odia -0.63, Sindhi -0.63, Kutchi -0.62, Bhojpuri -0.61, Lahnda -0.61, Bagheli -0.61, Nepali -0.61, Dhundari -0.60, Bundeli -0.59, Konkani -0.59, Kannauji -0.58, Garhwali -0.58, Haryanvi -0.57, Gujarati -0.54, Punjabi -0.52, Marwari -0.51, Chhattisgarhi -0.49, Sadri -0.46

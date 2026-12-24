@@ -12,14 +12,27 @@ def clamped(J,X,M):
         for k,sh in use: t=T.pop(k); S=S+t.reshape(t.shape[0],G,*sh)
         T[n]=torch.logsumexp(S,ax+2)
     return sum(T[k].reshape(-1,G) for k in LAST)
+def direct(X,M,most=11):
+    """Same numbers as clamped(), much faster: with few unknown cells, list every way to fill them and add up. Forms with more unknowns still use clamped()."""
+    u=V-M.sum(1); ea=torch.tensor(EA); parts=[]; slow=np.flatnonzero(u>most)
+    for k in sorted(set(u[u<=most].tolist())):
+        f=np.flatnonzero(u==k); c=(np.arange(2**k)[:,None]>>np.arange(k))&1; Y=np.repeat((X[f]*M[f])[:,None,:],2**k,1)
+        for r,i in enumerate(f): Y[r][:,np.flatnonzero(M[i]==0)]=c
+        Y=torch.tensor(Y); parts.append((f,(Y[...,ea[:,0]]!=Y[...,ea[:,1]]).double().reshape(-1,len(EA)),Y.sum(-1).double().reshape(-1),2**k))
+    o=np.argsort(np.concatenate([p[0] for p in parts]+[slow]))
+    def go(J):
+        r=[torch.logsumexp(((D@J)[:,None]*-BB[None]+S[:,None]*HH[None]).reshape(len(f),n,G),1) for f,D,S,n in parts]
+        if len(slow): r.append(clamped(J,X[slow],M[slow]))
+        return torch.cat(r)[torch.tensor(o)]
+    return go
 def ordinary(X,M,steps=30,sd=.8,full=False):
     """Learnt from the forms themselves: border difficulty, how strongly forms follow neighbours (0 = scattered), and how common forms are. Before 2026-12-24 the last two were fixed and even, which made scattered data look like TWO."""
     a=torch.zeros(len(EA),dtype=torch.double,requires_grad=True); nb,nh=len(torch.unique(BB)),len(torch.unique(HH)); wb=torch.zeros(nb,dtype=torch.double,requires_grad=True); wh=torch.zeros(nh,dtype=torch.double,requires_grad=True); opt=torch.optim.Adam([a,wb,wh],lr=.16)
-    lw=lambda:(torch.log_softmax(wb,0)[:,None]+torch.log_softmax(wh,0)[None]).reshape(-1)
-    def ll(): J=torch.exp(a); return torch.logsumexp(clamped(J,X,M)-logZ(J)[None]+lw()[None],1)
+    fill=direct(X,M); lw=lambda:(torch.log_softmax(wb,0)[:,None]+torch.log_softmax(wh,0)[None]).reshape(-1)
+    def ll(): J=torch.exp(a); return torch.logsumexp(fill(J)-logZ(J)[None]+lw()[None],1)
     for _ in range(steps): opt.zero_grad(); l=-ll().sum()+(a**2).sum()/(2*sd**2)-torch.log_softmax(wb,0).sum()-torch.log_softmax(wh,0).sum(); l.backward(); opt.step()
     with torch.no_grad():
-        if full: J=torch.exp(a); return ll().numpy(),J.numpy(),torch.softmax(clamped(J,X,M)-logZ(J)[None]+lw()[None],1).numpy() # last: per form, probability of each (b,h)
+        if full: J=torch.exp(a); return ll().numpy(),J.numpy(),torch.softmax(fill(J)-logZ(J)[None]+lw()[None],1).numpy() # last: per form, probability of each (b,h)
         return ll().numpy(),torch.exp(a).numpy()
 def fit(X,M,N=250,sweeps=2,seed=0,bz=.3,sd=.8,even=False,OJ=None):
     """X: forms x varieties (1 has it, 0 uses something else); M: 1 known, 0 unknown. Returns log10 BF two:one, share carried, outer probability per variety, border difficulty, per-form log10 ratio."""
