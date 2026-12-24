@@ -1,0 +1,524 @@
+m,v,form,mine,root,head
+twenty,Marathi,vīs,viṁśati,11616,viṁśatí
+twenty,Bengali,bīś,viṁśati,11616,viṁśatí
+twenty,Bagheli,bīs,viṁśati,11616,viṁśatí
+twenty,Chhattisgarhi,bīs,viṁśati,11616,viṁśatí
+twenty,Hindi-Urdu,bīs,viṁśati,11616,viṁśatí
+twenty,Haryanvi,bīs,viṁśati,11616,viṁśatí
+twenty,Braj,bīs,viṁśati,11616,viṁśatí
+twenty,Kannauji,bīs,viṁśati,11616,viṁśatí
+twenty,Bundeli,bīs,viṁśati,11616,viṁśatí
+twenty,Punjabi,vī⁵⁴,viṁśati,11616,viṁśatí
+twenty,Marwari,bīs,viṁśati,11616,viṁśatí
+twenty,Dhundari,bīs,viṁśati,11616,viṁśatí
+twenty,Malvi,vīs,viṁśati,11616,viṁśatí
+twenty,Nimadi,bīs,viṁśati,11616,viṁśatí
+foot,Kashmiri,kʰōr,alone: kʰōr,3906,kʰura
+foot,Lahnda,pɛr,*padara,7756,*padara
+foot,Sindhi,pēru,*padara,7756,*padara
+foot,Marathi,pāy,pā́da,8056,pā́da
+foot,Odia,gōṛa,*gōḍḍa,4272,*gōḍḍa
+foot,Bhojpuri,pā̃v,pā́da,8056,pā́da
+foot,Bhojpuri,gōṛ,*gōḍḍa,4272,*gōḍḍa
+foot,Bengali,pā,pā́da,8056,pā́da
+foot,Bagheli,gōṛ,*gōḍḍa,4272,*gōḍḍa
+foot,Chhattisgarhi,gōṛ,*gōḍḍa,4272,*gōḍḍa
+foot,Hindi-Urdu,pā̃,pā́da,8056,pā́da
+foot,Punjabi,pair,*padara,7756,*padara
+foot,Gujarati,pag,padga,7766,padga
+foot,Marwari,pag,padga,7766,padga
+foot,Dhundari,pag,padga,7766,padga
+foot,Malvi,pag,padga,7766,padga
+foot,Nimadi,pā̃v,pā́da,8056,pā́da
+foot,Nepali,pāu,pā́da,8056,pā́da
+eye,Kashmiri,acʰi,ákṣi,43,ákṣi
+eye,Lahnda,akkʰ,ákṣi,43,ákṣi
+eye,Kutchi,akʰ,ákṣi,43,ákṣi
+eye,Marathi,ḍōḷā,*ḍōla,6582,dōla
+eye,Maithili,ā̃kʰi,ákṣi,43,ákṣi
+eye,Bengali,cōk,cákṣus,4560,cákṣus
+eye,Bagheli,ā̃kʰi,ákṣi,43,ákṣi
+eye,Chhattisgarhi,ā̃kʰi,ákṣi,43,ákṣi
+eye,Hindi-Urdu,ā̃kʰ,ákṣi,43,ákṣi
+eye,Haryanvi,ā̃kʰ,ákṣi,43,ákṣi
+eye,Braj,ā̃kʰi,ákṣi,43,ákṣi
+eye,Kannauji,ā̃kʰī̃,ákṣi,43,ákṣi
+eye,Bundeli,ā̃kʰ,ákṣi,43,ákṣi
+eye,Punjabi,akkʰ,ákṣi,43,ákṣi
+eye,Dogri,akʰ,ákṣi,43,ákṣi
+eye,Marwari,ā̃kʰ,ákṣi,43,ákṣi
+eye,Malvi,ā̃kʰ,ákṣi,43,ákṣi
+eye,Nepali,ā̃kʰā,ákṣi,43,ákṣi
+eye,Nepali,ā̃kʰō,ákṣi,43,ákṣi
+mouth,Lahnda,muh,múkha,10158,múkʰa
+mouth,Sindhi,vātu,alone: vātu,12196,vyā́tta
+mouth,Odia,muha,múkha,10158,múkʰa
+mouth,Maithili,muh,múkha,10158,múkʰa
+mouth,Bhojpuri,mũh,múkha,10158,múkʰa
+mouth,Bengali,mukʰ,múkha,10158,múkʰa
+mouth,Bengali,muk,múkha,10158,múkʰa
+mouth,Bagheli,mũh,múkha,10158,múkʰa
+mouth,Chhattisgarhi,mũh,múkha,10158,múkʰa
+mouth,Hindi-Urdu,mũh,múkha,10158,múkʰa
+mouth,Haryanvi,mū̃h,múkha,10158,múkʰa
+mouth,Punjabi,mū̃⁵⁴,múkha,10158,múkʰa
+mouth,Dogri,mũh,múkha,10158,múkʰa
+hair,Kashmiri,vāl,vā́la,11412,váli
+hair,Lahnda,vāl,vā́la,11572,vā́la
+hair,Sindhi,vāru,vā́la,11572,vā́la
+hair,Marathi,kē̃s,kḗśa,3471,kḗśa
+hair,Odia,bāḷa,vā́la,11572,vā́la
+hair,Odia,kēśa,kḗśa,3471,kḗśa
+hair,Maithili,kēs,kḗśa,3471,kḗśa
+hair,Bhojpuri,bār,vā́la,11572,vā́la
+hair,Bengali,cūl,cūḍa,5258,jūṭa
+hair,Assamese,suli,cūḍa,5258,jūṭa
+hair,Bagheli,bār,vā́la,11572,vā́la
+hair,Hindi-Urdu,bāḷ,vā́la,11572,vā́la
+hair,Haryanvi,bāl,vā́la,11572,vā́la
+hair,Bundeli,bār,vā́la,11572,vā́la
+hair,Punjabi,vāḷ,vā́la,11572,vā́la
+hair,Dogri,bāl,vā́la,11572,vā́la
+hair,Gujarati,vāḷ,vā́la,11572,vā́la
+hair,Marwari,kēs,kḗśa,3471,kḗśa
+hair,Marwari,bāḷ,vā́la,11572,vā́la
+hair,Dhundari,bāḷ,vā́la,11572,vā́la
+hair,Malvi,kēs,kḗśa,3471,kḗśa
+hair,Nimadi,bāl,vā́la,11572,vā́la
+hair,Nepali,kēs,kḗśa,3471,kḗśa
+hair,Kumaoni,bāl,vā́la,11572,vā́la
+hair,Garhwali,bāl,vā́la,11572,vā́la
+head,Lahnda,sir,śíras,12452,śíras
+head,Kutchi,matʰō,másta,9926,masta
+head,Marathi,ḍōkē̃,alone: ḍōkē̃,5566,*ḍōka
+head,Odia,muṇḍa,muṇḍa,10247,mūrdʰán
+head,Maithili,sir,śíras,12452,śíras
+head,Maithili,mātʰ,másta,9926,masta
+head,Bhojpuri,mātʰ,másta,9926,masta
+head,Bengali,mātʰā,másta,9926,masta
+head,Bengali,mātā,másta,9926,masta
+head,Assamese,mur,muṇḍa,10247,mūrdʰán
+head,Bagheli,mū̃ṛ,muṇḍa,10247,mūrdʰán
+head,Chhattisgarhi,mūṛ,muṇḍa,10247,mūrdʰán
+head,Hindi-Urdu,sir,śíras,12452,śíras
+head,Haryanvi,sir,śíras,12452,śíras
+head,Punjabi,sir,śíras,12452,śíras
+head,Dogri,sir,śíras,12452,śíras
+head,Gujarati,mātʰũ,másta,9926,masta
+head,Marwari,mātʰō,másta,9926,masta
+head,Dhundari,mā̃tʰō,másta,9926,masta
+head,Malvi,mātʰō,másta,9926,masta
+head,Nimadi,sir,śíras,12452,śíras
+head,Nepali,sir,śíras,12452,śíras
+head,Nepali,ṭāukō,alone: ṭāukō,5803,tā́lu
+belly,Lahnda,ḍʰiḍḍʰ,*ḍhiḍḍha,5589,*ḍʰiḍḍʰa
+belly,Sindhi,pēṭŭ,*pēṭṭa,8376,*pēṭṭa
+belly,Marathi,pōṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Odia,pēṭa,*pēṭṭa,8376,*pēṭṭa
+belly,Maithili,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Bhojpuri,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Bengali,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Assamese,peṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Bagheli,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Chhattisgarhi,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Hindi-Urdu,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Haryanvi,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Bundeli,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Gujarati,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Marwari,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Dhundari,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Malvi,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Nimadi,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Nepali,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Kumaoni,pēṭ,*pēṭṭa,8376,*pēṭṭa
+belly,Garhwali,pēṭ,*pēṭṭa,8376,*pēṭṭa
+back,Lahnda,trikkal,alone: trikkal,6019-2,*trikala-
+back,Sindhi,puṭʰī,pr̥ṣṭhá,8370,pr̩ṣṭí
+back,Marathi,pāṭʰ,pr̥ṣṭhá,8370,pr̩ṣṭí
+back,Odia,piṭʰi,pr̥ṣṭhá,8370,pr̩ṣṭí
+back,Maithili,pīṭʰi,pr̥ṣṭhá,8370,pr̩ṣṭí
+back,Assamese,piṭʰi,pr̥ṣṭhá,8370,pr̩ṣṭí
+back,Awadhi,pīṭʰ,pr̥ṣṭhá,8370,pr̩ṣṭí
+back,Hindi-Urdu,pīṭʰ,pr̥ṣṭhá,8370,pr̩ṣṭí
+back,Punjabi,piṭṭʰ,pr̥ṣṭhá,8370,pr̩ṣṭí
+back,Gujarati,vā̃sō,alone: vā̃sō,11175,vaṁśá
+back,Nepali,pīṭʰ,pr̥ṣṭhá,8370,pr̩ṣṭí
+back,Kumaoni,puṭʰo,pr̥ṣṭhá,8371,pr̩ṣṭʰá
+back,Kumaoni,pīṭʰ,pr̥ṣṭhá,8370,pr̩ṣṭí
+back,Garhwali,pīṭʰ,pr̥ṣṭhá,8370,pr̩ṣṭí
+iron,Lahnda,lōhā,lōhá,11158,lōhá
+iron,Sindhi,lōhŭ,lōhá,11158,lōhá
+iron,Odia,luhā,lōhá,11158,lōhá
+iron,Maithili,lōh,lōhá,11158,lōhá
+iron,Bhojpuri,lōhā,lōhá,11158,lōhá
+iron,Bengali,nō,lōhá,11158,lōhá
+iron,Assamese,lo,lōhá,11158,lōhá
+iron,Awadhi,lōh,lōhá,11158,lōhá
+iron,Hindi-Urdu,lōhā,lōhá,11158,lōhá
+iron,Gujarati,lōḍʰũ,lōhá,11173,lauhabʰāṇḍa
+silver,Kashmiri,ropʰ,rū́pya,10805,rū́pya
+silver,Sindhi,rupō,rū́pya,10805,rū́pya
+silver,Marathi,rupē̃,rū́pya,10805,rū́pya
+silver,Odia,rūpā,rū́pya,10805,rū́pya
+silver,Maithili,cānī,*cāndī,4669,candrikā
+silver,Maithili,rūp,rū́pya,10805,rū́pya
+silver,Assamese,rup,rū́pya,10805,rū́pya
+silver,Awadhi,cā̃dī,*cāndī,4669,candrikā
+silver,Hindi-Urdu,cā̃dī,*cāndī,4669,candrikā
+silver,Gujarati,rūpũ,rū́pya,10805,rū́pya
+silver,Marwari,rūpō,rū́pya,10805,rū́pya
+silver,Nepali,cā̃dī,*cāndī,4669,candrikā
+silver,Kumaoni,cãdi,*cāndī,4669,candrikā
+cultivator,Odia,caṣa,cāṣa,4712,*carṣati
+cultivator,Bengali,cāśā,cāṣa,4712,*carṣati
+cultivator,Hindi-Urdu,kisān,kr̥ṣāṇa,3447,kr̩ṣāṇa
+cultivator,Kumaoni,kiśaṇ,kr̥ṣāṇa,3447,kr̩ṣāṇa
+shepherd,Marwari,ēvāḷiyō,alone: ēvāḷiyō,151,ajapālá
+moon,Lahnda,cann,candrá,4661,candrá
+moon,Kutchi,candʰar,candrá,4661,candrá
+moon,Maithili,cān,candrá,4661,candrá
+moon,Bengali,cā̃d,candrá,4661,candrá
+moon,Assamese,źon,jyṓtsnā,5301,jyṓtsnā
+moon,Chhattisgarhi,candā,candrá,4661,candrá
+moon,Hindi-Urdu,cā̃d,candrá,4661,candrá
+moon,Haryanvi,cand,candrá,4661,candrá
+moon,Braj,candā,candrá,4661,candrá
+moon,Bundeli,candā,candrá,4661,candrá
+moon,Malvi,cā̃d,candrá,4661,candrá
+moon,Nepali,jūn,jyṓtsnā,5301,jyṓtsnā
+moon,Kumaoni,jūn,jyṓtsnā,5301,jyṓtsnā
+moon,Garhwali,cā̃d,candrá,4661,candrá
+fire,Kashmiri,nār,alone: nār,125,áŋgāra
+fire,Lahnda,agg,agní,55,agní
+fire,Konkani,uʣo,alone: uʣo,2000,uddyōta
+fire,Odia,niā̃,alone: niā̃,7193,nidāgʰá
+fire,Bhojpuri,āgi,agní,55,agní
+fire,Assamese,źui,alone: źui,5300,jyṓtis
+fire,Bagheli,āgī,agní,55,agní
+fire,Chhattisgarhi,āgi,agní,55,agní
+fire,Hindi-Urdu,āg,agní,55,agní
+fire,Haryanvi,āg,agní,55,agní
+fire,Kannauji,āgi,agní,55,agní
+fire,Bundeli,āgi,agní,55,agní
+fire,Punjabi,agg,agní,55,agní
+fire,Dogri,ag,agní,55,agní
+fire,Dhundari,āg,agní,55,agní
+fire,Nimadi,āg,agní,55,agní
+fire,Nepali,āgō,agní,55,agní
+fire,Kumaoni,ago,agní,55,agní
+fire,Garhwali,āg,agní,55,agní
+ass,Kashmiri,kʰar,alone: kʰar,3818,kʰara
+ass,Marathi,gāḍʰav,gardabhá,4054,gardabʰá
+ass,Odia,gadʰa,gardabhá,4054,gardabʰá
+ass,Maithili,gadăhā,gardabhá,4054,gardabʰá
+ass,Bhojpuri,gadăhā,gardabhá,4054,gardabʰá
+ass,Bengali,gādʰā,gardabhá,4054,gardabʰá
+ass,Assamese,gādʰā,gardabhá,4054,gardabʰá
+ass,Kumaoni,gadʰā,gardabhá,4054,gardabʰá
+dog,Lahnda,kuttā,*kutta,3275,*kutta
+dog,Sindhi,kutō,*kutta,3275,*kutta
+dog,Marathi,kutrā,*kutta,3277,*kuttira
+dog,Konkani,suṇẽ,śván,12528,śuna
+dog,Maithili,kukur,kukkura,3329,kurkurá
+dog,Bhojpuri,kūkur,kukkura,3329,kurkurá
+dog,Bengali,kukur,kukkura,3329,kurkurá
+dog,Assamese,kukur,kukkura,3329,kurkurá
+dog,Awadhi,kūkur,kukkura,3329,kurkurá
+dog,Bagheli,kūkur,kukkura,3329,kurkurá
+dog,Chhattisgarhi,kūkur,kukkura,3329,kurkurá
+dog,Hindi-Urdu,kuttā,*kutta,3275,*kutta
+dog,Bundeli,kuttā,*kutta,3275,*kutta
+dog,Punjabi,kuttā,*kutta,3275,*kutta
+dog,Dogri,kuttā,*kutta,3275,*kutta
+dog,Marwari,kuttō,*kutta,3275,*kutta
+dog,Dhundari,kūkărō,kukkura,3329,kurkurá
+dog,Malvi,kuttō,*kutta,3275,*kutta
+dog,Nimadi,kuttō,*kutta,3275,*kutta
+dog,Nimadi,kutrō,*kutta,3277,*kuttira
+dog,Nepali,kukur,kukkura,3329,kurkurá
+dog,Kumaoni,kukur,kukkura,3329,kurkurá
+cat,Lahnda,billī,biḍāla,9237,bíḍāla
+cat,Konkani,māʣār,mārjārá,10082,mārjārá
+cat,Maithili,bilāṛĭ,biḍāla,9237,bíḍāla
+cat,Punjabi,billī,biḍāla,9237,bíḍāla
+cat,Nepali,birālō,biḍāla,9237,bíḍāla
+cat,Kumaoni,birāḷu,biḍāla,9237,bíḍāla
+bird,Lahnda,pakkʰū,pakṣín,7627,pakṣá
+bird,Sindhi,pakʰī,pakṣín,7636,pakṣín
+bird,Bengali,pākʰī,pakṣín,7636,pakṣín
+bird,Gujarati,paŋkʰī,pakṣín,7636,pakṣín
+bird,Nepali,carō,caṭaka,4571,caṭaka
+bird,Kumaoni,caṛo,caṭaka,4571,caṭaka
+cock,Kashmiri,kokur,kukkuṭá,3208,kukkuṭá
+cock,Lahnda,kukkuṛ,kukkuṭá,3208,kukkuṭá
+cock,Sindhi,kukuṛŭ,kukkuṭá,3208,kukkuṭá
+cock,Punjabi,kukkaṛ,kukkuṭá,3208,kukkuṭá
+cock,Kumaoni,kukuṛo,kukkuṭá,3208,kukkuṭá
+father,Lahnda,peō,pitŕ̥,8179,pitŕ̩
+father,Sindhi,piŭ,pitŕ̥,8179,pitŕ̩
+father,Marathi,bāp,*bāppa,9209,*bāppa
+father,Odia,bāpā,*bāppa,9209,*bāppa
+father,Maithili,bāp,*bāppa,9209,*bāppa
+father,Bengali,bāp,*bāppa,9209,*bāppa
+father,Bengali,bābā,*bāppa,9209,*bāppa
+father,Assamese,bāp,*bāppa,9209,*bāppa
+father,Awadhi,bāp,*bāppa,9209,*bāppa
+father,Bagheli,bāp,*bāppa,9209,*bāppa
+father,Chhattisgarhi,dadā,*dādda,6261,*dādda
+father,Haryanvi,bābbū,*bāppa,9209,*bāppa
+father,Bundeli,bāp,*bāppa,9209,*bāppa
+father,Dogri,bab,*bāppa,9209,*bāppa
+father,Gujarati,bāp,*bāppa,9209,*bāppa
+father,Marwari,bāp,*bāppa,9209,*bāppa
+father,Dhundari,bāp,*bāppa,9209,*bāppa
+father,Malvi,bāp,*bāppa,9209,*bāppa
+father,Malvi,dādā,*dādda,6261,*dādda
+father,Nimadi,bāp,*bāppa,9209,*bāppa
+father,Nimadi,dādō,*dādda,6261,*dādda
+father,Nepali,bābu,*bāppa,9209,*bāppa
+father,Nepali,bā,*bāppa,9198,*bā
+mother,Lahnda,mā,mātŕ̥,10016,mātŕ̩
+mother,Lahnda,ammā̃,ambā,574,ambā́
+mother,Sindhi,māŭ,mātŕ̥,10016,mātŕ̩
+mother,Marathi,āī,āyikā,997,*āī
+mother,Odia,mā,mātŕ̥,10016,mātŕ̩
+mother,Bhojpuri,māī,mātŕ̥,10016,mātŕ̩
+mother,Bengali,mā,mātŕ̥,10016,mātŕ̩
+mother,Assamese,āi,āyikā,997,*āī
+mother,Hindi-Urdu,mā̃,mātŕ̥,10016,mātŕ̩
+mother,Haryanvi,mā̃,mātŕ̥,10016,mātŕ̩
+mother,Dogri,mā,mātŕ̥,10016,mātŕ̩
+mother,Gujarati,mā,mātŕ̥,10016,mātŕ̩
+mother,Marwari,mā,mātŕ̥,10016,mātŕ̩
+mother,Dhundari,mā,mātŕ̥,10016,mātŕ̩
+mother,Malvi,mā̃,mātŕ̥,10016,mātŕ̩
+mother,Malvi,jijī,alone: jijī,5232,*jījja
+mother,Nepali,āmā,ambā,574,ambā́
+mother,Garhwali,mā,mātŕ̥,10016,mātŕ̩
+man,Kutchi,māṛū,māṛū,10049,mā́nuṣa
+man,Konkani,munis,mā́nuṣa,9828,manuṣyà
+man,Odia,maṇisa,mā́nuṣa,9828,manuṣyà
+man,Maithili,jan,jána,5098,jána
+man,Bengali,mānuś,mā́nuṣa,10049,mā́nuṣa
+man,Assamese,munih,mā́nuṣa,9828,manuṣyà
+man,Assamese,mānuh,mā́nuṣa,10049,mā́nuṣa
+man,Awadhi,manaī,mā́nuṣa,10048,mānavá
+man,Bagheli,manaī,mā́nuṣa,9828,manuṣyà
+man,Haryanvi,maṇas,mā́nuṣa,10049,mā́nuṣa
+man,Bundeli,lōg,lōká,11119,lōká
+man,Punjabi,jaṇā,jána,5098,jána
+man,Marwari,minakʰ,mā́nuṣa,9828,manuṣyà
+man,Malvi,manak,mā́nuṣa,9828,manuṣyà
+man,Nepali,mānis,mā́nuṣa,10049,mā́nuṣa
+man,Nepali,māncʰē,mā́nuṣa,10049,mā́nuṣa
+woman,Kashmiri,triy,triy,13734,strī́
+woman,Lahnda,savāṇī,alone: savāṇī,12536,śubʰāná
+woman,Bhojpuri,mehărārū,mehar-,9963,*mahilārūpa
+woman,Awadhi,mehărārū,mehar-,9963,*mahilārūpa
+woman,Bundeli,lugāī,lugāī,f_k66mptwk5okq6,*lugāī
+woman,Marwari,lugāī,lugāī,f_k66mptwk5okq6,*lugāī
+woman,Dhundari,lugāī,lugāī,f_k66mptwk5okq6,*lugāī
+woman,Malvi,lugāī,lugāī,f_k66mptwk5okq6,*lugāī
+wife,Kashmiri,gariñ,gr̥há,4442,gʰariṇī
+wife,Lahnda,savāṇī,svāminī,13464,*sujāni
+wife,Maithili,bahū,vadhū́,11250,vadʰū́
+wife,Hindi-Urdu,lugāī,lugāī,f_k66mptwk5okq6,*lugāī
+wife,Bundeli,janī,jánī,5103,jáni
+wife,Dogri,lāṛī,lāḍ-,11012,*lāḍa
+wife,Gujarati,vahu,vadhū́,11250,vadʰū́
+wife,Dhundari,lugāī,lugāī,f_k66mptwk5okq6,*lugāī
+wife,Malvi,lugāī,lugāī,f_k66mptwk5okq6,*lugāī
+wife,Nimadi,lāḍī,lāḍ-,11012,*lāḍa
+wife,Nepali,svāsnī,svāminī,13912,svavāsinī
+wife,Kumaoni,syaiṇi,svāminī,13931,svāminī
+wife,Kumaoni,jve,jōĕ,10504,yuvatí
+wife,Garhwali,svaiṇ,svāminī,13931,svāminī
+child,Lahnda,bāl,bāla,9216,bālá
+child,Odia,pilā,alone: pilā,8214,*pilla
+child,Bhojpuri,larikā,laṛ-,10924,*laḍikka
+child,Bengali,cʰele,alone: cʰele,4963,cʰagalá
+child,Assamese,lɔrā,laṛ-,10984,*lavaṇḍa
+child,Punjabi,bacca,bacca/aulād/bālaka,424,ápatya
+child,Marwari,ṭābar,alone: ṭābar,5446a,*ṭabbara
+child,Dhundari,ṭābar,alone: ṭābar,5446a,*ṭabbara
+child,Malvi,cʰōrō,chō-,5070,*cʰōkara
+child,Malvi,bāḷak,bacca/aulād/bālaka,9216,bālá
+son,Lahnda,puttur,putrá,8265,putrá
+son,Sindhi,puṭrŭ,putrá,8265,putrá
+son,Odia,puā,putrá,8394,*pōŋga
+son,Bhojpuri,pūt,putrá,8265,putrá
+son,Bengali,bæṭā,*bēṭṭa,9238,*biḍḍa
+son,Assamese,po,po,8394,*pōŋga
+son,Bagheli,beṭăbā,*bēṭṭa,9238,*biḍḍa
+son,Chhattisgarhi,bēṭā,*bēṭṭa,9238,*biḍḍa
+son,Haryanvi,bēṭā,*bēṭṭa,9238,*biḍḍa
+son,Braj,bēṭā,*bēṭṭa,9238,*biḍḍa
+son,Bundeli,bēṭā,*bēṭṭa,9238,*biḍḍa
+son,Bundeli,larăkā,laṛ-,10924,*laḍikka
+son,Dogri,puttar,putrá,8265,putrá
+son,Marwari,bēṭō,*bēṭṭa,9238,*biḍḍa
+son,Malvi,laḍăkō,laṛ-,10924,*laḍikka
+son,Nimadi,bēṭō,*bēṭṭa,9238,*biḍḍa
+son,Nimadi,cʰōrō,chō-,5070,*cʰōkara
+son,Kumaoni,celo,cēlō,4911,*cēlla
+son,Garhwali,naunō,alone: naunō,6993a,*navajña
+daughter,Lahnda,dʰī,duhitŕ̥,6481,duhitŕ̩
+daughter,Sindhi,dʰiŭ,duhitŕ̥,6481,duhitŕ̩
+daughter,Kutchi,dʰī,duhitŕ̥,6481,duhitŕ̩
+daughter,Bengali,meye,alone: meye,10016,mātŕ̩
+daughter,Assamese,źī,duhitŕ̥,6481,duhitŕ̩
+daughter,Awadhi,biṭiyā,*bēṭṭa,9238,*biḍḍa
+daughter,Chhattisgarhi,bēṭī,*bēṭṭa,9238,*biḍḍa
+daughter,Haryanvi,cʰōrī,chō-,5070,*cʰōkara
+daughter,Bundeli,biṭiyā,*bēṭṭa,9238,*biḍḍa
+daughter,Marwari,bēṭī,*bēṭṭa,9238,*biḍḍa
+daughter,Dhundari,bēṭī,*bēṭṭa,9238,*biḍḍa
+daughter,Malvi,bēṭī,*bēṭṭa,9238,*biḍḍa
+daughter,Malvi,laḍăkī,laṛ-,10924,*laḍikka
+daughter,Nimadi,bēṭī,*bēṭṭa,9238,*biḍḍa
+daughter,Nepali,cʰōrī,chō-,5070,*cʰōkara
+daughter,Kumaoni,celi,alone: celi,4911,*cēlla
+daughter,Garhwali,naunī,alone: naunī,6993a,*navajña
+bull,Kashmiri,dā̃d,dāntá,6273,dāntá
+bull,Kutchi,ḍʰagō,ḍhagg-,5524a,*ḍagga
+bull,Marathi,bail,balivárda,9175,*balilla
+bull,Bengali,śā̃ṛ,ṣaṇḍá,13331,sā́ṇḍa
+bull,Gujarati,gōdʰō,alone: gōdʰō,4315,*gōrdʰava
+bull,Kumaoni,balad,balivárda,9176,balivárda
+goat,Kashmiri,ʦʰāvul,chāgala,5009,cʰāgala
+goat,Lahnda,cʰēlā,chāgala,4963,cʰagalá
+goat,Bengali,pā̃ṭʰā,paṭṭha,8015,*paṣṭʰa
+goat,Bengali,pā̃ṭā,paṭṭha,8015,*paṣṭʰa
+goat,Bagheli,bokărā,barkara,9153,bárkara
+goat,Chhattisgarhi,bokărā,barkara,9153,bárkara
+goat,Nepali,bōkō,*bōkka,9312,*bōkka
+goat,Garhwali,bākʰrō,barkara,9153,bárkara
+deer,Sindhi,haraṇŭ,hariṇá,13982,hariṇá
+deer,Maithili,harin,hariṇá,13982,hariṇá
+deer,Awadhi,hannā,hariṇá,13982,hariṇá
+deer,Hindi-Urdu,hiraṇ,hariṇá,13982,hariṇá
+deer,Punjabi,harn¹²,hariṇá,13982,hariṇá
+deer,Gujarati,haraṇ,hariṇá,13982,hariṇá
+good,Lahnda,caŋgā ādmī,caṅga,4564,caŋga
+good,Sindhi,caŋō māṇū,caṅga,4564,caŋga
+good,Odia,bʰala lōka,*bhalla,9408,bʰalla
+good,Maithili,nīk byaktĭ,nikkā,7150,niktá
+good,Bhojpuri,niman adămī,alone: niman adămī,7366,nirmala
+good,Bengali,bʰālo lōk,*bhalla,9408,bʰalla
+good,Awadhi,nīk manaī,nikkā,7150,niktá
+good,Bagheli,nikăhā manaī,nikkā,7150,niktá
+good,Chhattisgarhi,banē ādămī,alone: banē ādămī,11384,vardʰita
+good,Marwari,bʰalō ādămī,*bhalla,11384,vardʰita
+good,Dhundari,cōkʰō minakʰ,cōkṣa,4918,cōkṣa
+good,Malvi,ācʰō ādămī,accha,142,accʰa
+good,Nimadi,ācʰō ādămī,accha,142,accʰa
+good,Kumaoni,bʰalo ādimi,*bhalla,9408,bʰalla
+good,Odia,bʰala lōka mānē,*bhalla,9408,bʰalla
+good,Maithili,nīk byaktĭ lokăni,nikkā,7150,niktá
+good,Bhojpuri,niman adămī,alone: niman adămī,7366,nirmala
+good,Bengali,bʰālo lōkerā,*bhalla,9408,bʰalla
+good,Awadhi,nīk manaī,nikkā,7150,niktá
+good,Chhattisgarhi,banē ādămī,alone: banē ādămī,11384,vardʰita
+good,Malvi,ācʰā ādămī,accha,142,accʰa
+good,Odia,bʰala tillā,*bhalla,9408,bʰalla
+good,Maithili,nīk strī,nikkā,7150,niktá
+good,Bhojpuri,niman mehărārū,alone: niman mehărārū,7366,nirmala
+good,Bengali,bʰālo meye,*bhalla,9408,bʰalla
+good,Awadhi,nīk mehărārū,nikkā,7150,niktá
+good,Chhattisgarhi,banē ḍōkī,alone: banē ḍōkī,11384,vardʰita
+good,Malvi,ācʰī lugāī,accha,142,accʰa
+good,Garhwali,bʰalī janānī,*bhalla,9408,bʰalla
+good,Odia,bʰala tillā mānē,*bhalla,9408,bʰalla
+good,Maithili,nīk strī sabʰ,nikkā,7150,niktá
+good,Bhojpuri,niman mehărārun,alone: niman mehărārun,7366,nirmala
+good,Bengali,bʰālo strī lokerā,*bhalla,9408,bʰalla
+good,Awadhi,nīk mehăraruai,nikkā,7150,niktá
+good,Chhattisgarhi,banē ḍōkī man,alone: banē ḍōkī man,11384,vardʰita
+good,Malvi,ācʰī lugāyā̃,accha,142,accʰa
+good,Garhwali,bʰalī janānī,*bhalla,9408,bʰalla
+up,Sindhi,matʰē,másta,9926,masta
+up,Marathi,var,upári,2218,upári
+up,Bagheli,ūpar,upári,2333,*uppari
+up,Chhattisgarhi,ūpar,upári,2333,*uppari
+up,Hindi-Urdu,uppar,upári,2333,*uppari
+up,Braj,ūpar,upári,2333,*uppari
+up,Bundeli,ūpar,upári,2333,*uppari
+up,Dogri,uppar,upári,2333,*uppari
+up,Marwari,ūpar,upári,2333,*uppari
+up,Marwari,ū̃cō,ucca,1634,ucca
+up,Dhundari,ūpar,upári,2333,*uppari
+up,Malvi,ūpar,upári,2333,*uppari
+up,Nimadi,upar,upári,2333,*uppari
+up,Nepali,mātʰi,másta,9926,masta
+up,Nepali,ū̃bʰō,alone: ū̃bʰō,2426,ūrdʰvá
+down,Kashmiri,bon,alone: bon,9280,bundʰa
+down,Lahnda,taḷē,tala,5731,tala
+down,Marathi,kʰālī̃,khāl,3849,kʰalla
+down,Odia,taḷē,tala,5731,tala
+down,Bengali,nice,nīcá,7540,nīcá
+down,Bagheli,nīcē,nīcá,7540,nīcá
+down,Chhattisgarhi,kʰālē,khāl,3849,kʰalla
+down,Hindi-Urdu,taḷē,tala,5731,tala
+down,Bundeli,nīcē,nīcá,7540,nīcá
+down,Dogri,kʰal,khāl,3849,kʰalla
+down,Marwari,hēṭe,adhástāt,248,adʰástāt
+down,Malvi,nīcē,nīcá,7540,nīcá
+down,Nimadi,nīca,nīcá,7540,nīcá
+down,Nepali,tala,tala,5731,tala
+down,Nepali,ū̃dʰō,alone: ū̃dʰō,804,avamūrdʰa
+down,Kumaoni,taḷi,tala,5731,tala
+near,Hindi-Urdu,nēṛē,níkaṭa,7136,nikaṭam
+near,Bundeli,pās,pārśvá,8118,pārśvá
+near,Punjabi,nēṛe,níkaṭa,7136,nikaṭam
+near,Gujarati,pāsē,pārśvá,8118,pārśvá
+near,Nimadi,pās,pārśvá,8118,pārśvá
+before,Lahnda,aggē,ágra,68,ágra
+before,Odia,āgē,ágra,68,ágra
+before,Punjabi,agge,ágra,68,ágra
+behind,Lahnda,piccʰē,paścā́,7990,*paśca
+behind,Konkani,pāṭĩ,pr̥ṣṭhá,8370,pr̩ṣṭí
+behind,Odia,pacʰē,paścā́,7990,*paśca
+behind,Bengali,pācʰe,paścā́,7990,*paśca
+behind,Awadhi,pācʰē,paścā́,7990,*paśca
+behind,Punjabi,piccʰe,paścā́,7990,*paśca
+behind,Nepali,pacʰi,paścā́,7990,*paśca
+behind,Kumaoni,pacʰin,paścā́,7990,*paśca
+who,Kashmiri,kus,ká-,2574,ká
+who,Lahnda,kɔṇ,kaḥ punar,2575,kaḥ punar
+who,Marathi,kōṇ,kaḥ punar,2575,kaḥ punar
+who,Bengali,kē,ká-,2574,ká
+who,Assamese,kon,kaḥ punar,2575,kaḥ punar
+who,Bagheli,kō,ká-,2574,ká
+who,Chhattisgarhi,kōn,kaḥ punar,2575,kaḥ punar
+who,Hindi-Urdu,kōṇ,kaḥ punar,2575,kaḥ punar
+who,Braj,kō,ká-,2574,ká
+who,Bundeli,kō,ká-,2574,ká
+who,Punjabi,kauṇ,kaḥ punar,2575,kaḥ punar
+who,Gujarati,kɔṇ,kaḥ punar,2575,kaḥ punar
+who,Marwari,kuṇ,kaḥ punar,2575,kaḥ punar
+who,Malvi,kū̃ṇ,kaḥ punar,2575,kaḥ punar
+who,Nimadi,kuṇ,kaḥ punar,2575,kaḥ punar
+who,Nimadi,kun,kaḥ punar,2575,kaḥ punar
+who,Nepali,kun,kaḥ punar,2575,kaḥ punar
+who,Garhwali,kō,ká-,2574,ká
+why,Assamese,kiyā,alone: kiyā,2574,ká
+why,Nepali,kina,alone: kina,3164,kím
+and,Kashmiri,ta,alone: ta,5646,tátʰā
+and,Punjabi,te,alone: te,5647,tatʰāpi
+and,Kumaoni,aur,ápara,434,ápara
+and,Garhwali,aur,ápara,434,ápara
+go,Bagheli,jā,yā́ti,10452,yā́ti
+go,Chhattisgarhi,jā,yā́ti,10452,yā́ti
+go,Hindi-Urdu,jā,yā́ti,10452,yā́ti
+go,Haryanvi,jā,yā́ti,10452,yā́ti
+go,Punjabi,jā,yā́ti,10452,yā́ti
+go,Marwari,jā,yā́ti,10452,yā́ti
+go,Dhundari,jā,yā́ti,10452,yā́ti
+go,Malvi,jā,yā́ti,10452,yā́ti
+go,Nimadi,jā,yā́ti,10452,yā́ti
+come,Bagheli,ā,āvai,1200,āpayati
+come,Chhattisgarhi,ā,āvai,1200,āpayati
+come,Hindi-Urdu,āv,āvai,1200,āpayati
+come,Malvi,ā,āvai,1200,āpayati
+run,Dhundari,bʰāg,bhajyátē,9361,bʰajyátē
+run,Malvi,dōḍ,*dravaḍati,6624-2,*dravaḍati
