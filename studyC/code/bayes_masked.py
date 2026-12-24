@@ -21,12 +21,18 @@ def ordinary(X,M,steps=30,sd=.8,full=False):
     with torch.no_grad():
         if full: J=torch.exp(a); return ll().numpy(),J.numpy(),torch.softmax(clamped(J,X,M)-logZ(J)[None]+lw()[None],1).numpy() # last: per form, probability of each (b,h)
         return ll().numpy(),torch.exp(a).numpy()
-def fit(X,M,N=250,sweeps=2,seed=0,bz=.3,sd=.8,even=False):
+def fit(X,M,N=250,sweeps=2,seed=0,bz=.3,sd=.8,even=False,OJ=None):
     """X: forms x varieties (1 has it, 0 uses something else); M: 1 known, 0 unknown. Returns log10 BF two:one, share carried, outer probability per variety, border difficulty, per-form log10 ratio."""
-    R=np.random.default_rng(seed); M=M.astype(int); X=X.astype(int)*M; O,J=ordinary(X,M,sd=sd); S=X.sum(1); n=M.sum(1); TH=B.TH; A=np.zeros((V,V))
+    R=np.random.default_rng(seed); M=M.astype(int); X=X.astype(int)*M; O,J=OJ or ordinary(X,M,sd=sd); S=X.sum(1); n=M.sum(1); TH=B.TH; A=np.zeros((V,V))
     for i,j in B.E: A[i,j]=A[j,i]=1
     def grp(k1,n1): n0=n-n1; k0=S-k1; return np.logaddexp(B.T1[n1,k1]+B.T0[n0,k0],B.T1[n1,n1-k1]+B.T0[n0,n0-k0])-np.log(2)
-    def ll(k1,n1,t): return np.logaddexp(np.log1p(-t)+O,np.log(t)+grp(k1,n1)).sum(1) if t>0 else np.full(len(k1),O.sum())
+    F=len(X); a1,b1=np.meshgrid(np.arange(V+1),np.arange(V+1),indexing='ij'); GT=np.zeros((F,V+1,V+1)); W=V+1; off=np.arange(F)*W*W # look-up table [form, group size n1, count k1]: same numbers as computing them each time, faster
+    for f in range(F): ok=(b1<=a1)&(a1<=n[f])&(S[f]-b1>=0)&(S[f]-b1<=n[f]-a1); p,k=a1[ok],b1[ok]; GT[f,p,k]=np.logaddexp(B.T1[p,k]+B.T0[n[f]-p,S[f]-k],B.T1[p,p-k]+B.T0[n[f]-p,n[f]-p-S[f]+k])-np.log(2)
+    LT={}
+    def ll(k1,n1,t):
+        if t<=0: return np.full(len(k1),O.sum())
+        if t not in LT: LT[t]=np.logaddexp(np.log1p(-t)+O[:,None,None],np.log(t)+GT).reshape(-1)
+        return LT[t].take(off+n1*W+k1).sum(1)
     def move(z,t,m):
         k1=z@X.T; n1=z@M.T; cur=ll(k1,n1,t)
         for _ in range(m):

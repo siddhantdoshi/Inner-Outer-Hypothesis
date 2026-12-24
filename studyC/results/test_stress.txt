@@ -1,0 +1,27 @@
+A borders tighter: 0.05
+A borders looser: -0.35
+A split ignores neighbours: -0.77
+A split prefers neighbours more: 0.26
+A even belief about share: -0.78
+A groups keep 70%: -0.41
+A groups keep 90%: -0.83
+A without the five strongest (A: bull (ṣaṇḍá); A: far (dūrá); A: from a father (s-); A: is (hai/āhē); A: deer (hariṇá)): -0.78
+A leaving out one language: Sadri -0.53, Konkani -0.51, Assamese -0.51, Kashmiri -0.50, Malvi -0.49, Garhwali -0.49, Marwari -0.47, Hindi-Urdu -0.46, Kutchi -0.46, Nepali -0.45, Haryanvi -0.45, Marathi -0.45, Dhundari -0.44, Bagheli -0.41, Braj -0.41, Bhojpuri -0.40, Sindhi -0.36, Chhattisgarhi -0.35, Awadhi -0.33, Punjabi -0.31, Kannauji -0.29, Maithili -0.28, Bundeli -0.28, Nimadi -0.25, Lahnda -0.24, Dogri -0.24, Kumaoni -0.19, Bengali -0.14, Magahi -0.12, Gujarati -0.10, Odia -0.09
+AS borders tighter: 0.14
+AS borders looser: -0.06
+AS split ignores neighbours: -0.79
+AS split prefers neighbours more: 0.27
+AS even belief about share: -0.75
+AS groups keep 70%: -0.25
+AS groups keep 90%: -0.83
+AS without the five strongest (A: far (dūrá); A: from a father (s-); A: bull (ṣaṇḍá); A: why (kāh-); A: deer (hariṇá)): -0.73
+AS leaving out one language: Assamese -0.47, Konkani -0.47, Kutchi -0.45, Hindi-Urdu -0.39, Nepali -0.38, Kashmiri -0.37, Sindhi -0.36, Braj -0.36, Haryanvi -0.36, Sadri -0.35, Bhojpuri -0.35, Malvi -0.34, Bagheli -0.31, Garhwali -0.30, Chhattisgarhi -0.29, Marwari -0.28, Bundeli -0.24, Bengali -0.23, Awadhi -0.23, Marathi -0.20, Nimadi -0.20, Kannauji -0.18, Dhundari -0.17, Maithili -0.14, Magahi -0.13, Punjabi -0.11, Gujarati -0.11, Kumaoni -0.11, Lahnda -0.09, Odia -0.01, Dogri -0.01
+C borders tighter: -0.57
+C borders looser: -0.69
+C split ignores neighbours: -0.58
+C split prefers neighbours more: -0.70
+C even belief about share: -1.13
+C groups keep 70%: -0.48
+C groups keep 90%: -0.87
+C without the five strongest (C: say (kathayati); C: wet (*abhyajyatē); C: sand (*rētra); C: roof (*chatti); C: many (bahutva)): -0.85
+C leaving out one language: Awadhi -0.71, Marathi -0.67, Maithili -0.66, Hindi-Urdu -0.66, Braj -0.66, Dogri -0.65, Sindhi -0.65, Bengali -0.65, Kashmiri -0.64, Nimadi -0.63, Bagheli -0.62, Lahnda -0.62, Kumaoni -0.61, Konkani -0.61, Magahi -0.61, Bundeli -0.61, Assamese -0.60, Odia -0.60, Nepali -0.60, Garhwali -0.59, Kannauji -0.59, Bhojpuri -0.59, Chhattisgarhi -0.59, Dhundari -0.58, Malvi -0.56, Haryanvi -0.56, Kutchi -0.54, Gujarati -0.53, Punjabi -0.50, Marwari -0.49, Sadri -0.43
