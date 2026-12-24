@@ -105,13 +105,24 @@ Forms spread, were lost or arose twice across 36 real language locations. For or
 
 **Limits.** Real history is messier than the simulator. The split is treated as two groups with no in-between. One point stands for each language. Magahi has no usable location yet.
 
-## 7. Rules, to be fixed before any real data is run
-1. **The list is chosen by rule, not by interest.** One form per meaning, taken from every meaning recorded in at least 25 of the 36 varieties, plus grammar forms chosen the same way. Your 20 go in a separate, labelled list, since they were picked for being striking.
-2. **A gap is "unknown".** "Absent" needs a different word recorded for the same meaning.
-3. **Either group may be the one that changed.** Forms found only in the middle count as much as forms found only at the edges.
-4. **Loanwords** from Persian, Arabic, English and recent Sanskrit are removed first.
-5. **A claim for TWO needs a Bayes factor of 100 or more** on the rule-chosen list, and must survive leaving out any one variety and changing the model's settings.
-6. **Published maps are compared only after the split is fixed.**
+## 7. Rules, fixed before any map was drawn (2026-12-24)
+Siddhant asked for the lists and maps to be built without further simulations. These rules were committed to GitHub first.
+
+**Building the lists**
+1. **Varieties.** Every variety in our original list that Grierson covers (31). One column each: spoken over written, standard over regional.
+2. **One form = one history.** Items that test the same thing count once: all persons of "am, is, are", all persons of a tense, *my* with *thy*, *our* with *your*, *he* with *they*, *his* with *their*, *cow* listed twice, and so on. No root is used twice in the list. If a meaning's chosen word is already used, that meaning is dropped.
+3. **Same word = same descent.** Forms go in one group if they come from the same older word, however different they sound. Judged with language names hidden. Doubtful = unknown.
+4. **Loans** from Persian, Arabic, Turkish, English and recent Sanskrit are never chosen. A variety that gives only a loan is *unknown*, since the loan hides what was there before.
+5. **Which word, for each meaning:** the group whose share of the known varieties is closest to half. Ties go to the larger group, then alphabetical order. It needs at least 3 varieties with it, 3 without, and 20 known. Never chosen by location.
+6. **Three states.** *Has it*: any word the variety lists belongs to the group. *Lacks it*: it lists only other native words. *Unknown*: nothing, only loans, or doubtful. "Lacks it" becomes unknown if another source in the database records the word there with the same meaning.
+7. **List B (deśī words)** uses the same three states, from Turner's descendants. "Lacks it" needs a different word recorded there for the same meaning. A word already in List A is left out of B. Words possibly from Dravidian or Munda are marked and kept apart.
+8. **Grouping is checked** against Turner's own links wherever the database has them, and the disagreement rate is reported.
+
+**Running the test**
+
+9. **Either group may be the one that changed.** Words found only in the middle count as much as words found only at the edges.
+10. **A claim for TWO needs a Bayes factor of 100 or more** on List A, and must survive leaving out any one variety and changing the model's settings.
+11. **Published maps are compared only after the split is fixed.** The original 20 forms stay in a separate, labelled list, since they were picked for being striking.
 
 ## 8. What remains
 | Step | What | Depends on |
@@ -124,8 +135,8 @@ Forms spread, were lost or arose twice across 36 real language locations. For or
 
 Code: `studyC/code/bayes_graph.py`, `bayes_model.py`, `bayes_borders.py`, `bayes_masked.py` (the version to use), `bayes_history.py`, `bayes_sim.py`, `bayes_sim_masked.py`. Results: `studyC/results/bayes_sim.txt`, `bayes_sim_masked.txt`.
 
-## 9. Word lists (proposed 2026-12-24, not yet agreed or run)
-**List A, Grierson's 1928 comparative list.** 168 fixed items, 28 of our 36 varieties, 166 items recorded in all 28. Would replace rule 1 of section 7. One word-group per meaning, chosen by count (closest to half the varieties), never by location.
+## 9. Word lists
+**List A, Grierson's 1928 comparative list.** 168 fixed items in 31 varieties. *Corrected 2026-12-24: an earlier version said 28. Nimadi, Magahi and Sadri are there too, filed in the database under Malvi and "Bihari".* Still missing: Halbi, Bhili, Mewari, Hadauti, Angika, Kamtapuri, Sambalpuri.
 
 **List B, deśī words (Siddhant's idea).** Words the Prakrit tradition could not derive from Sanskrit. Source: Sheth's Prakrit dictionary, which cites Hemacandra's 12th-century deśī word list (4,349 different words) and marks 5,227 as deśī in its origin field; 3,402 are in both.
 
