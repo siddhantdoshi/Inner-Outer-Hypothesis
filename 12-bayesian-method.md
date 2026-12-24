@@ -85,7 +85,9 @@ So everything depends on how easy the crossings were. Four tests, planned:
 ## 6. Does it work? Simulated histories with a known answer
 Forms spread, were lost or arose twice across 36 real language locations. For ordinary forms the simulator works differently from the model; carried forms are simulated much as the model expects, and every hidden split is a ring, so detection rates may be optimistic. "Carried" = share of forms that came with a group.
 
-| True history | Typical Bayes factor for TWO | Passed 100 |
+**Correction, 2026-12-24.** The model had a flaw: data with no geography at all favoured TWO by 10^12 or more. It is fixed (`13` section 3). The table below is from the version before the fix and is too optimistic about finding a second migration. With the corrected model, 62 forms find a 30% second migration 8 times in 10 and a 15% one 0 times in 10; 100 forms find a 15% one 3 times in 10.
+
+| True history (before the fix) | Typical Bayes factor for TWO | Passed 100 |
 |---|---|---|
 | One, 100 forms | 0.08 | 0 of 20 |
 | One, with shared hard borders | 0.06 | 0 of 20 |
@@ -98,12 +100,12 @@ Forms spread, were lost or arose twice across 36 real language locations. For or
 | Two, 5% carried, 100 forms | 0.1 | 0 of 20 |
 
 **What the simulations taught us**
-1. **Twenty forms are too few.** With a modest second migration, 20 forms usually lean the *wrong* way. About 100 are needed.
+1. **Twenty forms are too few.** With a modest second migration, 20 forms usually lean the *wrong* way. ~~About 100 are needed.~~ More than 100 are needed.
 2. **Below about 5% carried, a second migration is invisible.** "Leans to one" can also mean "two, but nearly erased".
 3. **A first version without shared borders was badly fooled:** about 10^24 to 1 for TWO in a one-migration world. It was discarded.
 4. **Dictionary gaps are the biggest danger.** The middle varieties are thinly recorded (Turner entries: Hindi-Urdu 5,811; Awadhi 751; Bundeli 322; Braj 313). Reading a gap as "absent" gave 10^15 to 1 for TWO in a one-migration world. Marking gaps as unknown: 0 of 10 false claims, and 9 of 10 real ones found (80 forms, 15% carried).
 
-**Limits.** Real history is messier than the simulator. The split is treated as two groups with no in-between. One point stands for each language. Magahi has no usable location yet.
+**Limits.** Real history is messier than the simulator. The split is treated as two groups with no in-between. One point stands for each language.
 
 ## 7. Rules, fixed before any map was drawn (2026-12-24)
 Siddhant asked for the lists and maps to be built without further simulations. These rules were committed to GitHub first.
@@ -127,15 +129,18 @@ Siddhant asked for the lists and maps to be built without further simulations. T
 ## 8. What remains
 | Step | What | Depends on |
 |---|---|---|
-| A | Build the rule-chosen list and its three-state maps | rules in section 7 |
-| B | Run questions 1, 2 and 3a on it | A |
+| A | ~~Build the rule-chosen list and its three-state maps~~ **Done** (`13`): 62 forms, 31 languages | |
+| A2 | Add more meanings, since 62 forms only reveal a strong second migration | `13` section 4 |
+| B | Run questions 1, 2 and 3a on it | A (A2 advised) |
 | C | Search older texts of the in-between languages, Vedic and Ashokan first, only for forms that matter in B | B |
 | D | Arc study: dates and contact for each border | can start now |
 | E | 3b: links outside India, DNA, archaeology | only if B finds a split |
 
 Code: `studyC/code/bayes_graph.py`, `bayes_model.py`, `bayes_borders.py`, `bayes_masked.py` (the version to use), `bayes_history.py`, `bayes_sim.py`, `bayes_sim_masked.py`. Results: `studyC/results/bayes_sim.txt`, `bayes_sim_masked.txt`.
 
-## 9. Word lists
+## 9. Word lists: sources
+*The finished lists and maps are in `13`.*
+
 **List A, Grierson's 1928 comparative list.** 168 fixed items in 31 varieties. *Corrected 2026-12-24: an earlier version said 28. Nimadi, Magahi and Sadri are there too, filed in the database under Malvi and "Bihari".* Still missing: Halbi, Bhili, Mewari, Hadauti, Angika, Kamtapuri, Sambalpuri.
 
 **List B, deśī words (Siddhant's idea).** Words the Prakrit tradition could not derive from Sanskrit. Source: Sheth's Prakrit dictionary, which cites Hemacandra's 12th-century deśī word list (4,349 different words) and marks 5,227 as deśī in its origin field; 3,402 are in both.

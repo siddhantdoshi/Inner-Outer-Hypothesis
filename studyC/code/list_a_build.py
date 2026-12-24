@@ -23,7 +23,7 @@ def build(q,quiet=False):
             s=np.array([state(d,r,v) for v in V]); k=(s>=0).sum(); c=(s==1).sum()
             if c>=3 and k-c>=3 and k>=20: best.append((abs(c/k-.5),-c,r,k,s))
         if not best: log.append((m,'no usable word',max(C.items(),key=lambda x:x[1]) if C else '',sum(bool(n) for n,_ in d.values()))); continue
-        best.sort(key=lambda x:x[:3]); _,c,r,k,s=best[0]
+        best.sort(key=lambda x:(x[0],x[1],re.sub(r'[^a-z]','',simp(x[2]).lower()))); _,c,r,k,s=best[0]
         if r in used: log.append((m,f'same word as in "{used[r]}"',r,k)); continue
         used[r]=m; rows.append((m,r,-c,k,s))
     return rows,log

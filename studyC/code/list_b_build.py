@@ -26,4 +26,8 @@ if __name__=='__main__':
     M,D=main(); S=M[V].values; kn=(S>=0).sum(1); h=(S==1).sum(1); z=(S==0).sum(1); print('words',len(M)); print('known varieties per word: median',np.median(kn),{t:int((kn>=t).sum()) for t in (8,10,12,15,20,25)})
     for t in (8,10,12,15,20): ok=(kn>=t)&(h>=3)&(z>=3); print(f'known in >={t}, at least 3 with and 3 without: {ok.sum()} words, {int((ok&M.opaque).sum())} opaque')
     p=pd.DataFrame({'has':(S==1).sum(0),'lacks':(S==0).sum(0),'unknown':(S<0).sum(0)},index=V); p['has share of known']=(p.has/(p.has+p.lacks)).round(2); print(p.sort_values('unknown').to_string())
+    # limit to the 13 languages Turner recorded in depth (rule 7, 2026-12-24)
+    z=c.sql("select l.Name v,count(distinct f.ID) n from forms f join languages l on l.ID=f.Language_ID where f.Source like '%CDIAL%' group by 1").df().set_index('v').n; W=[v for v in V if z.get(v,0)>=2000]; T=M[W].values; kn=(T>=0).sum(1); h=(T==1).sum(1); ok=(kn>=9)&(h>=3)&(kn-h>=3)
+    N=M.loc[ok,['entry','word','meaning','opaque',*W]].copy(); N.insert(4,'foreign_link',N.entry.map(k.set_index('p').foreign)); N.to_csv('results/list_b_matrix_13.csv',index=False)
+    sh=pd.Series([(M[v]==1).sum()/(M[v]>=0).sum() for v in W],W); print(f"limited to {len(W)} languages: {len(N)} words ({int(N.opaque.sum())} with no source word, {int(N.foreign_link.sum())} with a possible Dravidian/Munda/other link); share present vs record size among the 13: {sh.corr(z.reindex(W),method='spearman'):.2f}")
     M.to_csv('results/list_b_matrix.csv',index=False); D.to_csv('results/list_b_absent_evidence.csv',index=False)

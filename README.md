@@ -4,7 +4,7 @@ Do the Indo-Aryan languages at the edges of the region (such as Gujarati, Marath
 
 The idea goes back to Hoernle (1880) and Grierson, and is still disputed. This project tests it with recordings and transcripts of present-day speech, historical dictionaries, and explicit statistics.
 
-**Status (December 2026): work in progress, with no answer yet.** The method has been tested on simulated histories only. It has not been run on real language data.
+**Status (December 2026): work in progress, with no answer yet.** The first word list and its maps are built. The test has not been run on real language data.
 
 ## Approach
 - **No groups are assumed.** Which languages count as "inner" or "outer", if any, is estimated from the data, with uncertainty. Published groupings are compared only at the end.
@@ -16,7 +16,8 @@ The idea goes back to Hoernle (1880) and Grierson, and is still disputed. This p
 The method and next steps are in [12-bayesian-method.md](12-bayesian-method.md).
 
 ## Findings so far
-- **Simulations:** about 100 forms are needed to detect a modest second migration; 20 are too few. Reading a gap in a dictionary as "this language lacks the word" can create strong false evidence for two migrations.
+- **Word maps:** [62 words and endings in 31 languages](13-word-lists-and-maps.md), chosen by rule from Grierson's 1928 questionnaire.
+- **Simulations:** 62 forms can reveal a strong second migration but not a modest one. Reading a gap in a dictionary as "this language lacks the word" can create strong false evidence for two migrations.
 - **Retroflex *ḷ*, measured from audio:** nearly universal in the Gujarati, Marathi, Konkani and Odia samples, partial in Rajasthan and Punjab, and not found in Chhattisgarhi, Halbi or Bengali ([map and limits](08-retroflex-map.md)).
 - **"Leftover food", *eṭho*:** found in the west and the east, with only *jūṭhā* found in between. Whether west and east have the same word is open ([search](10-five-step-test.md)).
 - **"Is" in *chh-*** (*chhe*, *achhi*): shared by west and east today, but older records show it in the middle too ([evidence for 20 forms](11-verdicts-explained.md)).
@@ -37,6 +38,7 @@ None of these settles the question on its own.
 | [09](09-ideas-and-credits.md) | Who contributed which idea |
 | [10](10-five-step-test.md), [11](11-verdicts-explained.md) | First test of 20 forms, and the evidence for each |
 | [12](12-bayesian-method.md) | **Current method, simulations and next steps** |
+| [13](13-word-lists-and-maps.md) | **Word lists and maps** |
 | [studyC/code](studyC/code) | All scripts |
 | [studyC/results](studyC/results) | Tables, maps and simulation output |
 | [studyC/audio_check](studyC/audio_check) | Listening tests (pages and answers; recordings not included) |

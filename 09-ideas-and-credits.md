@@ -58,6 +58,8 @@
 | Forms picked for being striking favour two migrations | Claude | The list must be chosen by rule |
 | Dictionary gaps read as "absent" create a false second migration | Claude | Found in simulations; gaps now count as unknown |
 | The deśī list leans towards Gujarati; shared words may be Dravidian or Munda loans | Claude | Checks planned |
+| Whether a language "has" a deśī word mostly reflects how well it was recorded | Claude | Rank correlation 0.94; the list is mapped but not used as evidence |
+| The model favoured two migrations on data with no geography | Claude | Found with shuffled data, then fixed (`13`) |
 
 ## 4. Methods
 
@@ -73,6 +75,7 @@
 | **The longer the chain of neighbours, the less likely a form simply spread** | You | Claude added: only if the borders are equally hard to cross |
 | Test the method on simulated histories first; let it learn which borders are hard | Claude | You asked for a full account, which brought out where the test was too easy |
 | Choose each form by how many languages have it, never by where | Claude | |
+| **Build the real lists now, without more simulations** | You | Led to List A: 62 forms, 31 languages |
 | Successive waves can overwrite earlier ones and leave false links | Claude | (standard) |
 | Compare boundaries using methods from hybrid zones in biology | Claude | Not used yet |
 | Write rules and predictions down before seeing results | Claude | (standard) |
@@ -128,4 +131,6 @@
 | The futures were "too rare to measure" | Claude | They had not been counted; since done |
 | An empty *eṭho* search would make it "our first real candidate" | Claude | Too strong under the rules then in use |
 | The simulator "works differently from the model" | Claude | True only for ordinary forms |
+| About 100 forms are enough to detect a modest second migration | Claude | Came from the flawed model; with 100 forms it is found 3 times in 10 |
+| Nimadi and Magahi are missing from Grierson's list | Claude | Filed under other names; both are in |
 | Gujarati *orḍo* as a deśī word (Turner 2550) | The source you pasted | Turner has it under Sanskrit *apavaraka* (450) |

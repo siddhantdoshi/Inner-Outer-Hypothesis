@@ -18,13 +18,13 @@ G=[
 ('we',[16],[('ātmán','n',r'pan|apane'),('asmá','n',r'h?a.*|m?h?e|mhe')]),
 ('our',[17],[('mhāṇ-','?',r'mhano'),('asmá+kara','n',r'S:^(ham|am|m)h?a?m?h?a?(r|o$)'),('k- with we','n',r'S: k[eo]$'),('asmá+ḍa','n',r'h?a?sad+a|sara'),('jo with we','n',r'S: jo$'),('c- with we','n',r'S: c[oa]$')]),
 ('thou',[18],[('tuṣmá pl. as sg.','n',r'tumb?h?[ei]'),('ātmán','n',r'aha|apane|apni'),('tvám','n',r't.*|cah')]),
-('you',[20],[('ātmán','n',r'aha|apane|apnara'),('toh-','n',r'to(ha.*|hi|ra|h sabh| hot|h)?'),('tuṣmá','n',r'.*')]),
+('you',[20],[('ātmán','n',r'aha|apane|apnara'),('tohi','?',r'tohi'),('toh-','n',r'to(ha.*|ra|h sabh| hot|h)?'),('tuṣmá','n',r'.*')]),
 ('he',[22],[('sá/tá-','n',r's(e|o|uh)|to|tyo|teo?|tini|xi'),('ō/vah','n',r'.*')]),
 ('foot',[27],[('*padara','n',r'pair|peru|per'),('padga','n',r'pag'),('pā́da','n',r'pa.*'),('*gōḍḍa','n',r'gvar|go[rd]a?'),('*khuṭṭa','n',r'khuto?')]),
 ('eye',[29],[('cákṣus','n',r'cokkhu|cok|soku'),('*ḍōla','n',r'dol[oa]'),('ákṣi','n',r'a.*')]),
 ('mouth',[30],[('mū̃ḍō','?',r'mundho|mudo'),('múkha','n',r'm.*'),('tuṇḍa','n',r'tond')]),
 ('hair',[33],[('vā́la','n',r'[bv]a[lr][ua]?'),('kḗśa','n',r'kesa?'),('cūḍa','n',r'cul|suli')]),
-('head',[34],[('śíras','n',r'sir|hiry'),('másta','n',r'mat.*'),('muṇḍa','n',r'mu.*'),('kapā́la','n',r'kapar')]),
+('head',[34],[('śíras','n',r'sir|hiry'),('másta','n',r'mat.*'),('mūrdhán','n',r'mu.*'),('kapā́la','n',r'kapar')]),
 ('belly',[36],[('udára','L',r'odar'),('*pēṭṭa','n',r'p.*'),('*ḍhiḍḍha','n',r'dhid.*|tidd.*')]),
 ('back',[37],[('pr̥ṣṭhá','n',r'p.*')]),
 ('iron',[38],[('*lōhakhaṇḍa','n',r'lokhand|lokad'),('lōhá','n',r'lo.*|lu.*|no.*')]),
@@ -85,7 +85,7 @@ G=[
 ('future',[151,153,156],[('-nd-','n',r'S:marin?dh?'),('-b-','n',r'S:(mar|pit)\w*b\w*$'),('-gā','n',r'S:g(a|e|ao|eo|an)$|marag$'),('-iṣya-','n',r'S:mar[iae]?[hs](au|o|ai|e|a|i|in)?$'),('-lā','n',r'S:(mar|kut|pit)\w*l\w*$')]),
 ]
 # English glosses used when comparing with other sources
-GL={'twenty':'twenty','head':'head','belly':'belly|stomach','back':'back','silver':'silver','hair':'hair','foot':'foot|leg','eye':'eye','mouth':'mouth|face','moon':'moon','fire':'fire','ass':'ass|donkey','dog':'dog','cat':'cat','bird':'bird','cock':'cock','father':'father','mother':'mother','man':'man|person','woman':'woman','wife':'wife','son':'son','daughter':'daughter|girl','bull':'bull|ox|bullock','goat':'goat|he-goat','deer':'deer|antelope','good':'good','up':'up|above|over','down':'down|below|under','near':'near','before':'before|front','behind':'behind|after|back','who':'who','why':'why','and':'and','iron':'iron','sit':'sit|sits|sitting','stand':'stand|stands|standing|erect|upright','run':'run|runs|flee','go':'go|goes','come':'come|comes','cultivator':'cultivator|farmer|peasant|ploughman','shepherd':'shepherd|herdsman|goatherd','boy':'boy|child|lad','child':'child|boy|infant'}
+GL={'I':'i','my':'my','we':'we','our':'our','thou':'thou|you sg|you|you sing','you':'you|you pl|ye','he':'he|that|he, she, it|this|she','star':'star','water':'water','house':'house|home','high':'high|tall|lofty','far':'far|distant|distance','but':'but','is':'is|to be|be|was','was':'was|is|be|to be','eat':'eat|eats|to eat','give':'give|gives','bad':'bad|ugly|evil|wicked','twenty':'twenty','head':'head','belly':'belly|stomach','back':'back','silver':'silver','hair':'hair','foot':'foot|leg','eye':'eye','mouth':'mouth|face','moon':'moon','fire':'fire','ass':'ass|donkey','dog':'dog','cat':'cat','bird':'bird','cock':'cock','father':'father','mother':'mother','man':'man|person','woman':'woman','wife':'wife','son':'son','daughter':'daughter|girl','bull':'bull|ox|bullock','goat':'goat|he-goat','deer':'deer|antelope','good':'good','up':'up|above|over','down':'down|below|under','near':'near','before':'before|front','behind':'behind|after|back','who':'who','why':'why','and':'and','iron':'iron','sit':'sit|sits|sitting','stand':'stand|stands|standing|erect|upright','run':'run|runs|flee','go':'go|goes','come':'come|comes','cultivator':'cultivator|farmer|peasant|ploughman','shepherd':'shepherd|herdsman|goatherd','boy':'boy|child|lad','child':'child|boy|infant'}
 ITEMS={m:(it,gs) for m,it,gs in G}
 def assign(m,form):
     s=simp(form)

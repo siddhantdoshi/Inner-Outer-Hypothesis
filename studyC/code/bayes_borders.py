@@ -1,7 +1,8 @@
 """ONE migration, strengthened: every border has its own difficulty, shared by all forms and learnt from the data (MAP). Exact partition function by variable elimination in torch.
-Fitting it to the same forms it is judged on favours ONE, so any verdict for TWO is conservative."""
+Fitting it to the same forms it is judged on favours ONE, so any verdict for TWO is conservative.
+b=0 (scattered form, neighbours need not agree) added 2026-12-24: without it, scrambled data favoured TWO by 10^17. Old grid: BGRID=.3,.6,.9,1.2,1.6"""
 import numpy as np,torch,bayes_model as B
-torch.set_num_threads(1); V,EA=B.V,B.EA; b=torch.tensor([.3,.6,.9,1.2,1.6]); hh=torch.tensor([-1.5,-.75,0,.75,1.5]); BB,HH=[t.reshape(-1).double() for t in torch.meshgrid(b,hh,indexing='ij')]; G=len(BB)
+torch.set_num_threads(1); V,EA=B.V,B.EA; b=torch.tensor([float(x) for x in __import__('os').environ.get('BGRID','0,.3,.6,.9,1.2,1.6').split(',')]); hh=torch.tensor([-1.5,-.75,0,.75,1.5]); BB,HH=[t.reshape(-1).double() for t in torch.meshgrid(b,hh,indexing='ij')]; G=len(BB)
 def plan():
     F=[(i,) for i in range(V)]+[tuple(e) for e in EA.tolist()]; ids=list(range(len(F))); left=set(range(V)); P=[]; n=len(F); live=dict(zip(ids,F))
     while left:

@@ -28,6 +28,7 @@ studyC/audio_check/answer_key_2.csv
 # --- Bulk extracts of the Jambu dictionary data (no licence stated; code rebuilds them)
 studyC/results/desi_linked.csv
 studyC/results/desi_core_raw.csv
+studyC/results/list_b_absent_evidence.csv
 
 # --- Local copies of notes from before the 2026-12-24 trim
 backup-notes-*/

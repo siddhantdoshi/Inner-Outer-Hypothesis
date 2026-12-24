@@ -13,9 +13,11 @@ def clamped(J,X,M):
         T[n]=torch.logsumexp(S,ax+2)
     return sum(T[k].reshape(-1,G) for k in LAST)
 def ordinary(X,M,steps=30,sd=.8):
-    a=torch.zeros(len(EA),dtype=torch.double,requires_grad=True); opt=torch.optim.Adam([a],lr=.16)
-    def ll(): J=torch.exp(a); return torch.logsumexp(clamped(J,X,M)-logZ(J)[None],1)-np.log(G)
-    for _ in range(steps): opt.zero_grad(); l=-ll().sum()+(a**2).sum()/(2*sd**2); l.backward(); opt.step()
+    """Learnt from the forms themselves: border difficulty, how strongly forms follow neighbours (0 = scattered), and how common forms are. Before 2026-12-24 the last two were fixed and even, which made scattered data look like TWO."""
+    a=torch.zeros(len(EA),dtype=torch.double,requires_grad=True); nb,nh=len(torch.unique(BB)),len(torch.unique(HH)); wb=torch.zeros(nb,dtype=torch.double,requires_grad=True); wh=torch.zeros(nh,dtype=torch.double,requires_grad=True); opt=torch.optim.Adam([a,wb,wh],lr=.16)
+    lw=lambda:(torch.log_softmax(wb,0)[:,None]+torch.log_softmax(wh,0)[None]).reshape(-1)
+    def ll(): J=torch.exp(a); return torch.logsumexp(clamped(J,X,M)-logZ(J)[None]+lw()[None],1)
+    for _ in range(steps): opt.zero_grad(); l=-ll().sum()+(a**2).sum()/(2*sd**2)-torch.log_softmax(wb,0).sum()-torch.log_softmax(wh,0).sum(); l.backward(); opt.step()
     with torch.no_grad(): return ll().numpy(),torch.exp(a).numpy()
 def fit(X,M,N=250,sweeps=2,seed=0,bz=.3):
     """X: forms x varieties (1 has it, 0 uses something else); M: 1 known, 0 unknown. Returns log10 BF two:one, share carried, outer probability per variety, border difficulty, per-form log10 ratio."""
