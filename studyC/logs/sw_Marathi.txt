@@ -1,0 +1,12 @@
+
+== Marathi: 12 districts, 211 swaps, 2532 tests | found 9 | by district {'Sindhudurg': 3, 'Chandrapur': 2, 'Dhule': 2, 'Gondia': 1, 'Aurangabad': 1}
+  district swap  words  speakers  here  else                                 examples
+     Dhule  t>y     10        33  1.03  0.19 disatāya lāgatāya gardīya cālaya raṁgaya
+     Dhule  ḍ>ṛ     10        22  0.55  0.11       jhāṛa thōṛā khiṛakī dagaṛa khaṛaka
+    Gondia  ḷ>ḍ     19        21  0.56  0.10     miḍatāta vēgaḍyā niḍā khēḍata sagaḍē
+Chandrapur  a>u      8        20  0.60  0.14        āju mānusa khāju saṁkulana ṭēbula
+Aurangabad  c>y      8        10  0.24  0.04 cālūya cāṁgalāya ēkaya mōṭhāya sārakhāya
+Sindhudurg  t>n      6        10  0.15  0.05        pannī nicē dukānāna citrāna prana
+Chandrapur  ḷ>l      7         9  0.29  0.06    khēlata putalā khēlāḍū javala pivalyā
+Sindhudurg v>kh      4         8  0.29  0.01            rakhī dēkhūna dēkhatā dikhasa
+Sindhudurg  r>ṛ      4         8  0.20  0.02                  khaṛī khaṛē khaṛā ghaṛī

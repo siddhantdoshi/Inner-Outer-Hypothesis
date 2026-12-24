@@ -1,0 +1,38 @@
+id,part,check,word,district,label,transcript,src
+A01,A,raj_hai,,Churu,Shekhawati,एक औरत है जोकि मुह में मास्क {mask} लगाई है।,clips/04_raj_hai_Churu.wav
+A02,A,raj_hai,,Nagaur,Marwari,<noise> और एक मैन दरवाजो दरवाजो पर तीन तीखा तीखा सा बनायेडा है। </noise>,clips/10_raj_hai_Nagaur.wav
+A03,A,raj_hai,,Churu,Shekhawati,घणा ही सोणा-सोणा कपड़ा मिले है [breathing] और भी एमे घणोई ही सामान मिले है।,clips/07_raj_hai_Churu.wav
+A04,A,raj_hai,,Churu,Shekhawati,<noise> यहाँ पे दो तीन टैक्सी {taxi} दिखाई दे रहा है टैक्सी {taxi} में काफी सारे लोग भी बैठे हुए है [breathing] एक इन्सान नीचे बैठा हुआ है टेक्सी {taxi} के अगल बगल काफी सारे पेड़ पौधे है। [breathing] </noise>,clips/06_raj_hai_Churu.wav
+A05,A,haryana_any,,Jhajjar,Haryanvi,<noise> यहाँ एक सुपर {super} मार्केट {market} ह अर इसका नाम श्याम सुपर मार्केट ह।</noise>,clips/23_haryana_any_Jhajjar.wav
+A06,A,raj_hai,,Churu,Shekhawati,कुछ [breathing] साबुनशैम्पू {Shampoo} फेसवोश {Facewash} रखा है बाल बिखरे है नीचे।,clips/01_raj_hai_Churu.wav
+A07,A,raj_hai,,Nagaur,Marwari,दरवाजो है मतलब मेन रास्तो है रास्ता में लोग --,clips/08_raj_hai_Nagaur.wav
+A08,A,raj_hai,,Nagaur,Marwari,<noise> ऊपर कपड़ा है एक नीचे के साइड {side} में कुछ सरिया जो पड़ा है और एक काला काला सा साइड {side} में लोहे का और काईं भी पड़ा है। </noise>,clips/05_raj_hai_Nagaur.wav
+A09,A,haryana_any,,Rohtak,Haryanvi,और यो शो {show} कर रे ह इन्होंने कोट {coat} पेंट {pant} पहण राख्या ह [inhaling] और यो तीन डमी {dummy} ह तीनों डमी {dummy} न कोट {coat} पेंट {pant} <pause> पहन राखो ह।,clips/24_haryana_any_Rohtak.wav
+A10,A,raj_hai,,Churu,Rajasthani,<noise> बहोत ही सारे यहाँ पर पड़े हुए है। </noise>,clips/11_raj_hai_Churu.wav
+A11,A,raj_hai,,Churu,Shekhawati,जो हरे भरे है और काफी बडे है उसके पीछे एक मकान है जो काफी बड़ा है [breathing] और मकान का खिड़की काच का लगा हुआ है जो [breathing] और काफी सारी खिडकिया लगी हुई है और सामने वायर {wire} भी जा रहा है।,clips/14_raj_hai_Churu.wav
+A12,A,raj_hai,,Churu,Marwari,<noise> आ एक बड़ी एजेंसी है जिक माइन [unintelligible] -- </noise>,clips/02_raj_hai_Churu.wav
+A13,A,raj_hai,,Nagaur,Marwari,और लड़का की फोटो {photo} है जै की चौखी आ रखी--,clips/13_raj_hai_Nagaur.wav
+A14,A,raj_hai,,Churu,Marwari,[unintelligible] स्टेज {Stage} प्रोग्राम {Program} पर कैमरा {Camera} पड़े है स्टेज {Stage} के --,clips/12_raj_hai_Churu.wav
+A15,A,raj_hai,,Churu,Shekhawati,एके सामने घणा सारा लोग खड़िया है।,clips/09_raj_hai_Churu.wav
+A16,A,raj_hai,,Churu,Shekhawati,<people_talking> जो ब्लैक {black} कलर {color} के है एक इन्सान है <horn> </horn> जो कि साफ़ कर रहा है उसके पीछे एक ब्रिज {bridge} है जो काफी बड़ा ब्रिज {bridge} है। </people_talking>,clips/03_raj_hai_Churu.wav
+A17,A,raj_l_vs_ḷ,,Churu,Rajasthani,<static_noise> या देखो था इमा किरकेट {cricket} की प्रेक्टिस {practice} आ री छे और क्रिक्केटरा ने जो छे आ नीला रंग की जर्सी और </static_noise> --,clips/27_raj_l_vs_retroflex_Churu.wav
+A18,A,raj_l_vs_ḷ,,Churu,Rajasthani,<noise> और एक डब्बा छे यहां पर नीला रंग को और लाइट भी जल रही छे यहाँ पर। </noise>,clips/29_raj_l_vs_retroflex_Churu.wav
+B01,B,l_written_l,bādala,Nagaur,Marwari,<noise> ऊपर बादल है निचे ब्लैक ब्लैक {black} सरिया है। </noise>,_new/10.wav
+B02,B,l_written_l,dhōlā,Churu,Marwari,ये धोला घाबा पहने हुए बेरो कोनी कुन खड़ी है मैडम {madam} है टाबर बैठे है और--,_new/09.wav
+B03,B,l_written_l,bādala,Churu,Rajasthani,बादल भी बहुत अच्छा लग रहा है वहां पर अनेक तरह के जाड़े दिखाई दे रही है वहां पर लाइटें {light} लगी हुई है।,_new/03.wav
+B04,B,l_written_retroflex,dhōḷā,Churu,Rajasthani,गुलाबी धोळा गुब्बारा को गेट {gate} सो बनायेड़ो है।,_new/18.wav
+B05,B,l_written_l,pīlā,Nagaur,Rajasthani,[unintelligible] एक आदमी है <pause> पीछे एक <pause> बस पीला कलर {color} <talking></talking> की [unintelligible] पीला कलर {color} करेडो है। <talking></talking>,_new/07.wav
+B06,B,l_written_l,bādala,Nagaur,Rajasthani,<noise> ये एक मंदिर सा दिखाई दे रहा है कुछ मोटर {motor} साईकल {cycle} दिखाई दे रही है पेड़ पौधे दिखाई दे रहे है बादल छाए हुए है मंदिर पे लाइटे {light} लगी हुई है। </noise>,_new/06.wav
+B07,B,l_written_l,kālā,Churu,Rajasthani,इक सारे एक बड़ी सार को कांच को सीसाे लाग रखियो है बारे बड़ो है एक [unintelligible] बुलेट खड़ी है एक काला कलर {color} की स्कूटी {scooty} खड़ी है।,_new/11.wav
+B08,B,l_written_retroflex,pīḷō,Nagaur,Marwari,आ जी की फोटो {photo} है आ को रेलवे {railway} स्टेशन {station} की देख लागे है इके मायन दिवार के ऊपर सफ़ेद कलर {colour} करयोडो है पीळो पीळो काँच का सा गेट {gate} लागेडा हैं।,_new/17.wav
+B09,B,l_written_l,dhōlā,Nagaur,Marwari,नीला कलर {color} का सो दिख रहा हैं माटी देख रही है धुप दिख रही है धोला धोला बाटा दीख रहा है।,_new/05.wav
+B10,B,l_written_l,kālō,Nagaur,Rajasthani,<horn> जेमे लोहा की जाली नजर आ री छे जेको रंग कालो नजर आ रेहो छे नीचे सड़क दिखाई दे री </horn> छे सड़क को रंग भूरो नजर आ रेहो छे।,_new/04.wav
+B11,B,l_written_l,dhōlā,Nagaur,Marwari,<noise> बी कने एक आदमी और है धोला कपडा धोली टोपी पहने है। </noise>,_new/00.wav
+B12,B,l_written_l,kālō,Nagaur,Rajasthani,पत्थर को रंग कालो दिखेरो आसमान दिखेरो जेको रंग सफ़ेद दिखेरो।,_new/12.wav
+B13,B,l_written_l,pīlī,Nagaur,Marwari,जमीन पर पड़े है र पीली बा दिख रि है दीवार --,_new/13.wav
+B14,B,l_written_l,pīlō,Churu,Rajasthani,<noise> जेको रंग पीलो नजर आ रेहो छे आस पास पेड़ नजर आ रेहो छे पेड़ को रंग हरो नजर आ रेहो छे ऊपर आसमान दिखाई दे रेहो छे आसमान को रंग -- </noise>,_new/08.wav
+B15,B,l_written_retroflex,bādaḷa,Churu,Rajasthani,<noise> खम्भों तार की <pause> आसमान में बादळ दिख रे है। </noise>,_new/14.wav
+B16,B,l_written_retroflex,dhōḷō,Churu,Rajasthani,और लाइटा {light} लगा राखी है लाल हरी रंग सी <pause> धोळो पोस्टर {poster} पर भी है कुछ मांडेडो झंडो है।,_new/15.wav
+B17,B,l_written_l,pīlā,Churu,Rajasthani,लाइटा {light} का रंग पीला दिखाई दे रिया छे नीचे जमींन नजर आ रही छे।,_new/02.wav
+B18,B,l_written_l,kālā,Churu,Rajasthani,<noise> ऊपर <talking> आसमान दिखरो आसमान का रंग सफेद </talking> दिखरो पास में गाड़ी खड़ी दिखरि गाड़ी को रंग काला दिख रो। </noise>,_new/01.wav
+B19,B,l_written_retroflex,kāḷā,Churu,Rajasthani,उनने काळा टेबल {table} है और एक आदमी खड़े है [unintelligible] --,_new/16.wav

@@ -1,0 +1,44 @@
+W1121 18:04:29.456000 86971 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 44244.38it/s]
+[transformers] [1mWav2Vec2Model LOAD REPORT[0m from: facebook/mms-300m
+Key                          | Status     |  | 
+-----------------------------+------------+--+-
+quantizer.weight_proj.weight | UNEXPECTED |  | 
+project_hid.bias             | UNEXPECTED |  | 
+quantizer.weight_proj.bias   | UNEXPECTED |  | 
+quantizer.codevectors        | UNEXPECTED |  | 
+project_q.bias               | UNEXPECTED |  | 
+project_q.weight             | UNEXPECTED |  | 
+project_hid.weight           | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+0 5647
+200 5647
+400 5647
+600 5647
+800 5647
+1000 5647
+1200 5647
+1400 5647
+1600 5647
+1800 5647
+2000 5647
+2200 5647
+2400 5647
+2600 5647
+2800 5647
+3000 5647
+3200 5647
+3400 5647
+3600 5647
+3800 5647
+4000 5647
+4200 5647
+4400 5647
+4600 5647
+4800 5647
+5000 5647
+5200 5647
+5400 5647
+5600 5647

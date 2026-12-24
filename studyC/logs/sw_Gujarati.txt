@@ -1,0 +1,8 @@
+
+== Gujarati: 4 districts, 41 swaps, 164 tests | found 5 | by district {'Gandhinagar': 3, 'Valsad': 2}
+   district swap  words  speakers  here  else                              examples
+Gandhinagar  ī>u     16        38  1.04  0.26  majānu banāvēlu rākhēlu mukēlu sṭula
+     Valsad  d>ḍ     29        34  0.99  0.00     ḍēkhāya ḍēkhāī juḍā juḍī ḍaravājō
+Gandhinagar  ḷ>ḍ      4        23  0.71  0.00        maḍē pāchaḍa pāchaḍanī mēḍāmāṁ
+     Valsad  t>ṭ     26        20  0.42  0.01         ṭyāṁ ṭēnā ṭēnī ṭēmaja vyakṭiō
+Gandhinagar  ṇ>ḍ      5         8  0.22  0.00 jāḍavā taḍāva jāḍavuṁ pāḍīnī jāḍavānī

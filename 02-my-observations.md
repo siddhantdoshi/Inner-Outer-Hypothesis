@@ -1,0 +1,135 @@
+# My Observations
+
+*All the first-hand observations I've made in this workspace, in my own words where possible. Compiled 2026-11-21 from the chat. Detailed answers to Batch 1 are logged in `01-elicitation-protocol.md`.*
+
+**How to read the columns**
+- **Basis:** `N` = I speak it this way · `H` = heard from speakers · `M` = from songs/media · `R` = read or told
+- **Status:** Claude's assessment of how this stands against the existing literature.
+  - *documented*: already recorded (Turner's *Comparative Dictionary* = CDIAL, Grierson's *Linguistic Survey of India* = LSI, standard grammars). Items marked **(checked)** were looked up in CDIAL during the chat. The rest are from Claude's knowledge and still need checking.
+  - *partly documented*: the forms are recorded, but my particular detail or connection may not be.
+  - *possibly new*: Claude knows of no systematic treatment. Needs a literature search and more speakers.
+  - *unverified*: not yet checked either way.
+
+---
+
+## A. Verb "to be"
+
+**1. A present tense in *-chh-*.**
+- Gujarati *chhe*, *chho*
+- Bengali *achhe*, *achhi*, *achho* (and *-chh-* inside tenses like *korchhe*)
+- Also in some Rajasthani dialects, Maithili, Assamese, Odia
+- Haryanvi uses a related *se*
+
+Basis: N (Gujarati), H (others).
+Status: **documented (checked)**. CDIAL 1031 (*ā́kṣēti* "abides") lists it widely, including Kashmiri, Nepali and Romani. Turner derives Hindi *hai* from the same root.
+
+**2. Gujarati dialect forms of "he is".** In Kathiawadi, *e* "he" is often *ee* or *olo*. *Chhe* becomes ***se / he*** across dialects, especially Kathiawadi and above all rural speech.
+Basis: N/H. Status: **documented** (Saurashtra *chh* > *s*, *h* is well known).
+
+**3. Only the 3rd person goes through *s-* in Kathiawadi.**
+- *chhe* → *se* / *he*
+- other persons go straight to *h-*: *hũ* "I am", *ho* "you are"
+
+Basis: N/H. Status: **partly documented**. The general change is known; this particular split by person may or may not be described.
+
+**4. A general *sh / ch / chh* → *s / h* trend** in Gujarati and Rajasthani, and maybe Punjabi and Marathi.
+- *chālo* → *hālo* "let's go"
+- *shũ karũ* → *sũ / hũ karũ* "what do I do"
+- *chhokro* → *sokro* "boy" (thought to be Sabarkantha)
+
+Basis: N/H; *sokro* low confidence. Status: **documented** for Gujarati dialects. The Sabarkantha detail is unverified.
+
+**5. Haryanvi *se* is real.** Example: the song title *Manne Maati Bhaave Se*. It links naturally with Kathiawadi *se* and the *se* heard in Shekhawati/Dhundhari.
+Basis: M. Status: **partly documented**. The form is in LSI (Bangaru) and Haryanvi grammars. Whether it really comes from *chh-* is an open question.
+
+**6. Marwari "is".**
+- ***hai*:** what I mostly hear from Marwari speakers
+- ***se*:** probably Shekhawati / Dhundhari (also heard in songs)
+- ***chhe*:** never heard in Marwari (I had only seen it on Wikipedia)
+
+Basis: H/M. Status: **documented**.
+
+**7. Negative "is not".** Gujarati *nathī*; Marwari *konī / konī hai*.
+Basis: N/H. Status: **documented**.
+
+## B. Other verb forms
+
+**8. Marwari futures:** both a ***-lā*** future (*kathe jāvlā* "where will you go", *bhīj jāvelo* "will get wet", *karelā / karlo*) and a ***-sī*** future (*karsī*). I'm not sure what governs the choice.
+Basis: H. Status: **documented**. The *-lā* vs *-s-* future is a standard isogloss within Rajasthani.
+
+**9. Gujarati *-el* forms by register:**
+- *gayo chhe*: what I use most
+- *gayelo chhe*: heard in speech
+- *gayel chhe*: only seen in writing
+- the *-el* forms in general feel formal / written
+- *lakhelo kāgaḷ* "a written letter" (cf. Marwari *likhyoṛo*)
+
+Basis: N. Status: **partly documented**. The forms are in the grammars; this register picture is my own first-hand data.
+
+**10. Gujarati *kīdhũ* = "said", *karyũ* = "did".** Kathiawadi always says ***kayrũ*** for *karyũ*.
+Basis: N. Status: **documented** for colloquial *kīdhũ* = "said" (standard Gujarati also uses it for "did"). *Kayrũ*: unverified.
+
+**11. Marwari** "did" *karyo*, "has gone" *gayo hai*, "to do" *karṇo*.
+Basis: H. Status: **documented**.
+
+## C. Case: genitive used for the dative
+
+**12. Bengali uses the genitive where Hindi uses the dative.** *Amar korte hobe*, not *amake korte hobe*; Hindi has *mujhe karnā hai*, never *mere karnā hai*. In Gujarati, *mane karvũ chhe* and *mare karvũ chhe* are both used. I think Rajasthani is similar.
+Basis: N/H. Status: **documented**. Bengali genitive subjects are studied extensively; Gujarati *mare* is in the grammars.
+
+**13. Standard Hindi doesn't use the genitive for "me" here.** "Nobody says *mere ko do bhāī haiṁ*." In standard spoken Hindi the genitive is used only for kinship possession (*mere do bhāī haiṁ*).
+Basis: N. Status: **agreed**. Standard Hindi uses the dative for these predicates. *(Colloquial* mereko *in Mumbai and Dakhini is a different thing: a dative built on the genitive stem.)*
+
+**14. Gujarati *mare* vs *mane* differ in meaning.** *Mare javũ chhe* leans to **must**; *mane javũ chhe* leans to **want**.
+Basis: N. Status: **unverified**. It may be in the grammars; worth checking.
+
+**15. Which predicates take the genitive**, Gujarati vs Kolkata Bengali (full table in `01-elicitation-protocol.md`, Input 2):
+- **Gujarati *mare*:** have to go, want to go, know, need money, hungry, two brothers, have a car. Like and fever are possible but sound unnatural.
+- **Bengali *amar*:** everything except know and got a letter.
+
+Basis: N (Gujarati), H (Bengali, Kolkata only). Status: **possibly new** as a side-by-side comparison. It rests on one speaker and needs more.
+
+**16. Kolkata Bengali uses *amar* for obligation**, and I have never heard *amake* there.
+Basis: H. Status: **possibly interesting**. Standard descriptions give *amake jete hobe*, so this may be a colloquial or regional preference. Check with Kolkata speakers.
+
+## D. Vocabulary
+
+**17. "Leftover / polluted food":** Hindi *jūṭhā*, but Gujarati ***eṭhũ*** and Bengali ***ẽṭho***, a surprising long-distance link. In Gujarati I've only ever heard *eṭhũ*, never *juṭhũ*.
+Basis: N/H. Status: **documented (checked)**. CDIAL 1067 (*\*ācaṣṭa* "tasted") gives Sindhi *āṭho*, Bengali *ẽṭo*, Odia *ãiṭhā*, Maithili *aĩṭh*, Gujarati *ɛṭhũ*. Hindi *jūṭhā* is from a different root (*juṣṭa*, CDIAL 5255), and CDIAL also lists Gujarati *juṭhũ*. My report on how often each is used is first-hand data.
+
+**18. "Soil":** *māṭī* in Gujarati, Marwari and Bengali (and Haryanvi, from the song) vs Hindi *miṭṭī*. *Māṭī* also occurs in eastern UP.
+Basis: N/H. Status: **documented**. This is one of Southworth's examples (*ṛ* > *a*).
+
+**19. "Sister":** Gujarati *ben*; Marwari *baiṇ*, *baiṇad*; Bengali *didi* (elder sister). Hindi *behen*, but the *h* is usually unaspirated or only lightly aspirated.
+Basis: N/H. Status: **documented**.
+
+**20. "What":** Hindi *kyā*; Haryanvi and Dhundhari *ke*; Marwari *kāī*; Punjabi and Bengali *ki*; Gujarati *shũ*; Bhojpuri and Awadhi *kā*.
+Basis: N/H/M. Status: **documented**. Whether these are one form or several is still to be checked in CDIAL.
+
+**21. "Ever":** *kadī* in Gujarati, Marwari, Haryanvi and Punjabi vs Hindi *kabhī*.
+Basis: N/H/M. Status: **documented**. *(A west/northwest vs Hindi item, not west–east.)*
+
+**22. "Inside":** *bhītar* is far more common colloquially in Haryanvi (*bhittar*), Rajasthani and Bengali (*bhetore*). In Hindi, *andar* is almost always used, and *bhītar* only appears in formal speeches, announcements and writing.
+Basis: N/H/M. Status: **documented** in substance. *Andar* is a Persian loan and *bhītar* the inherited word, so this reflects Persian influence on everyday Hindi (a register/contact fact).
+
+## E. Sounds
+
+**23. Long vowels where Hindi has short ones.**
+- *lāg-* in Bengali, Gujarati and Marwari (also heard in Bhojpuri/Awadhi) vs Hindi *lag-*
+- *kāl* "tomorrow" in Gujarati and Bengali vs Hindi *kal*
+- My proposal: this is a common feature of the Outer languages.
+
+Basis: N/H. Status: **documented as a pattern**, but the line seems to fall elsewhere. When Middle Indo-Aryan double consonants simplified (*kalla* → *kāl*, *lagga* → *lāg-*), most varieties lengthened the vowel, including Braj in the Midland itself (*mākhan*, as in *mākhan chor*). Standard (Khari Boli) Hindi keeps short-vowel or double-consonant forms in a set of words (*kal*, *lag-*, *pakkā*, *makkhan*, *pattā*), much like Punjabi. So Khari Boli looks like the outlier, rather than this marking Outer vs Inner. Needs a proper word list to confirm.
+
+**24. Bengali vowel length.** Short and long vowels seem to merge in speech; "day" (Hindi *din*) sounds almost like *deen*.
+Basis: H. Status: **documented**.
+
+**26. The retroflex lateral *ḷ*:** Marwari, Gujarati and Marathi in the west, and **Odia** in the east, share it (not counting the Dravidian languages). Odia could perhaps belong with the "eastern group". Marwari's *ḷ* is under-recorded because Devanagari writing often renders it as *ṛ*.
+Basis: N/H. Status: **partly documented** (the distribution of *ḷ* in Marathi, Gujarati, Rajasthani and Odia is known in the literature). **Confirmed from audio, 2026-12-23:** all four have it, plus Punjabi and local Haryanvi; Chhattisgarhi, Halbi and Bengali do not (figures in `08-retroflex-map.md`).
+- **Marwari is under-recorded, as you said,** though in Vaani it is mostly written as plain *l*, only rarely as *ṛ*.
+- **Open:** Pali already has *kāḷa* "black", so the sound may be old and once wider (`11`, form 17). Dravidian contact is still to be checked.
+
+## F. Overall view
+
+**25. My intuition favours Southworth's grouping over Grierson's.**
+Southworth puts Gujarati in Outer and Rajasthani in Inner. To be compared with the evidence once Batch 1 is scored. My written reasons (Q0) are still to come.

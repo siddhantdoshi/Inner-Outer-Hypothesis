@@ -1,0 +1,153 @@
+# One migration or two? The method
+
+*Draft of 2026-12-24. Framing, the four conclusions per form and the Bayesian approach: Siddhant. Formalization, simulations and code: Claude. **No real data has been run through this yet.** The evidence collected so far for 20 forms is in `11`.*
+
+## 1. The questions
+1. Are there similarities among outer varieties that inner ones lack? "Outer" and "inner" are found by the data, not set in advance.
+2. If so, which, and how strongly is each present?
+3. Do two migrations explain them better than one? One is simpler, so two carries the burden of proof.
+
+**A limit on question 3.** Maps of modern speech can show an old two-way split. They cannot show whether it arose *before* people entered India (two migrations) or soon *after* (one migration that split early). Both leave the same map. So question 3 has two parts:
+- **3a. Was there an old two-way split at all?** This method answers that. Below, "TWO" means such a split.
+- **3b. Did it exist before arrival?** This needs other evidence: forms that one group shares with relatives outside India (Nuristani, Iranian) and the other group lacks, plus ancient DNA and archaeology. Not started.
+
+If 3a comes out "no", 3b does not arise.
+
+## 2. What we record for each form
+| | Conclusion | How it is given |
+|---|---|---|
+| 1 | Map | per variety: has it / uses a different word / **unknown** |
+| 2 | Does it fit an inner-outer split? | chance that each variety is "outer", with ranges |
+| 3 | How strong is it as evidence? | the **size** of its Bayes factor |
+| 4 | Which way does it lean? | the **direction** of its Bayes factor: above 1 leans to two, below 1 to one |
+
+One number carries 3 and 4: x8 is fairly strong towards two, x0.9 is very weak towards one.
+
+## 3. The two stories being compared
+**ONE.** Every form had an ordinary history: kept, lost in places, spread to neighbours, or arisen twice. Each has its own footprint, but some borders are harder to cross than others, and those borders are shared by all forms. The model learns border difficulty from the data.
+
+**TWO.** The same, except that a share *θ* of forms came with one of two groups. Those forms all follow the **same** hidden split, imperfectly (kept about 80% of the time, leaked across about 20%). The model works out the split and *θ*.
+
+For each form *f*, let *R_f* = P(its evidence | it came with a group) / P(its evidence | ordinary history). Then
+
+> Bayes factor for the form = (1 − θ) + θ · R_f
+>
+> Bayes factor for everything = average over all splits and all θ of the product of these
+
+What follows from this:
+- **A single form can never count strongly for one migration.** Its lowest value is 1 − θ (x0.85 if 15% of forms were carried). Evidence for one migration builds up from many forms that show no pattern.
+- **So the forms that fit nothing must be in the list.** Leaving them out removes the evidence for one migration.
+- **Two migrations wins only if many forms agree on the same split.** One striking form is not enough.
+- **Occam's razor is partly built in:** TWO has more freedom and pays for it, because its odds are averaged over every possible split.
+
+**Starting belief:** 10% for TWO. Results are always shown as a Bayes factor too, so anyone can use their own.
+
+| Combined Bayes factor | Belief in TWO, starting from 10% |
+|---|---|
+| 1 | 10% |
+| 10 | 53% |
+| **100 (the bar for a claim)** | **92%** |
+| 1000 | 99% |
+
+## 4. How older texts change the strength
+Your rule holds: finding the form in an old in-between language weakens it, and not finding it strengthens it more the further back we look. The two are far from equal.
+- **Found:** close to decisive. The middle had it, so *R_f* falls towards 0 and the form drops to its floor.
+- **Not found:** worth much less, because the middle could have lost it before the text was written.
+
+Most that "searched and not found" can multiply the odds against "the middle had it and lost it" (loss equally likely at any time since 1500 BCE):
+
+| Text of the middle from | certain to show the form | 90% likely to | 30% likely to |
+|---|---|---|---|
+| about 1575 | x1.1 | x1.1 | x1.0 |
+| about 1200 | x1.3 | x1.3 | x1.1 |
+| about 800 | x1.5 | x1.5 | x1.1 |
+| about 250 BCE (Ashokan) | x2.8 | x2.4 | x1.2 |
+| about 1000 BCE (Vedic) | x7.1 | x4.4 | x1.3 |
+
+- **Medieval texts are for ruling forms out.** Real support has to come from Ashokan and Vedic evidence.
+- **Text length matters.** To be 95% sure of seeing a form, we need about three times its spacing. *Jūṭh-* occurs about once in 44,000 words of Chhattisgarhi web text, so a word like it needs about 130,000 words. *Is* needs very few.
+
+## 5. Arc of neighbours: spread or migration?
+An arc does not settle a form. A longer chain is less likely to be spread, *if* borders are equally hard to cross:
+
+| Chance of crossing each border | 2 borders | 4 | 6 | 8 |
+|---|---|---|---|---|
+| 50% | 25% | 6% | 2% | 0.4% |
+| 70% | 49% | 24% | 12% | 6% |
+| 90% | 81% | 66% | 53% | 43% |
+
+So everything depends on how easy the crossings were. Four tests, planned:
+1. **Partial arcs.** Spread leaves many forms stopped partway along the arc. Migration fills the whole arc, with holes in random places. The model already uses this.
+2. **Leaks inward.** A form spreading along the edge should also leak into the middle. The more inward borders it failed to cross, the less it looks like spread.
+3. **Dates.** Spread gives first records that get later along the chain. Migration gives no such order.
+4. **Contact.** For each border: shared rulers, trade and pilgrimage routes, terrain, by century. Scored before looking at which forms cross it, and checked against forms known to have arisen after 1000 CE, which cannot come from an early migration.
+
+## 6. Does it work? Simulated histories with a known answer
+Forms spread, were lost or arose twice across 36 real language locations. For ordinary forms the simulator works differently from the model; carried forms are simulated much as the model expects, and every hidden split is a ring, so detection rates may be optimistic. "Carried" = share of forms that came with a group.
+
+| True history | Typical Bayes factor for TWO | Passed 100 |
+|---|---|---|
+| One, 100 forms | 0.08 | 0 of 20 |
+| One, with shared hard borders | 0.06 | 0 of 20 |
+| One, with a hard border right round the middle | 0.06 | 0 of 20 |
+| One, only the best-looking 20 of 300 forms | 0.3 | 0 of 20 |
+| **Two, 15% carried, 20 forms** | **0.3** | **0 of 20** |
+| Two, 30% carried, 20 forms | 20 | 7 of 20 |
+| Two, 15% carried, 50 forms | 1,000 | 11 of 20 |
+| Two, 15% carried, 100 forms | 300,000 | 18 of 20 |
+| Two, 5% carried, 100 forms | 0.1 | 0 of 20 |
+
+**What the simulations taught us**
+1. **Twenty forms are too few.** With a modest second migration, 20 forms usually lean the *wrong* way. About 100 are needed.
+2. **Below about 5% carried, a second migration is invisible.** "Leans to one" can also mean "two, but nearly erased".
+3. **A first version without shared borders was badly fooled:** about 10^24 to 1 for TWO in a one-migration world. It was discarded.
+4. **Dictionary gaps are the biggest danger.** The middle varieties are thinly recorded (Turner entries: Hindi-Urdu 5,811; Awadhi 751; Bundeli 322; Braj 313). Reading a gap as "absent" gave 10^15 to 1 for TWO in a one-migration world. Marking gaps as unknown: 0 of 10 false claims, and 9 of 10 real ones found (80 forms, 15% carried).
+
+**Limits.** Real history is messier than the simulator. The split is treated as two groups with no in-between. One point stands for each language. Magahi has no usable location yet.
+
+## 7. Rules, to be fixed before any real data is run
+1. **The list is chosen by rule, not by interest.** One form per meaning, taken from every meaning recorded in at least 25 of the 36 varieties, plus grammar forms chosen the same way. Your 20 go in a separate, labelled list, since they were picked for being striking.
+2. **A gap is "unknown".** "Absent" needs a different word recorded for the same meaning.
+3. **Either group may be the one that changed.** Forms found only in the middle count as much as forms found only at the edges.
+4. **Loanwords** from Persian, Arabic, English and recent Sanskrit are removed first.
+5. **A claim for TWO needs a Bayes factor of 100 or more** on the rule-chosen list, and must survive leaving out any one variety and changing the model's settings.
+6. **Published maps are compared only after the split is fixed.**
+
+## 8. What remains
+| Step | What | Depends on |
+|---|---|---|
+| A | Build the rule-chosen list and its three-state maps | rules in section 7 |
+| B | Run questions 1, 2 and 3a on it | A |
+| C | Search older texts of the in-between languages, Vedic and Ashokan first, only for forms that matter in B | B |
+| D | Arc study: dates and contact for each border | can start now |
+| E | 3b: links outside India, DNA, archaeology | only if B finds a split |
+
+Code: `studyC/code/bayes_graph.py`, `bayes_model.py`, `bayes_borders.py`, `bayes_masked.py` (the version to use), `bayes_history.py`, `bayes_sim.py`, `bayes_sim_masked.py`. Results: `studyC/results/bayes_sim.txt`, `bayes_sim_masked.txt`.
+
+## 9. Word lists (proposed 2026-12-24, not yet agreed or run)
+**List A, Grierson's 1928 comparative list.** 168 fixed items, 28 of our 36 varieties, 166 items recorded in all 28. Would replace rule 1 of section 7. One word-group per meaning, chosen by count (closest to half the varieties), never by location.
+
+**List B, deśī words (Siddhant's idea).** Words the Prakrit tradition could not derive from Sanskrit. Source: Sheth's Prakrit dictionary, which cites Hemacandra's 12th-century deśī word list (4,349 different words) and marks 5,227 as deśī in its origin field; 3,402 are in both.
+
+| Step | Turner entries |
+|---|---|
+| Linked to Turner by identical Prakrit form | 1,419 |
+| ...headword not found in Sanskrit (reconstructed) | 367 |
+| ...recorded widely enough to read (3+ varieties if no source word is given, otherwise 5+) | 187 |
+| ...meanings agree (read by Claude with language names hidden, doubtful = dropped) | **157** |
+| ...and Turner gives no source word at all | **45** |
+
+Cautions:
+1. **An old word is not an old region.** Prakrit texts show that a word existed by a date, not where it was used.
+2. **Gujarat bias.** 73% of the list has a Gujarati descendant, against 64% expected from other reconstructed entries recorded equally widely (z = 2.5). The analysis must be repeated without Gujarati and its neighbours.
+3. **Local sources.** Words borrowed from Dravidian or Munda can be shared by varieties that border those families, with no migration. Origin must be checked and those words kept apart.
+4. **Gaps.** Turner is thin for Awadhi, Braj, Bundeli and others. "Absent" needs a search of fuller dictionaries, as was done for *eṭho*.
+5. **Deśī does not mean opaque.** Many deśī words have since been given Sanskrit roots; only 45 of the 157 have none in Turner.
+
+Why it matters for question 3b: a word missing from Sanskrit, shared with Nuristani or Iranian, and kept by only one group in India would point to a split *before* arrival. Not checked yet.
+
+**The *orḍo* example:** Turner 2550 is *ōḍra* 'China rose'. Turner lists Gujarati *orḍo* 'principal room' under 450 *apavaraka* 'inner apartment', a Sanskrit word; Sheth gives the same source for Prakrit *ōaraya* 'small room'. No Prakrit *ōraḍa* was found in this data.
+
+**On *eṭho*:** the Prakrit dictionary has several deśī words for 'leavings, jūṭhā' (*ucchiraṇa, uḍuhia, uddharaṇa, ṇavōddharaṇa, chōṭṭi*), but none resembling *eṭho*. A related deśī word, *viṭṭālia* 'made jūṭhā, polluted', survives as Gujarati *vaṭāḷ*, Marathi *viṭāḷ*, Hindi *biṭālnā* and others (Turner *viṭṭāla).
+
+Code: `studyC/code/desi_list.py`, `desi_core.py`, `desi_clean.py`. List: `studyC/results/desi_core.csv` (column `ok` = meaning agrees, `opaque` = no source word).

@@ -1,0 +1,40 @@
+W1121 20:36:46.448000 87500 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 21366.19it/s]
+[transformers] [1mWav2Vec2Model LOAD REPORT[0m from: facebook/mms-300m
+Key                          | Status     |  | 
+-----------------------------+------------+--+-
+quantizer.weight_proj.weight | UNEXPECTED |  | 
+project_hid.weight           | UNEXPECTED |  | 
+quantizer.codevectors        | UNEXPECTED |  | 
+project_hid.bias             | UNEXPECTED |  | 
+quantizer.weight_proj.bias   | UNEXPECTED |  | 
+project_q.bias               | UNEXPECTED |  | 
+project_q.weight             | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+0 4826
+200 4826
+400 4826
+600 4826
+800 4826
+1000 4826
+1200 4826
+1400 4826
+1600 4826
+1800 4826
+2000 4826
+2200 4826
+2400 4826
+2600 4826
+2800 4826
+3000 4826
+3200 4826
+3400 4826
+3600 4826
+3800 4826
+4000 4826
+4200 4826
+4400 4826
+4600 4826
+4800 4826

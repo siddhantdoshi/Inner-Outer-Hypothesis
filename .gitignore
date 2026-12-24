@@ -1,0 +1,41 @@
+# --- Secrets (none belong in this folder; listed as a safety net)
+*token*
+.env
+*.pem
+*.key
+
+# --- Raw and derived data: 3+ GB, re-downloadable (sources in README)
+studyC/data/*
+!studyC/data/jambu/
+studyC/data/jambu/*
+!studyC/data/jambu/graph_nodes.csv
+
+# --- Voice recordings
+*.wav
+*.mp3
+*.flac
+
+# --- Tables listing individual speakers (pincode, gender, years of residence)
+studyC/results/standard_filter.csv
+studyC/results/standard_filter_other4.csv
+studyC/results/standard_filter_other4_v1.csv
+studyC/results/remap_speakers.csv
+studyC/results/speaker_groups_*
+studyC/results/map_l_tokens.csv
+studyC/results/five_map_speakers.parquet
+studyC/audio_check/answer_key_2.csv
+
+# --- Bulk extracts of the Jambu dictionary data (no licence stated; code rebuilds them)
+studyC/results/desi_linked.csv
+studyC/results/desi_core_raw.csv
+
+# --- Local copies of notes from before the 2026-12-24 trim
+backup-notes-*/
+
+# --- Python, editor and system files
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+.claude/

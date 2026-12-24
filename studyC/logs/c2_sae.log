@@ -1,0 +1,17 @@
+epoch 0 0.6945582112221681
+epoch 1 0.4618743090577797
+epoch 2 0.40351022048007784
+epoch 3 0.3783067570946845
+epoch 4 0.3640533258073313
+epoch 5 0.3545800410530701
+epoch 6 0.34771551988960553
+epoch 7 0.3423390447532621
+epoch 8 0.33797301657310436
+epoch 9 0.3343379058948369
+epoch 10 0.33116329692601515
+epoch 11 0.3284779442916998
+epoch 12 0.3261870980218288
+epoch 13 0.3241422981407944
+epoch 14 0.3222815363397352
+{'frames': 193016, 'mean_active_latents_per_frame': 32.0, 'dead_latents': 247, 'fraction_variance_unexplained': 0.3133680522441864}
+{'frames': 193016, 'mean_active_latents_per_frame': 32.0, 'dead_latents': 247, 'fraction_variance_unexplained': 0.3133680522441864, 'n_districts': 19, 'n_latents_tested': 1727, 'n_discovered': 241, 'n_confirmed': 124}

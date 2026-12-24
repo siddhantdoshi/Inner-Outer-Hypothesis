@@ -1,0 +1,27 @@
+stock-phrase speakers dropped 57
+rajguj: speakers 806, units 669
+variance PC1-5 [0.314 0.034 0.028 0.025 0.015]
+Q1 dip p (Holm x5) PC1-5 [0.0, 1, 1, 1, 1]
+ PC1 -: chē -hē -māṁ -uṁ -āṁ anē -ē -ya dēkhāya -u -āya -aṇa -ṇa ā | +: hai -ai -i -ura aura -ṛī kī -ēṁ mēṁ bhī -kha -aṛī -iyā ādamī
+ PC2 -: dikhē -khē aṭhē -ēta rō -ṭhē saṛaka -ata -ērō -ērī aṭha rī yā -ūlā | +: -ra -ṁ -ara -hī -ī -nē -ē chē -ura aura -ahī rahī kē -ha
+ PC3 -: -yō -ō -kha dikha kō rī -iyō raṁga -ṁga -ga rō -ha mēṁ ēka | +: -ai hai -i -hāī -āī dikhāī dē -uta bahuta rahā -ahā huī -uī rahē
+Q2 BIC minus min {1: 4633, 2: 929, 3: 101, 4: 0, 5: 51, 6: 70, 7: 148, 8: 159, 9: 220, 10: 346} -> k 4
+Q3 held-out dip p per pair (small = real gap)
+  0-1: 0.000  0-2: 0.997  0-3: 0.024  1-2: 0.000  1-3: 0.002  2-3: 0.000
+Q4 ARI median 0.90 (10-90%: 0.81-0.93); speakers with membership <90%: 11%
+
+[0] n=259 | {'Nagaur': 139, 'Churu': 120} | {'Rajasthani': 175, 'Marwari': 83, 'Jaipuri': 1}
+  typical: hai -ai -i -ṛī -ṛō sō -aṛī ādamī -ṛā aura -ura ō lāga -amī -ēṛī -iyā 
+  rates: {'hai': 0.94, 'chē': 0.0, 'rō': 0.04, 'kō': 0.12, 'nō': 0.0, 'kā': 0.1, 'kōnī': 0.02, 'mēṁ': 0.15, 'māṁ': 0.0, 'ghaṇā': 0.0, '-yō': 0.16, '-ēṛō': 0.04, '-ēṛā': 0.04, '-ḍā': 0.08, '-ō': 0.64}
+
+[1] n=358 | {'Gandhinagar': 179, 'Valsad': 167, 'Navsari': 11, 'Churu': 1} | {'Gujarati': 358}
+  typical: chē -uṁ -hē -māṁ -āṁ anē nī -u -ē dēkhāya -aṇa -nuṁ -ṇa -ya -āya paṇa 
+  rates: {'hai': 0.0, 'chē': 0.97, 'rō': 0.0, 'kō': 0.0, 'nō': 0.06, 'kā': 0.0, 'kōnī': 0.0, 'mēṁ': 0.0, 'māṁ': 0.07, 'ghaṇā': 0.07, '-yō': 0.07, '-ēṛō': 0.0, '-ēṛā': 0.0, '-ḍā': 0.03, '-ō': 0.55}
+
+[2] n=118 | {'Churu': 82, 'Nagaur': 36} | {'Rajasthani': 56, 'Marwari': 53, 'Jaipuri': 4, 'Shekhawati': 2}
+  typical: -ahā huī -uī rahā huā -uā rahē bahuta -uta -ahē dikhāī dē huē kucha -cha haiṁ 
+  rates: {'hai': 0.89, 'chē': 0.01, 'rō': 0.02, 'kō': 0.1, 'nō': 0.0, 'kā': 0.16, 'kōnī': 0.01, 'mēṁ': 0.21, 'māṁ': 0.0, 'ghaṇā': 0.01, '-yō': 0.08, '-ēṛō': 0.01, '-ēṛā': 0.01, '-ḍā': 0.03, '-ō': 0.5}
+
+[3] n=71 | {'Nagaur': 42, 'Churu': 17, 'Valsad': 10, 'Gandhinagar': 2} | {'Rajasthani': 42, 'Marwari': 16, 'Marathi': 11, 'Bengali': 1}
+  typical: safēda cha raṁga rī rō pē kō -ēda saṛaka -iyō riyō -chē -ṁga riyā -ga -da 
+  rates: {'hai': 0.12, 'chē': 0.23, 'rō': 0.13, 'kō': 0.21, 'nō': 0.0, 'kā': 0.12, 'kōnī': 0.0, 'mēṁ': 0.23, 'māṁ': 0.0, 'ghaṇā': 0.01, '-yō': 0.22, '-ēṛō': 0.0, '-ēṛā': 0.0, '-ḍā': 0.02, '-ō': 0.63}

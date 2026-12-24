@@ -1,0 +1,33 @@
+{
+ "region": "west",
+ "n_utterances": 15101,
+ "n_speakers": 1868,
+ "n_districts": 8,
+ "n_units_tested": 3354,
+ "n_discovered": 714,
+ "n_confirmed": 541,
+ "districts": [
+  "Gandhinagar (Guj)",
+  "Valsad (Guj)",
+  "Fazilka (Pun)",
+  "Kapurthala (Pun)",
+  "Pathankot (Pun)",
+  "Churu (Raj)",
+  "Nagaur (Raj)",
+  "Hamirpur (Utt)"
+ ],
+ "n_clusters": 3,
+ "cluster_sizes_top20": [
+  480,
+  44,
+  17
+ ],
+ "share_in_largest_cluster": 0.8872458410351202,
+ "pca_explained_top5": [
+  0.8740420578692261,
+  0.04627388836891304,
+  0.04029888636352324,
+  0.01645349576809963,
+  0.013028124741788839
+ ]
+}

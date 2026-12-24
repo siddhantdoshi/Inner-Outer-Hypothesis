@@ -1,0 +1,42 @@
+standard words 1755
+local words 1607
+cut-off 0.020 (n=2099, median 0.000)
+verdict        local  standard  undecided      n
+language                                        
+Angika          0.70      0.17       0.12    289
+Awadhi          0.78      0.03       0.19     36
+Bajjika         0.92      0.02       0.06    278
+Bhojpuri        0.82      0.08       0.10   1816
+Bundeli         0.49      0.39       0.12     57
+Chhattisgarhi   0.70      0.03       0.27    549
+Halbi           0.98      0.00       0.02    125
+Hindi           0.03      0.38       0.59  11559
+Khariboli       0.16      0.44       0.40    140
+Magahi          0.65      0.18       0.17    352
+Maithili        0.62      0.23       0.16   1464
+Marwari         0.79      0.12       0.09    472
+Rajasthani      0.88      0.07       0.05    474
+verdict         local  standard  undecided
+speech                                    
+local variety      10         0          0
+mixed               1         0          0
+standard Hindi      0         4          2
+ id      label         speech   verdict  words  score                 clip_local
+A01 Shekhawati standard Hindi undecided     44  0.000                           
+A02    Marwari  local variety     local    434  0.118 daravājō daravājō banāyēḍā
+A03 Shekhawati  local variety     local    155  0.168        ghaṇā milē ēmē milē
+A04 Shekhawati standard Hindi  standard    138  0.014                           
+A05   Haryanvi          mixed     local    173  0.150                           
+A06 Shekhawati standard Hindi undecided     44  0.000                           
+A07    Marwari  local variety     local    434  0.118             daravājō rāstō
+A08    Marwari  local variety     local    313  0.144                           
+A09   Haryanvi  local variety     local     68  0.118               rākhyā rākhō
+A10 Rajasthani standard Hindi  standard    329  0.006                           
+A11 Shekhawati standard Hindi  standard    138  0.014             kāca khiḍakiyā
+A13    Marwari  local variety     local     95  0.126                        jai
+A14    Marwari  local variety     local     80  0.112                           
+A15 Shekhawati  local variety     local    155  0.168              ghaṇā khaṛiyā
+A16 Shekhawati standard Hindi  standard    138  0.014                           
+A17 Rajasthani  local variety     local    229  0.162                        imā
+A18 Rajasthani  local variety     local    229  0.162                           
+most common local words, Rajasthan: ['lāga', 'riyā', 'riyō', 'aṭhē', 'rahiyō', 'māyanē', 'rēhō', 'baṛō', 'māina', 'aṭhīnē', 'jēkō', 'dikhērī', 'harō', 'kālō', 'iyā', 'rahō', 'bhūrō', 'sārō', 'lugāī', 'khaṛō', 'rahiyā', 'sāra', 'kōnī', 'aṭha', 'dikhērō', 'lāgēṛī', 'rēhā', 'kanē', 'jakā', 'lāgarī', 'dhōlā', 'lārē', 'sāmē', 'jakō', 'chōrā', 'lāgēṛā', 'rakhayō', 'unanē', 'aṭhīna', 'pāchē']

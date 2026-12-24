@@ -1,0 +1,18 @@
+{
+ "region": "west",
+ "n_utterances": 13579,
+ "n_speakers": 1698,
+ "n_districts": 7,
+ "n_units_tested": 3175,
+ "n_discovered": 0,
+ "n_confirmed": 0,
+ "districts": [
+  "Gandhinagar (Guj)",
+  "Valsad (Guj)",
+  "Fazilka (Pun)",
+  "Kapurthala (Pun)",
+  "Pathankot (Pun)",
+  "Churu (Raj)",
+  "Nagaur (Raj)"
+ ]
+}

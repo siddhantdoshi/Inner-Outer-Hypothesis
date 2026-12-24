@@ -1,0 +1,72 @@
+# The Inner–Outer Hypothesis: a data-driven test
+
+Do the Indo-Aryan languages at the edges of the region (such as Gujarati, Marathi, Odia and Bengali) share an old layer that the languages in the middle lack? And if they do, does it take **two migrations** to explain it, or is **one** enough?
+
+The idea goes back to Hoernle (1880) and Grierson, and is still disputed. This project tests it with recordings and transcripts of present-day speech, historical dictionaries, and explicit statistics.
+
+**Status (December 2026): work in progress, with no answer yet.** The method has been tested on simulated histories only. It has not been run on real language data.
+
+## Approach
+- **No groups are assumed.** Which languages count as "inner" or "outer", if any, is estimated from the data, with uncertainty. Published groupings are compared only at the end.
+- **One migration is the default.** Two migrations carries the burden of proof.
+- **Each form gets four conclusions:** a map, how well it fits an inner–outer split, how strong it is as evidence, and which way it leans. These are combined by Bayesian updating.
+- **Sounds are measured from audio.** Transcripts are used only to find the words.
+- **Rules are written down before results are seen,** and corrections are kept on record.
+
+The method and next steps are in [12-bayesian-method.md](12-bayesian-method.md).
+
+## Findings so far
+- **Simulations:** about 100 forms are needed to detect a modest second migration; 20 are too few. Reading a gap in a dictionary as "this language lacks the word" can create strong false evidence for two migrations.
+- **Retroflex *ḷ*, measured from audio:** nearly universal in the Gujarati, Marathi, Konkani and Odia samples, partial in Rajasthan and Punjab, and not found in Chhattisgarhi, Halbi or Bengali ([map and limits](08-retroflex-map.md)).
+- **"Leftover food", *eṭho*:** found in the west and the east, with only *jūṭhā* found in between. Whether west and east have the same word is open ([search](10-five-step-test.md)).
+- **"Is" in *chh-*** (*chhe*, *achhi*): shared by west and east today, but older records show it in the middle too ([evidence for 20 forms](11-verdicts-explained.md)).
+
+None of these settles the question on its own.
+
+## What is where
+
+| File | Contents |
+|---|---|
+| [00](00-state-of-the-field.md) | Background: the hypothesis, its critics, reading list |
+| [01](01-elicitation-protocol.md), [01b](01b-scoring-key-SEALED.md) | Questionnaire with answers so far, and its sealed scoring key |
+| [02](02-my-observations.md) | First-hand observations about the languages |
+| [03](03-study-design.md) | Data sources, feature list, language shift to Hindi, plan for the Gujarati–Rajasthani line |
+| [04](04-claude-calibration.md) | Test of how reliable the AI assistant's recall is |
+| [05](05-studyC-preregistration.md), [06](06-studyC-results.md) | Finding regional features in speech transcripts: rules fixed in advance, and results |
+| [07](07-audio-pilot.md), [08](08-retroflex-map.md) | Detecting retroflex *ḷ* from audio, and the map |
+| [09](09-ideas-and-credits.md) | Who contributed which idea |
+| [10](10-five-step-test.md), [11](11-verdicts-explained.md) | First test of 20 forms, and the evidence for each |
+| [12](12-bayesian-method.md) | **Current method, simulations and next steps** |
+| [studyC/code](studyC/code) | All scripts |
+| [studyC/results](studyC/results) | Tables, maps and simulation output |
+| [studyC/audio_check](studyC/audio_check) | Listening tests (pages and answers; recordings not included) |
+
+## Running it
+Python 3.10. Run scripts from inside `studyC/`. The simulations need no downloads:
+
+```bash
+pip install numpy scipy pandas torch
+```
+
+```bash
+cd studyC && python code/bayes_sim_masked.py 10
+```
+
+Everything else needs the source data below, which is not in this repository. Those scripts also use `duckdb`, `pyarrow`, `huggingface_hub`, `scikit-learn`, `transformers`, `torchaudio`, `indic_transliteration` and `matplotlib`.
+
+## Data sources
+
+| Source | Used for |
+|---|---|
+| [Project Vaani](https://huggingface.co/datasets/ARTPARK-IISc/Vaani) (IISc and ARTPARK, CC-BY-4.0) | Speech and transcripts. Example sentences in the result tables come from here |
+| [Jambu](https://github.com/moli-mandala/data) | Turner's *Comparative Dictionary of the Indo-Aryan Languages*, Grierson's 1928 comparative list, Sheth's Prakrit dictionary and other word lists |
+| [FineWeb-2](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2) | Web text, for word use and standard-language word lists |
+| Vashantor | Bengali dialect sentences, for checking the standard-speech filter |
+| [GeoNames](https://www.geonames.org/) (CC-BY) | Pincode locations |
+
+**Not included:** raw data, voice recordings, and tables listing individual speakers.
+
+## Credits
+Research direction, observations and listening judgements: Siddhant Doshi. Code, analysis and drafting: with Claude (Anthropic). Details are in [09](09-ideas-and-credits.md). Some historical claims rest on the assistant's general knowledge; they are marked **[memory]** and still need checking.
+
+A few notes refer to a separate project on Marathi ळ (`../marathi-retroflex-lateral/`), which is not in this repository.

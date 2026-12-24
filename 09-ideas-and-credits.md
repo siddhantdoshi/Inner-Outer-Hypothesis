@@ -1,0 +1,131 @@
+# Ideas in this study, and who they came from
+
+*Compiled 2026-12-23 from the conversation, updated 2026-12-24. "You" = Siddhant, "Claude" = the AI assistant. Please correct anything you remember differently.*
+
+**How credit is given:** to whoever put the idea forward first *in this conversation*. That does not make it new to the field. Ideas that are standard in linguistics or statistics are marked **(standard)**; Claude brought those in but did not invent them. Whether any idea here is new to the literature has not been checked.
+
+---
+
+## 1. The questions and the direction of the study
+
+| Idea | From | Notes |
+|---|---|---|
+| Study the Inner-Outer hypothesis, using your range of languages | You | |
+| Test it through specific questions about languages whose answers would tilt the evidence | You | Claude wrote the questionnaire (`01`) |
+| Make "is Inner-Outer defensible at all?" the main question, after accounting for everything else | You | Claude had narrowed it to the Gujarati-Rajasthani line |
+| Don't credit Inner-Outer with whatever is left unexplained; give it its own predicted pattern | Claude | Refinement of the idea above |
+| **Assume no groupings in advance; let the data decide, with confidence intervals** | You | Replaced the plan to compare Grierson's, Southworth's and Zoller's maps |
+| Test whether groups exist at all before counting them | Claude | Added to the idea above (standard) |
+| Let the data show where each form spread from, with no assumed centre | Both | Claude proposed it by extending your objection to assumed centres; you agreed |
+| **Frame the study as one migration vs two, with one preferred and the burden of proof on two** | You | (standard formulation of the hypothesis) |
+| **Three plain questions: is there an outer-only likeness, what is it and how strong, and do two migrations explain it better?** | You | Replaced Claude's labels |
+| Maps cannot tell two migrations from one that split early, so question 3 needs two parts | Claude | |
+
+## 2. Where the evidence comes from
+
+| Idea | From | Notes |
+|---|---|---|
+| Social media as a large, barely used record of Indian speech, especially everyday videos with a location | You | |
+| Folk songs as a store of older forms | You | |
+| Rhymes and refrains as the parts of songs most likely to keep old forms | Claude | (standard) |
+| Use Project Vaani | Claude named it; you asked for it to be examined and got access | |
+| **Words marked deśī (not traceable to Sanskrit) as a source of old regional words** | You | Claude found Sheth's marked list and built the cleaned set (`12` section 9) |
+| Grierson's 1928 comparative list as the main list | Claude | Chosen because it has almost no gaps |
+| **Search for *eṭho* in the languages in between, instead of leaving it open** | You | Found in Malvi and Magahi; not in Awadhi or Chhattisgarhi (`10`) |
+| Web writing in Awadhi, Chhattisgarhi, Bhojpuri, Magahi and Maithili as evidence of word use | Claude | |
+| Learn features directly from speech and text, not from a list drawn up beforehand | **You** | Became Study C. Claude first misread this and had argued against it |
+| Use the discovered features to check the hand-picked ones for bias | Claude | |
+| Ask how far an AI's own training can be trusted | You | |
+| Measure that by testing Claude against Turner's dictionary | Claude | Result: 54% exact on random entries |
+
+## 3. Biases and problems spotted
+
+| Problem | Spotted by | What came of it |
+|---|---|---|
+| Some clips sound read from a script | **You** (by ear) | Reject option in the kit |
+| Those speakers share stock phrases and are probably a few people under many identities | Claude | Followed from your remark; confirmed by comparing voices |
+| **Speakers shift to Hindi because of prestige, schooling, jobs and lack of recognition, more so among the young** | You | Added to the design; Vaani cannot confirm the age pattern |
+| Shift to Hindi makes the middle uniform but cannot make the two edges alike | You | Corrected Claude |
+| No reason to think the middle shifts faster than the edges | You | Corrected Claude |
+| Standard Gujarati and Bengali flatten their own dialects too | Both | Claude raised it; you confirmed and extended it |
+| Transcripts contain errors, so putting them in Latin script does not make them reliable | You | Sounds are now studied from audio |
+| **Marwari retroflex l is under-recorded in transcripts** | You | Confirmed; in Vaani it is written mostly as plain l |
+| One letter can matter (*chaalta* > *haalta*), so near-matches are not just typos | You | 41-55% of known dialect words had been thrown away |
+| A test with too many comparisons that could never succeed (Marathi, Bengali) | Claude, after you asked what "no results" meant | Redone |
+| Labels, missing speaker IDs, district-specific pictures, and transcriber habits as sources of error | Claude | |
+| **The labels "neutral / explained / unknown / counts" hide more than they show** | You | Dropped |
+| **An arc of neighbours was dismissed too quickly: it may be a migration path** | You | "Explained" dropped; arc study planned |
+| Forms picked for being striking favour two migrations | Claude | The list must be chosen by rule |
+| Dictionary gaps read as "absent" create a false second migration | Claude | Found in simulations; gaps now count as unknown |
+| The deśī list leans towards Gujarati; shared words may be Dravidian or Munda loans | Claude | Checks planned |
+
+## 4. Methods
+
+| Idea | From | Notes |
+|---|---|---|
+| Only *new* shared forms count as evidence; old ones do not | Claude | (standard: shared innovation vs retention) |
+| The gap test: did the region in between ever have the form? | Claude | (standard reasoning) |
+| **The step-by-step test for each form (map it, check whether the others ever had it, check the earliest records)** | You | Claude added spread or coincidence, and whether several forms pick out the same regions |
+| **The earlier a form can be shown to be regional, the stronger it is; search older texts of the languages in between** | You | Claude worked out how much each period can prove: medieval texts mostly rule forms out |
+| **Four conclusions per form: map, fit to an inner-outer split with fluid boundaries and confidence intervals, strength, and direction** | You | |
+| **Combine them by Bayesian updating, weighted by strength** | You | Claude wrote the model |
+| Strength and direction as the size and sign of one number; no single form can count strongly for one migration | Claude | (standard Bayesian reasoning) |
+| **The longer the chain of neighbours, the less likely a form simply spread** | You | Claude added: only if the borders are equally hard to cross |
+| Test the method on simulated histories first; let it learn which borders are hard | Claude | You asked for a full account, which brought out where the test was too easy |
+| Choose each form by how many languages have it, never by where | Claude | |
+| Successive waves can overwrite earlier ones and leave false links | Claude | (standard) |
+| Compare boundaries using methods from hybrid zones in biology | Claude | Not used yet |
+| Write rules and predictions down before seeing results | Claude | (standard) |
+| Tag every answer with how it is known | Claude | Showed that Marwari *chhe* came from Wikipedia, not speakers |
+| Answer by choosing options | You | |
+| Blind listening pages | Claude | |
+| **Yes/no filter for standard speech instead of estimating how much is flattened** | You | |
+| Apply it per speaker, leave out the form being tested, keep the accent as evidence | Claude | |
+| **Validation that does not depend on one person's ear** | You | |
+| Do that with speech already labelled by others (Vashantor, Vaani labels) | Claude | |
+| Tell sound changes from typos by their regularity | Claude | Answer to your one-letter point (standard principle) |
+| **Analyse the audio directly** | Both | You had suggested learning from speech early on; Claude proposed the pilot design, and you said you were heading there too |
+| Teach a model retroflex l on Marathi and Gujarati, then test it on Marwari | Claude | |
+| Offer more of your own judgements as test data, and include Marathi | You | Agreed with the model on 20 of 20 new Rajasthan words |
+| **Ask whether the model hears Marathi l's that sound like Tamil zh as retroflex** | You | It does, but cannot tell the two apart; Claude proposed a second model taught on Tamil |
+
+## 5. Observations about the languages
+
+**All from you unless noted.** Full list: `02-my-observations.md`. Evidence for each form: `11-verdicts-explained.md`.
+
+| Observation | Status so far |
+|---|---|
+| *chh-* "is" in Gujarati, Bengali, Maithili, Assamese, Odia and some Rajasthani | Confirmed in Vaani, Assamese included. The middle once had it too (Old Awadhi, Old Marwari) |
+| *eṭhu* (Gujarati) and *eṭho* (Bengali) for "leftover" | A real gap today (`10`). Open: is it one word in west and east? |
+| Genitive for "me" in Bengali and Gujarati; *mare* = must, *mane* = want | Not tested in data |
+| *laag-*, *kaal* with a long vowel against Hindi *lag-*, *kal* | Known pattern. Claude's reading: standard Hindi is the odd one out |
+| Haryanvi *se*, and its link to *chhe* | Form confirmed; Claude first doubted it. Origin open |
+| **Retroflex l in Marwari, Gujarati, Marathi and Odia** | Confirmed from audio (`08`); also in Punjabi and local Haryanvi. Pali already has it in "black" |
+| Marwari speakers mostly say *hai* | Confirmed by ear and in data |
+| Surti Gujarati uses retroflex for dental sounds | Matches Valsad transcripts |
+| *ch* > *h* and *s* in Kathiawadi and beyond | Almost invisible in transcripts |
+| Possessive *ko*, as in Nepali | Heard in kit clips; not tested |
+| *lageda* and *lagelo* may be related | Open |
+| Marathi retroflex l can sound like Tamil zh | Separate project, `../marathi-retroflex-lateral/` |
+| *-l-* participle present in Gujarati, Marathi and Bihari, absent in Marwari | Claude, from Southworth's list, checked in Vaani |
+| That *-l-* form runs through Bastar and Odisha as one arc | Claude. A judgement from which languages touch; the distance test split it into 5 blocks |
+| No retroflex l in Chhattisgarhi or Halbi transcripts | Claude, following your Odia remark |
+
+## 6. Ideas dropped or taken back
+
+| Claim | Whose | Why |
+|---|---|---|
+| Southworth's grouping as a starting preference | You | You replaced it with "let the data decide" |
+| Marwari has *chhe* (from Wikipedia) | You withdrew it | Later heard by you in some Churu clips after all |
+| *chhe* goes with possessive *ko*, so two varieties were mixed | Claude | Caused by a repeated stock phrase |
+| "The western features failed" | Claude | The test could never have worked with 7 districts |
+| Malvani speakers "88% stand out" | Claude | Mostly spelling; 31% |
+| The *-l-* participle as a special west-east link | Claude | It has no gap. Whether the arc is a migration path is open again |
+| Hindi *mere* as a parallel to Bengali *amar* | Claude | You objected; it is a possessive |
+| Building spelling-based sound swaps into the filter | Claude | Dropped after your point about transcripts |
+| *ḷ* is a new sound, since Sanskrit *kāla* has plain *l* | Claude | Pali already has *kāḷa* |
+| *ghaṇo* was once general and Punjabi lost it | Claude | Turner lists it in modern Punjabi |
+| The futures were "too rare to measure" | Claude | They had not been counted; since done |
+| An empty *eṭho* search would make it "our first real candidate" | Claude | Too strong under the rules then in use |
+| The simulator "works differently from the model" | Claude | True only for ordinary forms |
+| Gujarati *orḍo* as a deśī word (Turner 2550) | The source you pasted | Turner has it under Sanskrit *apavaraka* (450) |

@@ -1,0 +1,8 @@
+{
+ "n_clips": 4469,
+ "n_speakers": 546,
+ "n_districts": 20,
+ "best_layer": 10,
+ "best_acc": 0.34853216351619637,
+ "layer0_acc": 0.22482525331788059
+}

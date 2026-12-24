@@ -1,0 +1,40 @@
+{
+ "region": "west_withhindi",
+ "n_utterances": 24270,
+ "n_speakers": 3821,
+ "n_districts": 23,
+ "n_units_tested": 4029,
+ "n_discovered": 1301,
+ "n_confirmed": 910,
+ "n_clusters": 23,
+ "cluster_sizes_top20": [
+  415,
+  299,
+  59,
+  34,
+  31,
+  16,
+  14,
+  10,
+  7,
+  5,
+  3,
+  3,
+  2,
+  2,
+  2,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "share_in_largest_cluster": 0.45604395604395603,
+ "pca_explained_top5": [
+  0.4672307062841851,
+  0.32484770682346553,
+  0.06407442330090378,
+  0.035216580482517516,
+  0.029579512237538186
+ ]
+}

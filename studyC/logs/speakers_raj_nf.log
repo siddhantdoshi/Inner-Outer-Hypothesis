@@ -1,0 +1,27 @@
+stock-phrase speakers dropped 57
+raj: speakers 437, units 392
+variance PC1-5 [0.083 0.071 0.063 0.03  0.024]
+Q1 dip p (Holm x5) PC1-5 [1, 1, 1, 1, 1]
+ PC1 -: hai -ai -i -ura aura -ra -hī -ara -uta bahuta para -ta -ahā bhī | +: dikhē raṁga rō rī -khē aṭhē -ṁga -yō safēda dikhērī -ēda -hē -ērī -ṭhē
+ PC2 -: hai -ai -i kōī -ōī sō ō -ēṛī -ḍō -ēṛā -ḍā -ēḍō ā -ēḍā | +: -hē -ha -ē -ṁ -ēṁ mēṁ -ga -ṁga chē ēka -kha -ka raṁga jō
+ PC3 -: -ō -yō -ṛō lāga -iyō -āga dikha -yā -kha kō -iyā sō -na -ṛī | +: dikhāī -hāī dē huī -uī -uta bahuta -ahā huā -uā rahā rahē -ahē yahām̐
+Q2 BIC minus min {1: 978, 2: 238, 3: 50, 4: 0, 5: 32, 6: 91, 7: 172, 8: 279, 9: 374, 10: 446} -> k 4
+Q3 held-out dip p per pair (small = real gap)
+  0-1: 0.729  0-2: 0.320  0-3: 0.809  1-2: 0.553  1-3: 0.945  2-3: 0.498
+Q4 ARI median 0.68 (10-90%: 0.42-0.84); speakers with membership <90%: 14%
+
+[0] n=49 | {'Nagaur': 31, 'Churu': 18} | {'Marwari': 30, 'Rajasthani': 17, 'Gujarati': 1, 'Mewari': 1}
+  typical: chē cha yō jō -hē phōṭō -mā -ṭō -ōṭō sē kara -mē -ōga -anī dēkha i 
+  rates: {'hai': 0.35, 'chē': 0.35, 'rō': 0.04, 'kō': 0.18, 'kā': 0.15, 'kōnī': 0.01, 'mēṁ': 0.25, '-yō': 0.19, '-ēṛō': 0.0, '-ēṛā': 0.0, '-ḍā': 0.03, '-ō': 0.71}
+
+[1] n=266 | {'Nagaur': 143, 'Churu': 123} | {'Rajasthani': 177, 'Marwari': 87, 'Jaipuri': 1, 'Shekhawati': 1}
+  typical: hai -ai -i sō -ḍō ō -ēṛā -ṛō -ēṛī -ḍā māyanē -ēṛō kōī -ōī -ēḍō -īnē 
+  rates: {'hai': 0.93, 'chē': 0.0, 'rō': 0.04, 'kō': 0.12, 'kā': 0.1, 'kōnī': 0.02, 'mēṁ': 0.16, '-yō': 0.16, '-ēṛō': 0.04, '-ēṛā': 0.04, '-ḍā': 0.08, '-ō': 0.64}
+
+[2] n=26 | {'Nagaur': 14, 'Churu': 12} | {'Rajasthani': 26}
+  typical: dikhērī raṁga safēda -ērī -ēda -ṁga rō -ērō aṭhē saṛaka rī pē dikhē -da -khē -ṭhē 
+  rates: {'hai': 0.09, 'chē': 0.03, 'rō': 0.31, 'kō': 0.34, 'kā': 0.13, 'kōnī': 0.0, 'mēṁ': 0.31, '-yō': 0.33, '-ēṛō': 0.01, '-ēṛā': 0.0, '-ḍā': 0.02, '-ō': 0.76}
+
+[3] n=96 | {'Churu': 67, 'Nagaur': 29} | {'Rajasthani': 53, 'Marwari': 35, 'Jaipuri': 4, 'Harauti': 1}
+  typical: huī -uī huā -uā -ahā rahā huē -uē rahē dikhāī -ahē dē -hāī -uta bahuta lagī 
+  rates: {'hai': 0.93, 'chē': 0.0, 'rō': 0.02, 'kō': 0.08, 'kā': 0.17, 'kōnī': 0.01, 'mēṁ': 0.2, '-yō': 0.07, '-ēṛō': 0.01, '-ēṛā': 0.01, '-ḍā': 0.02, '-ō': 0.45}

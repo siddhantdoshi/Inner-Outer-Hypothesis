@@ -1,0 +1,29 @@
+
+== Bengali: 20 districts, 369 swaps, 7380 tests | found 60 | by district {'Hailakandi': 29, 'WestTripura': 7, 'Unakoti': 5, 'Kolkata': 4, 'CoochBehar': 4, 'Sahebganj': 3, 'Jhargram': 2, 'Malda': 2, 'Alipurduar': 1, 'Jamtara': 1, 'Purulia': 1, 'DakshinDinajpur': 1}
+       district swap  words  speakers  here  else                                    examples
+        Kolkata  y>ẏ     96       401 15.32  4.46              haẏa yāẏa jāẏagā haẏatō samaẏa
+        Kolkata  l>ẏ     14        92  1.32  0.34                 giẏē viẏē viẏēra vaẏē diẏēō
+        Kolkata  r>ẏ     29        72  1.07  0.30        kalakātāẏa ṭāẏa pāẏē naukāẏa vāṁlāẏa
+     CoochBehar  a>ō     28        72  2.87  0.62         sāmōnē sāmōnēra dēōyaānō vōḍa śōpiṁ
+     Hailakandi  ō>u     42        55  5.57  0.24     dukāna dukānēra anēkagulu dukānē lāgānu
+     Hailakandi kh>k     18        49  4.45  0.11               ēkānē dēkā dēkatē lēkā ēikānē
+     Hailakandi ch>s     52        49 28.59  0.52   rayaēsē gāsapālā saviṭira pārasi saviṭitē
+     Hailakandi ch>c     31        43 10.24  0.27          yāccē pācci rayaēcē ācēna caviṭira
+     Alipurduar  m>g      4        42  1.41  0.44                   gāsa gāsēra gālāmāla gāsē
+     Hailakandi  m>g      4        42  2.33  0.30                    gāsa gāsēra gāsē gāmalāō
+     CoochBehar s>ch     17        37  0.36  0.06 chavuja chāikēla chāmanē chāiṭē chāinavōrḍa
+     Hailakandi bh>v     18        35  2.11  0.07       vitarē vitara vitarēra vētarē vāskara
+     Hailakandi  ō>i      9        34  0.55  0.04        lāgāni sājāni vānāni ṭukari dāṁḍaāni
+     Hailakandi  a>ō     34        33  3.58  0.54           sāmōnē sāmōnēra āmōrā cōṭō dōkānō
+       Jhargram kh>ẏ      5        31  0.51  0.16               dēẏā ōẏāna dēẏāla liẏē dēẏāra
+     Hailakandi p>ph     20        29  0.63  0.06     upharē kāphaḍa ērapharē tārapharē ṭuphi
+     Hailakandi  ā>i     11        28  2.08  0.27            savira anēkaṭi visanā vikya kija
+    WestTripura a>ai     17        28  0.75  0.17          raisē pairā vaisē sundarai kāpaḍai
+DakshinDinajpur kh>ẏ      6        28  0.49  0.16               dēẏā ōẏāna dēẏāla dēẏāra liẏē
+     Hailakandi  c>s      6        27  0.32  0.03          nīsē nīsēra pāṁsaṭā sāridikē kāṁsā
+      Sahebganj  ḍ>ṛ      9        26 12.37  3.36            vaṛa paṛachē pāhāṛa kāpaṛa dāṁṛa
+     Hailakandi kh>h     10        25  1.47  0.08                ēhānē dēhā sēhānē ōhānē lēhā
+     Hailakandi  i>u     11        25  0.40  0.05            ṭēvula gulu ṭēvulēra ṭēvulē jāru
+        Jamtara  ḍ>ṛ      9        24 11.01  3.33              vaṛa bhiṛa pāhāṛa kāpaṛa dāṁṛa
+     Hailakandi  n>s      9        24  0.70  0.03             gāsaō pāisi sasēra sāmaō jāhāsa
+      Sahebganj  y>ẏ     28        23 16.70  5.15    samaẏaṭā samaẏa jāẏagā samaẏaṭi jāẏagāṭi

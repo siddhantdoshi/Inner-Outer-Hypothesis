@@ -1,0 +1,104 @@
+Bihar|Gaya: 1 speakers from 1 row groups
+Chandigarh|Chandigarh: 25 speakers from 7 row groups
+Delhi|NewDelhi: 7 speakers from 2 row groups
+Gujarat|DevbhoomiDwarka: 1 speakers from 2 row groups
+Gujarat|Gandhinagar: 38 speakers from 5 row groups
+Gujarat|Navsari: 18 speakers from 7 row groups
+Gujarat|Valsad: 38 speakers from 6 row groups
+Haryana|CharkhiDadri: 22 speakers from 10 row groups
+Haryana|Jhajjar: 35 speakers from 6 row groups
+Haryana|Rohtak: 26 speakers from 6 row groups
+HimachalPradesh|Shimla: 6 speakers from 3 row groups
+Karnataka|Bangalore: 16 speakers from 4 row groups
+MadhyaPradesh|Katni: 4 speakers from 2 row groups
+MadhyaPradesh|Umaria: 1 speakers from 1 row groups
+Maharashtra|Dhule: 15 speakers from 5 row groups
+Maharashtra|Mumbaisuburban: 19 speakers from 4 row groups
+Maharashtra|Washim: 1 speakers from 1 row groups
+Odisha|Malkangiri: 2 speakers from 1 row groups
+Punjab|Fazilka: 29 speakers from 7 row groups
+Punjab|Kapurthala: 48 speakers from 7 row groups
+Punjab|Pathankot: 26 speakers from 1 row groups
+Rajasthan|Barmer: 1 speakers from 1 row groups
+Rajasthan|Bikaner: 9 speakers from 5 row groups
+Rajasthan|Churu: 60 speakers from 7 row groups
+Rajasthan|Jaipur: 9 speakers from 7 row groups
+Rajasthan|Jaisalmer: 5 speakers from 5 row groups
+Rajasthan|Nagaur: 31 speakers from 6 row groups
+UttarPradesh|Budaun: 25 speakers from 4 row groups
+UttarPradesh|Deoria: 2 speakers from 1 row groups
+UttarPradesh|Etah: 20 speakers from 6 row groups
+UttarPradesh|Ghazipur: 2 speakers from 1 row groups
+UttarPradesh|Gorakhpur: 3 speakers from 1 row groups
+UttarPradesh|Hamirpur: 18 speakers from 2 row groups
+UttarPradesh|Jalaun: 14 speakers from 4 row groups
+UttarPradesh|JyotibaPhuleNagar: 13 speakers from 3 row groups
+UttarPradesh|Muzaffarnagar: 27 speakers from 2 row groups
+UttarPradesh|Varanasi: 3 speakers from 1 row groups
+to fetch: 66 row groups
+17:55:43 Bihar|Gaya audio/Marwari/train-00027-of-00038.parquet 4 52
+17:55:56 Chandigarh|Chandigarh audio/Punjabi/train-00000-of-00064.parquet 0 47
+17:55:58 Delhi|NewDelhi audio/Punjabi/train-00003-of-00064.parquet 11 42
+17:56:01 Delhi|NewDelhi audio/Punjabi/train-00003-of-00064.parquet 6 25
+17:56:04 Gujarat|Navsari audio/Gujarati/train-00038-of-00115.parquet 7 14
+17:56:07 Haryana|CharkhiDadri audio/Haryanvi/train-00001-of-00008.parquet 13 40
+17:56:10 Haryana|CharkhiDadri audio/Haryanvi/train-00000-of-00008.parquet 3 29
+17:56:13 Haryana|CharkhiDadri audio/Haryanvi/train-00001-of-00008.parquet 5 37
+17:56:15 Haryana|CharkhiDadri audio/Haryanvi/train-00000-of-00008.parquet 16 40
+17:56:17 Haryana|CharkhiDadri audio/Haryanvi/train-00000-of-00008.parquet 20 40
+17:56:19 Haryana|CharkhiDadri audio/Haryanvi/train-00000-of-00008.parquet 24 59
+17:56:22 Haryana|CharkhiDadri audio/Haryanvi/train-00000-of-00008.parquet 33 38
+17:56:25 Haryana|CharkhiDadri audio/Haryanvi/train-00001-of-00008.parquet 1 40
+17:56:30 HimachalPradesh|Shimla audio/Punjabi/train-00003-of-00064.parquet 14 24
+17:56:38 HimachalPradesh|Shimla audio/Punjabi/train-00003-of-00064.parquet 20 36
+17:56:50 HimachalPradesh|Shimla audio/Punjabi/train-00003-of-00064.parquet 21 41
+17:57:02 Karnataka|Bangalore audio/Punjabi/train-00004-of-00064.parquet 7 42
+17:57:12 Karnataka|Bangalore audio/Punjabi/train-00003-of-00064.parquet 23 46
+17:57:22 Karnataka|Bangalore audio/Punjabi/train-00004-of-00064.parquet 14 29
+17:57:33 Karnataka|Bangalore audio/Punjabi/train-00004-of-00064.parquet 4 38
+17:57:44 MadhyaPradesh|Katni audio/Sindhi/train-00000-of-00001.parquet 13 37
+17:57:51 MadhyaPradesh|Katni audio/Haryanvi/train-00007-of-00008.parquet 35 26
+17:57:56 MadhyaPradesh|Umaria audio/Sindhi/train-00000-of-00001.parquet 14 44
+17:58:04 Maharashtra|Dhule audio/Bhili/train-00000-of-00001.parquet 5 32
+17:58:10 Maharashtra|Dhule audio/Bhili/train-00000-of-00001.parquet 0 43
+17:58:13 Maharashtra|Dhule audio/Bhili/train-00000-of-00001.parquet 1 25
+17:58:17 Maharashtra|Mumbaisuburban audio/Gujarati/train-00113-of-00115.parquet 11 54
+17:58:19 Maharashtra|Mumbaisuburban audio/Gujarati/train-00113-of-00115.parquet 17 33
+17:58:29 Maharashtra|Washim audio/Gujarati/train-00114-of-00115.parquet 17 60
+17:59:04 Odisha|Malkangiri audio/Bagri/train-00000-of-00001.parquet 2 79
+17:59:16 Punjab|Fazilka audio/Punjabi/train-00011-of-00064.parquet 2 34
+17:59:27 Punjab|Kapurthala audio/Punjabi/train-00016-of-00064.parquet 24 45
+17:59:41 Punjab|Pathankot audio/Punjabi/train-00059-of-00064.parquet 10 36
+17:59:49 Rajasthan|Barmer audio/Marwari/train-00027-of-00038.parquet 5 25
+17:59:56 Rajasthan|Bikaner audio/Rajasthani/train-00035-of-00036.parquet 21 41
+18:00:02 Rajasthan|Bikaner audio/Marwari/train-00027-of-00038.parquet 7 38
+18:00:10 Rajasthan|Bikaner audio/Marwari/train-00027-of-00038.parquet 11 17
+18:00:21 Rajasthan|Churu audio/Rajasthani/train-00013-of-00036.parquet 28 54
+18:00:58 Rajasthan|Jaipur audio/Marwari/train-00032-of-00038.parquet 8 16
+18:01:11 Rajasthan|Jaipur audio/Marwari/train-00032-of-00038.parquet 0 35
+18:01:24 Rajasthan|Jaipur audio/Rajasthani/train-00035-of-00036.parquet 27 39
+18:01:38 Rajasthan|Jaipur audio/Punjabi/train-00063-of-00064.parquet 26 36
+18:01:50 Rajasthan|Jaisalmer audio/Marwari/train-00034-of-00038.parquet 19 4
+18:01:58 UttarPradesh|Budaun audio/Khariboli/train-00000-of-00006.parquet 0 20
+18:02:04 UttarPradesh|Budaun audio/Khariboli/train-00000-of-00006.parquet 14 40
+18:02:11 UttarPradesh|Deoria audio/Khariboli/train-00001-of-00006.parquet 9 66
+18:02:18 UttarPradesh|Etah audio/Khariboli/train-00002-of-00006.parquet 8 97
+18:02:21 UttarPradesh|Etah audio/Khariboli/train-00002-of-00006.parquet 0 80
+18:02:24 UttarPradesh|Etah audio/Khariboli/train-00001-of-00006.parquet 12 100
+18:02:27 UttarPradesh|Etah audio/Khariboli/train-00001-of-00006.parquet 14 99
+18:02:30 UttarPradesh|Etah audio/Khariboli/train-00001-of-00006.parquet 15 28
+18:02:35 UttarPradesh|Etah audio/Khariboli/train-00001-of-00006.parquet 16 14
+18:02:43 UttarPradesh|Ghazipur audio/Khariboli/train-00002-of-00006.parquet 10 20
+18:02:48 UttarPradesh|Gorakhpur audio/Khariboli/train-00002-of-00006.parquet 15 34
+18:03:11 UttarPradesh|Hamirpur audio/Khariboli/train-00003-of-00006.parquet 5 96
+18:03:21 UttarPradesh|Hamirpur audio/Khariboli/train-00003-of-00006.parquet 4 100
+18:03:29 UttarPradesh|Jalaun audio/Khariboli/train-00003-of-00006.parquet 9 66
+18:03:35 UttarPradesh|Jalaun audio/Khariboli/train-00003-of-00006.parquet 7 55
+18:03:39 UttarPradesh|Jalaun audio/Gujarati/train-00000-of-00115.parquet 1 48
+18:03:41 UttarPradesh|Jalaun audio/Khariboli/train-00003-of-00006.parquet 6 66
+18:03:45 UttarPradesh|JyotibaPhuleNagar audio/Khariboli/train-00004-of-00006.parquet 3 71
+18:03:48 UttarPradesh|JyotibaPhuleNagar audio/Khariboli/train-00003-of-00006.parquet 12 77
+18:03:52 UttarPradesh|JyotibaPhuleNagar audio/Khariboli/train-00003-of-00006.parquet 11 48
+18:04:07 UttarPradesh|Muzaffarnagar audio/Khariboli/train-00005-of-00006.parquet 2 100
+18:04:10 UttarPradesh|Muzaffarnagar audio/Khariboli/train-00005-of-00006.parquet 9 94
+18:04:13 UttarPradesh|Varanasi audio/Khariboli/train-00005-of-00006.parquet 16 26

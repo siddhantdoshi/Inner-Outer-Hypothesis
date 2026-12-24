@@ -1,0 +1,10 @@
+{
+ "frames": 193016,
+ "mean_active_latents_per_frame": 32.0,
+ "dead_latents": 247,
+ "fraction_variance_unexplained": 0.3133680522441864,
+ "n_districts": 19,
+ "n_latents_tested": 1727,
+ "n_discovered": 241,
+ "n_confirmed": 124
+}

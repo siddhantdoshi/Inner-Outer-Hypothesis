@@ -1,0 +1,58 @@
+transferred cut-off 0.011; Hindi median 0.000
+
+== Gujarati 499 speakers | {'standard': 0.91, 'undecided': 0.06, 'local': 0.03}
+verdict      local  standard  undecided    n
+district                                    
+Gandhinagar   0.03      0.96       0.00  200
+Valsad        0.04      0.88       0.08  261
+local words: {'Gandhinagar': 'mārēlu lagāilā pērēlī lagāilu pēryā lagāyēlā pēharēlī pērīnē lagāilī pēharēlu pērēluṁ', 'Mumbaisuburban': 'yēllō', 'Valsad': 'rōpēlā śaṇagārēluṁ sajāvāmāṁ khuracīō lasarapaṭṭī maṁḍapanō vaḍāpāuṁ āyavu baṁnēva dhōdhanuṁ nāllā nāḷiyērīnā'}
+
+== Bengali 6525 speakers | {'standard': 0.62, 'undecided': 0.31, 'local': 0.07}
+verdict             local  standard  undecided    n
+district                                           
+Alipurduar           0.27      0.70       0.03  162
+CoochBehar           0.29      0.55       0.16  333
+DakshinDinajpur      0.06      0.61       0.33  553
+Darjeeling           0.00      0.81       0.19   21
+Hailakandi           0.63      0.26       0.11   93
+Jalpaiguri           0.02      0.54       0.44  652
+Jamtara              0.07      0.83       0.10   30
+Jhargram             0.03      0.67       0.30  410
+KamrupMetropolitan   0.00      0.64       0.36   25
+Kolkata              0.02      0.57       0.41  891
+Malda                0.07      0.56       0.37  661
+Malkangiri           0.04      0.96       0.00   26
+North24Parganas      0.02      0.63       0.34  865
+PaschimMedinipur     0.02      0.69       0.29  748
+Purulia              0.04      0.66       0.30  593
+Sahebganj            0.20      0.77       0.03   30
+SouthTripura         0.18      0.50       0.32   28
+Unakoti              0.42      0.51       0.07   45
+WestTripura          0.23      0.73       0.03  215
+local words: {'Alipurduar': 'dōkānaṭira ākāśaṭi dōkānaṭitē raṁgēra dēōyaālaṭi parivēśaṭi rākhānō māṭhaṭira karatēsē gāsapālā lyākhā rayaēsē', 'CoochBehar': 'dōkānaṭira dōkānaṭitē vilḍiṁṭira rayaēsē lyākhā māṭhaṭira gāsapālā karatēsē rumaṭira gēṭaṭi rumaṭitē rākhānō', 'DakshinDinajpur': 'drśyaṭitē dāḍiyē citraṭitē khayēri viriyāni vāḍiṭāra cuḍidāra cūḍā dēōyālaṭā gāḍiṭira umaḥ ēthāya', 'Hailakandi': 'maidyē rayaēsē gāsapālā anēkajana vilḍiṁṭira pisanē tāriyaāra dōkānaṭira sōṭō dyākhatē gāsapālāō karatēsē', 'Jalpaiguri': 'ēthā siṁḍira ēthāya jalapāiguḍitē āōyā', 'Jamtara': 'dāṁḍiyē dōkānaṭitē mānuṣajanērā jalāśayēra'}
+
+== Marathi 3573 speakers | {'standard': 0.66, 'undecided': 0.3, 'local': 0.04}
+verdict         local  standard  undecided    n
+district                                       
+Aurangabad       0.02      0.52       0.46  399
+Belgaum          0.08      0.56       0.36  112
+Chandrapur       0.01      0.52       0.47  361
+Dhule            0.06      0.74       0.20  395
+Gondia           0.01      0.98       0.01  136
+Mumbaisuburban   0.04      0.93       0.03  102
+Nagpur           0.01      0.73       0.26  387
+NorthSouthGoa    0.00      0.72       0.28   65
+Pune             0.07      0.64       0.29  634
+Sindhudurg       0.04      0.63       0.33  403
+Solapur          0.07      0.60       0.33  374
+Washim           0.00      0.91       0.09  116
+local words: {'Anantpur': 'āhaita', 'Aurangabad': 'disatiyē bagatōya viṭakarī nāraḷāca gaṭṭū pharaśyā ājūbājūna', 'Belgaum': 'tyācyāvaratī lihalēla mōṭhācyā ḍōkyāvaratī mōṭhīcyā', 'Chandrapur': 'vēgērē mōṭhasa citrāmaddhē āhēāṇi', 'Dhule': 'ājūbājū disatīyē sajavalēla disatāyē jhuḍapa disatiyē kēlēlaya jāṇyāyēṇyāsāṭhī patryāca jāṇyāyēṇyācī ājubājunē amma', 'Gondia': 'umma sajavalēlaṁ dukānācaṁ hiravagāra alamārī divāla bājūmadhyē giṭṭī karāyasāṭhī khaṁbē lōhyācē phugyāṁnī'}
+
+== Odia 1134 speakers | {'standard': 0.62, 'local': 0.3, 'undecided': 0.08}
+verdict     local  standard  undecided    n
+district                                   
+Khordha      0.14      0.75       0.11  535
+Malkangiri   0.38      0.61       0.01  269
+Nuapada      0.18      0.80       0.02  120
+Sambalpur    0.70      0.18       0.12  198
+local words: {'Khordha': 'dēkhāhōuchi dēkhāhōuci dēkhāhauchi dēkhāhauci sēpākhē hērikā dēkhāuci dēkhāhōuchanti gādhōuchanti sēpaṭaku uṭhaucanti bhubanēśra', 'Malkangiri': 'hōuci rakhāhēici sāmān rakhāhēichi karāhēici bōhutu citraṭirē ēhiṭi sajāhēichi sajēiki sajēicanti rakhāhōichi', 'Nuapada': 'bahutasārā ākāśaṭi dēkhāyāucanti gharaṭē ākāśaṭiē dhaḷāra pāciri pāhāḍaṭi thuāhōici lēkhāhōichi ṭhiāhōichanti lagāhēici', 'Sambalpur': 'hēicē diśucē achana lēkhāhēici dukān sāmān gachamānē karuchana karāhēici bōhuṭē basichan hēichan'}
