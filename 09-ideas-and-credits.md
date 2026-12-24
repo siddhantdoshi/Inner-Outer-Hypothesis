@@ -30,6 +30,7 @@
 | Rhymes and refrains as the parts of songs most likely to keep old forms | Claude | (standard) |
 | Use Project Vaani | Claude named it; you asked for it to be examined and got access | |
 | **Words marked deśī (not traceable to Sanskrit) as a source of old regional words** | You | Claude found Sheth's marked list and built the cleaned set (`12` section 9) |
+| **Use speech patterns as forms too, not only words** (retroflex l, Surti retroflexion and others) | You | A first count suggests at least 7 sound patterns can be scored from Grierson's answers; others need audio. Not built yet |
 | Grierson's 1928 comparative list as the main list | Claude | Chosen because it has almost no gaps |
 | **Search for *eṭho* in the languages in between, instead of leaving it open** | You | Found in Malvi and Magahi; not in Awadhi or Chhattisgarhi (`10`) |
 | Web writing in Awadhi, Chhattisgarhi, Bhojpuri, Magahi and Maithili as evidence of word use | Claude | |
