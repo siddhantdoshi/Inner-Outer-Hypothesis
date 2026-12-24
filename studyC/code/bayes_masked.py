@@ -12,16 +12,18 @@ def clamped(J,X,M):
         for k,sh in use: t=T.pop(k); S=S+t.reshape(t.shape[0],G,*sh)
         T[n]=torch.logsumexp(S,ax+2)
     return sum(T[k].reshape(-1,G) for k in LAST)
-def ordinary(X,M,steps=30,sd=.8):
+def ordinary(X,M,steps=30,sd=.8,full=False):
     """Learnt from the forms themselves: border difficulty, how strongly forms follow neighbours (0 = scattered), and how common forms are. Before 2026-12-24 the last two were fixed and even, which made scattered data look like TWO."""
     a=torch.zeros(len(EA),dtype=torch.double,requires_grad=True); nb,nh=len(torch.unique(BB)),len(torch.unique(HH)); wb=torch.zeros(nb,dtype=torch.double,requires_grad=True); wh=torch.zeros(nh,dtype=torch.double,requires_grad=True); opt=torch.optim.Adam([a,wb,wh],lr=.16)
     lw=lambda:(torch.log_softmax(wb,0)[:,None]+torch.log_softmax(wh,0)[None]).reshape(-1)
     def ll(): J=torch.exp(a); return torch.logsumexp(clamped(J,X,M)-logZ(J)[None]+lw()[None],1)
     for _ in range(steps): opt.zero_grad(); l=-ll().sum()+(a**2).sum()/(2*sd**2)-torch.log_softmax(wb,0).sum()-torch.log_softmax(wh,0).sum(); l.backward(); opt.step()
-    with torch.no_grad(): return ll().numpy(),torch.exp(a).numpy()
-def fit(X,M,N=250,sweeps=2,seed=0,bz=.3):
+    with torch.no_grad():
+        if full: J=torch.exp(a); return ll().numpy(),J.numpy(),torch.softmax(clamped(J,X,M)-logZ(J)[None]+lw()[None],1).numpy() # last: per form, probability of each (b,h)
+        return ll().numpy(),torch.exp(a).numpy()
+def fit(X,M,N=250,sweeps=2,seed=0,bz=.3,sd=.8,even=False):
     """X: forms x varieties (1 has it, 0 uses something else); M: 1 known, 0 unknown. Returns log10 BF two:one, share carried, outer probability per variety, border difficulty, per-form log10 ratio."""
-    R=np.random.default_rng(seed); M=M.astype(int); X=X.astype(int)*M; O,J=ordinary(X,M); S=X.sum(1); n=M.sum(1); TH=B.TH; A=np.zeros((V,V))
+    R=np.random.default_rng(seed); M=M.astype(int); X=X.astype(int)*M; O,J=ordinary(X,M,sd=sd); S=X.sum(1); n=M.sum(1); TH=B.TH; A=np.zeros((V,V))
     for i,j in B.E: A[i,j]=A[j,i]=1
     def grp(k1,n1): n0=n-n1; k0=S-k1; return np.logaddexp(B.T1[n1,k1]+B.T0[n0,k0],B.T1[n1,n1-k1]+B.T0[n0,n0-k0])-np.log(2)
     def ll(k1,n1,t): return np.logaddexp(np.log1p(-t)+O,np.log(t)+grp(k1,n1)).sum(1) if t>0 else np.full(len(k1),O.sum())
@@ -34,4 +36,4 @@ def fit(X,M,N=250,sweeps=2,seed=0,bz=.3):
     z,k1,n1=move((R.random((N,V))<.5).astype(int),0,6); tot=0.; lev=[0.]; mem=[]; rf=[]
     for t0,t in zip(TH[:-1],TH[1:]):
         inc=ll(k1,n1,t)-ll(k1,n1,t0); tot+=logsumexp(inc)-np.log(N); lev.append(tot); p=np.exp(inc-logsumexp(inc)); z=z[np.searchsorted(np.cumsum(p),(R.random()+np.arange(N))/N).clip(max=N-1)].copy(); z,k1,n1=move(z,t,sweeps); mem.append(np.where(z[:,[B.HI]]==1,1-z,z).mean(0)); rf.append((logsumexp(grp(k1,n1),axis=0)-np.log(N)-O)/np.log(10))
-    lev=np.array(lev); pr=4*(1-TH)**3; d=np.gradient(TH); lw=lev+np.log(pr*d)-np.log((pr*d).sum()); q=np.exp(lw-logsumexp(lw)); u=q[1:,None]/q[1:].sum(); return logsumexp(lw)/np.log(10),(q*TH).sum(),(u*np.array(mem)).sum(0),J,(u*np.array(rf)).sum(0)
+    lev=np.array(lev); pr=np.ones(len(TH)) if even else 4*(1-TH)**3; d=np.gradient(TH); lw=lev+np.log(pr*d)-np.log((pr*d).sum()); q=np.exp(lw-logsumexp(lw)); u=q[1:,None]/q[1:].sum(); return logsumexp(lw)/np.log(10),(q*TH).sum(),(u*np.array(mem)).sum(0),J,(u*np.array(rf)).sum(0)

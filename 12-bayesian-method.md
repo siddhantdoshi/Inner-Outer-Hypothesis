@@ -147,6 +147,15 @@ Siddhant asked for the lists and maps to be built without further simulations. T
 10. **A claim for TWO needs a Bayes factor of 100 or more** on List A, and must survive leaving out any one variety and changing the model's settings.
 11. **Published maps are compared only after the split is fixed.** The original 20 forms stay in a separate, labelled list, since they were picked for being striking.
 
+*Rules 12 to 17 were added 2026-12-24, before the first run on real, unshuffled data. By then the maps of single words had been looked at, but no combined result.*
+
+12. **Runs, in this order:** List A; A with S; List C alone; C with only its 21 survey languages, and A with the same 21 for comparison. Five random starts each; the middle value is reported with its range.
+13. **One-migration worlds made to match.** For each run, 100 invented worlds with the same number of "has it" per form, the same unknown cells and the same learnt borders, but no hidden group. This is needed because rule 5 picks words near half and half, which could favour a split. A claim for TWO must also beat at least 99 of the 100.
+14. **Settings changed for rule 10:** border difficulty (tighter, looser), how strongly the split prefers neighbours (none, double), how well groups keep forms (70%, 90%), an even starting belief about the share carried, and leaving out the five strongest forms.
+15. **"TWO" does not by itself mean "inner-outer".** The model finds any old two-way divide, including a plain east-west one. So the shape is judged separately, using only languages placed with at least 80% confidence. If one straight line on the map separates the two groups with at most two mistakes, the finding is *two halves*, not *edges against middle*.
+16. **Reading the number:** 100 or more = supports TWO, if it passes rules 10 and 13. Below 1/3 = leans to one. Anything else = undecided. With 62 to 77 forms, "one" cannot rule out a weak second migration.
+17. **Published maps last.** After the results above are saved, three fixed maps are tested directly against ONE: Grierson's, Southworth's, and a plain east-west divide (Turner's view, with the line drawn between Western and Eastern Hindi). Membership is in `real_test.py`; disputed languages are left open. A good score for Grierson's map on Grierson's own data is partly circular.
+
 ## 8. What remains
 | Step | What | Depends on |
 |---|---|---|
