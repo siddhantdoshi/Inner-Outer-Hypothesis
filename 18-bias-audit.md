@@ -1,0 +1,28 @@
+# Audit: was the study tilted towards one migration?
+
+*Started 2026-12-25 at Siddhant's request. Sections A to C were pushed before any correction was measured.*
+
+## A. Unequal scrutiny
+| What happened | Why it is unequal |
+|---|---|
+| Odds of x0.26 to x0.43 were announced as "leans to one". Odds of x6, x111 and x118 were called "undecided" or "not a claim" | Rule 16 in `12` needs x100 to support two but only x1/3 to lean to one |
+| Odds for two set off leave-one-out tests, late loans, a strong centre and dates. The low odds set off none of these | Checks were chosen by which answer looked surprising |
+| Rules S7 (`17`): falsely finding two was a gate that could be failed. Missing a real second migration was only "reported whatever it is" | Only one kind of error could stop the study |
+| "Borders learnt from the same maps" was made the *main* reading in `17` | The code itself has said since the first day that this favours one |
+| Outside scores (states, distance, climb, empty land) failed to explain the hard wall round the middle. They were dropped, and the wall stayed | An unexplained wall is a gap in the one-migration story. It was never counted as one |
+| Late loans follow a similar wall, so "high odds would not be evidence for two" | A wall can itself be left by an old second migration. The loans show a wall existed after 1000 CE, not what made it |
+| "A second migration of 30% is ruled out / very unlikely" | True only if its words survived in about 80% of the group. `14` had found the test nearly blind at 65%. That was left out of the headline |
+| `15` section 3 rejects an inner group because *nē*, *sē*, *k-* and *kab* are recorded late | The same mistake Siddhant found in the dating rule |
+
+## B. Errors in the calculation
+- **F1. Unequal bookkeeping for selection (a coding error).** List A only holds words that some languages have and some lack. The chance of a map under *ordinary* history was corrected for that (maps where all agree are left out). The chance under *a migration* and under *a centre* was not. So ordinary history got a free bonus on every form. *Expected to favour one wrongly.* Fix: all three are made conditional on the actual rule, at least 3 with and 3 without.
+- **F2. No charge for fine-tuned borders.** Each story sets 75 borders at their best values. A story that needs them tuned finely should pay for it. *Expected to favour one wrongly.* Fix: the standard (Laplace) correction, for both stories.
+- **F3. A carried word could not spread afterwards.** In the model a word was either ordinary or brought by a migration. Once brought, it could be lost or leak only at random, language by language, and never pass between neighbours or be pushed back by them. Every ordinary word could. That is not what a second migration means, nor what Siddhant asked for (a migration *with* centre and borders on top). *Expected to favour one wrongly.* Fix: a carried word starts from the two groups and then has the same later history as any other word. Survival of about 67%, 80% and 90% is equally likely beforehand.
+- **F4. Two got the best of several attempts at learning its borders, one got a single attempt.** *Favours two wrongly.* Fix: same starting points and same number of attempts for both.
+
+**Not corrected, stated as uncertain:** the 10% contact chance in D8; one word followed per meaning; words picked for being near half; the middle's centre modelled as rings; Grierson's one answer per question.
+
+## C. How the corrected result will be read
+- **Symmetric:** above x20 or below x1/20 supports a story, above x3 or below x1/3 leans, the rest is undecided. The same words are used in both directions.
+- **Symmetric gates:** invented worlds with one migration *and* with two are run through the corrected model. If it misses a planted migration often, a low result is not read as evidence for one.
+- **All corrections are applied together** and also one at a time, whichever way they push.
