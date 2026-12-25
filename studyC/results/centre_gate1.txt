@@ -1,0 +1,18 @@
+all (34 words), no centre, borders each story learns its own: x285 x405
+all (34 words), no centre, borders from List A: x3.42e+03 x5.3e+03
+all (34 words), no centre, borders all equal: x4.61e+05 x4.67e+05
+all (34 words), with centre, borders each story learns its own: x262 x190 | centre share 0.07, place Bundeli 0.10, Magahi 0.06, Awadhi 0.06
+all (34 words), with centre, borders from List A: x138 x172 | centre share 0.32, place Bundeli 0.44, Braj 0.36, Hindi-Urdu 0.09
+all (34 words), with centre, borders all equal: x2.21e+03 x3.66e+03 | centre share 0.26, place Bundeli 0.19, Braj 0.15, Dhundari 0.11
+grierson (12 words), no centre, borders each story learns its own: x0.645 x0.702
+grierson (12 words), no centre, borders from List A: x0.681 x0.673
+grierson (12 words), no centre, borders all equal: x0.88 x0.835
+grierson (12 words), with centre, borders each story learns its own: x0.778 x0.789 | centre share 0.25, place Bhojpuri 0.31, Maithili 0.17, Magahi 0.17
+grierson (12 words), with centre, borders from List A: x0.665 x0.676 | centre share 0.27, place Magahi 0.33, Bhojpuri 0.19, Awadhi 0.17
+grierson (12 words), with centre, borders all equal: x0.779 x0.778 | centre share 0.30, place Magahi 0.35, Bhojpuri 0.21, Maithili 0.18
+surveyed (21 words), no centre, borders each story learns its own: x21.6 x21.7
+surveyed (21 words), no centre, borders from List A: x43.2 x46.9
+surveyed (21 words), no centre, borders all equal: x104 x118
+surveyed (21 words), with centre, borders each story learns its own: x29.2 x24.3 | centre share 0.42, place Bundeli 0.31, Nimadi 0.27, Haryanvi 0.09
+surveyed (21 words), with centre, borders from List A: x16.2 x14.8 | centre share 0.38, place Hindi-Urdu 0.26, Nimadi 0.22, Haryanvi 0.12
+surveyed (21 words), with centre, borders all equal: x21 x15.2 | centre share 0.31, place Nimadi 0.37, Haryanvi 0.13, Kannauji 0.08
