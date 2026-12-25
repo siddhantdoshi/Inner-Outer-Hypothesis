@@ -128,3 +128,8 @@ Code: `centre_model.py` (the model), `centre_main.py`, `centre_gate1.py`, `centr
 - **D5. What that decides.** If the line is ancient, the older stages should already stand on the same side as today. If it is recent, words should be seen changing side.
 - **D6. Combining.** In the final odds, forms that came into being after 1000 CE cannot count as carried. Older-stage records enter as a chance: under a migration, a language on the expected side today was also on it then (90%); under ordinary history, the rate of change is learnt from all forms together.
 - **D7. What cannot be dated is listed,** not guessed.
+- **D8.** *Added after the results, on Siddhant's objection; it replaces D2 and the barring in D6.* The lack of an early record does not show that a form was young, so **no form is barred for being recorded late.** Only finds count:
+  - The tracked word *found* in the older stage of a language, alone or beside another word, is evidence. Finding only another word, or nothing, is not.
+  - If a migration carried the word, a language of the *other* group should not have had it. The chance that it did, by contact, and then lost it again is set at 10% (also tried: 3% and 30%). If it still has the word today, 50%.
+  - A language of the *carrying* group had it then with 90%.
+  - Under ordinary history: 90% if the language has the word today; if not, the share of finds among languages that lack it today, relative to those that have it.
