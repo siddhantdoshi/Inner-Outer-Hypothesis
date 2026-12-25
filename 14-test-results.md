@@ -7,7 +7,7 @@
 - **There is a shared line in the data.** Many forms change at the same place, between a middle (Braj, Bundeli, Kannauji, Awadhi, Bhojpuri, Magahi and their neighbours) and the edges. The first version said no single line fits. That was wrong.
 - **Why it was missed.** The one-migration story learnt how hard each border is *from the same maps it was judged on*. So it learnt that the borders round the middle are hard, and then nothing was left for a second migration to explain.
 - **What the line is, the maps cannot say.** A second migration, a belt of hard borders, and a strong centre that spread its words would all leave it.
-- **Even the high odds are not evidence for two** (added 2026-12-25). Persian and Arabic loans, which no early migration carried, score x5,500 by the same method (`16` section 9). High odds rule out plain spread between neighbours, not a strong centre.
+- **Even the high odds are not evidence for two** (added 2026-12-25). Persian and Arabic loans, which no early migration carried, score x5,500 by the same method (`16` section 7). High odds rule out plain spread between neighbours, not a strong centre.
 - **Grierson's and Southworth's exact maps still do badly.**
 
 ## 1. The main result
@@ -23,7 +23,7 @@ Above 1 favours two migrations. The bar for a claim is 100.
 - **The second row is fairer, but not free of the problem.** If a second migration made the borders look hard, it did so in both lists.
 - **The third row favours two.** Borders are not equally hard, and pretending so gives false alarms (`12` section 6).
 
-**With neighbours defined by touching areas** (added 2026-12-25). The table above links languages by one point each, which missed 14 real neighbours, Sindhi-Lahnda among them, and linked 10 pairs that do not touch (`16` section 5).
+**With neighbours defined by touching areas** (added 2026-12-25). The table above links languages by one point each, which missed 14 real neighbours, Sindhi-Lahnda among them, and linked 10 pairs that do not touch (`16` section 2).
 
 | How hard is each border? | A | A + S | C |
 |---|---|---|---|
