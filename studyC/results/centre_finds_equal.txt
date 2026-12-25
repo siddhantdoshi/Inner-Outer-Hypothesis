@@ -1,0 +1,5 @@
+equal finds 106 in forms 40 | found rate: has now 0.74, lacks now 0.61
+   equal  no older records x7.78 x5.93 x11.1 | carried share 95% below 0.30
+   equal contact 0.1 x0.149 x0.149 x0.145 | carried share 95% below 0.11
+   equal contact 0.03 x0.131 x0.128 x0.134 | carried share 95% below 0.07
+   equal contact 0.3 x0.287 x0.276 x0.294 | carried share 95% below 0.16

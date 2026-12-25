@@ -3,7 +3,7 @@
 *First run 2026-12-24 on the lists in `13`, with reading rules committed beforehand (`12` section 7). **Recalculated 2026-12-25 after Siddhant asked how the odds are built and objected that steps are not equally hard. The first verdict, "leans mildly to one migration", is withdrawn.***
 
 ## In short
-- **Updated in `17`, which now holds the main result.** With a strong centre in both stories and young words set aside, all three ways of setting the borders agree and lean to **one migration** (about 3 to 1). The figures below come from the model without a centre and are kept as a record.
+- **Updated in `17`, which now holds the main result:** a modest lean to one migration (about 4 to 1 in the main reading, near even in two checks). The figures below come from the model without a centre and are kept as a record.
 - **Undecided at this stage.** The odds for two migrations are below 1 or far above it, depending on one thing: how hard each border between languages was to cross.
 - **There is a shared line in the data.** Many forms change at the same place, between a middle (Braj, Bundeli, Kannauji, Awadhi, Bhojpuri, Magahi and their neighbours) and the edges. The first version said no single line fits. That was wrong.
 - **Why it was missed.** The one-migration story learnt how hard each border is *from the same maps it was judged on*. So it learnt that the borders round the middle are hard, and then nothing was left for a second migration to explain.

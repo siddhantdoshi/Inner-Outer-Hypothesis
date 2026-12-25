@@ -88,8 +88,9 @@
 | **Explain each map with one migration and with two; the form favours the simpler story** | You | `15` section 4 |
 | **Steps are not equally hard: weigh them by geography, politics, society and culture** | You | Changed the main result. It exposed an unfair step count and borders learnt from the maps being judged (`14`). Plan in `12` section 5 |
 | **Measure distance over the real 3D surface instead of a flat map** | You | As a length it changes under 1%. As total climb it does show the Ghats and Satpuras. Checking it showed that one point per language is too crude (`16` sections 2 and 3.3) |
-| **A strong centre is not a third story: it can act together with hard borders under one migration or two** | You | Claude had planned it as a rival to both. It now goes into both sides of the comparison, and that removed the contradiction between the earlier results (`17`) |
-| **Do the centre and the dating together, to get a firmer conclusion** | You | Together they brought all readings below x1 or close to it. Neither did so alone (`17` section 1) |
+| **A strong centre is not a third story: it can act together with hard borders under one migration or two** | You | Claude had planned it as a rival to both. It now goes into both sides of the comparison, and that removed most of the contradiction between the earlier results (`17`) |
+| **Do the centre and the dating together, to get a firmer conclusion** | You | The centre removed the huge odds for two (`17` section 1) |
+| **A missing early record does not show that a form was young; only finding it in the old inner languages counts** | You | Claude had barred ten forms on that ground. Corrected, and the claim that all readings agree was withdrawn (`17`, rule D8) |
 | Each word has its own reach from a centre, while a migration leaves one line | Claude | What lets the two be told apart (`17` section 2) |
 | **Test the border scores on late loans, and use late loans as a control for the odds** | Claude | Both failed: the scores do not predict them (`16` section 5), and the odds call them a second migration (section 7) |
 | **City lists, excavated sites, radiocarbon dates and KK10 in place of HYDE** | Gemini, through you | Asked after Claude found that HYDE has one fixed pattern inside India. City lists look the most useful (`16` section 8) |

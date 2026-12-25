@@ -233,7 +233,7 @@ We tested two things in the same way as the scores: *the wall*, and *the ease of
 **One more reading, promised in the rules (L9).** With border difficulty learnt from the late loans instead, the odds for two are x7,030 for List A, x22,600 with sound patterns added, and x10,900,000 for List C. For List A and List C, none of 200 invented one-migration worlds comes as high. The same warning applies: this rules out simple spread, and does not show a migration.
 
 ## 8. Next
-*Items 1 and 2 are done: results in `17`. With a centre in both stories the odds for two fall to between x0.26 and x13, and below x1 once young forms cannot count.*
+*Items 1 and 2 are done: results in `17`. With a centre in both stories the odds for two fall to between x0.27 and x13, and to between x0.23 and x2.3 once finds in older stages count.*
 1. **Add a strong centre to both sides of the comparison** (corrected by Siddhant). A centre is not a rival to one or two migrations. It is part of how words spread, and could have been at work in either case, together with hard borders. At present the model has no centre at all, so anything a centre did can be credited to a second migration. That is probably what happened with the late loans.
 
    | | One migration | Two migrations |

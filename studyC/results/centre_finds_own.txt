@@ -1,0 +1,5 @@
+own finds 106 in forms 40 | found rate: has now 0.74, lacks now 0.61
+   own  no older records x0.274 x0.273 x0.27 | carried share 95% below 0.07
+   own contact 0.1 x0.211 x0.176 x0.212 | carried share 95% below 0.07
+   own contact 0.03 x0.208 x0.203 x0.134 | carried share 95% below 0.07
+   own contact 0.3 x0.214 x0.218 x0.181 | carried share 95% below 0.07

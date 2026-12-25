@@ -1,0 +1,8 @@
+own strict finds 93 rates 0.72 0.56 x0.143 x0.218 x0.21
+   down: [['Marwari', 'nīcai']] | from: 0 finds | found where lacking today: I-Awadhi, I-Bengali, I-Punjabi, he-Awadhi, he-Punjabi, foot-Awadhi, foot-Marwari, foot-Punjabi, mouth-Marathi, hair-Gujarati, hair-Punjabi, head-Punjabi, belly-Punjabi, fire-Gujarati, fire-Marathi, fire-Marwari, ass-Punjabi, bird-Gujarati, father-Punjabi, man-Punjabi, wife-Bengali, wife-Marathi, son-Punjabi, up-Punjabi, near-Bengali, before-Awadhi, behind-Marathi, and-Punjabi, eat-Gujarati, eat-Punjabi, sit-Awadhi, sit-Marwari, far-Awadhi, stand-Punjabi, run-Punjabi
+own strict, no Old Punjabi finds 65 rates 0.68 0.49 x0.225 x0.231 x0.234
+   down: [['Marwari', 'nīcai']] | from: 0 finds | found where lacking today: I-Awadhi, I-Bengali, he-Awadhi, foot-Awadhi, foot-Marwari, mouth-Marathi, hair-Gujarati, fire-Gujarati, fire-Marathi, fire-Marwari, bird-Gujarati, wife-Bengali, wife-Marathi, near-Bengali, before-Awadhi, behind-Marathi, eat-Gujarati, sit-Awadhi, sit-Marwari, far-Awadhi
+other strict finds 93 rates 0.72 0.56 x0.795 x0.683 x0.748
+other strict, no Old Punjabi finds 65 rates 0.68 0.49 x2.58 x2.25 x2.08
+equal strict finds 93 rates 0.72 0.56 x0.267 x0.294 x0.268
+equal strict, no Old Punjabi finds 65 rates 0.68 0.49 x1.36 x1.26 x1.45
