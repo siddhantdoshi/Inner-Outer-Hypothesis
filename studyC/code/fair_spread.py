@@ -2,7 +2,7 @@
 P(map | line z) ~ exp(-b * cut borders + sum over languages of (h + g*side)*has). b, h: as learnt for ordinary words. g = .7, 1.4, 2.2 (survival about 67, 80, 90% before neighbours act), equally likely.
 Exact normalisation for every line by variable elimination; conditional on the selection rule (F1)."""
 import sys; sys.path.insert(0,'code'); import numpy as np,numba as nb,torch,fair_model as F,centre_model as C
-V=C.V; EA=C.EA; GG=np.array([.7,1.4,2.2])
+V=C.V; EA=C.EA; GG=np.array([.7,1.4,2.2]); KEEP=.98
 def plan():
     adj=[set() for _ in range(V)]
     for i,j in EA.tolist(): adj[i].add(j); adj[j].add(i)
@@ -110,7 +110,7 @@ def anneal(X,E,cb,ch,L0,qu,un,S,GG,VAR,NS,PAR,MAP,R1,R2,Bq,lq,cq,rec,LR,AD,TH,LW
     return tot,z,th,q,R
 def prepare(t,O,J,st):
     """tables for carry(): cells (b,h) that matter for ordinary words, with their weights"""
-    w=(torch.log_softmax(st[1],0)[:,None]+torch.log_softmax(st[2],0)[None]).reshape(-1).numpy(); fill=t.ord.fill(torch.tensor(J).double()).numpy(); use=np.argsort(-w); m=np.exp(w[use]).cumsum(); use=use[:int(np.searchsorted(m,.95))+1]; lw=w[use]-np.log(np.exp(w[use]).sum()); bb,hh=F.BB.numpy()[use],F.HH.numpy()[use]
+    w=(torch.log_softmax(st[1],0)[:,None]+torch.log_softmax(st[2],0)[None]).reshape(-1).numpy(); fill=t.ord.fill(torch.tensor(J).double()).numpy(); use=np.argsort(-w); m=np.exp(w[use]).cumsum(); use=use[:int(np.searchsorted(m,KEEP))+1]; lw=w[use]-np.log(np.exp(w[use]).sum()); bb,hh=F.BB.numpy()[use],F.HH.numpy()[use]
     X,M=t.X,t.M; u=[np.flatnonzero(M[f]==0) for f in range(t.F)]; un=np.full((t.F,max(1,max(map(len,u)))+1),-1); q=np.zeros((*un.shape,len(use))); JJ=np.zeros((V,V)); JJ[EA[:,0],EA[:,1]]=J; JJ=JJ+JJ.T
     for f in range(t.F):
         for r,i in enumerate(u[f]): un[f,r]=i; q[f,r]=1/(1+np.exp(-(hh+bb*(JJ[i]*(2*X[f]-1)*M[f]).sum())))
@@ -140,6 +140,32 @@ def fit(s,*a,**k): r=_fit(s,*a,**k); s.last=(r[0],r[3]); return r
 def one(s,O,J): NOW.update(t=s,O=O,st=s.ord.last[1]); return _one(s,O,J)
 def ring(on=True): C.centres=centres if on else CENTRES; C.Test.one=one; C.Ordinary.fit=fit
 CENTRES=C.centres
+# F6: charge for tuning the borders, with carried words counted by their own formula
+_M=[torch.tensor(np.array([[((a&1)!=((a>>([v]+q).index(EA[k][0] if EA[k][1]==v else EA[k][1]))&1)) if (v in EA[k] and pos[EA[k][0] if EA[k][1]==v else EA[k][1]]>i) else False for k in range(len(EA))] for a in range(2**(len(q)+1))]).astype(float)) for i,(v,q) in enumerate(PL)]
+def lognorm(J,b,f):
+    """log normaliser, differentiable in J. b: [batch], f: field [batch, languages]"""
+    buf=[torch.zeros(len(b),2**(len(q)+1),dtype=torch.double) for _,q in PL]
+    for i,(v,q) in enumerate(PL):
+        e=buf[i]-b[:,None]*(_M[i]@J)[None]; r=torch.logaddexp(e[:,0::2],e[:,1::2]+f[:,v][:,None])
+        if PAR[i]>=0: buf[PAR[i]]=buf[PAR[i]]+r[:,torch.tensor(MAP[i,:2**(NS[PAR[i]]+1)])]
+        else: out=r[:,0]
+    return out
+def charge(t,st,d=None,K=4,sd=.8):
+    """minus half the log determinant of the information on the 75 log borders; d: the two story's result, or None for one"""
+    a0,wb,wh=[x.clone().detach() for x in st]; lw=(torch.log_softmax(wb,0)[:,None]+torch.log_softmax(wh,0)[None]).reshape(-1); mig=np.zeros(t.F) if d is None else d['mig']; wo=torch.tensor(1-mig).double(); wm=torch.tensor(mig).double(); use=torch.argsort(-lw); use=use[:int(np.searchsorted(torch.exp(lw[use]).cumsum(0).numpy(),.98))+1]; parts=[]
+    if d is not None:
+        X=torch.tensor(t.X).double(); S=X.sum(1); go=torch.tensor([g*o for g in GG for o in (1,-1)]).double(); nc=len(use); bb=F.BB[use].repeat_interleave(6); hh=F.HH[use].repeat_interleave(6); gg=go.repeat(nc)
+        for r in np.linspace(0,len(d['z'])-1,K).astype(int): z=torch.tensor(d['z'][r]).double(); parts.append((hh[:,None]+gg[:,None]*(2*z-1)[None],gg[None]*(2*(X@z)-S)[:,None]))
+    def f(a):
+        J=torch.exp(a); fl=t.ord.fill(J); l=(torch.logsumexp(fl-C.logZ(J)[None]+lw[None],1)*wo).sum()
+        for fld,tilt in parts: l=l+(torch.logsumexp((fl[:,use]+lw[use][None]).repeat_interleave(6,1)+tilt-lognorm(J,bb,fld)[None],1)*wm).sum()/K
+        return -l+(a**2).sum()/(2*sd**2)
+    H=torch.autograd.functional.hessian(f,a0); e=torch.linalg.eigvalsh((H+H.T)/2); return float(-.5*torch.log(torch.clamp(e*sd**2,min=1e-3)).sum())
+def whole(t,J0,seed=0,its=3,N=120,T_=16,final=(250,22)):
+    """each story learns its own borders from J0. log10 odds for TWO: with the full charge, with no charge, with the old F2 charge"""
+    o,_=F.basin(t,J0,its=its+1,two=False); O,J,_,st=t.ord.fit(J=J0); st=(torch.log(torch.tensor(J).double()),st[1],st[2])
+    for i in range(its): bf,d=odds(t,O,J,st,N,T_,seed+i); O,J,pr,st=t.ord.fit(1-d['mig'],st,steps=40)
+    e,*_=t.one(O,J); bf,d=odds(t,O,J,st,*final,seed+9); raw=O.sum()+pr+e+bf-o[0]; d['J']=J; return (raw+charge(t,st,d)-charge(t,o[3]))/np.log(10),raw/np.log(10),(raw+F.laplace(t,d['ordi'],st)-o[1])/np.log(10),d
 if __name__=='__main__': # exactness check by brute force on small numbers: the normaliser against direct sampling of the g=0 case and of one field case
     import time,real_test as TT,bayes_masked as K; print('width',W,'steps',V); F.switch(True); X,M,_=TT.data('A'); t=C.Test(X,M); O,J,pr,st=t.ord.fit(); p=prepare(t,O,J,st); print('cells',len(p['ch']),'weights kept')
     buf=np.ones((V+2,2**(W+1))); lz=F.logZsel(torch.tensor(J).double()).numpy(); BBn,HHn=F.BB.numpy(),F.HH.numpy()

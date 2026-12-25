@@ -22,6 +22,9 @@
 
 - **F5.** *Added after a first look at F3, which moved List A from x0.24 to about x28 with the one story's own borders.* F3 let a carried word spread afterwards, but a *centre* word still could not. That is now unfair to one migration. Fix: a centre word also starts from its ring and then has the same later history. *Expected to favour two wrongly if left out.*
 
+- **F6.** *Added after a first run gave List A about 20 million to 1 for two.* The F2 charge counted only ordinary words as pinning down the borders. Under F3 carried words depend on the borders as well, so the two-migration story was charged too little. Fix: carried words count in the charge, using their own formula. *Expected to have favoured two wrongly.*
+- **F7: withdrawn, not an error.** A known-answer check averaged 0.69 to 0.78 where it must average 1, and dropped settings looked like the cause. They were not. With weak and medium pulls the average is 1.00 to 1.04. With the strongest pull, a few very rare maps carry the average and the sample misses most of them. The model is right; the check was too small. 98% of the weight is now kept, which changes little.
+
 **Not corrected, stated as uncertain:** the 10% contact chance in D8; one word followed per meaning; words picked for being near half; the middle's centre modelled as rings; Grierson's one answer per question.
 
 ## C. How the corrected result will be read

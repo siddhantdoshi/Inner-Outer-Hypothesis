@@ -13,4 +13,8 @@ for it in range(600):
         new=(R.random(n)<1/(1+np.exp(-(h+b*((2*x-1)@A[i])))))*1.; y=x.sum(1)-x[:,i]+new; ok=(y>=3)&(y<=V-3); x[ok,i]=new[ok]
 ok=(x.sum(1)>=3)&(x.sum(1)<=V-3); x=x[ok].astype(int); t2=C.Test(x,np.ones_like(x)); O2=np.logaddexp.reduce(t2.ord.fill(torch.tensor(J).double()).numpy()-F.logZsel(torch.tensor(J).double()).numpy()[None]+np.log(w)[None],axis=1)
 MID=np.isin(C.NM,['Braj','Kannauji','Bundeli','Awadhi','Bagheli','Bhojpuri','Magahi','Maithili','Sadri','Malvi','Nimadi','Marwari','Dhundari','Hindi-Urdu','Haryanvi','Chhattisgarhi']).astype(np.int64)
-for n_,zz in (('middle',MID),('random',z)): r=ratio(t2,O2,zz,S.GG,st,J); print('(3)',n_,'line: average ratio %.3f +- %.3f'%(r.mean(),r.std()/len(r)**.5))
+import os
+for keep in (.95,.98,.995):
+    S.KEEP=keep
+    for n_,zz in (('middle',MID),('random',z)):
+        for g in ([.35],[.7],[2.2]): r=ratio(t2,O2,zz,np.array(g),st,J); print('(3) kept',keep,n_,'line, pull',g[0],': average %.3f +- %.3f, biggest single map supplies %.0f%%'%(r.mean(),r.std()/len(r)**.5,100*r.max()/r.sum()),flush=True)
