@@ -1,5 +1,7 @@
 # One migration or two, with a strong centre and with dates
 
+> **Under revision, 26 December 2026.** An audit (`18-bias-audit.md`) found errors here that tilted the test towards one migration. The lean to one is withdrawn. The numbers below are out of date until the audit ends.
+
 *2026-12-25. Both tests were asked for by Siddhant, who also set the frame: a strong centre belongs in both stories. The rules (appendix) were pushed before the results; additions made along the way are marked.*
 
 ## 1. Overview
