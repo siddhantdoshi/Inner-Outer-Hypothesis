@@ -20,6 +20,8 @@
 - **F3. A carried word could not spread afterwards.** In the model a word was either ordinary or brought by a migration. Once brought, it could be lost or leak only at random, language by language, and never pass between neighbours or be pushed back by them. Every ordinary word could. That is not what a second migration means, nor what Siddhant asked for (a migration *with* centre and borders on top). *Expected to favour one wrongly.* Fix: a carried word starts from the two groups and then has the same later history as any other word. Survival of about 67%, 80% and 90% is equally likely beforehand.
 - **F4. Two got the best of several attempts at learning its borders, one got a single attempt.** *Favours two wrongly.* Fix: same starting points and same number of attempts for both.
 
+- **F5.** *Added after a first look at F3, which moved List A from x0.24 to about x28 with the one story's own borders.* F3 let a carried word spread afterwards, but a *centre* word still could not. That is now unfair to one migration. Fix: a centre word also starts from its ring and then has the same later history. *Expected to favour two wrongly if left out.*
+
 **Not corrected, stated as uncertain:** the 10% contact chance in D8; one word followed per meaning; words picked for being near half; the middle's centre modelled as rings; Grierson's one answer per question.
 
 ## C. How the corrected result will be read

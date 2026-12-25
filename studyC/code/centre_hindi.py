@@ -4,7 +4,8 @@ from list_a_build import cells,state
 def column(c): LC.COL['Hindi-Urdu']=c; LL.COL=LC.COL; q=LL.load(); return q
 a=pd.read_csv('results/list_a_matrix.csv')
 def new(c): q=column(c); return [state(cells(q,m),w,'Hindi-Urdu') for m,w in zip(a.meaning,a.word)],q
-if sys.argv[1]=='show':
+if sys.argv[1]=='lib': pass
+elif sys.argv[1]=='show':
     con=duckdb.connect('data/jambu/jambu.db',read_only=True); cols=con.sql("select regexp_extract(Source,'form ([^\\]]*?)-\\d+_',1) col,count(*) n from forms where Source like 'grierson-lsi1928%' group by 1").df(); h=cols[cols.col.str.contains('HIND|URDU|DAKH|DELHI')]; print(h.to_string(index=False)); base,_=new('VERNACULARHINDOSTANI'); print('rebuild matches the matrix:',base==a['Hindi-Urdu'].tolist())
     for c in h.col:
         s,q=new(c)
