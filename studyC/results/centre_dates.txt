@@ -1,0 +1,8 @@
+chance that a language changed its word since the older record: had it now 0.31, lacks it now 0.43; forms with a usable record: 45
+all forms may be carried (62), dates only: own x0.254 x0.265 (share 95% below 0.07) | other list x6.67 x6.05 (share 95% below 0.22) | equal x2.89 x3.84 (share 95% below 0.22)
+not the young ones (52), dates only: own x0.339 x0.312 (share 95% below 0.11) | other list x0.434 x0.471 (share 95% below 0.16) | equal x0.397 x0.371 (share 95% below 0.16)
+only Sanskrit or Prakrit (42), dates only: own x0.36 x0.339 (share 95% below 0.11) | other list x0.442 x0.428 (share 95% below 0.16) | equal x0.336 x0.312 (share 95% below 0.22)
+chance that a language changed its word since the older record: had it now 0.31, lacks it now 0.43; forms with a usable record: 45
+all forms may be carried (62), dates and older stages: own x0.267 x0.28 (share 95% below 0.07) | other list x3.54 x2.63 (share 95% below 0.22) | equal x0.967 x0.894 (share 95% below 0.22)
+not the young ones (52), dates and older stages: own x0.373 x0.394 (share 95% below 0.11) | other list x0.321 x0.335 (share 95% below 0.16) | equal x0.27 x0.272 (share 95% below 0.16)
+only Sanskrit or Prakrit (42), dates and older stages: own x0.358 x0.351 (share 95% below 0.11) | other list x0.407 x0.44 (share 95% below 0.16) | equal x0.261 x0.272 (share 95% below 0.11)

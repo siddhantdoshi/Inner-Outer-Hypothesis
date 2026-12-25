@@ -1,0 +1,12 @@
+A one migration: total -989.10
+  two migrations, from one-migration borders: x0.288, carried share 0.027
+  two migrations, from the other list: x0.916, carried share 0.029
+  two migrations, from equal borders: x0.433, carried share 0.028
+AS one migration: total -1146.45
+  two migrations, from one-migration borders: x0.361, carried share 0.084
+  two migrations, from the other list: x0.178, carried share 0.081
+  two migrations, from equal borders: x0.0796, carried share 0.093
+C one migration: total -1015.55
+  two migrations, from one-migration borders: x0.615, carried share 0.065
+  two migrations, from the other list: x0.572, carried share 0.063
+  two migrations, from equal borders: x0.502, carried share 0.060

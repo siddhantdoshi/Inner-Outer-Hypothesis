@@ -1,0 +1,7 @@
+barred: nothing x6.54 x4.72
+barred: only "from" x2.32 x1.84
+barred: only "down" x2.34 x2.4
+barred: both x2.73 x2.45
+barred: all young except "down" x0.471 x0.433
+barred: all young except "from" x0.486 x0.541
+barred: all young x0.442 x0.438

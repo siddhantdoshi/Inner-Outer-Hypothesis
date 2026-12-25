@@ -1,8 +1,103 @@
 # One migration or two, with a strong centre and with dates
 
-*Started 2026-12-25 at Siddhant's request. The rules below were pushed before any result was computed. The overview will be written when the results are in.*
+*2026-12-25. Both tests were asked for by Siddhant, who also set the frame: a strong centre belongs in both stories. The rules (appendix) were pushed before the results; additions made along the way are marked.*
+
+## 1. Overview
+
+**The challenge.** Many words change along one line, between the middle (Braj, Awadhi, Bhojpuri and neighbours) and the edges. A second migration could have drawn that line. So could a strong centre whose words spread outwards until they met hard borders. The earlier test had no centre in it and gave contradictory answers: x0.24 to x363,000 for two migrations, depending on how hard each border was assumed to be (`14`).
+
+**The method.** Two additions.
+- **A strong centre, in both stories.** *One migration* now has hard borders and a centre. *Two migrations* has the same, plus a second migration. So the question becomes: once borders and a centre have done their work, is there anything left for a second migration to explain?
+- **Dates.** A word that did not exist yet cannot have come with a migration two thousand years earlier. Each of the 62 forms was dated from dictionaries, and the older stages of eight languages were checked.
+
+**The results.** Above 1 favours two migrations, below 1 favours one.
+
+| How hard is each border? | Neither (before) | Dates only | Centre only | **Centre and dates** |
+|---|---|---|---|---|
+| Each story learns its own (main) | x0.22 | x0.3 | x0.26 | **x0.33** |
+| Taken from the other word list | x96 | x1.9 | x6 | **x0.43** |
+| All equal | x357,000 | x960 | x3 to x13 | **x0.4 to x1** |
+
+- **The contradiction is gone.** The three rows used to differ a million-fold. With a centre and dates together they agree, and lean to one migration. Neither does it alone. *"Dates" means that the ten forms with no record before 1000 CE cannot count as carried.*
+- **The old support for two had two sources:** the missing centre, and a few words too young to have come with an early migration, mainly *sē* "from" and *nīce* "down".
+- **A large second migration is ruled out, a small one is not.** If it had carried a quarter or more of these forms, the test would almost certainly have seen it (section 5).
+
+**The conclusion.** *One migration, with hard borders and a strong centre, is enough to explain this evidence.* Starting from 50:50, the odds become about 3 to 1 for one migration (3 to 1 in the first row, just over 2 to 1 in the second; the third is noisy and runs from even to 2.5 to 1). If a second one happened, it left its mark on fewer than about one form in four. By the rule fixed in advance (x1/20) this counts as "leaning to one", not as proof. Section 5 shows why maps alone could never reach that bar.
+
+## 2. How a centre and a migration can be told apart
+Both leave a middle that differs from the edges, but not in the same way:
+- **A centre leaves rings of many sizes.** One word reaches the nearest five languages, another the nearest fifteen.
+- **A migration leaves the same line every time.** Every word it brought stops at the same place, apart from some later losses and leaks.
+
+The model uses that difference. It does not assume where the centre was: all 31 languages start equal, and each word has its own reach.
+
+**Where does it put the centre?** Somewhere in the middle every time, but the exact place changes with the settings (Bagheli, Magahi, Awadhi or Dhundari). So "a centre in the middle" is supported and a particular city is not. Allowing two centres changes little (main reading x0.17).
+
+## 3. Checks passed and failed before the main run
+| Check | Result |
+|---|---|
+| Does the new code give the old numbers with the centre switched off? | **Yes** (x0.21, x100, x300,000) |
+| 1. Late Persian and Arabic loans must not look like a second migration | **Failed.** 34 loans: x190 to x262. The 21 from surveyed languages: x24 to x29 |
+| 2. Invented worlds with one migration and a centre must not look like two | **Passed.** 1 of 100 above x20 (6 of 100 without a centre in the model) |
+| 3. Invented worlds with two migrations should be found | Found in 98 of 100 if it carried 30% of forms, 47 of 100 if 15% |
+
+**What the failure means.** The loans did not come with an early migration, yet they share one line so sharply that even a centre does not explain it away. So *a sharp shared line can form without a migration.* High odds would therefore not have been evidence for two. Low odds still mean something, because a migration and a late centre both push the odds *up*.
+
+**Is List A's line sharper than the loans' line?** No. Sets of List A words were drawn to match the loans in number and in gaps:
+
+| Loans | Odds of the loans | Matched List A sets | List A sets scoring higher |
+|---|---|---|---|
+| All 34 | x167 | typically x0.3 | 0 of 100 |
+| 21 from surveyed languages | x25 | typically x0.7 | 0 of 100 |
+| Grierson's 12 | x0.8 | typically x0.4 | 8 of 100 |
+
+*(Each story learns its own borders. With equal borders: 1 of 100, 1 of 100 and 45 of 100.)* Whatever drew the line for the loans after 1000 CE was at least as strong as anything seen in List A.
+
+## 4. Dates
+**How old is each form, in the meaning it has on the map?** 31 are in Sanskrit, 11 first appear in Prakrit or Pali, 10 have no record before 1000 CE, and 10 cannot be dated (mostly grammar endings). Full table: `studyC/results/old_stage_words.csv`.
+
+**The ten without an early record:** *kōḍī* "twenty", *jyōtsnā* as "moon", *sē* "from", *lugāī* "woman", *bhūṇḍā* "bad", *nīce* "down", *aur* "and", *ṭhāṛhā* "stand", *dauṛ* "run", agent marker *nē*.
+- *Nē* is late: Beames could follow it in Old Hindi writers [only to about 1600-1700](https://ling.sprachwiss.uni-konstanz.de/pages/home/butt/main/papers/ia-erg.html). *Sē* belongs to the [new markers](https://ling.sprachwiss.uni-konstanz.de/pages/home/butt/main/papers/butt-ahmed-final.pdf) that replaced the lost Sanskrit endings.
+- *Nīca* "low" is an old word, but as "below" it is first found in Old Marwari. Letting it count changes nothing (x0.45).
+
+**The support for two comes from the young forms.**
+- *Alone,* these ten give x10. Ten forms picked at random typically give x0.75, and 59 of 60 random sets score lower.
+- *Taken out,* the odds fall to x0.43. Taking out ten random forms leaves them at about x5, and none of 50 random removals went as low.
+- **But this rests mainly on two of them.** Without *sē* or without *nīce*, the rest give about x1. And "no record" is not proof that a word did not exist.
+
+**Were the older languages already divided along the line?** *Undecided.* For words that split middle from edges today, 73% of the languages with an older record stand on their region's side now, but only 46% did in the older stage, which is chance. It looks as if the line was not there yet. But the same dictionary's *modern* entries reach only 61%, and the gap between old and modern could be accident (+15 points, 95% range -5 to +34). The dictionary often lists one of two words a language had. Settling this needs real texts, read in full.
+
+## 5. How big could a second migration still be?
+Three hundred worlds were invented with the real gaps, unequal borders, a centre, and older records like the real ones. In some, a second migration carried part of the 52 forms not known to be young. How often does the test come out as low as it does for the real list (x0.38)?
+
+| Forms carried by a second migration | Worlds as low as the real list |
+|---|---|
+| none | 81 of 100 |
+| 5 or 6 | 16 of 31 |
+| 7 or 8 | 8 of 39 |
+| 9 or 10 | 5 of 47 |
+| 11 or 12 | 2 of 33 |
+| 13 or more | **0 of 36** |
+
+- **13 or more of 52 (a quarter):** ruled out, as far as these worlds are like the real one.
+- **About 10:** unlikely.
+- **6 or fewer:** the test cannot tell. That would be a second migration whose words were almost all replaced later.
+- **Why not a firmer yes for one?** Worlds with one migration typically give x0.24. Any map could also have come out of a second migration that left almost nothing, so maps alone never get far below that.
+
+## 6. What could still change this
+- **"Hindi-Urdu" in List A is not standard Hindi.** It is Grierson's *vernacular* Hindostani from the upper Doab (*bāppū tē̃* "from a father", *taḷē* "down"), because the rule was "spoken over written". With his standard Hindi instead (15 forms differ), the main reading is x0.26 to x0.45. With the other borders it rises (x32 to x215), and falls back to x0.4 to x0.5 once the young forms cannot count. One of two main runs with the young forms out gave x1.5, so that reading is less steady.
+- **Sound patterns and modern words agree.** With a centre, List A + S gives x0.2 and List C x0.5 when each story learns its own borders. With borders from the other list: x4 and x19. They have no dates yet.
+- **The equal-borders readings are noisy** and the least realistic, since borders were not equal. They are given as ranges.
+- **The invented worlds are simple.** They assume a second migration that settled round the middle, and that its words had an 80% chance of surviving.
+- **This tests words, endings and sounds, not people.** A second group could have come and left almost nothing in the languages. DNA and archaeology would have to show that.
+- **Not a blind test.** The four words behind the old odds were already known when the rules were written.
+
+**What would settle the rest:** older texts of the middle languages, read for the forms that split middle from edges today; and more forms that resist borrowing (verb endings, pronouns), since those can show a small second migration where ordinary words cannot.
+
+Code: `centre_model.py` (the model), `centre_main.py`, `centre_gate1.py`, `centre_worlds.py`, `centre_matched.py`, `centre_starts.py`, `centre_hindi.py`, `old_records.py`, `old_change.py`, `old_line.py`, `old_line_control.py`, `centre_dates.py`, `centre_removal.py`, `centre_young.py`, `centre_two_words.py`, `centre_dates_worlds.py`. Results have the same names in `studyC/results/`.
 
 ## Appendix: the rules, written first
+*S1 to S9 and D1 to D7 were pushed before any result. S10 and S11 were added after the gates and before List A was run. Added after the main run, so not fixed in advance: the starting-point check, the random-removal control, the standard-Hindi check and the worlds of section 5.*
 
 **What was already known when these were written.** The older odds (`14`), the four words they lean on (*sē*, *sā̃ṛ*, *nīce*, *bēṭā*), the histories of 48 forms (`15`) and the behaviour of the late loans (`16`). So this is not a blind test. The rules are mechanical for that reason.
 

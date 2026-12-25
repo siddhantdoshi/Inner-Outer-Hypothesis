@@ -1,0 +1,37 @@
+
+contrast >= 0.3: 18 forms, 73 records (13 with both words)
+  all      60 records: on its region's side today 63%, in the older stage 42%; shuffled 50% (95% up to 58%), chance 0.941
+  middle   31 records: on its region's side today 81%, in the older stage 52%; shuffled 58% (95% up to 71%), chance 0.927
+  edges    29 records: on its region's side today 45%, in the older stage 31%; shuffled 38% (95% up to 45%), chance 0.967
+
+contrast >= 0.4: 12 forms, 43 records (6 with both words)
+  all      37 records: on its region's side today 73%, in the older stage 46%; shuffled 50% (95% up to 62%), chance 0.800
+  middle   20 records: on its region's side today 80%, in the older stage 50%; shuffled 57% (95% up to 70%), chance 0.918
+  edges    17 records: on its region's side today 65%, in the older stage 41%; shuffled 48% (95% up to 65%), chance 0.916
+
+contrast >= 0.5: 8 forms, 29 records (4 with both words)
+  all      25 records: on its region's side today 72%, in the older stage 44%; shuffled 49% (95% up to 68%), chance 0.816
+  middle   12 records: on its region's side today 75%, in the older stage 42%; shuffled 53% (95% up to 75%), chance 0.927
+  edges    13 records: on its region's side today 69%, in the older stage 46%; shuffled 52% (95% up to 77%), chance 0.879
+
+older stage on the OTHER region's side:
+  middle Awadhi: he (Sanskrit); today with its region
+  edge   Bengali: he (Sanskrit); today with its region
+  middle Awadhi: bird (Prakrit); today with its region
+  edge   Gujarati: bird (Prakrit); today with its region
+  middle Awadhi: bull (Sanskrit); today with its region
+  middle Awadhi: up (Sanskrit); today with its region
+  edge   Gujarati: up (Sanskrit); today also against it
+  middle Marwari: up (Sanskrit); today with its region
+  middle Awadhi: down (later); today also against it
+  edge   Marathi: down (later); today with its region
+  edge   Bengali: before (Prakrit); today also against it
+  edge   Bengali: and (later); today also against it
+  edge   Punjabi: and (later); today with its region
+  middle Awadhi: sit (Sanskrit); today with its region
+  middle Maithili: sit (Sanskrit); today also against it
+  edge   Marathi: sit (Sanskrit); today with its region
+  middle Marwari: sit (Sanskrit); today with its region
+  edge   Bengali: come (Prakrit); today also against it
+  edge   Gujarati: come (Prakrit); today also against it
+  middle Marwari: stand (later); today also against it

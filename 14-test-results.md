@@ -3,7 +3,8 @@
 *First run 2026-12-24 on the lists in `13`, with reading rules committed beforehand (`12` section 7). **Recalculated 2026-12-25 after Siddhant asked how the odds are built and objected that steps are not equally hard. The first verdict, "leans mildly to one migration", is withdrawn.***
 
 ## In short
-- **Undecided.** The odds for two migrations are below 1 or far above it, depending on one thing: how hard each border between languages was to cross.
+- **Updated in `17`, which now holds the main result.** With a strong centre in both stories and young words set aside, all three ways of setting the borders agree and lean to **one migration** (about 3 to 1). The figures below come from the model without a centre and are kept as a record.
+- **Undecided at this stage.** The odds for two migrations are below 1 or far above it, depending on one thing: how hard each border between languages was to cross.
 - **There is a shared line in the data.** Many forms change at the same place, between a middle (Braj, Bundeli, Kannauji, Awadhi, Bhojpuri, Magahi and their neighbours) and the edges. The first version said no single line fits. That was wrong.
 - **Why it was missed.** The one-migration story learnt how hard each border is *from the same maps it was judged on*. So it learnt that the borders round the middle are hard, and then nothing was left for a second migration to explain.
 - **What the line is, the maps cannot say.** A second migration, a belt of hard borders, and a strong centre that spread its words would all leave it.
@@ -120,7 +121,7 @@ With borders from the same list, all three are ordinary scores for a world with 
 - **Two groups with no in-between.** A gradual outer-ness, as Zoller proposes, was not tested.
 
 ## 6. What would change the answer
-0. **How hard each border was, from outside the language data:** states, terrain, routes, centres (`12` section 5). This now comes first.
+0. ~~How hard each border was, from outside the language data~~ Tried; the scores failed (`16`). A centre and dates did more (`17`).
 1. **Older texts.** They can show whether *-l-* and the five newer edge words (`15` section 3) were ever in the middle, and when. This is the best way to see a worn-down split.
 2. **The arc study:** is the *-l-* arc spread or a path? Dates and contact at each border.
 3. **Forms that resist borrowing:** endings, pronouns and pronominal suffixes, gathered for all languages by the same questions.

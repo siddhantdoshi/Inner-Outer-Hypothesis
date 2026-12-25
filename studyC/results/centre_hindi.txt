@@ -1,0 +1,4 @@
+WESTERNHINDIHINDOSTANI all forms no centre own x0.33 x0.345 | other list x2.29e+03 x2.15e+03 | equal x2.35e+06 x2.7e+06
+WESTERNHINDIHINDOSTANI all forms with centre own x0.445 x0.259 | other list x36.6 x32.1 | equal x54.6 x215
+WESTERNHINDIHINDOSTANI young barred no centre own x0.427 x0.37 | other list x2.92 x2.48 | equal x606 x787
+WESTERNHINDIHINDOSTANI young barred with centre own x1.53 x0.348 | other list x0.395 x0.423 | equal x0.472 x0.465

@@ -1,0 +1,21 @@
+  ID       Name
+   A   Assamese
+  Aw     Awadhi
+   B    Bengali
+   G   Gujarati
+   H Hindi-Urdu
+   M    Marathi
+Marw    Marwari
+ Mth   Maithili
+  Or       Odia
+   P    Punjabi
+433 modern records {'both': 217, 'tracked': 139, 'rival': 77}
+contrast >= 0.3: modern entries alone: 91 records, 53% on their region's side | older entries: 60, 42% | same word and language in both: 29 pairs, older 38%, modern 45%, Grierson 55%
+   modern minus older, same pairs: +7% (95%: -10% to +24%)
+   modern minus older, all records: +11% (95%: -5% to +27%)
+contrast >= 0.4: modern entries alone: 61 records, 61% on their region's side | older entries: 37, 46% | same word and language in both: 18 pairs, older 44%, modern 56%, Grierson 61%
+   modern minus older, same pairs: +11% (95%: -17% to +39%)
+   modern minus older, all records: +15% (95%: -5% to +34%)
+contrast >= 0.5: modern entries alone: 46 records, 59% on their region's side | older entries: 25, 44% | same word and language in both: 13 pairs, older 46%, modern 38%, Grierson 62%
+   modern minus older, same pairs: -7% (95%: -38% to +23%)
+   modern minus older, all records: +15% (95%: -10% to +38%)

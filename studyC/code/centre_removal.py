@@ -1,0 +1,5 @@
+"""Control for D6: bar ten RANDOM forms from being carried, against barring the ten young ones. Borders fixed (other list / equal), so runs are quick. Usage: centre_removal.py FIRST LAST (-1 = the young ones; -2 = young by the looser dating, 6 forms; -3 = six random forms' reference is seeds >= 1000)"""
+import sys; sys.path.insert(0,'code'); import centre_model as C,real_test as T,bayes_masked as K,numpy as np,pandas as pd
+X,M,_=T.data('A'); D=pd.read_csv('results/old_stage_words.csv'); y=np.flatnonzero(D.stage=='later'); JC=K.ordinary(*T.data('C')[:2])[1]; loose=['twenty','moon','woman','bad','from a father','agent marker: he beat']
+for s in range(int(sys.argv[1]),int(sys.argv[2])):
+    i=y if s==-1 else np.flatnonzero(D.meaning.isin(loose)) if s==-2 else np.random.default_rng(s).choice(len(X),6 if s>=1000 else len(y),replace=False); can=np.ones(len(X),bool); can[i]=False; t=C.Test(X,M,can=can); print(s,len(i),'%.3f %.3f'%(t.run(J=JC,seed=abs(s)),t.run(J=np.ones(75),seed=abs(s))),flush=True)

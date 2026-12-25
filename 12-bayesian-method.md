@@ -28,7 +28,7 @@ One number carries 3 and 4: x8 is fairly strong towards two, x0.9 is very weak t
 
 **TWO.** The same, except that a share *θ* of forms came with one of two groups. Those forms all follow the **same** hidden split, imperfectly (kept about 80% of the time, leaked across about 20%). The model works out the split and *θ*.
 
-**Whatever spreads words belongs in both.** The only difference between ONE and TWO is the second group. Hard borders are already in both. A strong centre, from which words flow out more easily than in, is in *neither* yet, so its effect can be mistaken for a second group. It will be added to both (`16` section 8).
+**Whatever spreads words belongs in both.** The only difference between ONE and TWO is the second group. Hard borders are already in both. A strong centre, from which words spread to a different distance each time, was in *neither* at first, so its effect was mistaken for a second group. It is now in both, and each story learns its own borders (`17`).
 
 For each form *f*, let *R_f* = P(its evidence | it came with a group) / P(its evidence | ordinary history). Then
 
@@ -243,10 +243,10 @@ Siddhant asked for the lists and maps to be built without further simulations. T
 |---|---|---|
 | A | ~~Build the rule-chosen list and its three-state maps~~ **Done** (`13`): 62 forms, 31 languages | |
 | A2 | ~~Add more forms~~ **Done** (`13`): 15 sound patterns (List S), 71 more words (List C) | |
-| B | ~~Run questions 1, 2 and 3a~~ **Done, reopened 2026-12-25** (`14`): a shared line round the middle exists. One or two migrations is undecided until D is done | D |
+| B | ~~Run questions 1, 2 and 3a~~ **Done, reopened 2026-12-25** (`14`): a shared line round the middle exists. With a centre in both stories and young words set aside, the evidence leans to one, about 3 to 1 (`17`) | |
 | B2 | ~~A boundary, a shaded map and an explanation for each form~~ **Done** (`15`): 48 forms are middle against edges; 5 newer words sit on opposite edges | |
 | C | Search older texts of the in-between languages, Vedic and Ashokan first. Start with the past *-l-*, the future *-lā*, *chāī* "ashes", *pahāṛ* and *jaṅgal* (`15` section 3) | can start now |
-| **D** | **A price for every step** (section 5): states, terrain, routes and centres for the 71 borders, by period. Then the arcs, starting with the *-l-* past | **started** (`16`) |
+| **D** | **A price for every step** (section 5): states, terrain, routes and centres for the 71 borders, by period. Then the arcs, starting with the *-l-* past | Scores **tried and dropped** (`16`); a centre is in the model (`17`). The arcs are still open |
 | D2 | A list of forms that resist borrowing: verb endings, pronouns, pronominal suffixes | can start now |
 | E | 3b: links outside India, DNA, archaeology | only if a split is found |
 

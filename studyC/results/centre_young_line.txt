@@ -1,0 +1,35 @@
+young x10.2, old x0.429, loans x179
+               young   old  loans  middle
+Hindi-Urdu      1.00  1.00   1.00       1
+Dogri           0.89  0.68   0.04       0
+Punjabi         0.89  0.61   0.04       0
+Haryanvi        0.88  0.60   0.05       1
+Lahnda          0.88  0.62   0.04       0
+Kashmiri        0.88  0.65   0.16       0
+Garhwali        0.88  0.67   0.01       0
+Sindhi          0.88  0.54   0.02       0
+Kutchi          0.87  0.35   0.01       0
+Konkani         0.87  0.51   0.01       0
+Marathi         0.87  0.66   0.01       0
+Odia            0.86  0.65   0.01       0
+Assamese        0.86  0.62   0.01       0
+Nepali          0.86  0.61   0.01       0
+Kumaoni         0.83  0.61   0.01       0
+Chhattisgarhi   0.76  0.70   0.05       1
+Gujarati        0.60  0.50   0.01       0
+Bengali         0.54  0.67   0.02       0
+Bagheli         0.37  0.67   0.99       1
+Awadhi          0.34  0.57   1.00       1
+Kannauji        0.33  0.67   0.99       1
+Marwari         0.16  0.42   0.01       1
+Dhundari        0.14  0.65   0.01       1
+Nimadi          0.13  0.65   0.32       1
+Braj            0.13  0.55   1.00       1
+Malvi           0.13  0.52   0.04       1
+Sadri           0.13  0.65   0.08       1
+Bhojpuri        0.12  0.69   0.99       1
+Bundeli         0.12  0.69   0.10       1
+Magahi          0.12  0.72   0.97       1
+Maithili        0.11  0.61   0.01       1
+agreement (correlation): young-loans -0.38, young-old 0.08, old-loans 0.40, young-middle -0.76, loans-middle 0.56
+chance each young form follows the line: twenty 0.00, moon 0.03, from a father 0.92, woman 0.32, bad 0.02, down 0.91, and 0.14, stand 0.34, run 0.09, agent marker: he beat 0.02

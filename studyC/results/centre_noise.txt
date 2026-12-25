@@ -1,0 +1,18 @@
+none barred equal x4.03 x13.2
+none barred equal x9.66 x9.41
+none barred equal x9.74 x5.51
+none barred other list x5.34 x5.57
+none barred other list x5.43 x5.3
+none barred other list x6 x6.1
+six (looser) barred equal x1.15 x0.942
+six (looser) barred equal x20.8 x5.8
+six (looser) barred equal x5.98 x13
+six (looser) barred other list x0.393 x0.395
+six (looser) barred other list x0.408 x0.422
+six (looser) barred other list x0.428 x0.408
+ten barred equal x0.387 x0.436
+ten barred equal x0.394 x0.958
+ten barred equal x0.776 x0.389
+ten barred other list x0.404 x0.413
+ten barred other list x0.421 x0.408
+ten barred other list x0.425 x0.414

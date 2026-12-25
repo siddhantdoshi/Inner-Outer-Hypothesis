@@ -12,6 +12,8 @@
 ![Where each language is placed](studyC/results/list_locations.png)
 
 ## 1. List A
+**"Hindi-Urdu" in this list is not standard Hindi** (noted 2026-12-25). It is Grierson's *vernacular* Hindostani from the upper Doab, with *bāppū tē̃* "from a father" and *taḷē* "down", because the rule was "spoken over written". His standard Hindi differs on 15 of the 62 forms, among them *sē* and *nīce*. What that changes in the test is in `17` section 6.
+
 **How it was built.** Grierson asked every language the same 168 things. Items testing the same history were merged (all persons of "am, is, are" count once). For each meaning, words were sorted by descent with the language names hidden, then one word was picked by count alone: the one whose share is closest to half.
 
 **What dropped out:** meanings where everyone has the same word (numbers, *hand*, *nose*, *water*), meanings that are nearly all Persian or learned Sanskrit words (*god*, *slave*, *duck*), and *what*, whose forms could not be sorted with confidence.
