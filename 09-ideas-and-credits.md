@@ -135,6 +135,7 @@
 | Marathi retroflex l can sound like Tamil zh | Separate project, `../marathi-retroflex-lateral/` |
 | ***pauṇī* for *pāṇī* in north Gujarat and Rajasthan** | Confirmed in print (1933, from Grierson's Survey). A western belt. The well-known eastern change affects short *a* instead |
 | ***Paul* for *Pāl* and *Roy* for *Rāy* as a Bengali match for *pauṇī*** | Open. May be a real rounded *ā*, or English spelling habit (`02` item 27) |
+| **Bengali ā was once "au" everywhere, undone by contact, with surnames as relics** | Possible, not supported so far. A 1743 book already writes plain *a* (`02` item 27) |
 | *-l-* participle present in Gujarati, Marathi and Bihari, absent in Marwari | Claude, from Southworth's list, checked in Vaani |
 | That *-l-* form runs through Bastar and Odisha as one arc | Claude. A judgement from which languages touch; the distance test split it into 5 blocks |
 | No retroflex l in Chhattisgarhi or Halbi transcripts | Claude, following your Odia remark |
