@@ -73,6 +73,9 @@ Everything else needs the source data below, which is not in this repository. Th
 | Wiktionary Swadesh lists (CC-BY-SA) | Filling gaps in those ten languages |
 | Vashantor | Bengali dialect sentences, for checking the standard-speech filter |
 | [GeoNames](https://www.geonames.org/) (CC-BY) | Pincode locations |
+| [Cliopatria](https://zenodo.org/records/24518977) (CC BY 4.0) | Borders of historical states |
+| [ETOPO 2022](https://www.ncei.noaa.gov/products/etopo-global-relief-model) (NOAA) | Height of the land |
+| [HYDE 3.4](https://public.yoda.uu.nl/geo/UU01/BV65K3.html) (Utrecht University, CC BY 4.0) | Modelled population |
 
 **Not included:** raw data, voice recordings, and tables listing individual speakers.
 

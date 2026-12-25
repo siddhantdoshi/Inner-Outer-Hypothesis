@@ -35,7 +35,7 @@
   3. *Pull:* people in one area divided by people in the other, times nearness. It has a direction, so it can say which side is more likely to pass words on.
 - **N3a.** *Technical choices added after opening the files, before any border was scored.* Each HYDE square belongs to the language area it lies in. Distances are straight lines over the Earth's surface. Density uses HYDE's own land area. "Land within 50 km of both areas" includes land of any third language. The year-500 file was missing from the download, so 300-700 stays unknown until it arrives. It is not filled in from other years.
 - **N4. Borders:** the 75 pairs of touching areas (section 5). The older 71 pairs are reported too.
-- **N5. Known weakness:** today's language areas are used for all periods, and the model may place past people partly by land and water. *To check in the HYDE paper.* If so, this score is not independent of terrain.
+- **N5. Known weakness:** today's language areas are used for all periods, and the model may place past people partly by land and water. *Checked since: it does (section 6). So this score is not independent of terrain.*
 
 ## 2. Shared states: the scores
 ![How often neighbouring areas were in the same state](studyC/results/border_states.png)
@@ -125,10 +125,39 @@ What this does to the odds is in `14` section 1. **From now on both networks are
 
 **Distances and climbs in sections 3 and 4 have the same weakness.** They will be redone from people to people, not point to point, once population maps are in.
 
-## 6. Next
-1. **One cost map instead of separate scores.** Give every square of land a cost (climb, empty country, state border), then ask how easily words flow from one area to the next. Counting *all* routes, not only the best, is more realistic: a wide plain lets more through than a single pass.
-2. **Where people lived.** Words travel through people, so thinly settled land is a better barrier than slope. HYDE 3.4 (Utrecht University) maps estimated population from 10,000 BCE on. It also shows the big centres. Before about 1800 it is a model, not a record. *Its site checks for robots, so it must be downloaded by hand.*
-3. Fill the missing states from a printed historical atlas, by fixed rules, or leave 700-1525 out.
-4. Test all scores on words known to have spread late. Only then compare them with the wall round the middle (`14`).
+## 6. People: the scores, and why they are not a map of the past
+![Borders that run through thinly settled land](studyC/results/border_people.png)
 
-**Files.** `studyC/code/`: `border_states.py`, `border_states_check.py`, `border_states_map.py`, `border_terrain.py`, `border_terrain_check.py`, `border_terrain_map.py`, `border_3d.py`, `graph_areas.py`. The downloaded files stay in `studyC/data/` and are not uploaded.
+*Population: [HYDE 3.4](https://public.yoda.uu.nl/geo/UU01/BV65K3.html) (Klein Goldewijk, Utrecht University, CC BY 4.0), overlaid on our language areas. Scores: `studyC/results/border_people_areas.csv` (75 borders), `border_people.csv` (71).*
+
+**HYDE does not map how people moved about inside India.** Up to 1600 it has one pattern, multiplied by a different total each year. In 78% of the squares in our areas, 1000 BCE is exactly 0.282 times 1600. The rest have the ratio of another present-day country (Pakistan and Bangladesh 0.157, Nepal 0.32). So Bihar has the same share of India's people before the first cities of the Ganges plain as under the Mughals.
+
+- **The authors say so in part:** [they keep today's administrative units for all years](https://essd.copernicus.org/articles/9/927/2017/) and place early people by soil, slope and distance to water. (Read for version 3.2; version 3.4 was tested here.)
+- **N6.** *Added after seeing this.* Rule N2 is withdrawn: there are not eight periods of evidence. Each border gets **one** score from HYDE, the 1600 map, for all periods up to 1750. The 1800 map is used for 1750-1900 only. The missing year-500 file is not needed.
+- **Pull is dropped before 1750.** It would only say which area is large and fertile, not where the centres of an age were.
+
+**What is left, as one map of where the land feeds many people:**
+
+| Border | People on the border, against its two areas |
+|---|---|
+| Sindhi-Gujarati | 0.18 |
+| Bhojpuri-Chhattisgarhi | 0.29 |
+| Magahi-Chhattisgarhi | 0.30 |
+| Sindhi-Kutchi | 0.43 |
+| Sindhi-Marwari | 0.49 |
+| Bengali-Assamese | 0.51 |
+| Gujarati-Marwari | 0.53 |
+
+- **It sees barriers that slope missed:** the Rann of Kutch, the Thar desert and the hills north of Chhattisgarh. It is nearly unrelated to climb (rank correlation 0.13).
+- **Most borders are not empty.** 19 of 75 fall below 0.8, and 38 are more thickly settled than the areas they divide.
+- **Nearness is mostly the size and distance of the areas** (rank correlation with average distance -0.95), so it adds little.
+
+**Checks.** World totals match HYDE's published ones. Nearness was found again by drawing 400,000 random pairs of people for 98 border-years (largest difference 0.0004), and the empty-border score with separate code (largest difference 0.0005). *Not compared with any word map.*
+
+## 7. Next
+1. **Test the scores on words known to have spread late:** shared states, distance, climb and empty border. Only then compare them with the wall round the middle (`14`). If they cannot predict late words, they are not used.
+2. **Where the centres were.** This needs dated evidence, such as lists of historical cities, and is also needed to test the story of one strong centre.
+3. **One cost map instead of separate scores.** Give every square of land a cost (climb, empty country, state border), then ask how easily words flow from one area to the next. Counting *all* routes, not only the best, is more realistic: a wide plain lets more through than a single pass.
+4. Fill the missing states from a printed historical atlas, by fixed rules, or leave 700-1525 out.
+
+**Files.** `studyC/code/`: `border_states.py`, `border_states_check.py`, `border_states_map.py`, `border_terrain.py`, `border_terrain_check.py`, `border_terrain_map.py`, `border_3d.py`, `graph_areas.py`, `border_people.py`, `border_people_check.py`, `border_people_map.py`. The downloaded files stay in `studyC/data/` and are not uploaded.

@@ -1,0 +1,75 @@
+squares inside language areas: 38113 ; land area used / geometric, 5th-95th percentile: [0.93 1.   1.  ]
+people inside our areas, millions: {-1000: np.float64(32.8), 0: np.float64(63.1), 1000: np.float64(98.9), 1400: np.float64(113.3), 1600: np.float64(125.3), 1800: np.float64(187.7)}
+-1000: people / people in 1600, most common ratios: 0.282 in 78%, 0.157 in 17%, 0.32 in 5%, 0.132 in 0%, 0.016 in 0% ; correlation of the two maps (log) 0.9763
+0: people / people in 1600, most common ratios: 0.556 in 78%, 0.262 in 17%, 0.4 in 5%, 0.589 in 0%, 0.02 in 0% ; correlation of the two maps (log) 0.9662
+1000: people / people in 1600, most common ratios: 0.833 in 78%, 0.592 in 16%, 0.6 in 5%, 0.373 in 0%, 0.5 in 0% ; correlation of the two maps (log) 0.9931
+1400: people / people in 1600, most common ratios: 0.944 in 78%, 0.723 in 16%, 0.76 in 5%, 0.727 in 0%, 0.6 in 0% ; correlation of the two maps (log) 0.9962
+1600: people / people in 1600, most common ratios: 1.0 in 100% ; correlation of the two maps (log) 1.0000
+1800: people / people in 1600, most common ratios: 1.328 in 0%, 1.416 in 0%, 1.567 in 0%, 1.514 in 0%, 1.367 in 0% ; correlation of the two maps (log) 0.9540
+
+share of all people in our areas, %:
+               -1000   0      1000   1400   1600   1800
+Sindhi           0.9    0.8    1.1    1.2    1.4    1.4
+Kutchi           0.3    0.3    0.3    0.3    0.3    0.2
+Gujarati         3.8    3.9    3.7    3.7    3.5    3.6
+Marathi          9.3    9.5    9.1    9.0    8.7    8.6
+Konkani          0.3    0.3    0.3    0.3    0.3    0.3
+Odia             5.2    5.3    5.1    5.0    4.8    4.8
+Bengali         14.0   13.4   15.3   15.7   17.3   17.5
+Assamese         1.7    1.7    1.7    1.6    1.6    1.6
+Maithili         5.5    5.6    5.4    5.3    5.1    5.2
+Magahi           4.9    5.0    4.8    4.7    4.5    4.3
+Bhojpuri         5.6    5.8    5.5    5.5    5.2    5.5
+Awadhi           4.6    4.7    4.5    4.5    4.3    4.5
+Bagheli          2.1    2.2    2.1    2.0    2.0    1.9
+Chhattisgarhi    1.5    1.5    1.4    1.4    1.4    1.3
+Bundeli          6.0    6.1    5.8    5.8    5.5    5.0
+Braj             1.1    1.2    1.1    1.1    1.0    1.1
+Kannauji         6.6    6.7    6.4    6.4    6.1    5.9
+Haryanvi         1.7    1.8    1.7    1.7    1.6    1.6
+Hindi-Urdu       2.8    2.8    2.7    2.7    2.6    3.0
+Punjabi          2.8    2.9    2.8    2.8    2.7    2.7
+Lahnda           3.1    2.7    3.9    4.1    5.1    5.1
+Dogri            1.2    1.3    1.2    1.2    1.2    1.2
+Kashmiri         0.5    0.5    0.5    0.5    0.5    0.6
+Garhwali         0.7    0.8    0.7    0.7    0.7    0.7
+Kumaoni          0.5    0.5    0.5    0.5    0.5    0.5
+Nepali           2.3    1.6    1.5    1.6    1.9    1.8
+Marwari          1.6    1.6    1.5    1.5    1.5    1.5
+Dhundari         1.3    1.4    1.3    1.3    1.2    1.3
+Malvi            3.3    3.4    3.3    3.2    3.1    3.0
+Nimadi           2.5    2.6    2.4    2.4    2.3    2.3
+Sadri            2.3    2.3    2.2    2.2    2.1    2.1
+
+where each ratio (1000 BCE / 1600) sits: median ratio and middle 90% per language area
+   Sindhi: 0.1569 (0.1569 to 0.1569)
+   Kutchi: 0.2819 (0.2819 to 0.2819)
+   Gujarati: 0.2819 (0.2819 to 0.2819)
+   Marathi: 0.2819 (0.2819 to 0.2819)
+   Konkani: 0.2819 (0.2819 to 0.2819)
+   Odia: 0.2819 (0.2819 to 0.2819)
+   Bengali: 0.1569 (0.1569 to 0.2819)
+   Assamese: 0.2819 (0.2819 to 0.2819)
+   Maithili: 0.2819 (0.2819 to 0.3201)
+   Magahi: 0.2819 (0.2819 to 0.2819)
+   Bhojpuri: 0.2819 (0.2819 to 0.2819)
+   Awadhi: 0.2819 (0.2819 to 0.2819)
+   Bagheli: 0.2819 (0.2819 to 0.2819)
+   Chhattisgarhi: 0.2819 (0.2819 to 0.2819)
+   Bundeli: 0.2819 (0.2819 to 0.2819)
+   Braj: 0.2819 (0.2819 to 0.2819)
+   Kannauji: 0.2819 (0.2819 to 0.2819)
+   Haryanvi: 0.2819 (0.2819 to 0.2819)
+   Hindi-Urdu: 0.2819 (0.2819 to 0.2819)
+   Punjabi: 0.2819 (0.1569 to 0.2819)
+   Lahnda: 0.1569 (0.1569 to 0.1569)
+   Dogri: 0.2819 (0.2819 to 0.2819)
+   Kashmiri: 0.2819 (0.1569 to 0.2819)
+   Garhwali: 0.2819 (0.1319 to 0.2819)
+   Kumaoni: 0.2819 (0.1319 to 0.3201)
+   Nepali: 0.3201 (0.2819 to 0.3201)
+   Marwari: 0.2819 (0.2819 to 0.2819)
+   Dhundari: 0.2819 (0.2819 to 0.2819)
+   Malvi: 0.2819 (0.2819 to 0.2819)
+   Nimadi: 0.2819 (0.2819 to 0.2819)
+   Sadri: 0.2819 (0.2819 to 0.2819)

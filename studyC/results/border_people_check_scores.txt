@@ -1,0 +1,4 @@
+71 borders: nearness, 48 border-years, 400,000 random pairs each: largest difference 0.00028, or 2.7 standard errors; typical 1.19
+71 borders: empty border, 48 border-years: largest difference 0.0005
+75 borders: nearness, 50 border-years, 400,000 random pairs each: largest difference 0.00037, or 2.3 standard errors; typical 1.02
+75 borders: empty border, 50 border-years: largest difference 0.0005
