@@ -30,7 +30,14 @@ Above 1 favours two migrations. The bar for a claim is 100.
 | Learnt from the other list | x111 | x247 | x112 |
 | All borders equally hard | x363,000 | not run | x37,200 |
 
-The two readings move further apart: the first now leans to one in all three lists, and the second passes 100 in all three. So the verdict stays *undecided*, and border difficulty matters even more. *The checks against invented worlds below are for the first network. Those for this one are still running.*
+The two readings move further apart: the first now leans to one in all three lists, and the second passes 100 in all three. So the verdict stays *undecided*, and border difficulty matters even more. Against 100 invented one-migration worlds of each kind, on this network:
+
+| True borders in the invented worlds | List A: x111 beats | List C: x112 beats |
+|---|---|---|
+| Shared by both lists | 100 of 100 (highest x8.0) | 100 of 100 (highest x10.4) |
+| Different in each list | 99 of 100 | 92 of 100 (highest x23,400) |
+
+So if both lists really faced the same borders, spread between neighbours alone does not produce odds this high. If the borders differed, list C's x112 comes up by accident about one time in twelve. A strong centre sending out words is still not tested. *The larger set of checks below is for the first network.*
 
 **How hard are the borders round the middle?** 22 borders run between the middle and the edges. Their average ease is 0.60 in list A and 0.63 in list C, against 1.04 for the other 49 in both. So both lists see the same wall. Distance does not explain which borders are hard (correlation -0.1).
 

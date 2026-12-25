@@ -26,6 +26,16 @@
 - **T3a.** *Technical choices added after download, before any border was scored.* Steps go to the eight neighbouring points. Uphill and downhill differ, so both directions are averaged. Sea = land below 0 m that connects to the open ocean.
 - **T4. The same for all periods.** Rivers, desert and forest are not in this score and need their own sources.
 
+**Population** (*written 2026-12-25, before any population file was opened*)
+- **N1. Source:** HYDE 3.4 (Utrecht University), estimated people per square of about 9 km. Before about 1800 these are model estimates, not counts.
+- **N2. Years used:** 1000 BCE for 1500-500 BCE; the average of 1000 BCE and year 0 for 500-200 BCE; then year 0, 500, 1000, 1400, 1600 and 1800 for the other six periods.
+- **N3. Three scores per border and period:**
+  1. *Nearness:* take a random person from each area. Their closeness is 1 at no distance and halves every 50 km. The score is the average over all pairs. Also reported with 25 and 100 km.
+  2. *Empty border:* people per square km on land within 50 km of both areas, divided by the same for the two areas as a whole. Below 1 means the border runs through thinly settled land.
+  3. *Pull:* people in one area divided by people in the other, times nearness. It has a direction, so it can say which side is more likely to pass words on.
+- **N4. Borders:** the 75 pairs of touching areas (section 5). The older 71 pairs are reported too.
+- **N5. Known weakness:** today's language areas are used for all periods, and the model may place past people partly by land and water. *To check in the HYDE paper.* If so, this score is not independent of terrain.
+
 ## 2. Shared states: the scores
 ![How often neighbouring areas were in the same state](studyC/results/border_states.png)
 
