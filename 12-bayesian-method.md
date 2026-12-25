@@ -28,6 +28,8 @@ One number carries 3 and 4: x8 is fairly strong towards two, x0.9 is very weak t
 
 **TWO.** The same, except that a share *θ* of forms came with one of two groups. Those forms all follow the **same** hidden split, imperfectly (kept about 80% of the time, leaked across about 20%). The model works out the split and *θ*.
 
+**Whatever spreads words belongs in both.** The only difference between ONE and TWO is the second group. Hard borders are already in both. A strong centre, from which words flow out more easily than in, is in *neither* yet, so its effect can be mistaken for a second group. It will be added to both (`16` section 8).
+
 For each form *f*, let *R_f* = P(its evidence | it came with a group) / P(its evidence | ordinary history). Then
 
 > Bayes factor for the form = (1 − θ) + θ · R_f
@@ -145,7 +147,7 @@ So everything depends on how easy the crossings were. Four tests, planned:
 
 **Order of work**
 1. Score the 71 borders in eight periods, **without looking at any word map.** Rules written down first. *Started: rules and shared-state scores are in `16`.*
-2. Check that the scores predict how *late* words spread (Persian loans, *cā̃dī*, *nē*). Late words cannot come from an early migration. If the scores fail here, they are not used. ***Done 2026-12-25: they failed (`16` section 5).** So steps 3 to 5 cannot go ahead with these scores. The next step is a model of a strong centre (`16` section 8).*
+2. Check that the scores predict how *late* words spread (Persian loans, *cā̃dī*, *nē*). Late words cannot come from an early migration. If the scores fail here, they are not used. ***Done 2026-12-25: they failed (`16` section 5).** So steps 3 to 5 cannot go ahead with these scores. The next step is to add a strong centre to the spread in *both* stories (`16` section 8).*
 3. Set the weights of the factors on late words only, then fix them.
 4. Put the prices in place of the learnt borders. Add dates and older texts: a form found in the middle at some date must be explained there by both stories.
 5. Recompute the odds.

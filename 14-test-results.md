@@ -7,7 +7,7 @@
 - **There is a shared line in the data.** Many forms change at the same place, between a middle (Braj, Bundeli, Kannauji, Awadhi, Bhojpuri, Magahi and their neighbours) and the edges. The first version said no single line fits. That was wrong.
 - **Why it was missed.** The one-migration story learnt how hard each border is *from the same maps it was judged on*. So it learnt that the borders round the middle are hard, and then nothing was left for a second migration to explain.
 - **What the line is, the maps cannot say.** A second migration, a belt of hard borders, and a strong centre that spread its words would all leave it.
-- **Even the high odds are not evidence for two** (added 2026-12-25). Persian and Arabic loans, which no early migration carried, score x5,500 by the same method (`16` section 7). High odds rule out plain spread between neighbours, not a strong centre.
+- **Even the high odds are not evidence for two** (added 2026-12-25). Persian and Arabic loans, which no early migration carried, score x5,500 by the same method (`16` section 7). High odds rule out plain spread between neighbours, not a strong centre. A centre can go with one migration or two, so it belongs in both stories (`16` section 8).
 - **Grierson's and Southworth's exact maps still do badly.**
 
 ## 1. The main result
@@ -50,7 +50,7 @@ So if both lists really faced the same borders, spread between neighbours alone 
 | Other list | shared by both lists | **100 of 100** (highest x4.5) | 99 of 100 |
 | Other list | different in each list | **99 of 100** | 88 of 100 |
 
-So ordinary spread between neighbours rarely gives list A's x118. But these worlds have no strong centre sending out words. A centre is a one-migration story too, and it was not tested.
+So ordinary spread between neighbours rarely gives list A's x118. But these worlds have no strong centre sending out words. A centre can be at work with one migration or with two, and the model has none yet, so its effect can be mistaken for a second migration.
 
 **The x118 is not a claim.** It fails rule 10:
 - **It rests on four forms:** *sē* "from", *sā̃ṛ* "bull", *nīce* "down" and *bēṭā* "son". Without either of the first two it is x11.

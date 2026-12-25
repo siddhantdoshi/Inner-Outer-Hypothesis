@@ -5,13 +5,28 @@
 ## 1. Overview
 
 ### The challenge
-Many words change along roughly the same line: a middle (Braj, Awadhi, Bhojpuri and neighbours) has one word, the languages around it have others. There are two ways to get such a line:
+Many words change along roughly the same line: a middle (Braj, Awadhi, Bhojpuri and neighbours) has one word, the languages around it have others. The question behind the whole study is whether that takes two migrations or only one:
 - **Two migrations.** The middle and the edges were settled by different groups, who brought different words.
-- **One migration, then spread.** Words passed from neighbour to neighbour and stopped where a border was hard to cross.
+- **One migration.** The line formed afterwards, by the way words spread.
 
-To choose between them we need to know **how hard each border was to cross**. If the borders round the middle were very hard, one migration is enough. If they were ordinary, the line needs another cause.
+**Words spread in both cases.** They pass between neighbours, stop at hard borders, and flow out from strong centres, however many migrations there were. All of these could even have worked together. So the fair question is: *once spread is accounted for, does a second migration still explain more?* That needs a good account of spread, and its first part is **how hard each border was to cross**.
 
-Until now the difficulty of the borders was learnt from word maps. That is circular: wherever many words stop, the method concludes "hard border", and a second migration has nothing left to explain. It matters a great deal. For the main list of 62 words and endings (List A), the odds for two migrations are x0.24 or x111, depending only on how border difficulty is set (`14` section 1).
+**Why border difficulty matters: an example** (invented numbers). A word is used in the middle and nowhere else. With one migration, it must have failed to cross every border round the middle. Say there are five:
+
+| Chance of crossing each border | Chance that the word stops at all five |
+|---|---|
+| 50% (easy border) | 0.5 multiplied five times = **3%** |
+| 20% (hard border) | 0.8 multiplied five times = **33%** |
+
+With two migrations, the line is where the two groups settled. That is not free either: the second migration must have brought this word, and the word must have stayed put since. Say that comes to 10%. Then:
+- **easy borders:** 10% against 3%, so the word favours two migrations by about 3 to 1;
+- **hard borders:** 33% against 10%, so the *same* word favours one by about 3 to 1.
+
+Many words stopping at the same line do not settle it either. If the borders round the middle are much harder than the rest, words pile up there without any migration. If all borders are alike, words should stop in different places, and a pile-up needs a special cause.
+
+**What it cannot settle.** Easy borders would not prove two migrations, since a strong centre could also draw the line. Hard borders would not rule two out; they would only show that a second migration is not needed. And a migration could itself have made a border hard, if the two groups mixed less afterwards.
+
+**The problem.** Until now the difficulty of the borders was learnt from word maps. That is circular: wherever many words stop, the method concludes "hard border", and a second migration has nothing left to explain. It matters a great deal. For the main list of 62 words and endings (List A), the odds for two migrations are x0.24, x111 or x363,000, depending only on how border difficulty is set (`14` section 1).
 
 **So the question of this note: can border difficulty be measured from outside the language data?**
 
@@ -34,7 +49,7 @@ The rules for steps 1 to 3 were written down and published before the scores wer
 - **Border difficulty is still not measured from outside.** We cannot yet say whether the borders round the middle were hard.
 - **The line round the middle can probably form without a migration.** The late loans show much the same line.
 - **The high odds (x111 and x118) are not evidence for a second migration.** They rule out simple spread between neighbours. A strong centre that sent its words outwards could probably score just as high, but that is not tested yet.
-- **The verdict stays undecided.** The next step is to model a strong centre (section 8).
+- **The verdict stays undecided.** The next step is to add a strong centre to the way words spread, under one migration and under two alike (section 8).
 
 ## 2. How a word map becomes a test
 **The map.** For each word we mark every language as *has it*, *lacks it* or *unknown*. Example: the loan *najīk* "near". In Grierson's survey, Magahi, Bhojpuri, Awadhi, Bagheli, Bundeli, Kannauji, Garhwali, Kumaoni, Nepali, Nimadi and Sadri have it. The other 20 have another word.
@@ -218,8 +233,19 @@ We tested two things in the same way as the scores: *the wall*, and *the ease of
 **One more reading, promised in the rules (L9).** With border difficulty learnt from the late loans instead, the odds for two are x7,030 for List A, x22,600 with sound patterns added, and x10,900,000 for List C. For List A and List C, none of 200 invented one-migration worlds comes as high. The same warning applies: this rules out simple spread, and does not show a migration.
 
 ## 8. Next
-1. **Add a strong centre to the model** as a third story: words flow out of a centre more easily than in. The late loans can set how strong a centre may be. Then ask whether the old words need more than that.
-2. **Use age.** A centre after 1000 CE cannot explain a middle that already shows in older texts. Dated first records of the List A words are what separates the stories.
+1. **Add a strong centre to both sides of the comparison** (corrected by Siddhant). A centre is not a rival to one or two migrations. It is part of how words spread, and could have been at work in either case, together with hard borders. At present the model has no centre at all, so anything a centre did can be credited to a second migration. That is probably what happened with the late loans.
+
+   | | One migration | Two migrations |
+   |---|---|---|
+   | Hard and easy borders | yes | yes |
+   | Strong centre (words flow out more easily than in) | yes | yes |
+   | A second migration that laid down a shared line | no | **yes** |
+
+   The late loans can help set how strong a centre may be, since no early migration touched them. An earlier centre may have been weaker, stronger or somewhere else, so this is a guide, not a fixed value. Three outcomes are possible:
+   - *the second migration adds nothing:* one is enough;
+   - *it still adds a lot:* two migrations, with a centre and hard borders alongside;
+   - *the two cannot be told apart,* because the centre's reach and the migration's line fall in the same place. Then only age can decide.
+2. **Use age.** A centre after 1000 CE cannot explain a middle that already shows in older texts. Dated first records of the List A words can separate what a centre did from what a migration did.
 3. **Find where the centres were, and when.** Candidate: the [city populations of Reba and others 2016](https://www.nature.com/articles/sdata201634), 1,599 cities worldwide. How many are in India is not yet checked. Excavated sites and radiocarbon dates (p3k14c) show where people lived before writing, but depend on where people have dug. KK10 seems to start from population by modern territory, like HYDE (from a search summary; the paper itself was not read). *Suggested by Gemini through Siddhant.*
 4. **Later:** more late loans to make the first test stronger, missing kingdoms from a printed atlas, and one cost map of the land instead of separate scores.
 
