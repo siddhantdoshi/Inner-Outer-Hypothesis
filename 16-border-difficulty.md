@@ -33,7 +33,7 @@
   1. *Nearness:* take a random person from each area. Their closeness is 1 at no distance and halves every 50 km. The score is the average over all pairs. Also reported with 25 and 100 km.
   2. *Empty border:* people per square km on land within 50 km of both areas, divided by the same for the two areas as a whole. Below 1 means the border runs through thinly settled land.
   3. *Pull:* people in one area divided by people in the other, times nearness. It has a direction, so it can say which side is more likely to pass words on.
-- **N3a.** *Technical choices added after opening the files, before any border was scored.* Each HYDE square belongs to the language area it lies in. Distances are straight lines over the Earth's surface. Density uses HYDE's own land area. "Land within 50 km of both areas" includes land of any third language. The year-500 file was missing from the download, so 300-700 stays unknown until it arrives. It is not filled in from other years.
+- **N3a.** *Technical choices added after opening the files, before any border was scored.* Each HYDE square belongs to the language area it lies in. Distances are straight lines over the Earth's surface. Density uses HYDE's own land area. "Land within 50 km of both areas" includes land of any third language. The year-500 file came last. It has the same fixed pattern as the others (section 6), so it changes nothing.
 - **N4. Borders:** the 75 pairs of touching areas (section 5). The older 71 pairs are reported too.
 - **N5. Known weakness:** today's language areas are used for all periods, and the model may place past people partly by land and water. *Checked since: it does (section 6). So this score is not independent of terrain.*
 
@@ -144,7 +144,7 @@ What this does to the odds is in `14` section 1. **From now on both networks are
 **HYDE does not map how people moved about inside India.** Up to 1600 it has one pattern, multiplied by a different total each year. In 78% of the squares in our areas, 1000 BCE is exactly 0.282 times 1600. The rest have the ratio of another present-day country (Pakistan and Bangladesh 0.157, Nepal 0.32). So Bihar has the same share of India's people before the first cities of the Ganges plain as under the Mughals.
 
 - **The authors say so in part:** [they keep today's administrative units for all years](https://essd.copernicus.org/articles/9/927/2017/) and place early people by soil, slope and distance to water. (Read for version 3.2; version 3.4 was tested here.)
-- **N6.** *Added after seeing this.* Rule N2 is withdrawn: there are not eight periods of evidence. Each border gets **one** score from HYDE, the 1600 map, for all periods up to 1750. The 1800 map is used for 1750-1900 only. The missing year-500 file is not needed.
+- **N6.** *Added after seeing this.* Rule N2 is withdrawn: there are not eight periods of evidence. Each border gets **one** score from HYDE, the 1600 map, for all periods up to 1750. The 1800 map is used for 1750-1900 only. The year-500 file has the same pattern: 0.694 times 1600 in 78% of squares, 0.369 in 16% (Pakistan and Bangladesh) and 0.494 in 5% (Nepal).
 - **Pull is dropped before 1750.** It would only say which area is large and fertile, not where the centres of an age were.
 
 **What is left, as one map of where the land feeds many people:**
@@ -165,10 +165,59 @@ What this does to the odds is in `14` section 1. **From now on both networks are
 
 **Checks.** World totals match HYDE's published ones. Nearness was found again by drawing 400,000 random pairs of people for 98 border-years (largest difference 0.0004), and the empty-border score with separate code (largest difference 0.0005). *Not compared with any word map.*
 
-## 7. Next
-1. **Test the scores on words known to have spread late:** shared states, distance, climb and empty border. Only then compare them with the wall round the middle (`14`). If they cannot predict late words, they are not used.
-2. **Where the centres were.** This needs dated evidence, such as lists of historical cities, and is also needed to test the story of one strong centre.
-3. **One cost map instead of separate scores.** Give every square of land a cost (climb, empty country, state border), then ask how easily words flow from one area to the next. Counting *all* routes, not only the best, is more realistic: a wide plain lets more through than a single pass.
-4. Fill the missing states from a printed historical atlas, by fixed rules, or leave 700-1525 out.
+## 7. The test on late words: the scores fail
+*Run 2026-12-25 by rules L1-L9. 34 Persian, Arabic and Turkic loans, 75 borders. Gains are powers of ten: 1.0 means the maps become ten times more probable.*
 
-**Files.** `studyC/code/`: `border_states.py`, `border_states_check.py`, `border_states_map.py`, `border_terrain.py`, `border_terrain_check.py`, `border_terrain_map.py`, `border_3d.py`, `graph_areas.py`, `border_people.py`, `border_people_check.py`, `border_people_map.py`. The downloaded files stay in `studyC/data/` and are not uploaded.
+| Predictor | Gain | Beats invented sets (three kinds of world, 200 each) | Passed? |
+|---|---|---|---|
+| All four scores | 0.68 | 55%, 50%, 37% | **no** |
+| Same state | 0.37 | 82%, 80%, 69% | no |
+| Distance | 0.01 | 16%, 18%, 14% | no |
+| Climb | 0.47 | 86%, 85%, 89% | no |
+| Empty border | 0.08 | 50%, 44%, 37% | no |
+
+- **So the scores are not used**, as agreed beforehand. Climb and shared states point the expected way, but chance does as well about one time in seven for climb, and one in three to five for shared states.
+- **This does not show that mountains and states never mattered.** With 34 words the test finds an effect planted on purpose only 26% of the time. The scores are unproven, not refuted.
+- **Loans may also be a poor guide to neighbour-to-neighbour spread.** Many came through courts, officials and towns, not across the village border.
+
+## 8. Late words draw the middle too
+![Share of the late loans in each language](studyC/results/late_words_map.png)
+
+| Predictor | Words | Gain | Beats invented sets |
+|---|---|---|---|
+| Wall round the middle | all 34 | 0.92 | 100%, 100%, 100% |
+| | Grierson's 12 | 0.49 | 98%, 99%, 98% |
+| | Grierson's 5 whose meaning is not in List A | 0.33 | 99%, 98.5%, 99.5% |
+| | modern words, surveyed languages only | 0.00 | 48%, 51%, 52% |
+| Borders learnt from List A | all 34 | 2.20 | 100%, 100%, 100% |
+| | Grierson's 12 | 0.59 | 98%, 96%, 98% |
+| | modern words, surveyed languages only | 0.30 | 97%, 98%, 98.5% |
+
+- **The loans have the same shape as the old words.** The middle has 46% of them, the edges 21%. In Grierson alone it is 38% against 24%.
+- **They cannot come from an early migration.** So something after 1000 CE was able to draw this shape without one. Courts and administration in the north are the obvious guess, but in Grierson's words the peak is Magahi (92%), not Delhi, so the centre is not identified.
+- **How far to trust it.** The modern words look stronger than they are: all ten dictionary-sourced languages are edge languages, and dictionaries prefer native words. Without them the wall adds nothing, though only five edge languages are left. The clean evidence is Grierson's 12 words.
+- **Checks.** Separate code finds the wall with a grid of weights. Counting only how often neighbours differ, with no spread model, gives 8.4 points more difference across the wall (95% bar: 3 to 4 points). The real middle beats 99% of 300 random groups of 16 languages. No single language carries it: leaving out one at a time, Grierson's gain falls to 0.31 at worst (without Nepali), which is right at the 95% bar.
+
+## 9. What this does to the odds
+**The odds for two migrations can be fooled.** *This control was added after seeing the results above.* Late loans should score low for two. They do not:
+
+| Late words | Borders from List A | Borders all equal |
+|---|---|---|
+| All 34 | **x5,500** | x391,000 |
+| Modern, surveyed languages only (21 words) | **x26.5** | x71 |
+| Grierson's 12 | x0.62 | x0.76 |
+
+- **Plain spread between neighbours does not do this.** In 100 invented one-migration worlds of the 34 words, the highest odds are x5.9. For the 21 surveyed ones, one world of 100 goes higher (x42).
+- **Mixed sources are part of it, not all of it.** Taking out the dictionary languages cuts the modern words from x1,830 to x26.5, still above 20.
+- **Grierson's 12 stay quiet, but they are too few to tell.** Twenty random sets of 12 words from List A give a median of about x1.5.
+- **So x118 and x111 in `14` are not evidence for a second migration.** Late words that no migration carried score as high. They rule out plain spread between neighbours. They do not separate a second migration from a strong centre.
+
+**Third reading (rule L9): borders learnt from the late words only.** List A x7,030, A + S x22,600, List C x10,900,000. No invented one-migration world comes near (List A: highest x59 of 100 if the late words met the same borders, x644 of 100 if they met others). By the control above, this has the same double meaning.
+
+## 10. Next
+1. **Build the strong-centre story into the model** as a third rival: words flow out from a centre more easily than in. The late loans set how strong a centre can be. Then ask whether the old words need more than that.
+2. **Use age.** A centre after 1000 CE cannot explain a middle that is already there in older texts. Dated first records of the List A forms are what separates the two stories.
+3. **Where the centres were.** Needs dated evidence. Candidate: the [city populations of Reba and others 2016](https://www.nature.com/articles/sdata201634), 1,599 cities worldwide. How many are in India is not yet checked. Excavated sites and radiocarbon dates (p3k14c) show where people lived before writing, but dig coverage is uneven. KK10 is no way round HYDE's problem, since it too seems to start from population figures by modern territory (from a search summary; the paper itself was not read). *Suggested by Gemini through Siddhant.*
+4. Later: one cost map instead of separate scores, and the missing states from a printed atlas. More late words would make the test in section 7 stronger.
+
+**Files.** `studyC/code/`: `border_states.py`, `border_states_check.py`, `border_states_map.py`, `border_terrain.py`, `border_terrain_check.py`, `border_terrain_map.py`, `border_3d.py`, `graph_areas.py`, `border_people.py`, `border_people_check.py`, `border_people_map.py`, `late_words.py`, `late_words_map.py`, `border_late.py`, `border_late_check.py`, `border_late_odds.py`, `border_late_control.py`. The downloaded files stay in `studyC/data/` and are not uploaded.

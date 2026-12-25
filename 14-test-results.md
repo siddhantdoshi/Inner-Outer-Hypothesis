@@ -7,6 +7,7 @@
 - **There is a shared line in the data.** Many forms change at the same place, between a middle (Braj, Bundeli, Kannauji, Awadhi, Bhojpuri, Magahi and their neighbours) and the edges. The first version said no single line fits. That was wrong.
 - **Why it was missed.** The one-migration story learnt how hard each border is *from the same maps it was judged on*. So it learnt that the borders round the middle are hard, and then nothing was left for a second migration to explain.
 - **What the line is, the maps cannot say.** A second migration, a belt of hard borders, and a strong centre that spread its words would all leave it.
+- **Even the high odds are not evidence for two** (added 2026-12-25). Persian and Arabic loans, which no early migration carried, score x5,500 by the same method (`16` section 9). High odds rule out plain spread between neighbours, not a strong centre.
 - **Grierson's and Southworth's exact maps still do badly.**
 
 ## 1. The main result

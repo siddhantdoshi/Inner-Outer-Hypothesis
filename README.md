@@ -4,7 +4,7 @@ Do the Indo-Aryan languages at the edges of the region (such as Gujarati, Marath
 
 The idea goes back to Hoernle (1880) and Grierson, and is still disputed. This project tests it with recordings and transcripts of present-day speech, historical dictionaries, and explicit statistics.
 
-**Status (December 2026): undecided, still in progress.** Many words, endings and sounds change along roughly the same line, between a middle (Braj, Awadhi, Bhojpuri and neighbours) and the edges. A second migration could have made that line. So could a belt of borders that were hard to cross, or a strong centre that spread its words. The answer depends on how hard each border was, which has to come from outside the language data. That is the next step.
+**Status (December 2026): undecided, still in progress.** Many words, endings and sounds change along roughly the same line, between a middle (Braj, Awadhi, Bhojpuri and neighbours) and the edges. A second migration could have made that line. So could a belt of borders that were hard to cross, or a strong centre that spread its words. Scores for shared states, distance, climb and empty country could not predict where late Persian and Arabic loans stopped, so they are not used. But those loans show nearly the same middle, and no early migration carried them. So the next step is to test the story of a strong centre directly.
 
 ## Approach
 - **No groups are assumed.** Which languages count as "inner" or "outer", if any, is estimated from the data, with uncertainty. Published groupings are compared only at the end.
@@ -16,7 +16,7 @@ The idea goes back to Hoernle (1880) and Grierson, and is still disputed. This p
 The method and next steps are in [12-bayesian-method.md](12-bayesian-method.md).
 
 ## Findings so far
-- **One migration or two? Undecided.** For 62 words and endings the odds for two are x0.43 if the difficulty of each border is learnt from the same maps, and x118 if it is learnt from a separate list of 71 words (x0.24 and x111 with a better network of neighbours). An earlier verdict, "leans mildly to one", is withdrawn ([why](14-test-results.md)). Grierson's and Southworth's exact maps do badly either way.
+- **One migration or two? Undecided.** For 62 words and endings the odds for two are x0.43 if the difficulty of each border is learnt from the same maps, and x118 if it is learnt from a separate list of 71 words (x0.24 and x111 with a better network of neighbours). An earlier verdict, "leans mildly to one", is withdrawn ([why](14-test-results.md)). The high figures are not evidence for two: [late loans that no migration carried score just as high](16-border-difficulty.md). Grierson's and Southworth's exact maps do badly either way.
 - **A boundary for each form:** 48 of 148 forms look like a middle against its edges, more than chance. The middle, around Braj, Bundeli, Kannauji and Awadhi, shares them; the edges mostly keep old Sanskrit words or each have their own. Each has [a shaded map and is explained with one migration and with two](15-boundaries-and-reasons.md). Which story is simpler depends on how hard it was for words to cross each border. The best leads for two are the future in *-lā* and *chāī* "ashes".
 - **Lists:** [62 words and endings, 15 sound patterns and 71 more words in 31 languages](13-word-lists-and-maps.md), all chosen by rule. The 71 come from modern sources and are kept separate.
 - **Shift to Hindi since about 1900:** in 44% of the cases where a language had a different word from Hindi, it now has Hindi's. The rate looks higher where Hindi is the official language (a lead, not a result).
@@ -44,7 +44,7 @@ None of these settles the question.
 | [13](13-word-lists-and-maps.md) | **Word and sound lists: how they were built and checked** |
 | [14](14-test-results.md) | **First result of the one-or-two test** |
 | [15](15-boundaries-and-reasons.md) | **Shaded map, own boundary and explanation for every form** |
-| [16](16-border-difficulty.md) | **How hard each border was to cross: rules and scores from outside the language data** |
+| [16](16-border-difficulty.md) | **How hard each border was to cross: scores from outside the language data, and their test on late loans** |
 | [studyC/code](studyC/code) | All scripts |
 | [studyC/results](studyC/results) | Tables, maps and simulation output |
 | [studyC/audio_check](studyC/audio_check) | Listening tests (pages and answers; recordings not included) |

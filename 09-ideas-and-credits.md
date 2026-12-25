@@ -88,6 +88,8 @@
 | **Explain each map with one migration and with two; the form favours the simpler story** | You | `15` section 4 |
 | **Steps are not equally hard: weigh them by geography, politics, society and culture** | You | Changed the main result. It exposed an unfair step count and borders learnt from the maps being judged (`14`). Plan in `12` section 5 |
 | **Measure distance over the real 3D surface instead of a flat map** | You | As a length it changes under 1%. As total climb it does show the Ghats and Satpuras. Checking it showed that one point per language is too crude (`16` sections 4 and 5) |
+| **Test the border scores on late loans, and use late loans as a control for the odds** | Claude | Both failed: the scores do not predict them (`16` section 7), and the odds call them a second migration (section 9) |
+| **City lists, excavated sites, radiocarbon dates and KK10 in place of HYDE** | Gemini, through you | Asked after Claude found that HYDE has one fixed pattern inside India. City lists look the most useful (`16` section 10) |
 | Express every step as a chance, so the step count and the odds become one calculation; score borders before looking at word maps; test the scores on late words first | Claude | Planned |
 | **Many explanations did not fit their heading** (*dhaulā* "white") | You | All 48 rewritten. Headings now have rules that code checks |
 | **Marwari *kaṭhe* "where" may come from *kutra*** | You | It had been left out of that family by mistake. Fixing it uncovered a second fault in List C (`14` section 4) |
@@ -154,5 +156,6 @@
 | "The edges share nothing" in the marker "of" | Claude | Bengali, Odia, Assamese and Marwari share *-r* |
 | "Leans mildly to one migration" | Claude | The model had learnt the difficulty of borders from the same maps it judged. Undecided |
 | "One is the shorter story for 31 forms, two for 1" and "no shared ring shows up" | Claude | Spreading was free in one story and not in the other |
+| Odds of x118 or x111 would point to two migrations, once ordinary spread was ruled out | Claude | Late Persian and Arabic loans score just as high, and no migration carried them |
 | "No single line fits all forms" | Claude | A shared line round the middle does appear |
 | Gujarati *orḍo* as a deśī word (Turner 2550) | The source you pasted | Turner has it under Sanskrit *apavaraka* (450) |

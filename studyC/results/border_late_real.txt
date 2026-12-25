@@ -1,0 +1,21 @@
+real all four 0.683 0.156 0.036 -0.291 -0.081
+real all same_state 0.3668 0.21
+real all distance 0.0141 0.052
+real all climb 0.4725 -0.383
+real all empty 0.0764 -0.088
+real all wall 0.9229 0.625
+real all list_A 2.2008 0.543
+real Grierson four 0.6993 0.273 -0.12 -0.09 0.096
+real Grierson same_state 0.5212 0.321
+real Grierson distance 0.2039 -0.214
+real Grierson climb 0.3851 -0.457
+real Grierson empty 0.07 0.11
+real Grierson wall 0.4945 0.54
+real Grierson list_A 0.5934 0.444
+real modern four 0.6662 0.077 0.198 -0.113 -0.283
+real modern same_state 0.0339 0.095
+real modern distance 0.2407 0.316
+real modern climb 0.0502 -0.151
+real modern empty 0.5077 -0.38
+real modern wall 0.134 0.324
+real modern list_A 1.1933 0.554

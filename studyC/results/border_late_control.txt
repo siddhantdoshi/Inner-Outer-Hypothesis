@@ -1,0 +1,15 @@
+34 late words, borders own: x6.14 | other side from Hindi: Assamese 1.00, Marathi 1.00, Bengali 1.00, Odia 0.99, Konkani 0.99, Maithili 0.99, Marwari 0.99, Chhattisgarhi 0.99, Kutchi 0.98, Garhwali 0.98, Dhundari 0.98, Kumaoni 0.97, Sadri 0.93, Sindhi 0.90, Gujarati 0.70, Nepali 0.66
+34 late words, borders A: x5.5e+03 | other side from Hindi: Marathi 1.00, Odia 1.00, Konkani 1.00, Marwari 1.00, Assamese 1.00, Dhundari 1.00, Kutchi 1.00, Kumaoni 1.00, Garhwali 1.00, Maithili 1.00, Bengali 1.00, Sindhi 1.00, Gujarati 0.99, Nepali 0.99, Chhattisgarhi 0.98, Lahnda 0.97, Punjabi 0.96, Dogri 0.96, Malvi 0.95, Sadri 0.93, Haryanvi 0.92, Bundeli 0.85, Kashmiri 0.77, Nimadi 0.71
+34 late words, borders C: x1.15e+04 | other side from Hindi: Marathi 1.00, Marwari 1.00, Kutchi 1.00, Sindhi 1.00, Odia 1.00, Konkani 1.00, Nepali 1.00, Gujarati 1.00, Dhundari 1.00, Kumaoni 1.00, Garhwali 1.00, Assamese 1.00, Lahnda 1.00, Dogri 1.00, Punjabi 1.00, Maithili 1.00, Bengali 1.00, Malvi 1.00, Haryanvi 0.98, Chhattisgarhi 0.97, Bundeli 0.91, Sadri 0.87, Nimadi 0.84, Kashmiri 0.83
+34 late words, borders equal: x3.91e+05 | other side from Hindi: Marathi 1.00, Odia 1.00, Assamese 1.00, Konkani 1.00, Bengali 1.00, Marwari 1.00, Kutchi 1.00, Maithili 1.00, Dhundari 1.00, Kumaoni 1.00, Garhwali 1.00, Sindhi 1.00, Gujarati 0.99, Nepali 0.99, Chhattisgarhi 0.99, Lahnda 0.94, Punjabi 0.93, Dogri 0.92, Malvi 0.90, Sadri 0.89, Haryanvi 0.84, Kashmiri 0.69, Bundeli 0.59
+12 Grierson late words, borders own: x0.548 | other side from Hindi: Kutchi 0.92, Sindhi 0.91, Odia 0.89, Bengali 0.89, Maithili 0.89, Gujarati 0.88, Kashmiri 0.87, Punjabi 0.87, Haryanvi 0.86, Braj 0.84, Bagheli 0.83, Lahnda 0.60, Magahi 0.56, Bhojpuri 0.54
+12 Grierson late words, borders A: x0.623 | other side from Hindi: Sindhi 0.77, Kutchi 0.77, Kashmiri 0.75, Odia 0.75, Punjabi 0.75, Gujarati 0.74, Bengali 0.74, Haryanvi 0.73, Maithili 0.71, Bagheli 0.69, Braj 0.67, Lahnda 0.54, Magahi 0.54
+12 Grierson late words, borders C: x0.568 | other side from Hindi: Sindhi 0.77, Kutchi 0.76, Kashmiri 0.76, Odia 0.75, Punjabi 0.74, Gujarati 0.74, Haryanvi 0.72, Maithili 0.66, Bengali 0.65, Bagheli 0.62, Braj 0.61, Magahi 0.53, Lahnda 0.53
+12 Grierson late words, borders equal: x0.756 | other side from Hindi: Kutchi 0.81, Sindhi 0.81, Kashmiri 0.80, Punjabi 0.79, Odia 0.79, Gujarati 0.79, Haryanvi 0.77, Bengali 0.75, Maithili 0.74, Braj 0.70, Bagheli 0.70, Lahnda 0.59, Magahi 0.52
+$PY -W ignore code/border_late_control.py real  75.79s user 15.01s system 90% cpu 1:40.67 total
+22 modern late words, all languages (22 words), borders own: x1.76
+22 modern late words, all languages (22 words), borders A: x1.83e+03
+22 modern late words, all languages (22 words), borders equal: x2.76e+05
+22 modern late words, 21 surveyed languages (21 words), borders own: x1.46
+22 modern late words, 21 surveyed languages (21 words), borders A: x26.5
+22 modern late words, 21 surveyed languages (21 words), borders equal: x71.3

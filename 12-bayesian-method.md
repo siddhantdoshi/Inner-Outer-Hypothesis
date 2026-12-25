@@ -145,7 +145,7 @@ So everything depends on how easy the crossings were. Four tests, planned:
 
 **Order of work**
 1. Score the 71 borders in eight periods, **without looking at any word map.** Rules written down first. *Started: rules and shared-state scores are in `16`.*
-2. Check that the scores predict how *late* words spread (Persian loans, *cā̃dī*, *nē*). Late words cannot come from an early migration. If the scores fail here, they are not used.
+2. Check that the scores predict how *late* words spread (Persian loans, *cā̃dī*, *nē*). Late words cannot come from an early migration. If the scores fail here, they are not used. ***Done 2026-12-25: they failed (`16` section 7).** So steps 3 to 5 cannot go ahead with these scores. The next step is a model of a strong centre (`16` section 10).*
 3. Set the weights of the factors on late words only, then fix them.
 4. Put the prices in place of the learnt borders. Add dates and older texts: a form found in the middle at some date must be explained there by both stories.
 5. Recompute the odds.

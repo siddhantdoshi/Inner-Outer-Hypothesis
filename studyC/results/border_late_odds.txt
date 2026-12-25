@@ -1,0 +1,6 @@
+A, borders from all 34 late words: x7.03e+03 (7.03e+03 to 7.03e+03)
+AS, borders from all 34 late words: x2.26e+04 (2.26e+04 to 2.26e+04)
+C, borders from all 34 late words: x1.09e+07 (1.09e+07 to 1.09e+07)
+A, borders from 12 Grierson late words: x1.37e+04 (1.37e+04 to 1.37e+04)
+AS, borders from 12 Grierson late words: x1.33e+04 (1.33e+04 to 1.33e+04)
+C, borders from 12 Grierson late words: x2e+03 (2e+03 to 2e+03)

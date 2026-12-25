@@ -1,0 +1,7 @@
+odds shared A 100 beats 100 highest 58.6 second 54.3 median 0.339 over 20: 2
+odds shared C 100 beats 100 highest 22.2 second 20.2 median 0.387 over 20: 2
+odds different A 100 beats 100 highest 644 second 284 median 0.501 over 20: 6
+odds different C 100 beats 100 highest 1.05e+03 second 832 median 1.46 over 20: 21
+control 34 late 100 beats 100 highest 5.89 median 0.35 over 20: 0
+control 12 Grierson 100 beats 73 highest 2.25 median 0.55 over 20: 0
+control modern surveyed 100 beats 99 highest 41.5 median 0.82 over 20: 1
