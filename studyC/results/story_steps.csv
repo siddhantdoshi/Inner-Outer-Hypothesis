@@ -1,0 +1,205 @@
+list,meaning,one,two,saved,one_starts_with,inside,outside,side_saved
+A,twenty,1,2.0,-1.0,viṁśati,viṁśati,kōḍi,-1
+A,I,2,2.0,0.0,ahám,asmá pl. as sg.,ahám,0
+A,my,4,4.0,0.0,mhār-,mhār-,hamār-,0
+A,we,1,2.0,-1.0,asmá,ātmán,asmá,-1
+A,our,6,6.0,0.0,asmá+kara,asmá+ḍa,asmá+kara,0
+A,thou,2,2.0,0.0,tuṣmá pl. as sg.,ātmán,tuṣmá pl. as sg.,0
+A,you,2,3.0,-1.0,tuṣmá,tuṣmá,toh-,-1
+A,he,1,2.0,-1.0,sá/tá-,ō/vah,sá/tá-,-1
+A,foot,6,5.0,1.0,*padara,padga,*padara,1
+A,eye,2,2.0,0.0,ákṣi,*ḍōla,cákṣus,0
+A,mouth,1,1.0,0.0,múkha,tuṇḍa,múkha,0
+A,hair,3,3.0,0.0,kḗśa,kḗśa,cūḍa,0
+A,head,5,5.0,0.0,śíras,másta,śíras,0
+A,belly,2,2.0,0.0,*pēṭṭa,*ḍhiḍḍha,*pēṭṭa,0
+A,back,0,,,pr̥ṣṭhá,,,-9
+A,iron,1,2.0,-1.0,lōhá,lōhá,*lōhakhaṇḍa,-1
+A,silver,2,3.0,-1.0,rū́pya,*cāndī,rū́pya,-1
+A,cultivator,5,4.0,1.0,kṣḗtra,karṣa,kṣḗtra,1
+A,shepherd,5,4.0,1.0,gōpāla,gōpāla,car-,1
+A,moon,1,2.0,-1.0,jyṓtsnā,candrá,jyṓtsnā,-1
+A,fire,1,2.0,-1.0,agní,agní,bāsde,-1
+A,ass,1,2.0,-1.0,gardabhá,gardabhá,*khōtta,-1
+A,dog,5,4.0,1.0,śván,*kutta,śván,1
+A,cat,2,2.0,0.0,minnī,minnī,mārjārá,0
+A,bird,2,2.0,0.0,pakṣín,pakṣín,caṭaka,0
+A,cock,1,2.0,-1.0,kukkuṭá,kukkuṭá,*kōmba,-1
+A,father,3,2.0,1.0,pitŕ̥,pitŕ̥,*dādda,1
+A,of a father,7,7.0,0.0,n-,n-,r-,1
+A,to a father,5,5.0,0.0,k-,kh- (kakṣa),k-,0
+A,from a father,5,4.0,1.0,th-,t-,th-,1
+A,mother,6,4.0,2.0,āyikā,ambā,āyikā,2
+A,man,2,2.0,0.0,jána,lōká,jána,0
+A,woman,6,5.0,1.0,māug,baiyar,māug,1
+A,wife,14,13.0,1.0,vadhū́,vadhū́,lāḍ-,0
+A,child,5,3.0,2.0,bāla,chō-,bāla,2
+A,son,6,6.0,0.0,putrá,dīkarō,putrá,0
+A,daughter,6,3.0,3.0,duhitŕ̥,chō-,duhitŕ̥,2
+A,plural of -ā nouns,4,3.0,1.0,-ē,-n,-ē,1
+A,bull,6,5.0,1.0,balivárda,ḍhagg-,balivárda,1
+A,goat,3,3.0,0.0,chāgala,*bōkka,chāgala,0
+A,deer,2,2.0,0.0,mr̥gá,ḗṇa,mr̥gá,0
+A,good,9,8.0,1.0,caṅga,caṅga,*bhalla,2
+A,bad,3,3.0,0.0,*bura,*bhuṇḍa,*bura,0
+A,boy,4,3.0,1.0,chō-,muṇḍā,chō-,1
+A,up,5,4.0,1.0,másta,ucca,másta,1
+A,down,4,4.0,0.0,tala,khāl,tala,0
+A,near,4,3.0,1.0,pārśvá,pārśvá,lagna,1
+A,before,3,4.0,-1.0,sammukhá,ágra,sammukhá,-1
+A,behind,2,2.0,0.0,pr̥ṣṭhá,mārga,pr̥ṣṭhá,0
+A,who,2,3.0,-1.0,kaḥ punar,ká-,kaḥ punar,-1
+A,why,2,3.0,-1.0,kāh-,kyõ,kāh-,-1
+A,and,1,2.0,-1.0,anyá,ápara,anyá,-1
+A,but,1,2.0,-1.0,para,punar,para,-1
+A,go,1,2.0,-1.0,vrajati,yā́ti,vrajati,0
+A,eat,1,2.0,-1.0,jēmati,khā́dati,jēmati,-1
+A,sit,1,2.0,-1.0,upaviśati,upaviṣṭa,upaviśati,-1
+A,star,0,,,tā́rā,,,-9
+A,water,0,,,pānī́ya,,,-9
+A,house,0,,,gr̥há,,,-9
+A,high,0,,,uccá,,,-9
+A,far,0,,,dūrá,,,-9
+A,come,3,3.0,0.0,yē-,ac-,yē-,0
+A,stand,6,4.0,2.0,ūrdhvá,*khaḍa,sthitá,2
+A,give,1,2.0,-1.0,dádāti,arpáyati,dádāti,-1
+A,run,2,2.0,0.0,dhāvati,bhajyátē,dhāvati,0
+A,is,3,3.0,0.0,*acchati,hekē,*acchati,0
+A,was,6,6.0,0.0,sthitá,*acchati,sthitá,0
+A,present: he beats,2,2.0,0.0,old present,old present,-t- participle,0
+A,agent marker: he beat,2,2.0,0.0,nē,nē,lē,0
+A,"past: he beat, he went",2,2.0,0.0,no -l-,no -l-,-l-,0
+A,future,7,6.0,1.0,-iṣya-,-iṣya-,-lā,1
+C,all,1,2.0,-1.0,sakala,sárva,sakala,-1
+C,ant,3,3.0,0.0,pipīlikā,kīṭá,pipīlikā,0
+C,ashes,9,8.0,1.0,*chāyikā,*bāṇī,*chāyikā,1
+C,banana,0,,,kadala,,,-9
+C,bark,1,2.0,-1.0,valkala,challi,valkala,-1
+C,big,2,2.0,0.0,vaḍra,*ṭhūla,vaḍra,0
+C,bite,6,6.0,0.0,*cakk-,khā́dati,carv-,0
+C,black,0,,,kā́la,,,-9
+C,blood,1,2.0,-1.0,raktá,lōhita,raktá,-1
+C,bone,1,2.0,-1.0,haḍḍa,haḍḍa,ásthi,-1
+C,breast,3,3.0,0.0,hŕ̥d-,stána,hŕ̥d-,0
+C,burn,4,3.0,1.0,jválati,*saṭ-,dáhati,1
+C,cloth,3,3.0,0.0,*lugga,kárpaṭa,*lugga,0
+C,cloud,3,3.0,0.0,vārdala,ghaṭā,vārdala,0
+C,cold,3,3.0,0.0,śītalá,śītalá,jāḍya,0
+C,count,0,,,gaṇayati,,,-9
+C,cut,3,3.0,0.0,vardh-,vardh-,*kartta,0
+C,day,1,2.0,-1.0,divasá,dína,divasá,-1
+C,dirty,1,1.0,0.0,mala,ghr̥ṇā,mala,-1
+C,door,1,2.0,-1.0,dvā́ra,kapā́ṭa,dvā́ra,-1
+C,drink,1,2.0,-1.0,píbati,khā́dati,píbati,-1
+C,dry,0,,,śúṣka,,,-9
+C,earth,3,3.0,0.0,mŕ̥ttikā,mŕ̥ttikā,bhū́mi,0
+C,egg,1,2.0,-1.0,āṇḍá,āṇḍá,ḍimba,-1
+C,eggplant,2,3.0,-1.0,vātiṅgana,bhaṇṭākī,vātiṅgana,-1
+C,face,2,2.0,0.0,múkha,*anuhāra,múkha,0
+C,fear,1,2.0,-1.0,bhayá,dárati,bhayá,-1
+C,feather,3,3.0,0.0,pakṣá,piccha,skambhá,0
+C,few,1,2.0,-1.0,kiṁcid,stōká,kiṁcid,-1
+C,fight,2,3.0,-1.0,*jhagg-,*laḍ-,*jhagg-,-1
+C,fingernail,0,,,nakhá,,,-9
+C,firewood,4,3.0,1.0,kāṣṭhá,índhana,kāṣṭhá,1
+C,fish,0,,,mátsya,,,-9
+C,flower,0,,,phulla,,,-9
+C,forest,3,3.0,0.0,áraṇya,áraṇya,jaṅgala,0
+C,fruit,0,,,phála,,,-9
+C,full,1,2.0,-1.0,pūrṇá,bhr̥tá,pūrṇá,-1
+C,grass,1,2.0,-1.0,ghāsá,ghāsá,cāra,-1
+C,green,3,2.0,1.0,śyāvá,nī́la,śyāvá,1
+C,hear,4,4.0,0.0,búdhyatē,sambhār-,búdhyatē,0
+C,heart,1,2.0,-1.0,hŕ̥daya,kālēya,hŕ̥daya,-1
+C,here,4,4.0,0.0,*ittha,*yahā̃,*ittha,0
+C,hold,3,3.0,0.0,*pakkaḍ-,*jhāl-,dhárati,0
+C,horn,0,,,śŕ̥ṅga,,,-9
+C,how,2,2.0,0.0,kīdŕ̥śa,*kikk-,kīdŕ̥śa,0
+C,husband,3,2.0,1.0,gr̥há,bhártr̥,gr̥há,1
+C,in,2,2.0,0.0,abhyantara,*vicca,abhyantara,0
+C,kill,0,,,mārayati,,,-9
+C,know,1,2.0,-1.0,jānā́ti,jānā́ti,*pratyabhijānāti,-1
+C,laugh,0,,,hásati,,,-9
+C,leaf,2,3.0,-1.0,parṇá,páttra,parṇá,-1
+C,left side,3,3.0,0.0,*khabba,vā́ma,*khabba,1
+C,lie down,3,3.0,0.0,patati,svápiti,patati,0
+C,liver,0,,,kālēya,,,-9
+C,long,1,2.0,-1.0,dīrghá,lamba,dīrghá,-1
+C,many,3,2.0,1.0,ghaná,ghaná,*ḍhēra,1
+C,milk,0,,,dugdhá,,,-9
+C,monkey,1,2.0,-1.0,markáṭa,vānara,markáṭa,-1
+C,mountain,3,3.0,0.0,*ḍuṅgara,*ḍuṅgara,*ṭēkk-,0
+C,name,0,,,nā́man,,,-9
+C,narrow,3,2.0,1.0,saṁkaṭa,pattrala,*saruka,1
+C,neck,5,5.0,0.0,gala,mányā,*gicca,1
+C,new,0,,,náva,,,-9
+C,night,0,,,rā́trī,,,-9
+C,old,3,3.0,0.0,purāṇá,jūrṇá,vr̥ddhá,0
+C,person,2,2.0,0.0,jána,lōká,mā́nuṣa,0
+C,play,1,2.0,-1.0,rámatē,rámatē,*khēl-,-1
+C,pull,2,2.0,0.0,*khiñc-,*khiñc-,tānayati,0
+C,push,2,3.0,-1.0,*dhakk-,*dhakk-,*ṭhēl-,-1
+C,rain,2,2.0,0.0,mēghá,mēghá,prāvŕ̥ṣ,0
+C,red,2,2.0,0.0,raktá,raktá,tāmrá,0
+C,right side,5,4.0,1.0,*sajja,siddhá,*sajja,1
+C,road,1,1.0,0.0,vártman,*gatilla,vártman,-1
+C,roof,5,3.0,2.0,*chappara,*chappara,chādana,1
+C,root,1,2.0,-1.0,mū́la,jáṭā,mū́la,-1
+C,rope,5,5.0,0.0,raśmí,*jēvaḍī,raśmí,0
+C,rotten,2,2.0,0.0,śáṭati,śáṭati,galita,0
+C,rub,2,2.0,0.0,mr̥d-,mr̥d-,*ragg-,0
+C,salt,1,2.0,-1.0,lavaṇá,lavaṇá,mr̥ṣṭá,0
+C,sand,2,2.0,0.0,vā́lukā,vā́lukā,*rētra,0
+C,say,5,5.0,0.0,kathayati,bháṇati,kathayati,0
+C,sharp,3,3.0,0.0,tīkṣṇá,paina,cōkṣa,0
+C,short,2,2.0,0.0,nāṭa,*gaṭṭha,nāṭa,0
+C,skin,3,2.0,1.0,khalla,khalla,challi,1
+C,sleep,5,4.0,1.0,nídrā,*lēṭṭ-,nídrā,0
+C,small,4,4.0,0.0,ślakṣṇá,*nikka,ślakṣṇá,0
+C,smell,2,2.0,0.0,vāsa,vāsa,*mahakka,0
+C,smoke,1,2.0,-1.0,dhūmá,dhūmá,kuhēḍī,-1
+C,snake,1,1.0,0.0,nāgá,nāgá,sarpá,0
+C,some,2,2.0,0.0,kiṁcid,kiṁcid,stōká,0
+C,spider,0,,,markaṭa,,,-9
+C,spit,0,,,thukka,,,-9
+C,split,1,2.0,-1.0,sphāṭáyati,*cīr-,sphāṭáyati,-1
+C,stick,7,6.0,1.0,kāṣṭhá,*laṣṭi,kāṣṭhá,1
+C,stone,9,8.0,1.0,prastara,*dagga,prastara,0
+C,suck,0,,,cū́ṣati,,,-9
+C,swell,1,2.0,-1.0,śūyátē,phullati,śūyátē,-1
+C,swim,2,2.0,0.0,tarati,plav-,tarati,0
+C,tail,1,1.0,0.0,lāṅgūla,púccha,lāṅgūla,-1
+C,that,1,2.0,-1.0,sá/tá-,ō/vah,sá/tá-,-1
+C,thick,4,4.0,0.0,ghaná,*ṭhūla,ghaná,0
+C,thin,1,2.0,-1.0,durbala,pattrala,durbala,-1
+C,throw,1,,,*phēṅk-,,,-9
+C,tie,0,,,bándhati,,,-9
+C,today,0,,,adyá,,,-9
+C,tree,7,6.0,1.0,vr̥kṣá,vr̥kṣá,vána,1
+C,vomit,6,5.0,1.0,*ōkk-,vānti,*ubbak-,1
+C,walk,3,3.0,0.0,ghūm,ghūm,*ṭahal-,0
+C,warm,3,2.0,1.0,kṓṣṇa,kṓṣṇa,uṣṇá,1
+C,wash,0,,,dhāvati,,,-9
+C,wet,4,3.0,1.0,*gilla,*gilla,ārdrá,1
+C,when,2,2.0,0.0,kadā́,kṣaṇa,kadā́,0
+C,where,1,2.0,-1.0,kútra,*kahā̃,kútra,-1
+C,white,9,8.0,1.0,dhavalá,*bagga,dhavalá,1
+C,wind,0,,,vā́ta,,,-9
+C,year,1,2.0,-1.0,vatsará,varṣá,vatsará,-1
+C,yellow,2,2.0,0.0,haridrā,pītalá,haridrā,0
+C,yesterday,1,1.0,0.0,kalyá,hyáḥ,kalyá,0
+S,v>b,1,2.0,-1.0,does not,has it,does not,-1
+S,s>h end,2,2.0,0.0,has it,does not,has it,1
+S,l>r,2,2.0,0.0,does not,has it,does not,0
+S,ḷ,2,2.0,0.0,does not,does not,has it,0
+S,ṇ,2,3.0,-1.0,does not,has it,does not,0
+S,vowel lengthened,1,2.0,-1.0,does not,has it,does not,0
+S,nasal added,1,1.0,0.0,does not,has it,does not,0
+S,nt>nd,2,2.0,0.0,has it,does not,has it,1
+S,final vowel,1,2.0,-1.0,has it,does not,has it,-1
+S,cluster r,1,1.0,0.0,has it,has it,does not,0
+S,dv>b,1,2.0,-1.0,does not,does not,has it,0
+S,ḍ>ṛ,1,2.0,-1.0,does not,has it,does not,-1
+S,h lost inside,2,2.0,0.0,has it,does not,has it,0
+S,h moved,1,2.0,-1.0,does not,does not,has it,-1
+S,au>ō,2,2.0,0.0,has it,does not,has it,0

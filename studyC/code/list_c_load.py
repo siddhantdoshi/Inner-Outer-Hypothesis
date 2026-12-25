@@ -14,7 +14,7 @@ def kogan():
     return pd.DataFrame(R,columns=['no','name','code','form','cog'])
 def load():
     c=duckdb.connect('data/jambu/jambu.db',read_only=True)
-    f=c.sql("select f.ID id,lower(trim(f.Gloss)) g,f.Form form,f.Tags as tags,f.Source as srcs,l.Name v from forms f join languages l on l.ID=f.Language_ID where f.Gloss is not null and f.Source is not null").df()
+    f=c.sql("select f.ID id,lower(trim(f.Gloss)) g,f.Form form,f.Tags as tags,f.Source as srcs,l.Name v from forms f join languages l on l.ID=f.Language_ID where f.Gloss is not null and f.Source is not null order by f.ID").df()
     f['v']=f.v.replace({'Magahi (Nepal survey)':'Magahi'}); f['src']=f.srcs.str.split(r'[\[:;]').str[0].str.strip(); f=f[f.v.isin(SURVEY)]
     f['place']=f.tags.fillna('').str.findall(r'dialect:\S+').map(lambda L:[U.unquote(x.split(':')[-1]) for x in L] or ['-']); f=f.explode('place')
     keep=[any(s==a and re.search(b,p) for a,b in SURVEY[v]) for v,s,p in zip(f.v,f.src,f.place)]; f=f[keep]; f['g']=f.g.str.replace(r'\s*\(.*?\)','',regex=True).str.replace(r'^(to|a|an|the) ','',regex=True).str.strip()

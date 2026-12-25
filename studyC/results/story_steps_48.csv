@@ -1,0 +1,49 @@
+form,sure,one,two,shorter,one_starts_with,inside,outside
+A: sit (upaviśati),0.994,1,2.0,one,upaviśati,upaviṣṭa,upaviśati
+A: of a father (k-),0.994,7,7.0,same,n-,r-,n-
+A: son (*bēṭṭa),0.984,6,8.0,one,putrá,*bēṭṭa,putrá
+A: from a father (s-),0.984,5,5.0,same,th-,s-,th-
+C: tree (*pēḍa),0.98,7,8.0,one,vr̥kṣá,*pēḍa,vr̥kṣá
+A: cultivator (kr̥ṣāṇa),0.963,5,5.0,same,kṣḗtra,kr̥ṣāṇa,kṣḗtra
+A: woman (lugāī),0.955,6,5.0,two,māug,baiyar,māug
+A: stand (*ṭhāḍḍha),0.951,6,6.0,same,ūrdhvá,ūrdhvá,sthitá
+C: mountain (*pāhāḍa),0.941,3,3.0,same,*ḍuṅgara,*ḍuṅgara,*pāhāḍa
+A: he (sá/tá-),0.938,1,3.0,one,sá/tá-,ō/vah,sá/tá-
+A: future (-iṣya-),0.931,7,8.0,one,-iṣya-,-nd-,-lā
+C: when (*kab-),0.92,2,4.0,one,kadā́,*kab-,kadā́
+C: bite (*kartta),0.914,6,6.0,same,*cakk-,khā́dati,*cakk-
+A: down (nīcá),0.881,4,5.0,one,tala,nīcá,tala
+S: l>r (l between vowels became r),0.879,2,3.0,one,does not,has it,does not
+C: root (jáṭā),0.874,1,3.0,one,mū́la,jáṭā,mū́la
+A: bull (ṣaṇḍá),0.872,6,7.0,one,balivárda,balivárda,dāntá
+A: shepherd (gaḍḍara),0.87,5,6.0,one,gōpāla,*bharavāṭa,gōpāla
+A: come (āvai),0.849,3,4.0,one,yē-,ac-,yē-
+A: agent marker: he beat (nē),0.833,2,2.0,same,nē,nē,lē
+C: tail (púccha),0.819,1,1.0,same,lāṅgūla,púccha,lāṅgūla
+C: ant (*cimṭ-),0.764,3,3.0,same,pipīlikā,*cimṭ-,pipīlikā
+A: why (kāh-),0.753,2,4.0,one,kāh-,kyõ,kāh-
+A: silver (rū́pya),0.725,2,5.0,one,rū́pya,*cāndī,rū́pya
+A: bad (*bhuṇḍa),0.723,3,3.0,same,*bura,*bhuṇḍa,*bura
+C: stone (prastara),0.714,9,9.0,same,prastara,*dagga,prastara
+C: green (hárita),0.708,3,3.0,same,śyāvá,nī́la,śyāvá
+C: throw (*phēṅk-),0.705,1,,one,*phēṅk-,,
+A: near (níkaṭa),0.678,4,5.0,one,pārśvá,pārśvá,lagna
+A: wife (vadhū́),0.678,14,14.0,same,vadhū́,jánī,jōĕ
+C: old (purāṇá),0.674,3,4.0,one,purāṇá,purāṇá,vr̥ddhá
+A: who (ká-),0.666,2,4.0,one,kaḥ punar,kaḥ punar,ká-
+C: white (dhavalá),0.628,9,10.0,one,dhavalá,pāṇḍara,*bagga
+C: rotten (śáṭati),0.628,2,3.0,one,śáṭati,śáṭati,galita
+C: ashes (rakṣā),0.618,9,9.0,same,*chāyikā,khēha,*chāyikā
+C: pull (*khiñc-),0.618,2,3.0,one,*khiñc-,*khiñc-,tānayati
+A: moon (jyṓtsnā),0.612,1,3.0,one,jyṓtsnā,candrá,jyṓtsnā
+A: our (asmá+kara),0.598,6,6.0,same,asmá+kara,k- with we,jo with we
+A: fire (agní),0.569,1,3.0,one,agní,bāsde,agní
+C: forest (vána),0.562,3,4.0,one,áraṇya,jaṅgala,áraṇya
+A: before (sammukhá),0.547,3,4.0,one,sammukhá,*prathilla,sammukhá
+C: where (kútra),0.547,1,4.0,one,kútra,kútra,*kahā̃
+C: how (kīdŕ̥śa),0.528,2,3.0,one,kīdŕ̥śa,kīdŕ̥śa,*kēma
+C: here (*yahā̃),0.52,4,4.0,same,*ittha,idhar,*ittha
+C: swim (tarati),0.515,2,3.0,one,tarati,plav-,tarati
+A: far (dūrá),0.506,0,,one,dūrá,,
+"S: au>ō (a + u merged into ō (nine, hundred, who))",0.502,2,3.0,one,has it,has it,does not
+C: skin (khalla),0.501,3,4.0,one,khalla,khalla,challi

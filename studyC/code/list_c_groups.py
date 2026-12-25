@@ -87,7 +87,7 @@ G={
 'left side':[('vā́ma','n',r'b[aoe][^d]*|ba[ iy].*'),('*ḍābba','n',r'da.*'),('*khabba','n',r'kh?a.*')],
 'right side':[('ṭhīk','x',r'thik.*|tik.*|sahi|sac.*|saa|hato|xu|sayi|bes'),('dákṣiṇa','n',r'd[ae].*'),('jēmana','n',r'j.*'),('*sajja','n',r'saj.*'),('siddhá','n',r'sid.*'),('r̥jú','n',r'uj.*')],
 'when':[('kadā́','n',r'k[aeo]d.*|kelnu'),('*kab-','n',r'k[aeo]b.*'),('kṣaṇa','n',r'k[ao]kh.*')],
-'where':[('*kahā̃','n',r'ka ?a?|kah.*|keha.*|hato|kakh'),('*kittha','n',r'ki[tn].*'),('kútra','n',r'k[ou]t.*|keuth.*')],
+'where':[('*kahā̃','n',r'ka ?a?|kah.*|keha.*|hato|kakh'),('kútra','n',r'kh?[aiueo]t.*|kin.*|keuth.*')],
 'few':[('kam','L',r'ka[mk].*'),('alpa','L',r'alp|olop'),('jarā','L',r'jar.*'),('stōká','n',r't h?o.*|th?v?[oa][dr].*'),('kiṁcid','n',r'k[aiue][cn].*|kes')],
 'short':[('*choṭṭa','n',r'ch?o?[ot].*|ocho'),('*gaṭṭha','n',r'g[au]t.*|git.*'),('nāṭa','n',r'na?t.*')],
 'wet':[('*gilla','n',r'gi?l?e?.*'),('*abhyajyatē','n',r'bh?[ei].*'),('ārdrá','n',r'al.*|o[ld].*')],

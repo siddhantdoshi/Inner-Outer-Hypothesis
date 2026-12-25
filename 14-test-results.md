@@ -3,7 +3,8 @@
 *Run 2026-12-24 on the lists in `13`. The reading rules (`12` section 7, rules 9 to 17) were committed to GitHub before the first run. Belief in TWO starts at 10%.*
 
 ## In short
-- **No sign of a second migration.** Every list leans to one, by about 3 or 4 to 1. That is a mild lean, not proof.
+- **No sign of a second migration in words, endings and sounds** (lists A and S). They lean to one, by about 3 or 4 to 1. That is a mild lean, not proof.
+- **List C, the modern words, is undecided.** Its odds are x0.39. *Corrected 2026-12-25 from x0.23, which counted as leaning to one: see section 4, item 2.*
 - **No single inner-outer line fits all forms together.** Left to find one, the model could not place a single language with 80% confidence (Hindi only marks which side is called inner). *Corrected 2026-12-25: this note first said "no inner and outer groups appear". That was too strong. Taken one form at a time, a middle does appear (`15`).*
 - **Grierson's and Southworth's maps do no better than chance.** One-migration history is 6 to 10 times better at explaining the data than either map.
 - **What this rules out:** a second migration along either of those maps that is still well preserved in about 10% or more of these forms.
@@ -16,13 +17,13 @@ A number above 1 favours two migrations. The bar for a claim was 100.
 |---|---|---|---|---|
 | **A: Grierson's words and endings** | 62 | **x0.30** | 0.23 to 0.35 | 3% |
 | **A + S: with sound patterns** | 77 | **x0.24** | 0.21 to 0.30 | 3% |
-| **C: more words** (read separately) | 71 | **x0.23** | 0.21 to 0.35 | 3% |
+| **C: more words** (read separately) | 71 | **x0.39** | 0.29 to 0.62 | 4% |
 | A, only the 21 languages with surveys | 48 | x0.29 | 0.26 to 0.33 | 3% |
-| C, only the same 21 | 52 | x0.29 | 0.28 to 0.34 | 3% |
+| C, only the same 21 | 52 | x0.47 | 0.35 to 0.59 | 5% |
 
 C does not add up with A: the lists share languages and history, so the numbers must not be multiplied.
 
-**Against made-to-match worlds.** For each list, 100 one-migration worlds were invented with the same counts, gaps and borders. None passed 100. The real lists score a little higher than most of them: above 97 of 100 (A), 95 (A + S) and 91 (C). So real history has slightly more pattern than the invented kind. That could be a faint split, or just history being messier than the model.
+**Against made-to-match worlds.** For each list, 100 one-migration worlds were invented with the same counts, gaps and borders. None passed 100. The real lists score a little higher than most of them: above 97 of 100 (A), 95 (A + S), 94 (C) and 99 (C with 21 languages). So real history has slightly more pattern than the invented kind. That could be a faint split, or just history being messier than the model.
 
 **Changing the settings.** 39 variations per list: each language left out in turn, the five strongest forms left out, and seven changes to the model. The highest value anywhere is x1.0. Nothing comes near 100.
 
@@ -32,8 +33,8 @@ This is a sharper test, because the model does not have to search for the split.
 | Map | A | A + S | C | Real A + S beats |
 |---|---|---|---|---|
 | Grierson's Inner-Outer | x0.11 | x0.11 | x0.10 | 61 of 100 one-migration worlds |
-| Southworth's | x0.15 | x0.15 | x0.14 | 69 of 100 |
-| Plain east-west divide | x0.16 | x0.14 | x0.16 | 66 of 100 |
+| Southworth's | x0.15 | x0.15 | x0.13 | 69 of 100 |
+| Plain east-west divide | x0.16 | x0.14 | x0.14 | 66 of 100 |
 
 All three are ordinary scores for a world with one migration.
 
@@ -76,8 +77,9 @@ All three are ordinary scores for a world with one migration.
 
 ## 4. What went wrong along the way
 1. **Assamese had no neighbours in the first run.** Bengali is just beyond the 650 km limit, so nothing connected them. It was found after the first results and published-map scores had been seen. After linking them everything was rerun. The first run gave A x0.41, A + S x0.41 and C x0.24, so by the rules A was "undecided" then and leans to one now. The conclusion does not depend on it: neither version comes near 100. First-run files end in `_old`.
-2. **Three speed changes** to the code. Two were checked to give identical numbers. The third, the generator of matched worlds, gives the same kind of worlds, not the same ones.
-3. **The planted-migration check, the 65% case and the best-form check were added after the main result**, to find out what a "no" means.
+2. **List C depended partly on luck until 2026-12-25.** A language may have two words per meaning. When several were equally common, the order of the database rows decided. That touched 2% of cells. Now a fixed rule decides, and *kaṭhe* "where" was moved to its family. The odds went from x0.23 to x0.39. Six random orders under the old rule gave x0.18 to x0.31, so the old figure was typical of the old rule, and the new one is a little higher than any of them. Lists A and S do not use this step.
+3. **Three speed changes** to the code. Two were checked to give identical numbers. The third, the generator of matched worlds, gives the same kind of worlds, not the same ones.
+4. **The planted-migration check, the 65% case and the best-form check were added after the main result**, to find out what a "no" means.
 
 ## 5. Limits
 - **The words are a sample of everyday vocabulary, sounds and endings.** Verb endings are few. Pronominal suffixes, one of Grierson's main arguments, are not in the lists.
@@ -87,7 +89,7 @@ All three are ordinary scores for a world with one migration.
 - **Two groups with no in-between.** A gradual outer-ness, as Zoller proposes, was not tested.
 
 ## 6. What would change the answer
-1. **Older texts.** They can show whether *-l-* and the four newer edge words (`15` section 3) were ever in the middle, and when. This is the best way to see a worn-down split.
+1. **Older texts.** They can show whether *-l-* and the five newer edge words (`15` section 3) were ever in the middle, and when. This is the best way to see a worn-down split.
 2. **The arc study:** is the *-l-* arc spread or a path? Dates and contact at each border.
 3. **Forms that resist borrowing:** endings, pronouns and pronominal suffixes, gathered for all languages by the same questions.
 

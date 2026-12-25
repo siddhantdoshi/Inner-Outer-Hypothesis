@@ -49,6 +49,23 @@ What follows from this:
 | **100 (the bar for a claim)** | **92%** |
 | 1000 | 99% |
 
+### How one probability is worked out: "sit"
+**Step 1. The map.** 31 languages are known. 15 have *bais-*, 16 do not.
+
+**Step 2. Score every possible boundary.** There are 3,002 ways to cut the map into two sides and 5,223 ways to draw a middle. On one side of a boundary about 80% of the languages should have the word, on the other about 20%. For each boundary, work out the chance of getting exactly this map. Then average over all boundaries of the same shape.
+
+| Shape | Chance of exactly this map |
+|---|---|
+| No boundary | 1 in 9.6 billion |
+| One side against the other | 1 in 1.6 billion |
+| Middle against edges | 1 in 7.6 million |
+
+**Step 3. Compare.** All three are tiny, as any exact map is. Only the ratios matter. The shapes start equal, so the middle ends with 99.4%.
+
+**Step 4. The boundary itself.** Each boundary keeps its share of the weight. The best one has 16%, the best twenty 77%. Adding up the weight of those that put a language outside gives its chance of being outside. That is the shaded strip on the map.
+
+**This says only what shape the map has, not why.** One or two migrations is a separate calculation (above): all forms together must follow *one* hidden split. "Sit" fits that badly (x0.02), the old future in *-h-, -s-* well (x19). Together the 62 forms give x0.30.
+
 ## 4. How older texts change the strength
 Your rule holds: finding the form in an old in-between language weakens it, and not finding it strengthens it more the further back we look. The two are far from equal.
 - **Found:** close to decisive. The middle had it, so *R_f* falls towards 0 and the form drops to its floor.
@@ -161,6 +178,9 @@ Siddhant asked for the lists and maps to be built without further simulations. T
 18. **Every form gets its own boundary,** fitted from that form alone, with its uncertainty, and a shaded map. Forms are not sorted by anyone's published groups.
 19. **Every form whose own boundary is middle against edges gets an explanation without a second migration,** with the evidence for it and how far it can be trusted. If there is none, the form is listed as open.
 20. **Starting belief and bar** (rule 10, and the 10% start) are under review: together they count the burden of proof twice (`14` section 3). Until Siddhant decides, both are reported.
+21. **Both stories for every form** (Siddhant's idea). Each form in rule 19 is explained with one migration and with two, on its own boundary. The steps are counted by one rule (`15` section 4), and the form favours the shorter story. A tie favours neither. *This is a second opinion, not part of the odds: it uses the same maps, so it must not be multiplied in.*
+22. **An explanation must fit its heading.** Each heading has a rule in numbers, and `form_explanations.py` stops if an entry breaks it.
+23. **Ties between equally common words** in List C go to a word shared with other languages, then by alphabet (`14` section 4).
 
 ## 8. What remains
 | Step | What | Depends on |
@@ -168,7 +188,7 @@ Siddhant asked for the lists and maps to be built without further simulations. T
 | A | ~~Build the rule-chosen list and its three-state maps~~ **Done** (`13`): 62 forms, 31 languages | |
 | A2 | ~~Add more forms~~ **Done** (`13`): 15 sound patterns (List S), 71 more words (List C) | |
 | B | ~~Run questions 1, 2 and 3a~~ **Done** (`14`): leans mildly to one migration, no single line fits all forms | |
-| B2 | ~~A boundary, a shaded map and an explanation for each form~~ **Done** (`15`): 48 forms are middle against edges, 4 words stay open | |
+| B2 | ~~A boundary, a shaded map and an explanation for each form~~ **Done** (`15`): 48 forms are middle against edges; 5 newer words sit on opposite edges | |
 | C | Search older texts of the in-between languages, Vedic and Ashokan first. Start with the past *-l-*, the future *-lā*, *chāī* "ashes", *pahāṛ* and *jaṅgal* (`15` section 3) | can start now |
 | D | Arc study: dates and contact for each border, starting with the *-l-* past | can start now |
 | D2 | A list of forms that resist borrowing: verb endings, pronouns, pronominal suffixes | can start now |

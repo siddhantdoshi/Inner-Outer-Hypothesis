@@ -152,7 +152,7 @@ So the earlier statement that about 100 forms are enough was too optimistic (`12
 | Check | Result | Verdict |
 |---|---|---|
 | Same word or different word? | Agrees with Kogan on 93.0% of 1,581 pairs, with Turner on 94.8% of 17,406 | Good |
-| Do the two kinds of source agree? (nine languages are in both) | Same answer in 81% of 262 cells; Maithili only 58%. Kogan alone has the word 32 times, the surveys alone 18 | **Problem:** the ten languages taken from lists are mostly along the rim of the map |
+| Do the two kinds of source agree? (nine languages are in both) | Same answer in 82% of 262 cells; Maithili only 58%. Kogan alone has the word 30 times, the surveys alone 18 | **Problem:** the ten languages taken from lists are mostly along the rim of the map |
 | Have languages moved to Hindi's word since about 1900? | See below | **Problem** |
 
 **The Hindi shift.** 27 meanings are in both Grierson and today's surveys, for 20 languages. Of 102 cases where a language had a different word from Hindi around 1900, 44% now have Hindi's word. For comparison, 9% of the 335 that matched Hindi no longer do.
@@ -175,7 +175,7 @@ So the earlier statement that about 100 forms are enough was too optimistic (`12
 |---|---|---|
 | A | Agrees with Turner on 94% of pairs; endings unchecked | One answer per language, from around 1900 |
 | S | Agrees with Turner's spellings in 94% of cells | Few test words per sound |
-| C | Agrees with Kogan on 93% and Turner on 95% of pairs | Two kinds of source agree in only 81% of cells |
+| C | Agrees with Kogan on 93% and Turner on 95% of pairs | Two kinds of source agree in only 82% of cells |
 | B | Origin labels are Turner's | **Low.** What a language "has" follows how well it was recorded |
 
 A single coloured area can be wrong. Patterns over many forms are safer. The language areas themselves are approximate (`15` section 6).

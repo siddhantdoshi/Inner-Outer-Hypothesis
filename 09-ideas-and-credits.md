@@ -84,7 +84,10 @@
 | Read "two" as inner-outer only if the split has that shape; compare with one-migration worlds matched to the real lists; plant a known second migration to see what a "no" can rule out | Claude | Used in `14` |
 | **Each form should get its own boundary from the data, not be sorted by Grierson's or Southworth's map** | You | Claude had sorted forms by Grierson's groups in `14`. Redone in `15`, where a middle does appear |
 | **Shaded maps, so a reader can see at once whether a form is inner-outer** | You | `15` section 6 |
-| **"No evidence for a second migration" is not enough: explain why each inner-outer form is spread as it is** | You | 48 explanations in `15`; four words stay open |
+| **"No evidence for a second migration" is not enough: explain why each inner-outer form is spread as it is** | You | 48 explanations in `15` |
+| **Explain each map with one migration and with two; the form favours the simpler story** | You | `15` section 4. One is shorter for 31 forms, two for 1, 16 tie |
+| **Many explanations did not fit their heading** (*dhaulā* "white") | You | All 48 rewritten. Headings now have rules that code checks |
+| **Marwari *kaṭhe* "where" may come from *kutra*** | You | It had been left out of that family by mistake. Fixing it uncovered a second fault in List C (`14` section 4) |
 | **Is a 10% start too low, and where does 100 to 1 come from?** | You | Both were Claude's picks and count the burden of proof twice (`14` section 3) |
 | Compare each form with invented patchy forms; ask whether the middle or the edges share it; look for *new* words on opposite edges | Claude | `15` sections 2 and 3 |
 | Successive waves can overwrite earlier ones and leave false links | Claude | (standard) |
@@ -145,4 +148,6 @@
 | The simulator "works differently from the model" | Claude | True only for ordinary forms |
 | About 100 forms are enough to detect a modest second migration | Claude | Came from the flawed model; with 100 forms it is found 3 times in 10 |
 | Nimadi and Magahi are missing from Grierson's list | Claude | Filed under other names; both are in |
+| "The edges share nothing" in the marker "of" | Claude | Bengali, Odia, Assamese and Marwari share *-r* |
+| List C "leans to one" | Claude | Undecided once ties were broken by a fixed rule |
 | Gujarati *orḍo* as a deśī word (Turner 2550) | The source you pasted | Turner has it under Sanskrit *apavaraka* (450) |

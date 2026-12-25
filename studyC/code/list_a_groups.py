@@ -73,7 +73,7 @@ G=[
 ('house',[51],[('makān','L',r'makan'),('gr̥há','n',r'gh.*|gara|kar|grh')]),
 ('high',[104],[('uccá','n',r'uc.*|unc.*')]),
 ('far',[108],[('dūrastha','L',r'durasth'),('dūrá','n',r'd+u.*')]),
-('come',[121],[('ās-','n',r'as|ah|es|ac'),('āvai','n',r'a.*')]),
+('come',[121],[('ās-','n',r'as|ah|es'),('ac-','n',r'ac'),('yē-','n',r'y.*'),('āvai','n',r'a.*')]),
 ('stand',[122],[('*khaḍa','n',r'kh.*'),('ūrdhvá','n',r'u.*'),('*ṭhāḍḍha','n',r'thar.*'),('sthitá','n',r'thi.*')]),
 ('give',[124],[('dádāti','n',r'd.*'),('arpáyati','n',r'ap')]),
 ('run',[125],[('*dravaḍati','n',r'd(a|au|o|e|ay)u?[rd]|dhod'),('bhajyátē','n',r'bh.*|paj+'),('dhāvati','n',r'dh?av')]),

@@ -2,12 +2,12 @@
 import sys,re,numpy as np,pandas as pd; sys.path.insert(0,'code'); from list_columns import COL; from list_c_groups import G,DOUBT,assign,simp; from list_c_load import load,MEAN,SURVEY
 V=list(COL)
 def words(x,m):
-    """rows of one variety and meaning -> (set of native groups, doubtful?)"""
+    """rows of one variety and meaning -> (set of native groups, doubtful?). Equal shares: a shared word before a one-off, then by alphabet (until 2026-12-25 the order of database rows decided; 2% of cells)"""
     x=x[~x.form.isin(['?','','-'])]; a=[(p,)+assign(m,f,c) for p,f,c in zip(x.place,x.form,x.cog)]; a=[t for t in a if t[2]!='x']
     if not a: return None
     n=len({t[0] for t in a}); sh={}; 
     for i,(p,r,k) in enumerate(a): sh.setdefault((r if not r.startswith('alone') else 'alone '+simp(r[7:]),k),[set(),i])[0].add(p)
-    o=sorted(((len(s)/n,-i,r,k) for (r,k),(s,i) in sh.items()),reverse=True); top=[t for j,t in enumerate(o[:2]) if j==0 or t[0]>=1/3]
+    o=sorted(((len(s)/n,i,r,k) for (r,k),(s,i) in sh.items()),key=lambda t:(-t[0],t[2].startswith('alone'),t[2],t[3])); top=[t for j,t in enumerate(o[:2]) if j==0 or t[0]>=1/3]
     return {r for _,_,r,k in top if k=='n'},any(k=='?' for *_,k in top)
 def cells(d,kinds=('survey','kogan','wikt')):
     x=d[d.kind.isin(kinds)]; return {m:{v:w for v,g in y.groupby('v') if (w:=words(g,m))} for m,y in x[x.meaning.isin(G)].groupby('meaning')}

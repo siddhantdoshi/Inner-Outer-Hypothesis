@@ -1,63 +1,81 @@
-"""One explanation without a second migration for every form whose own boundary is middle-against-edges (chance >= 50%). Written by hand from edge_words.csv, form_history.txt (Turner's records of old and modern languages) and the forms themselves. Shape and place are filled in from form_shapes.csv.
-Kinds: old = middle took a new word, edges kept the old one | many = middle shares a new word, edges have many different ones | kept = middle kept the old word, edges changed each in its own way | two = two old words, areas settled differently | open = a word without old records sits on opposite edges
-Trust: good = old records back it | fair = the pattern fits but nothing is dated | weak = shape or word history is shaky"""
-import pandas as pd; from collections import Counter
-T='''A: sit|old|good|All 15 outside languages have *bais-*, the plain Sanskrit verb. The middle has *baiṭh-*, built on its past participle ("seated").|*bais-* is still in Hindi and Bhojpuri dictionaries, Old Marwari and Old Maithili.
-A: he|old|good|Edges keep Sanskrit *sa/ta-* (*se, to*). The middle switched to the pointing word *vah, ū* ("that one").|*so* "he" in Old Awadhi, Hindi, Marwari, Kumaoni.
-A: silver|old|good|Edges keep *rūpā*. The middle took *cā̃dī*, which first meant "moonlight".|*rūpā* in Hindi, Punjabi, Marwari, Kumaoni; *rūpa* in Old Awadhi.
-A: moon|old|good|Most languages keep *cā̃d*. Awadhi and the hills use *jūn*, which first meant "moonlight".|*cā̃d* in Old Awadhi, Garhwali, Nepali. *Jūn* also turns up in Kashmiri and Assamese, so it follows the Himalaya: one for the arc study.
-A: son|old|good|Edges keep *putra* (*pūt*). The middle took *bēṭā*.|*pūt* in Hindi, Awadhi, Bhojpuri, Bengali, Odia.
-A: far|old|weak|*dūr* almost everywhere. Four neighbours answered with four other words.|*dūr* in Old Awadhi, Kumaoni, Nepali. Shape is a coin toss (51%).
-A: before|old|fair|*āgē* almost everywhere. Three Bihar languages took *sāmnē*-type words.|*āgai* in Old Maithili. A Bihar patch, not a centre.
-S: l>r|old|fair|A sound change, *l* to *r* between vowels, that spread through Awadh and Bihar. Edges keep the older *l*.|Sindhi and Kutchi have it too, probably separately.
-C: where|old|fair|The middle built *kahā̃*. Marathi, Odia, Bengali, Assamese and Dogri keep forms of Sanskrit *kutra*.|No record of *kutra* in the middle.
-C: when|old|good|The middle built *kab* on the model of *ab* "now". Ten edge languages keep Sanskrit *kadā*.|Turner derives *kab* this way. No record of *kadā* in the middle.
-C: here|old|fair|Edges keep *ettha*, the Pali and Prakrit word (*itthe, ethe*). The middle has *yahā̃*.|*ithā̃* "hither" in Kumaoni.
-C: root|old|good|The middle took *jaṛ*, first "matted hair, fibrous root". Four edge languages keep Sanskrit *mūla*.|*mūl* in Hindi and Kumaoni, *mūri* in Old Awadhi.
-C: stone|old|good|*pātthar* almost everywhere. Rajasthan and Malwa took *bhāṭā*.|*pātharī* "precious stone" in Old Marwari. A western patch, not a centre.
-C: ant|old|fair|The middle shares *cī̃ṭī*, "pincher". Odia, Bengali and Dogri keep Sanskrit *pipīlikā*.|Only 8 outside languages known.
-C: skin|old|fair|Edges keep *cām*. The middle took *khāl*, first "leather".|*cām* survives in Hindi, Kumaoni and Punjabi, but only as "hide, leather".
-A: of a father|many|good|The middle has *k-*. Edges have *jo* (Sindhi), *no* (Gujarati), *cā* (Marathi), *dā* (Punjabi), *r* (Bengali). Sanskrit had an ending here. Each region built its own marker after that ending wore away.|The edges share nothing, so there is nothing for an outer group to have brought.
-A: from a father|many|good|Same story: *sē, sū̃* in the middle, 14 different answers outside.|Sanskrit used an ending.
-A: our|many|fair|*hamār-* is "we" plus the same *k-/kar-* marker as "of a father", so it follows that map.|Not an independent witness.
-A: agent marker: he beat|many|good|A late marker of Braj, Bundeli, Haryanvi and Hindi.|A late form: Beames could trace it back only to the 1600s. Gujarati and Marathi are unknown here, though both have a similar marker.
-A: cultivator|many|fair|The middle shares *kisān*. Almost every edge language has its own word.|Names of jobs change with land systems and trade.
-A: shepherd|many|fair|The middle shares *gaḍariyā*, from *gaḍḍara* "sheep". Edges say "sheep-keeper" in their own words, or use a caste name (*rabārī*).|*gaḍḍarī* "sheep" is in Prakrit.
-A: woman|many|fair|*lugāī* in and around Rajasthan and Braj, probably from *log* "people". Edges have about nine other words.|Polite words for women are replaced often.
-A: bull|many|fair|The middle shares *sā̃ṛ*. Edges have nine or more words.|The older *balad* "ox" survives on both sides.
-A: bad|many|weak|*bhū̃ḍā* in three neighbours only. Nearly every language has its own word.|Too small a patch to mean much.
-A: why|many|fair|*kāhe* in the middle. Edges each join "what" with "for" in their own way.|*kyõ* covers the west, including Hindi.
-C: bite|many|fair|The middle stretched *kāṭ-* "cut" to mean "bite". Edges have about nine other verbs.|*kāṭ-* "cut" itself is known everywhere.
-C: throw|many|fair|*phēṅk-* covers the middle. Edges have seven other verbs.|No old record of *phēṅk-*, so it looks recent.
-A: fire|kept|good|Everyone had *āg*. Edges replaced it one by one: *devtā* "god" (Gujarati), *ṭāḍho* "cool" (Kutchi), *vistav* (Marathi), *nār* (Kashmiri). Some of these look like ways of not naming fire.|*āgi* in Old Gujarati, Old Marathi and Old Bengali.
-A: come|kept|good|Everyone had *āv-*. Edges now use three different verbs: *ac-* (Sindhi, Kutchi), *ās-* (Bengali, Odia, Assamese), *yē-* (Marathi, Konkani).|*āvai* in Old Bengali and Old Gujarati.
-A: near|kept|good|*niyar, nēṛē* from Sanskrit survives in a northern belt. Edges have 14 one-off words.|Recorded in Old Bengali, Odia, Gujarati, Kashmiri.
-A: future|kept|good|The middle keeps the Sanskrit future in *-h-/-s-*. So do Gujarati and Lahnda, far away. Others built new futures: *-b-*, *-gā*, *-lā*, *-nd-*.|Edges share no single marker. See *-lā* below.
-A: wife|kept|weak|*bahū* means "wife" in the west. Elsewhere it survives as "bride, daughter-in-law".|A shift of meaning, not of word.
-S: au>ō|kept|weak|The middle keeps *au* (*nau*). Edges have *ō* (*nō*).|A simple change that can happen many times. Shape is a coin toss (50%).
-C: how|kept|fair|*kais-* continues a Sanskrit word, also in Marathi and Konkani. Other edges built their own.|
-C: green|kept|weak|*harā* continues a Sanskrit word. Sindhi, Kutchi, Lahnda and Odia have *sāvā*-type words.|Unknown for 11 languages.
-C: tree|kept|good|*rūkh* survives in the west, and also in Nepali, Chhattisgarhi and Konkani. Others took *pēṛ, gāch, jhāṛ*.|In Ashoka's inscriptions and Prakrit. Scattered survivors of a word once found everywhere.
-C: white|kept|good|*dhaulā* survives in the middle-west, and also in Assamese, Odia, Konkani and Kutchi.|In Old Awadhi, Old Gujarati and Prakrit.
-C: rotten|kept|fair|*saṛ-* continues a Sanskrit verb. Edges have five other words.|Unknown for 11 languages.
-C: pull|kept|fair|*khī̃c-* is in Prakrit and once reached the edges. Edges now use five other verbs, and the east *ṭān-*.|Recorded in Odia, Punjabi and Kutchi.
-A: stand|two|good|Three regions, three words: *ṭhāṛh-* (middle and east), *ūbh-* (west and Marathi), *khaṛ-* (north-west).|Turner records the first two on nearly every side.
-A: down|two|fair|*nīce* and *tale* are both Sanskrit words, and both are known nearly everywhere.|*tara* in Old Awadhi, *talai* in Old Marwari.
-A: who|two|weak|*ke, ko* and *kaun* are both old. Old Awadhi and Old Marwari had both.|A Bihar patch, not a centre.
-C: tail|two|fair|*pū̃ch* and *nēgur* are both Sanskrit words. Four edge languages settled on the second.|*pū̃ch* "tail" is recorded in Kashmiri, Odia and Old Marathi, so it was at the edges too.
-C: old|two|good|*purānā* and *jūnā* are both old. Gujarati, Marathi and Malwa prefer *jūnā*.|Gujarati and Marathi have both. A western patch, not a centre.
-C: swim|two|fair|*tar-* and *paũr-* are both old. Bihar and its neighbours prefer *paũr-*.|*tar-* is recorded in Odia ("cross") and Nepali ("cross, swim"). An eastern patch.
-C: mountain|open|weak|*pahāṛ* almost everywhere, but it has no old record at all. Rajasthan and Malwa use *ḍū̃gar* and *bhākhar*. Either *pahāṛ* spread late and missed Rajasthan, or Rajasthan changed.|First dates of *pahāṛ* in old texts would settle it.
-C: ashes|open|weak|The middle has *rākh*, already in Prakrit. Sindhi, Lahnda, Bengali and Assamese share *chāī*. Other edges have *chār* and *suāh*.|*chāī* may come from the older *chār*, or be an old word lost in the middle.
-C: forest|open|fair|*ban* survives in Bihar and Awadh. *jaṅgal*, first "dry scrub", took over on both sides.|*ban* "forest" is recorded in Punjabi, Kashmiri and Assamese, so *jaṅgal* spread late. It is the Hindi-Urdu word.'''
-K={'old':'Middle took a new word, edges kept the old one','many':'Middle shares a new word, edges have many different ones','kept':'Middle kept the old word, edges changed each in its own way','two':'Two old words, areas settled differently','open':'Not settled: a word without old records on opposite edges'}
-s=pd.read_csv('results/form_shapes.csv'); s=s[s.middle>=.5]; key=lambda f:'S: '+f[3:].split(' (')[0] if f[0]=='S' else f.rsplit(' (',1)[0] if f.count('(')==1 else f.split(' (')[0]
-d=pd.DataFrame([l.split('|') for l in T.split('\n')],columns='key kind trust explanation evidence'.split()); s['key']=s.form.map(key); d=d.merge(s,on='key',how='outer',indicator=True); assert (d._merge=='both').all(),d[d._merge!='both'][['key','_merge']]
-C=['Braj','Kannauji','Bundeli']; d['centre']=(d[C]<.5).sum(1)>=2; d['shared_by']=d.outside_has.map(lambda v:'edges' if v>=.5 else 'middle'); d['order']=d.kind.map(list(K).index); d=d.sort_values(['order','middle'],ascending=[True,False])
-d[['form','middle','shared_by','centre','kind','trust','explanation','evidence']].to_csv('results/form_explanations.csv',index=False)
-if __name__=='__main__':
-    print(Counter(d.kind),Counter(d.trust)); print('patch covers the centre (Braj, Kannauji, Bundeli):',d.centre.sum(),'of',len(d),'| not:',', '.join(d[~d.centre].key))
-    with open('results/form_explanations.md','w') as f:
-        for k,n in K.items():
-            x=d[d.kind==k]; f.write(f'\n### {n} ({len(x)})\n| Form | Sure of shape | What happened | Records and doubts | Trust |\n|---|---|---|---|---|\n')
-            for r in x.itertuples(): f.write(f'| **{r.key[3:].replace("agent marker: he beat","he beat (*nē*)").replace("l>r","l became r").replace("au>ō","au became ō")}** | {int(r.middle*100)}% | {r.explanation} | {r.evidence} | {r.trust} |\n')
+"""Both stories for every form whose own boundary is middle-against-edges (chance >= 50%): what one migration has to assume, what two have to assume. Text by hand; everything countable is filled in and CHECKED by code:
+- the map column (how many languages inside and outside the form's own boundary have each word) comes from the data;
+- each heading has a rule, and the script stops if an entry breaks the rule of its heading;
+- steps and the shorter story come from story_steps.py.
+Rules. I, O = share of the known languages inside / outside that have a word; M = middle word, E = edge word.
+ edges   E is old, O(E) >= 1/2 and at least 1.5 x I(E); M covers I >= 60% and at least 1.5 x O(M)
+ newmid  M has no old record in this sense, I >= 60%, O <= 25%; no other word covers more than half of the outside
+ oldmid  M has an old record, I >= 60%, O < 1/3; no other word covers more than half of the outside
+ patch   at most 8 languages inside; E covers O >= 60% and at most half of the inside
+ both    some word covers at least 1/3 of the inside AND of the outside, and the boundary separates it poorly
+ change  the outside shares a NEW form (O >= 60%, I <= 25%)"""
+import sys; sys.path.insert(0,'code'); import pandas as pd,story_steps as Q; from form_shapes import NM; from collections import Counter
+K={'edges':'The edges share an old word. The middle settled on another one','newmid':'The middle shares a newer word. The edges have several others','oldmid':'The middle keeps an old word. The edges have several others','patch':'Not inner-outer: one small area has its own word, nearly everyone else agrees','both':'Not inner-outer: the same words are common inside and outside','change':'The edges share a new form'}
+RULE={'edges':'Checked: the old word covers at least half of the edges and is at least 1.5 times as common there as in the middle.','newmid':'Checked: the middle word covers at least 60% of the middle and at most a quarter of the edges, and no other word covers more than half of the edges.','oldmid':'Checked: as above, but the middle word is recorded in Sanskrit or Prakrit with this meaning.','patch':'Checked: at most 8 languages inside, and one word covers at least 60% of the rest.','both':'Checked: at least one word covers a third or more on both sides.','change':'Checked: the new form covers at least 60% of the edges and at most a quarter of the middle.'}
+# list: meaning | heading | trust | M in the data ; how to write it | E in the data ; how to write it | one migration | two migrations
+T='''A: sit|edges|good|upaviṣṭa;baiṭh-|upaviśati;bais-|Everyone said *bais-*. The middle built *baiṭh-* from the word for "seated", and it spread there.|The outer group said *bais-*, the inner *baiṭh-*. But *bais-* is also in Old Marwari and Hindi, so both groups had it.
+A: he|edges|good|ō/vah;vah, ō|sá/tá-;se, to|Everyone said *so/se*. The middle began to use "that one" (*vah*) for "he". It also reached Sindhi, Bengali and Nepali.|The inner group never said *so*. But *so* is in Old Awadhi, Hindi and Marwari.
+A: silver|edges|good|*cāndī;cā̃dī|rū́pya;rūpā|Everyone said *rūpā*. *Cā̃dī*, first "moonlight", became the word for silver in the middle and still spreads.|The inner group brought *cā̃dī*. But *rūpā* is recorded in Hindi, Punjabi, Kumaoni and Old Awadhi.
+A: son|edges|good|*bēṭṭa;bēṭā|putrá;pūt|Everyone said *pūt*. *Bēṭā*, already in Prakrit, became the everyday word in the middle.|The inner group brought *bēṭā*. But a third of the middle still has *pūt*, and *bēṭā* is recorded in Sindhi, Bengali and Assamese.
+C: root|edges|good|jáṭā;jaṛ|mū́la;mūl|Everyone said *mūl*. *Jaṛ*, first "matted hair", took over in the middle and beyond.|The inner group brought *jaṛ*. But *mūl* is in Hindi, Punjabi and Old Awadhi (*mūri*).
+C: when|edges|fair|*kab-;kab|kadā́;kadõ, kadhī|Everyone had a form of Sanskrit *kadā*. The middle rebuilt it as *kab*, to match *ab* "now" (Turner).|The outer group kept *kadā*. That is an ordinary Sanskrit word, so keeping it says nothing about a group. Haryanvi has both.
+C: where|edges|fair|*kahā̃;kahā̃|kútra;kitthe, kaṭhe, kothāe, kuṭhe|Prakrit had both *kuttha* (from *kutra*) and *kahiṃ*. The middle settled on the second.|The outer group brought *kutra*. But villages in Braj and Bundelkhand still say *kite, kithe*, and Chhattisgarhi *katī*.
+C: here|edges|fair|*yahā̃;yahā̃|*ittha;itthe, aṭhe, eṭhi|The same pair as "where": Prakrit had both *ettha* and *iha*, and the middle settled on the second.|The outer group brought *ettha*. But Gujarati and Konkani have the middle's word. Shape is a coin toss.
+C: tail|edges|fair|púccha;pū̃ch|lāṅgūla;nēgur|Sanskrit and Prakrit had both words. Four separate edge areas settled on *nēgur*, everyone else on *pū̃ch*.|The outer group brought *nēgur*. Equally short. But *pū̃ch* is also recorded in Kashmiri, Odia and Old Marathi.
+S: l>r|edges|fair|has it;l > r|does not;l stays|Everyone had *l*. In Awadh and Bihar it became *r*, and neighbours picked it up. Sindhi and Kutchi did the same on their own.|The inner group brought *r*. But Hindi, Haryanvi and the hills, also "inner", keep *l*.
+A: of a father|newmid|good|k-;kā, kō, ke|r-;-r|The Sanskrit ending wore away and each area built a new marker. Prakrit *kēra* "belonging to" gave *k-*, and probably also the *-r* of Bengali, Odia, Assamese, Marwari and Malvi.|The outer group would need a marker of its own. The edges have five: *jo, no, cā, dā, -r*. Only *-r* occurs on two sides, and it comes from the same word as *k-*.
+A: from a father|newmid|fair|s-;sē, sū̃|th-;thī, thū̃, ṭhāru|Same story: *sē* spread in the middle, and the edges built about a dozen markers.|The outer group brought *th-*: Gujarati *thī*, Lahnda *thū̃*, Odia *ṭhāru*. These are three places, but only 3 of 18 languages.
+C: tree|newmid|good|*pēḍa;pēṛ|vr̥kṣá;rūkh|Everyone said *rūkh* (Ashoka's inscriptions). *Pēṛ* spread in the middle, *gāch* in the east, *jhāṛ* in the west. *Rūkh* is left in four separate places.|The outer group kept *rūkh*. But it is also in Awadhi, Bhojpuri and Hindi, and most edges have something else.
+A: woman|newmid|fair|lugāī;lugāī|māug;māugī|*Lugāī*, probably from *log* "people", spread around Rajasthan and Braj. Polite words for women change often. *Māugī* is an old word left over in the east.|The outer group brought *māugī*. **The only form of the 48 where this is shorter.** But the word is in Prakrit, and only in the east.
+A: stand|newmid|good|*ṭhāḍḍha;ṭhāṛh-|ūrdhvá;ūbh-|Everyone could say *ūbh-*, from Sanskrit "upright": it is recorded in Hindi, Nepali, Odia and Assamese. Then *ṭhāṛh-* spread in the middle and *khaṛ-* in the north-west.|The edges would need one word. They have two, in two blocks: *ūbh-* in the west, *khaṛ-* in the north-west.
+C: bite|newmid|fair|*kartta;kāṭ-|carv-;cāb-|The middle stretched *kāṭ-* "cut" to mean "bite". The edges use other verbs.|The outer group would need a verb of its own. It has at least five.
+A: shepherd|newmid|fair|gaḍḍara;gaḍariyā|car-;carvāhā|The middle made *gaḍariyā* from *gāḍar* "sheep". The edges made their own words for "sheep-keeper", or use a caste name.|Nothing shared at the edges to bring. *Gāḍar* itself is recorded in Kutchi, Gujarati and Odia.
+A: agent marker: he beat|newmid|good|nē;nē|lē;lē|*Nē* is a late marker, traced only to about the 1600s (some say 1400).|Far too late for any migration. Gujarati and Marathi are unknown here, though both have a similar marker.
+C: ant|newmid|fair|*cimṭ-;cī̃ṭī|kīṭá;kīṛī|Everyone had Prakrit *kīḍī* or *pipīlikā*. The middle made *cī̃ṭī*, "pincher".|The outer group kept the old words. But *kīṛī* "ant" is also in Hindi and Braj. Only 8 edge languages known.
+A: why|newmid|fair|kāh-;kāhe|kyõ;kyõ|Every area joined "what" and "for" in its own way. *Kāhe* spread in the middle, *kyõ* in the west.|The edges would need one word. *Kyõ* is one connected western block, including Hindi.
+C: throw|newmid|fair|*phēṅk-;phēṅk-|;|*Phēṅk-* has no old record and covers everything between the edges. It looks like a late spread.|Nothing shared at the edges: every one has its own verb.
+A: our|newmid|fair|asmá+kara;hamār|asmá+ḍa;asāḍā|"We" plus the marker of "of a father", so it follows that map.|As for "of a father". Not a separate witness.
+A: bad|newmid|weak|*bhuṇḍa;bhū̃ḍā|*bura;burā|Nearly every language has its own word. Three neighbours share *bhū̃ḍā*.|*Burā* is in three separate places, but it is recorded almost everywhere. Too small a middle to mean much.
+A: cultivator|oldmid|fair|kr̥ṣāṇa;kisān|kṣḗtra;khetī-|*Kisān* continues Sanskrit *kṛṣāṇa* "ploughman". The edges use their own words for farm work.|Nothing shared at the edges. Names of jobs also change with land systems.
+A: bull|oldmid|fair|ṣaṇḍá;sā̃ṛ|balivárda;balad|*Sā̃ṛ* is in Prakrit and is recorded in Gujarati, Punjabi and Lahnda. The edges now use other words.|The outer group brought *balad*. But that is recorded everywhere, including Hindi and Awadhi.
+A: down|oldmid|fair|nīcá;nīce|tala;tale|Both words are old. The middle prefers *nīce*, half of the edges *tale*.|The outer group brought *tale*. But a third of the middle has it too, and it is in Old Awadhi.
+A: future|oldmid|fair|-iṣya-;-ih-, -s-|-lā;-lā|Everyone had the Sanskrit future. It is left in the middle, Gujarati and Lahnda. Elsewhere it wore away and was rebuilt as *-b-, -gā, -lā, -nd-*.|The outer group brought *-lā*: Marathi, Rajasthan and the hills. **The best lead for two migrations**, but Gujarati, Sindhi, Bengali, Odia and Assamese lack it.
+A: come|oldmid|good|āvai;āv-|yē-;yē-|All four verbs come from Sanskrit. *Āv-* was once at the edges too (Old Bengali, Old Gujarati).|The outer group would need one verb. The edges have three: *yē-* (Marathi, Konkani, Kashmiri), *ās-* (the east), *ac-* (Sindhi, Kutchi). *Yē-* is in Prakrit.
+C: green|oldmid|fair|hárita;harā|śyāvá;sāvā|*Harā* was everywhere: it is recorded in Sindhi, Gujarati and Odia.|The outer group brought *sāvā* (first "dark"). But it is sure only in Sindhi, Kutchi and Lahnda, which are neighbours. Odia *sagua* is doubtful, and 11 languages are unknown.
+A: near|oldmid|good|níkaṭa;nēṛē, niyar|lagna;lag|*Nēṛē* was everywhere: it is recorded in Old Bengali, Odia, Gujarati and Kashmiri. The edges replaced it, each with its own word.|Nothing shared at the edges to bring.
+A: wife|oldmid|weak|vadhū́;bahū|māug;māug|*Bahū* is everywhere, but means "son's wife" at the edges and "wife" in the west. The word did not move, its meaning did.|Nothing shared at the edges to bring.
+C: rotten|oldmid|good|śáṭati;saṛ-|galita;gal-|*Saṛ-* was everywhere: it is recorded in Sindhi, Marathi, Odia and Bengali.|Nothing shared at the edges to bring. 11 languages unknown.
+C: pull|oldmid|good|*khiñc-;khī̃c-|tānayati;ṭān-|*Khī̃c-* was everywhere: it is in Prakrit, and recorded in Bengali, Odia and Kashmiri.|The outer group brought *ṭān-*. But that is mainly in the east.
+A: fire|oldmid|good|agní;āg|bāsde;bāsde|Everyone said *āg* (Old Gujarati, Old Marathi, Old Bengali). The edges replaced it one by one: *devtā* "god", *ṭāḍho* "cool", *vistav*, *nār*.|Nothing shared at the edges to bring. Some of these look like ways of not naming fire.
+C: ashes|oldmid|weak|rakṣā;rākh|*chāyikā;chāī|*Rākh* is in Prakrit and recorded nearly everywhere. The edges replaced it with *chār, suāh* or *chāī*.|The outer group brought *chāī*: Sindhi and Lahnda in the west, Bengali and Assamese in the east. **The second lead.** But Magahi has it too, and it may be a form of *chār*.
+C: how|oldmid|fair|kīdŕ̥śa;kais-|*kēma;kem|*Kais-* continues a Prakrit word, also in Marathi and Konkani. Other edges built their own.|*Kem* is shared by Gujarati, Odia and Bengali, but Apabhramsha had a similar word (*kima*).
+C: mountain|patch|fair|*ḍuṅgara;ḍū̃gar|*pāhāḍa;pahāṛ|Rajasthan keeps *ḍū̃gar*, the word in Prakrit. *Pahāṛ* has no old record and spread over nearly everyone else.|Would need the inner group to be Rajasthan and Malwa alone.
+C: stone|patch|good|*bhāṭṭa;bhāṭā|prastara;pātthar|Everyone said *pātthar*. Rajasthan and Malwa took *bhāṭā*. Old Marwari still has *pātharī*.|As above.
+C: old|patch|good|jūrṇá;jūnā|purāṇá;purānā|Both words are old. Gujarati, Marathi and Malwa prefer *jūnā*, which Old Awadhi had too.|As above, with Gujarat, Maharashtra and Malwa.
+C: swim|patch|fair|plav-;paũr-|tarati;tair-|Both words are old. Bihar and its neighbours prefer *paũr-*.|Would need the inner group to be the east. And Marathi and Konkani have *paũr-* too.
+A: moon|patch|good|jyṓtsnā;jūn|candrá;cā̃d|Everyone said *cā̃d*. In the hills and Awadh *jūn* "moonlight" took over, as in Kashmiri and Assamese.|Would need a Himalayan group. One for the arc study.
+A: before|patch|fair|sammukhá;sāmnē|ágra;āgē|Nearly everyone says *āgē*. Two Bihar languages answered with "in front of".|Two languages are not a group.
+A: far|patch|weak|;|dūrá;dūr|Nearly everyone says *dūr*. Awadhi, Kannauji, Kumaoni and Nepali each gave a different word.|The four share nothing.
+A: who|both|weak|ká-;ke, ko|kaḥ punar;kaun|*Ke* and *kaun* are both old, and Old Awadhi and Old Marwari had both. Bihar prefers *ke*.|Neither word belongs to one side.
+C: forest|both|fair|vána;ban|jaṅgala;jaṅgal|Everyone said *ban*. *Jaṅgal*, first "dry scrub", is spreading over it on all sides.|Neither word belongs to one side.
+C: skin|both|fair|khalla;khāl|cárman;cām|Both words are old and recorded almost everywhere. In the middle *cām* narrowed to "leather".|Neither word belongs to one side.
+C: white|both|good|dhavalá;dhaulā|ujjvala;ujjar|Everyone could say *dhaulā* (Old Awadhi, Old Gujarati, Prakrit). It is left in three separate places, inside and outside.|Neither word belongs to one side.
+S: au>ō|change|weak|does not;au stays|has it;au > ō|*Nau* became *nō* in several places. The change is simple and can happen many times.|The outer group brought *ō*. But Hindi-Urdu has it, and Sindhi and Punjabi do not. Shape is a coin toss.'''
+PL={'edges':('M','E'),'newmid':('M','E'),'oldmid':('M','E'),'patch':('M','E'),'both':('M','E'),'change':('M','E')}
+s=pd.read_csv('results/form_shapes.csv'); s=s[s.middle>=.5].reset_index(drop=True); st=pd.read_csv('results/story_steps_48.csv').set_index('form'); F={(t[0],t[1]):t for t in Q.forms()}; R=[]; bad=[]
+E=[l.split('|') for l in T.split('\n')]; assert all(len(e)==7 for e in E),[e[0] for e in E if len(e)!=7]; key={e[0]:e for e in E}; assert len(key)==len(E)
+for r in s.itertuples():
+    l,rest=r.form.split(': ',1); m=next(m for (a,m) in F if a==l and rest.startswith(m+' (')); e=key.pop(f'{l}: {m}'); t=F[l,m]; u=t[4]; z=s.loc[r.Index]; O={i for i,v in enumerate(NM) if z[v]>=.5 and not u>>i&1}; I={i for i,v in enumerate(NM) if z[v]<.5 and not u>>i&1}; n_in=sum(z[v]<.5 for v in NM)
+    W={w:({i for i in range(31) if b>>i&1},old) for w,b,old in zip(t[2],t[3],t[5])}; f=lambda w,S:len(W[w][0]&S)/len(S) if w else 0; (M,Mt),(Ew,Et)=(x.split(';') for x in e[3:5]); assert (not M or M in W) and (not Ew or Ew in W),(e[0],M,Ew,list(W))
+    mi,mo,ei,eo=f(M,I),f(M,O),f(Ew,I),f(Ew,O); oth=max([f(w,O) for w in W if w!=M] or [0]); k=e[1]
+    ok={'edges':lambda:W[Ew][1] and eo>=.5 and eo>=1.5*ei and mi>=.6 and mi>=1.5*mo,'newmid':lambda:not W[M][1] and mi>=.6 and mo<=.25 and oth<=.5,'oldmid':lambda:W[M][1] and mi>=.6 and mo<1/3 and oth<=.5,'patch':lambda:n_in<=8 and eo>=.6 and ei<=.5,'both':lambda:any(f(w,I)>=1/3 and f(w,O)>=1/3 for w in W),'change':lambda:eo>=.6 and ei<=.25}[k]()
+    if not ok: bad.append((e[0],k,round(mi,2),round(mo,2),round(ei,2),round(eo,2),round(oth,2)))
+    c=lambda w,x:f'*{x}* {len(W[w][0]&I)} of {len(I)} inside, {len(W[w][0]&O)} of {len(O)} outside' if w else ''; q=st.loc[r.form]
+    R.append(dict(form=r.form,name=m if l!='S' else {'l>r':'l became r','au>ō':'au became ō'}[m],sure=r.middle,heading=k,map='; '.join(x for x in (c(M,Mt),c(Ew,Et)) if x),one=e[5],two=e[6],steps_one=int(q.one),steps_two='' if pd.isna(q.two) else int(q.two),shorter=q.shorter,trust=e[2],smallest_middle=n_in))
+assert not key,list(key); assert not bad,bad
+d=pd.DataFrame(R); d['o']=d.heading.map(list(K).index); d=d.sort_values(['o','sure'],ascending=[True,False]).drop(columns='o'); d.to_csv('results/form_explanations.csv',index=False)
+print('every entry passes the rule of its heading:',len(d)); print(Counter(d.heading),Counter(d.trust)); print(pd.crosstab(d.heading,d.shorter).to_string())
+with open('results/form_explanations.md','w') as f:
+    for k,n in K.items():
+        x=d[d.heading==k]; f.write(f'\n### {n} ({len(x)})\n*{RULE[k]}*\n\n| Form | Its own map | If one migration | If two migrations | Steps, one : two | Trust |\n|---|---|---|---|---|---|\n')
+        for r in x.itertuples(): f.write(f"| **{r.name.replace('agent marker: he beat','he beat (nē)')}** ({r.sure:.0%}) | {r.map} | {r.one} | {r.two} | {r.steps_one} : {r.steps_two or '-'} | {r.trust} |\n")

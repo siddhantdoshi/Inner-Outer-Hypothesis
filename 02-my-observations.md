@@ -136,6 +136,10 @@ Basis: H. Status: **documented (checked 2026-12-25).** An [*Indian Antiquary* ar
 - **Our recordings give a hint, not a confirmation.** Transcripts hide the sound (4 of 4,224 spellings), so it was measured from audio. In Gandhinagar, where northern Gujarati is spoken, *ā* sits about 27% of the way from the usual *ā* to *ō* (range 10 to 42%). In the south it does not: Valsad -12% (-30 to 23), Navsari -26% (-53 to 7). But measured against each speaker's own *ī*, Gandhinagar's *ā* is not further back. So the *ō* may be what differs, not the *ā*.
 - **What would settle it:** recordings from Mehsana, Patan or Banaskantha. Vaani has none. Rajasthan was too uneven to say. Code: `vowel_a_*.py`.
 
+**28. Marwari *kaṭhe* "where" might come from Sanskrit *kutra*.**
+Basis: H. Status: **likely (checked 2026-12-25).** Prakrit has *kuttha* "where", and the sister words behave the same way: the Jambu database links Prakrit *ettha, ittha* "here" to *atra*, and Marwari has *aṭhe, kaṭhe*. Punjabi *kitthe*, Sindhi *kithe* and Bengali *kothāe* belong with it.
+- **Open: the *ṭh*.** *Kutra* should give a plain *th*. Marathi *kuṭhe*, Odia *kẽuṭhi* and Dogri *kuṭhe* have the same *ṭh*. A mix with a word for "place" is possible; Turner puts the Hindi form *kethā̃* "where" under Sanskrit *sthāman* "place".
+
 ## F. Overall view
 
 **25. My intuition favours Southworth's grouping over Grierson's.**

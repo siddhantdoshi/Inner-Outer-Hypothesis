@@ -1,9 +1,9 @@
-C borders tighter: -0.62
-C borders looser: -0.71
-C split ignores neighbours: -0.55
-C split prefers neighbours more: -0.75
-C even belief about share: -1.16
-C groups keep 70%: -0.51
-C groups keep 90%: -0.90
-C without the five strongest (C: say (kathayati); C: wet (*abhyajyatē); C: many (bahutva); C: roof (*chatti); C: sand (*rētra)): -0.80
-C leaving out one language: Awadhi -0.74, Maithili -0.73, Braj -0.70, Marathi -0.68, Magahi -0.68, Hindi-Urdu -0.67, Nimadi -0.66, Kashmiri -0.66, Malvi -0.66, Dogri -0.64, Bengali -0.64, Assamese -0.64, Kumaoni -0.64, Odia -0.63, Sindhi -0.63, Kutchi -0.62, Bhojpuri -0.61, Lahnda -0.61, Bagheli -0.61, Nepali -0.61, Dhundari -0.60, Bundeli -0.59, Konkani -0.59, Kannauji -0.58, Garhwali -0.58, Haryanvi -0.57, Gujarati -0.54, Punjabi -0.52, Marwari -0.51, Chhattisgarhi -0.49, Sadri -0.46
+C borders tighter: -0.30
+C borders looser: -0.50
+C split ignores neighbours: -0.37
+C split prefers neighbours more: -0.70
+C even belief about share: -0.75
+C groups keep 70%: -0.41
+C groups keep 90%: -0.60
+C without the five strongest (C: say (kathayati); C: wet (*abhyajyatē); C: roof (*chatti); C: many (bahutva); C: cloth (kárpaṭa)): -0.79
+C leaving out one language: Magahi -0.59, Bundeli -0.55, Maithili -0.55, Dhundari -0.55, Awadhi -0.54, Braj -0.51, Malvi -0.51, Dogri -0.49, Hindi-Urdu -0.48, Nepali -0.47, Nimadi -0.45, Bengali -0.45, Kashmiri -0.44, Haryanvi -0.44, Bhojpuri -0.42, Kumaoni -0.38, Marathi -0.36, Kannauji -0.30, Punjabi -0.29, Konkani -0.28, Assamese -0.25, Sindhi -0.25, Lahnda -0.25, Garhwali -0.22, Gujarati -0.18, Chhattisgarhi -0.18, Bagheli -0.18, Marwari -0.15, Kutchi -0.14, Odia -0.07, Sadri -0.06
