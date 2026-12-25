@@ -33,6 +33,7 @@
   1. *Nearness:* take a random person from each area. Their closeness is 1 at no distance and halves every 50 km. The score is the average over all pairs. Also reported with 25 and 100 km.
   2. *Empty border:* people per square km on land within 50 km of both areas, divided by the same for the two areas as a whole. Below 1 means the border runs through thinly settled land.
   3. *Pull:* people in one area divided by people in the other, times nearness. It has a direction, so it can say which side is more likely to pass words on.
+- **N3a.** *Technical choices added after opening the files, before any border was scored.* Each HYDE square belongs to the language area it lies in. Distances are straight lines over the Earth's surface. Density uses HYDE's own land area. "Land within 50 km of both areas" includes land of any third language. The year-500 file was missing from the download, so 300-700 stays unknown until it arrives. It is not filled in from other years.
 - **N4. Borders:** the 75 pairs of touching areas (section 5). The older 71 pairs are reported too.
 - **N5. Known weakness:** today's language areas are used for all periods, and the model may place past people partly by land and water. *To check in the HYDE paper.* If so, this score is not independent of terrain.
 
