@@ -44,6 +44,7 @@ None of these settles the question.
 | [13](13-word-lists-and-maps.md) | **Word and sound lists: how they were built and checked** |
 | [14](14-test-results.md) | **First result of the one-or-two test** |
 | [15](15-boundaries-and-reasons.md) | **Shaded map, own boundary and explanation for every form** |
+| [16](16-border-difficulty.md) | **How hard each border was to cross: rules and scores from outside the language data** |
 | [studyC/code](studyC/code) | All scripts |
 | [studyC/results](studyC/results) | Tables, maps and simulation output |
 | [studyC/audio_check](studyC/audio_check) | Listening tests (pages and answers; recordings not included) |
