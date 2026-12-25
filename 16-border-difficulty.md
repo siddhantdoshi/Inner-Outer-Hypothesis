@@ -37,6 +37,17 @@
 - **N4. Borders:** the 75 pairs of touching areas (section 5). The older 71 pairs are reported too.
 - **N5. Known weakness:** today's language areas are used for all periods, and the model may place past people partly by land and water. *Checked since: it does (section 6). So this score is not independent of terrain.*
 
+**Late words** (*written 2026-12-25, before any late word was mapped or compared with a score*)
+- **L1. Which words:** loans from Persian, Arabic or Turkic, in the meanings of Grierson's list and List C. They reached these languages after about 1000 CE **[general knowledge]**, so no early migration can explain where they stop. Loans of doubtful origin (*lāl*, *saṛak*, *gandā*, *zanānā*) are left out.
+- **L2. How chosen:** by spelling pattern, with language names hidden. At least 3 languages with the loan, 3 without, 20 with an answer. Each loan counts once. Result: **34 words**, 12 from Grierson (one questionnaire, about 1900) and 22 from modern lists. List: `studyC/results/late_words.csv`.
+- **L3. Has it:** the language gives the loan. *Lacks it:* it gives only other words. *Unknown:* no answer.
+- **L4. Four scores per border,** on the 75 borders of touching areas: same state (average of 1200-1525, 1525-1750 and 1750-1900, where known); average distance between the two areas; climb per 100 km; empty border. The last three on a log scale. Expected direction: same state makes a border easier, the rest make it harder (an emptier border is harder).
+- **L5. Test.** The spread model is fitted to the late words twice: with all borders equal, and with each border's ease set by the four scores and one weight each. *Gain* = how much more probable the maps become (log10), after a penalty for large weights.
+- **L6. Passing.** The gain must beat 95% of 200 invented sets of words from each of three worlds: all borders equal; borders differing at random; borders differing at random but alike in the same region. Invented sets have the same counts and gaps as the real ones. The weights must point the expected way, and the 12 Grierson words alone must agree. **If the scores fail, they are not used.** Single scores are reported against a stricter bar (98.75%), since four are tried.
+- **L7. Could the test see it?** The same is run on invented words whose borders really follow the scores.
+- **L8. Second question: do late words stop at the wall round the middle too?** The wall is the set of borders between the middle (16 languages, as found in List A) and the rest. Same test, one weight. Also with the borders learnt from List A as the only predictor. *If yes, whatever makes the wall was at work after 1000 CE.* If no, the wall belongs to older words, which is what a second migration would predict.
+- **L9.** If late words can say anything about borders, the odds in `14` are computed once more with borders learnt from the late words only. This is reported as a third reading. The bar stays as it was.
+
 ## 2. Shared states: the scores
 ![How often neighbouring areas were in the same state](studyC/results/border_states.png)
 
