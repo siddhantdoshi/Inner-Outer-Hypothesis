@@ -1,0 +1,434 @@
+meaning,language,tracked,rival,then
+twenty,Assamese,kuri,,tracked
+twenty,Bengali,kuṛi,viṁśati: biś,both
+twenty,Gujarati,kũḍī,,tracked
+twenty,Hindi-Urdu,koṛī,viṁśati: bīs,both
+twenty,Marathi,koḍ; koḍī,viṁśati: vīs,both
+twenty,Marwari,,viṁśati: bī; viṁśati: bīh; viṁśati: bīs; viṁśati: bʰīs; viṁśati: vīs,rival
+twenty,Odia,koṛi,,tracked
+twenty,Punjabi,koṛī,viṁśati: vī,both
+I,Assamese,,ma: mai,rival
+I,Bengali,,ma: mui,rival
+I,Gujarati,hũ,ma: mɛ̃,both
+I,Hindi-Urdu,hãũ; hõ,ma: mãĩ; ma: mɛ̃,both
+I,Marathi,,ma: mī; ma: mī̃,rival
+I,Marwari,hū̃,ma: me; ma: māne; ma: mū̃; ma: mẽ,both
+I,Odia,,ma: mu; ma: mũ,rival
+I,Punjabi,,ma: me; ma: mãĩ,rival
+he,Assamese,xi,,tracked
+he,Bengali,se,,tracked
+he,Hindi-Urdu,so,ō/vah: bo; ō/vah: bā; ō/vah: bɛ; ō/vah: us; ō/vah: vah,both
+he,Maithili,se,,tracked
+he,Marwari,so,ō/vah: bo; ō/vah: bā; ō/vah: bɔ; ō/vah: o; ō/vah: va,both
+he,Odia,se,,tracked
+he,Punjabi,so,ō/vah: aus; ō/vah: o; ō/vah: us; ō/vah: vɔ,both
+foot,Assamese,pāv,gōḍḍa: gor; gōḍḍa: gorohani; gōḍḍa: guri,both
+foot,Bengali,pā,gōḍḍa: goṛ; gōḍḍa: goṛā,both
+foot,Gujarati,pāiyɔ; pāy; pāyɔ,padga: pag; padga: pāg; padga: pā̃t,both
+foot,Hindi-Urdu,per; pāu; pāv; pāy,gōḍḍa: goḍo; gōḍḍa: goṛ; gōḍḍa: goṛā; padara: pair; padga: pag,both
+foot,Maithili,pāe,gōḍḍa: goṛ,both
+foot,Marathi,pāy; pāyā,padga: pag,both
+foot,Marwari,pavaḷ,padga: pag,both
+foot,Odia,pā; pāā,gōḍḍa: goṛa; gōḍḍa: guḍo; padara: payara,both
+foot,Punjabi,pāiā; pāmā; pāvā; pāvā̃,padara: pair; padga: a; padga: pag,both
+eye,Assamese,ākʰi,cakṣus: saku,both
+eye,Awadhi,ā̃kʰī,,tracked
+eye,Bengali,ā̃kʰ; ā̃kʰi,cakṣus: cauk; cakṣus: cok; cakṣus: cokʰ,both
+eye,Gujarati,ā̃kʰⁱ,,tracked
+eye,Hindi-Urdu,ākʰ; ākʰī; ā̃kʰ,,tracked
+eye,Maithili,ā̃kʰ; ā̃kʰi,,tracked
+eye,Marathi,,ḍōla: ḍoḷā; ḍōla: ḍoḷɛ,rival
+eye,Marwari,aŋkʰ; āŋkʰ; ā̃kʰ; ā̃kʰyā,,tracked
+eye,Odia,akʰi; ākʰi; āẽkʰa,cakṣus: cakʰu; ḍōla: doḷā; ḍōla: ḍoḷā,both
+eye,Punjabi,akkʰ; akā; ā̃kʰ,,tracked
+mouth,Assamese,muh,,tracked
+mouth,Awadhi,muh,,tracked
+mouth,Bengali,mu; muk; mukʰ,tuṇḍa: tʰutani; tuṇḍa: tʰuti,both
+mouth,Gujarati,mɔ̃h,,tracked
+mouth,Hindi-Urdu,muh; mukʰ; mũh; mū,tuṇḍa: tʰotī; tuṇḍa: tʰūtʰan; tuṇḍa: tʰūtʰnā; tuṇḍa: tʰūtʰṛā,both
+mouth,Maithili,muh; mũh,tuṇḍa: tʰotʰī; tuṇḍa: tʰūtʰun,both
+mouth,Marathi,mūkʰ,tuṇḍa: t oṇḍ; tuṇḍa: tõḍ; tuṇḍa: tũḍ,both
+mouth,Marwari,mū̃h,,tracked
+mouth,Odia,muhã; mũha,tuṇḍa: tuṇḍa; tuṇḍa: tũḍ; tuṇḍa: ṭuṇḍa,both
+mouth,Punjabi,mū̃; mū̃h,tuṇḍa: tʰutʰṇī; tuṇḍa: tʰūtʰṇā; tuṇḍa: tʰūtʰṇī,both
+hair,Assamese,,cūḍa: suli; vāla: bāl,rival
+hair,Bengali,keś,cūḍa: cul; cūḍa: culā; cūḍa: cūl; vāla: bāl,both
+hair,Gujarati,keś,cūḍa: coṭlī; cūḍa: coṭlɔ; cūḍa: coṭī; vāla: vāḷ,both
+hair,Hindi-Urdu,kes,cūḍa: cõḍā; cūḍa: cõṛā; vāla: bāl; vāla: bār,both
+hair,Maithili,kes,cūḍa: jūrā; cūḍa: jūṛā; vāla: bāl,both
+hair,Marathi,kes; kɛ̄̃sɨ; kẽs,cūḍa: ʣuḍā; cūḍa: ʣuḍī,both
+hair,Marwari,kes; keś,vāla: baḷ; vāla: bāl; vāla: bāḷ,both
+hair,Odia,keśa,cūḍa: cūḷa; cūḍa: juṛā; vāla: baḷə; vāla: bāḷa,both
+hair,Punjabi,kes,cūḍa: cū̃ḍā; cūḍa: jūṛā; cūḍa: jūṛī; vāla: bāl; vāla: bāḷ,both
+head,Assamese,mātʰ; mātʰā,kapāla: kapāl; mūrdhan: mur; mūrdhan: murā; śiras: xir,both
+head,Awadhi,mātʰ,śiras: sir,both
+head,Bengali,matʰa; mātā,kapāla: kapāl; mūrdhan: moṛ; śiras: sir,both
+head,Gujarati,mātʰũ,kapāla: kapāḷ; mūrdhan: mũḍī; mūrdhan: mūḍī; śiras: sar; śiras: sir,both
+head,Hindi-Urdu,mātʰ; mātʰā; mātʰī; mā̃tʰ,kapāla: kapāl; kapāla: kapār; kapāla: kapārī; mūrdhan: muḍʰ; mūrdhan: muṛiyā,both
+head,Maithili,mātʰ; mātʰā; mā̃tʰ; mā̃tʰā,kapāla: kapār; mūrdhan: muṛī; mūrdhan: mũṛ; mūrdhan: mūṛ; śiras: sir,both
+head,Marathi,mātʰā,kapāla: kapāḷ; mūrdhan: mũḍ; mūrdhan: mũḍī; mūrdhan: mũḍʰī; śiras: śir,both
+head,Marwari,matɔ; mātɔ; mātʰo; mātʰā,śiras: sir,both
+head,Odia,matʰā; mātʰa,kapāla: kapāḷa; mūrdhan: muṇḍa; mūrdhan: mũnḍɔ; śiras: sira,both
+head,Punjabi,mattʰā,kapāla: kapāl; mūrdhan: muṇḍ; śiras: sir; śiras: sirī,both
+belly,Assamese,peṭ,,tracked
+belly,Awadhi,peṭ,,tracked
+belly,Bengali,peṭ; pɛt; pɛṭ,,tracked
+belly,Gujarati,peḍũ; peṭ,,tracked
+belly,Hindi-Urdu,peṛū; peṭ; peṭā; pẽṭ,,tracked
+belly,Maithili,pet; peṭ; peṭʰ,,tracked
+belly,Marathi,poṭ,udara: ūdar,both
+belly,Marwari,peṭ; pɛṭ,,tracked
+belly,Odia,peṭa,,tracked
+belly,Punjabi,peḍū; peṭ; peṭṛā,ḍhiḍḍha: ḍʰiḍḍ; ḍhiḍḍha: ḍʰiḍḍī; ḍhiḍḍha: ḍʰiḍḍʰ; ḍhiḍḍha: ṭeḍ,both
+back,Assamese,piṭʰi,,tracked
+back,Awadhi,pīṭʰ,,tracked
+back,Bengali,piṭʰ,,tracked
+back,Gujarati,pāṭʰũ; pīṭʰ; pūṭʰ,,tracked
+back,Hindi-Urdu,piṭʰiyā; piṭṭʰī; pīṭʰ,,tracked
+back,Maithili,piṭʰi; pīṭʰ; pīṭʰi,,tracked
+back,Marathi,pāṭʰ,,tracked
+back,Odia,piṭʰ; piṭʰi,,tracked
+back,Punjabi,piṭṭʰ; puṭṭʰ,,tracked
+iron,Assamese,lo,,tracked
+iron,Awadhi,lōh,,tracked
+iron,Bengali,lo; no,,tracked
+iron,Gujarati,loh,,tracked
+iron,Hindi-Urdu,loh; lohā,,tracked
+iron,Maithili,loh,,tracked
+iron,Marathi,loh,,tracked
+iron,Odia,lohā; luhā,,tracked
+iron,Punjabi,lohā,,tracked
+silver,Assamese,rup,,tracked
+silver,Awadhi,,cāndī: cā̃dī,rival
+silver,Bengali,rupa; rupā,cāndī: cā̃dī,both
+silver,Gujarati,rūpũ,cāndī: cā̃dī,both
+silver,Hindi-Urdu,rūp; rūpā,cāndī: cā̃dī,both
+silver,Maithili,rūp,cāndī: cānī,both
+silver,Marathi,rupẽ,cāndī: ʦā̃dī,both
+silver,Marwari,rūpo,,tracked
+silver,Odia,rupā,cāndī: cāndī,both
+silver,Punjabi,rūppā,,tracked
+cultivator,Assamese,,karṣa: cɔh; karṣa: sahiba; karṣa: sāhani,rival
+cultivator,Bengali,,karṣa: casā; karṣa: cās; karṣa: cāsi; karṣa: cāsā,rival
+cultivator,Gujarati,,karṣa: cāsvũ,rival
+cultivator,Hindi-Urdu,kisān,karṣa: cās; karṣa: cāsnā; karṣa: cāsā; karṣa: cāsī; karṣa: kussī,both
+cultivator,Maithili,kisān,,tracked
+cultivator,Odia,kisāṇ,karṣa: casibā; karṣa: casā; karṣa: cāsi; karṣa: cāsuṇi; karṣa: tasibā,both
+cultivator,Punjabi,kisāṇ,,tracked
+shepherd,Bengali,gāṛal; gāṛar,,tracked
+shepherd,Gujarati,gāḍar; gāḍrũ,,tracked
+shepherd,Marathi,,gōpāla: gavḷaṇ; gōpāla: gavḷī; gōpāla: govḷā; gōpāla: gõvāḷā; gōpāla: gõvḷā,rival
+shepherd,Odia,garaṛa,,tracked
+shepherd,Punjabi,,gōpāla: gavāl; gōpāla: gavālā; gōpāla: guā́llā,rival
+moon,Assamese,zon; zonāī,candra: sān; candra: sā̃d,both
+moon,Bengali,,candra: cãd; candra: cā̃d,rival
+moon,Gujarati,,candra: cā̃d; candra: cā̃do,rival
+moon,Hindi-Urdu,junaīyyā; junaīyā,candra: candā; candra: cā̃d,both
+moon,Maithili,,candra: cān; candra: cā̃d,rival
+moon,Marathi,,candra: ʦā̃d,rival
+moon,Marwari,,candra: cand; candra: cānd; candra: cāndo; candra: cɔnd,rival
+moon,Odia,janha,candra: cānda,both
+moon,Punjabi,,candra: cand; candra: candar,rival
+fire,Awadhi,āgⁱ,,tracked
+fire,Bengali,āain; āg; āgin; āgun,,tracked
+fire,Gujarati,āgⁱ,,tracked
+fire,Hindi-Urdu,āg; āgi; āgī,,tracked
+fire,Maithili,āgⁱ,,tracked
+fire,Marathi,āg; āgi,,tracked
+fire,Odia,āgi,,tracked
+fire,Punjabi,agg; āg,,tracked
+ass,Assamese,gādʰ; gādʰa; gādʰī,,tracked
+ass,Bengali,gādʰā; gādʰī,,tracked
+ass,Gujarati,gaddʰī; gaddʰɔ,,tracked
+ass,Hindi-Urdu,gadahā; gadahī,,tracked
+ass,Maithili,gadahā; gadahī,,tracked
+ass,Marathi,gāḍʰav; gāḍʰvī,,tracked
+ass,Odia,gadʰa; gadʰuṇī,,tracked
+ass,Punjabi,gadʰā; gadʰī,,tracked
+dog,Assamese,,kukkura: kukur; kukkura: kukurī,rival
+dog,Awadhi,kutavā,kukkura: kūkur,both
+dog,Bengali,kuttā; kuttī,kukkura: kukur; kukkura: kukurī,both
+dog,Gujarati,kutrī; kutrũ; kutrɔ; kuttī,kukkura: kukar,both
+dog,Hindi-Urdu,kuttiyā; kuttuā; kuttā; kuttī,kukkura: kukkur; kukkura: kukur; kukkura: kūkar; kukkura: kūkrī; śvan: sūnā,both
+dog,Maithili,,kukkura: kukur,rival
+dog,Marathi,kut ro; kutrā; kutrī; kutrẽ,kukkura: kukar; śvan: suṇẽ,both
+dog,Marwari,kuto; kutta; kuttɔ; kūtro,kukkura: kukro; kukkura: kukrī,both
+dog,Odia,kutari; kutā; kutī,kukkura: kukura; kukkura: kukuṛa,both
+dog,Punjabi,kuttā; kuttī; kūttā,kukkura: kūkar; kukkura: kūkarī,both
+cat,Assamese,birali; birāl,,tracked
+cat,Awadhi,bilārī,,tracked
+cat,Bengali,billi; bilāi; bilāl; birāl,,tracked
+cat,Gujarati,bilāṛī; bilāṛũ; bilāṛɔ,mārjāra: mãjār; mārjāra: mā̃jar; mārjāra: mā̃jrũ,both
+cat,Hindi-Urdu,bilāī; bilāṛ; bilāṛī,mārjāra: mãjār,both
+cat,Maithili,bilār; bilāri,,tracked
+cat,Marathi,,mārjāra: māʣar; mārjāra: mā̃ʣar; mārjāra: mā̃ʣrī,rival
+cat,Odia,bilāi; bilāḷa; birāla; birāṛi,mārjāra: mañjārī,both
+cat,Punjabi,billā; billī,mārjāra: mā̃jār,both
+bird,Awadhi,ciraiyā,,tracked
+bird,Bengali,caṛā,pakṣin: pakʰi; pakṣin: pākʰi,both
+bird,Gujarati,ciḍiyũ,pakṣin: paŋkʰī,both
+bird,Hindi-Urdu,ciṛiyā; ciṛā; ciṛī,pakṣin: pãkʰī; pakṣin: pākʰ; pakṣin: pā̃kʰī,both
+bird,Maithili,,pakṣin: pā̃kʰi,rival
+bird,Marathi,ciḍī,,tracked
+bird,Odia,,pakṣin: pakʰī,rival
+bird,Punjabi,ciṛā; ciṛī,pakṣin: pakkʰī; pakṣin: paŋkʰī,both
+father,Assamese,bāp; bāpā,,tracked
+father,Awadhi,bāp,,tracked
+father,Bengali,baba; bābā; bāp; bāpu,,tracked
+father,Gujarati,bāp,dādda: dādī; dādda: dādɔ,both
+father,Hindi-Urdu,bābū; bāp,dādda: daddā; dādda: dadā; dādda: dādā; dādda: dādī; pitr̥: piu,both
+father,Maithili,babā; bappā; bābā; bāp,,tracked
+father,Marathi,bāp,,tracked
+father,Marwari,bap; bāp; bā̃p,dādda: dadɔ,both
+father,Odia,babā; bapa; bābā; bāpa,dādda: dadā; dādda: dādi; dādda: dādā; pitr̥: piara,both
+father,Punjabi,bābbā; bāp; bāpā; bāpū,dādda: dāddā; dādda: dāddī; dādda: ḍāddā; dādda: ḍāddī; pitr̥: mā-pe,both
+mother,Assamese,mā; māi; māu,ambā: āmai; āyikā: āi,both
+mother,Awadhi,māī,,tracked
+mother,Bengali,ma; mā,āyikā: āī,both
+mother,Gujarati,mā; māi; māvṛī,āyikā: āi,both
+mother,Hindi-Urdu,maiyā; mā; māī; māū,ambā: ammā,both
+mother,Maithili,māī,ambā: amā̃,both
+mother,Marathi,mā; māī,āyikā: āy; āyikā: āī; āyikā: āī-bāī; āyikā: āī-māī,both
+mother,Marwari,mā; mā̃,,tracked
+mother,Odia,ma; mā; māā,āyikā: āī,both
+mother,Punjabi,mā; māī; mā̃; mā̃u,ambā: ammā̃,both
+man,Assamese,munih; mānuh,jana: zan; jana: zanā,both
+man,Awadhi,manaī; mansavā,jana: janā,both
+man,Bengali,mānus,jana: jan; jana: janā,both
+man,Gujarati,māṇas,jana: jaṇ,both
+man,Hindi-Urdu,manay; manaī; mānas; mānus,jana: janā; lōka: loe; lōka: loī,both
+man,Maithili,manus; mānus,jana: jan; jana: janā,both
+man,Marathi,manūṣ; māṇūs,jana: ʣaṇ,both
+man,Marwari,manak; maṇas; minak; minnak,jana: jaṇo; lōka: log; lōka: lɔkʰ,both
+man,Odia,maṇisa,jana: jaṇa; jana: jaṇe,both
+man,Punjabi,munas; muns; māṇas,jana: jan; jana: janā; jana: jaṇā,both
+woman,Assamese,,jani: zanī,rival
+woman,Awadhi,,mahilārūpa: meharuā; mahilārūpa: meharārū; mahilārūpa: meheruā; mahilārūpa: mẽdʰārū,rival
+woman,Bengali,,jani: janī,rival
+woman,Gujarati,,jani: jaṇī,rival
+woman,Hindi-Urdu,lugāī,jani: janī; mahilārūpa: mahirārū; mahilārūpa: mahrārū; mahilārūpa: mehrūā; mahilārūpa: mihrārū,both
+woman,Maithili,,jani: janī; mahilārūpa: meharārū,rival
+woman,Marwari,lagaī; lugay; lugayi; lūgayī,,tracked
+woman,Punjabi,,jani: jaṇī; jani: jaṇīā̃; strī: tiriyā,rival
+wife,Assamese,bau,jani: zanī,both
+wife,Bengali,bau,jani: janī,both
+wife,Gujarati,vahu,jani: jaṇī,both
+wife,Hindi-Urdu,bahuriyā; bahū,jani: janī; lugāī: lugāī; yuvati: joī,both
+wife,Maithili,bahu,jani: janī,both
+wife,Marathi,vahinī; vahū,bhāryā: bʰāʣ,both
+wife,Marwari,bū,lugāī: lagaī; lugāī: lugay; lugāī: lugayi; lugāī: lūgayī; lugāī: lūgaī,both
+wife,Odia,bahu; bohu; bou,,tracked
+wife,Punjabi,báhū,jani: jaṇī; jani: jaṇīā̃,both
+child,Assamese,sorā; sāv; sāvā,bāla: bāl; laḍikka: lārikā,both
+child,Awadhi,,laḍikka: larikā,rival
+child,Bengali,cʰokrā; cʰukri; cʰā; cʰā̃,bāla: bāl; laḍikka: leṛkā,both
+child,Gujarati,cʰokrɔ,bāla: bāḷ; bāla: bāḷũ-bʰoḷũ,both
+child,Hindi-Urdu,cʰohrā; cʰokrā; cʰokrī; cʰorā,bāla: bāl; bāla: bālak; bāla: bālā; bāla: bār; laḍikka: larakā,both
+child,Maithili,cʰãũṛ; cʰãũṛā,bāla: bāri; laḍikka: laṛikā; laḍikka: laṛkā,both
+child,Marathi,sokrā,bāla: bāḷ; bāla: bāḷī,both
+child,Marwari,coro; corɔ; cɔro; cɔrɔ,bāla: baḷɛk,both
+child,Odia,cʰokarā; cʰuā; cʰā,bāla: baḷā; bāla: bāḷa; bāla: bāḷī,both
+child,Punjabi,cʰohar; cʰohrā; cʰohrī; cʰokrā,bāla: bālā; laḍikka: laḍikkā; laḍikka: laṛkā,both
+son,Assamese,beṭā,laḍikka: lārikā; putra: puta,both
+son,Awadhi,,laḍikka: larikā; putra: pūtᵘ,rival
+son,Bengali,beṭā,laḍikka: leṛkā; putra: put,both
+son,Gujarati,,putra: putra; putra: pūt,rival
+son,Hindi-Urdu,,laḍikka: larakā; laḍikka: laḍakā; laḍikka: laṛkā; laḍikka: laṛkī; putra: pūt,rival
+son,Maithili,,laḍikka: laṛikā; laḍikka: laṛkā,rival
+son,Marathi,,cēlla: cilī̃-pilī̃; putra: pūt,rival
+son,Marwari,beṭā; beṭɔ,putra: pūtarā,both
+son,Odia,,putra: puta,rival
+son,Punjabi,,laḍikka: laḍikkā; laḍikka: laṛkā; putra: putt; putra: pūtār,rival
+bull,Assamese,xā̃r,balivarda: balad; balivarda: baladʰ,both
+bull,Awadhi,sā̃ṛᵘ,balivarda: bardʰu,both
+bull,Bengali,sā̃ṛ,balivarda: balad,both
+bull,Gujarati,sā̃ḍ; sā̃ḍʰ,balivarda: baḷad; balivarda: bɛl,both
+bull,Hindi-Urdu,sā̃ḍ; sā̃ṛ,balivarda: bail; balivarda: balad; balivarda: barad; balivarda: baradʰ; balivarda: bardʰā,both
+bull,Maithili,,balivarda: bail; balivarda: barad,rival
+bull,Marathi,sā̃ḍ,balivarda: bail; balivarda: bailā,both
+bull,Odia,saṇḍa; sāṇḍa,balivarda: baala; balivarda: bael; balivarda: bailā; balivarda: baḷada,both
+bull,Punjabi,sānʰ; sā̃ḍʰ; sāṇh; sāṇḍʰā,balivarda: bahld; balivarda: bail; balivarda: bald; balivarda: baldʰ; balivarda: baled,both
+goat,Awadhi,bakarā; bakarī,chāgala: cʰagarī,both
+goat,Bengali,bakar; bakri; bakrā,bōkka: bokā; chāgala: cʰeli,both
+goat,Gujarati,bākrī; bākrɔ,chāgala: cʰāḷī,both
+goat,Hindi-Urdu,bakarī; bakarīyā; bakrā; bakrī,bōkka: bokā; chāgala: cʰelā; chāgala: cʰelī; chāgala: cʰerā; chāgala: cʰerī,both
+goat,Maithili,bakkar; bakrā; bakrī,bōkka: bokṛā,both
+goat,Marathi,bakari; bākrā; bākrī,bōkka: bokaḍ; chāgala: sāgaḷ; chāgala: śerḍī; chāgala: śerḍū̃; chāgala: śeḷī,both
+goat,Marwari,bakar; bakarī,chāgala: caḷī; chāgala: cāḷī; chāgala: cʰāḷī; chāgala: sāḷī,both
+goat,Odia,bakara; bakari,bōkka: bokā; bōkka: bukā; chāgala: cʰeḷi,both
+goat,Punjabi,bakarī; bakkar; bakkrā; bakkrī,bōkka: bok; chāgala: cʰelā; chāgala: cʰelī,both
+deer,Assamese,harinā,,tracked
+deer,Awadhi,hannā; hannī,,tracked
+deer,Bengali,harin; horin,,tracked
+deer,Gujarati,haraṇ,,tracked
+deer,Hindi-Urdu,haran; haranī; harin; harinā,,tracked
+deer,Maithili,harin,,tracked
+deer,Marathi,haraṇ; harṇī,,tracked
+deer,Odia,haraṇī; hariṇi,,tracked
+deer,Punjabi,haran; harn; harnā; harnī,,tracked
+good,Assamese,bʰāl,nikka: nikā; nikka: nikāiba,both
+good,Awadhi,bʰalā,nikka: nīk,both
+good,Bengali,bʰalo; bʰāla,accha: āccʰā,both
+good,Gujarati,,caṅga: cā̃gī; cōkṣa: cokʰ; nikka: nīkũ,rival
+good,Hindi-Urdu,bʰalā,accha: ācʰā; caṅga: caŋgā; cōkṣa: cokʰ; cōkṣa: cokʰā; nikka: nīkā,both
+good,Maithili,,cōkṣa: cokʰ; nikka: nik; nikka: nikāh; nikka: nīk,rival
+good,Marathi,bʰalā,caṅga: ʦā̃g; cōkṣa: ʦokʰ; cōkṣa: ʦokʰā; nikka: nikā,both
+good,Marwari,,accha: acyɔ; accha: acʰɔ; cōkṣa: cokkɔ; cōkṣa: cokʰɔ; cōkṣa: soko,rival
+good,Odia,bʰala; bʰalā; bʰolo,accha: ācʰā; cōkṣa: cokʰa; cōkṣa: cokʰā; nikka: nika; nikka: nikā,both
+good,Punjabi,bʰalā,accha: accʰā; accha: haccʰā; caṅga: caŋgā; caṅga: cãgerā; cōkṣa: cokkʰā,both
+bad,Gujarati,bʰũḍũ,bura: būrũ,both
+bad,Hindi-Urdu,bʰū̃ḍ; bʰū̃ḍā,bura: burā; bura: būro,both
+bad,Marathi,,bura: burā,rival
+bad,Marwari,būṇḍɔ; bʰūṇḍɔ,bura: būrɔ,both
+bad,Odia,,bura: borā,rival
+bad,Punjabi,,bura: buriār; bura: burā,rival
+up,Assamese,opare; upari,,tracked
+up,Bengali,upore,ucca: uc; ucca: ũc; ūrdhva: ubu; ūrdhva: ubʰā,both
+up,Gujarati,,ucca: ū̃cũ,rival
+up,Hindi-Urdu,ūpar; ūper; ūppar; ūpparɛ,ucca: ū̃c; ucca: ū̃cā; ūrdhva: ūbʰ; ūrdhva: ūbʰnā,both
+up,Maithili,,ucca: ūñc,rival
+up,Marathi,var; varlā; vart a; vartā,ucca: ũʦ; ucca: ũʦā,both
+up,Marwari,ūpar,ucca: ūñcā; ucca: ūñcɔ; ucca: ū̃cco; ucca: ū̃cyo; ucca: ū̃cɔ,both
+up,Odia,upoṛo,ucca: uñcā; ūrdhva: ubu; ūrdhva: ubʰā,both
+up,Punjabi,uppar; uppur,ucca: ucc; ucca: uccā; ucca: īc-nīc; ucca: ūc; ūrdhva: ūbʰ,both
+down,Assamese,nis,tala: tale,both
+down,Awadhi,,khalla: kʰāle; khalla: tar-kʰale,rival
+down,Bengali,nica; nicɛ,adhastāt: hẽṭ; tala: tale,both
+down,Gujarati,nīc; nīcũ; nīcɛ,adhastāt: heṭʰe; tala: taḷɛ,both
+down,Hindi-Urdu,nīc; nīce; nīcā; nīcɛ,adhastāt: heṭʰ; tala: tale; tala: tar; tala: tare; tala: tarlā,both
+down,Maithili,nīc,,tracked
+down,Marathi,nīʦ,adhastāt: heṭ; khalla: kʰāl; khalla: kʰālī,both
+down,Marwari,nīcyɔ; nīcɔ; nīcʰɔ; nīsɔ,adhastāt: eṭe; adhastāt: heṭe,both
+down,Odia,nica; nice; nicā,khalla: kʰāla; tala: taḷe; tala: tolo,both
+down,Punjabi,nīc; nīcā; nīhal; nīhlā,adhastāt: heṭʰ; adhastāt: heṭʰlā; tala: talle; tala: tallā,both
+near,Assamese,,pārśva: pāha,rival
+near,Awadhi,nērē,,tracked
+near,Bengali,niyaṛ,pārśva: pās,both
+near,Gujarati,neṛɛ,lagna: lāgu; pārśva: pāsũ; pārśva: pāsɛ,both
+near,Hindi-Urdu,nerɛ; neṛe; nikarɛ; nīre,karṇa: kan; karṇa: kane; karṇa: kani; karṇa: ke; lagna: lave,both
+near,Maithili,niyar,pārśva: pās; pārśva: pāse,both
+near,Marathi,,lagna: lāgī̃; pārśva: pās; pārśva: pāśī̃,rival
+near,Marwari,neḍo; neḍɔ; nīḍɔ,karṇa: kannɛ,both
+near,Odia,niāṛa,pārśva: pāsa; pārśva: pāse,both
+near,Punjabi,nedɛ; neṛe,lagna: lave; pārśva: pāh; pārśva: pās; pārśva: pāssā,both
+before,Assamese,,agra: āg; agra: āg bāriba; agra: āge; prathilla: pahila,rival
+before,Awadhi,samahē,prathilla: pahil,both
+before,Bengali,,agra: āg; prathilla: pahilā; prathilla: paylā,rival
+before,Gujarati,sāmũ,agra: āgɔ; agra: āgɛ; prathilla: pahɛlũ,both
+before,Hindi-Urdu,sāmahĩ; sāmnā; sāmuhẽ; sāmʰnā,agra: āge; agra: āgā; prathilla: pahilā; prathilla: pahlā,both
+before,Maithili,,prathilla: pahil,rival
+before,Marathi,samor; samūr; sāmorā,agra: agāv; agra: āgā; prathilla: pahilā,both
+before,Odia,cʰāmu; cʰāmuā̃; sāmanā,agra: āga; agra: āge; prathilla: pahila; prathilla: pailā,both
+before,Punjabi,sãũhe,agra: aggar; agra: agge; agra: aggā; prathilla: pahilā; prathilla: paihllā,both
+behind,Assamese,pās; pāse,pr̥ṣṭha: piṭʰi,both
+behind,Awadhi,pācʰē,pr̥ṣṭha: pīṭʰ,both
+behind,Bengali,pācʰ; pācʰe; pācʰā,pr̥ṣṭha: piṭʰ,both
+behind,Gujarati,pacʰī,pr̥ṣṭha: pāṭʰũ; pr̥ṣṭha: pīṭʰ; pr̥ṣṭha: pūṭʰ,both
+behind,Hindi-Urdu,pācʰe; pīcʰe,pr̥ṣṭha: piṭʰiyā; pr̥ṣṭha: piṭṭʰī; pr̥ṣṭha: pīṭʰ,both
+behind,Maithili,pācʰũ; pācʰū,pr̥ṣṭha: piṭʰi; pr̥ṣṭha: pīṭʰ; pr̥ṣṭha: pīṭʰi,both
+behind,Marathi,,pr̥ṣṭha: pāṭʰ,rival
+behind,Odia,pacʰa; pacʰe; pācʰu,pr̥ṣṭha: piṭʰ; pr̥ṣṭha: piṭʰi,both
+behind,Punjabi,piccʰe,pr̥ṣṭha: piṭṭʰ; pr̥ṣṭha: puṭṭʰ,both
+who,Assamese,,kaḥ punar: kon,rival
+who,Bengali,kɛ,kaḥ punar: kon,both
+who,Gujarati,,kaḥ punar: kɔṇ,rival
+who,Hindi-Urdu,kɔ,kaḥ punar: kaun; kaḥ punar: kon; kaḥ punar: kɔn,both
+who,Maithili,,kaḥ punar: kon,rival
+who,Marathi,,kaḥ punar: kon; kaḥ punar: koṇ,rival
+who,Marwari,,kaḥ punar: kuṇa; kaḥ punar: kūṇ; kaḥ punar: kūṇa; kaḥ punar: kɔṇa,rival
+who,Odia,,kaḥ punar: kaṇa; kaḥ punar: kun,rival
+who,Punjabi,,kaḥ punar: kauṇ,rival
+and,Assamese,u; āru,anya: ān,both
+and,Awadhi,a; au,anya: ān,both
+and,Bengali,ār; āru,anya: ān,both
+and,Gujarati,,anya: anɛ; anya: nī; anya: nɛ; anya: ān,rival
+and,Hindi-Urdu,aru; au; aur,anya: ān,both
+and,Maithili,,anya: ān,rival
+and,Marathi,,anya: aṇī; anya: na; anya: ān; anya: āṇ; anya: āṇi,rival
+and,Odia,āhuri; āra; āu; āur,anya: āne,both
+and,Punjabi,ar; hōr,,tracked
+but,Assamese,,punar: punu,rival
+but,Gujarati,par,punar: paṇ,both
+but,Hindi-Urdu,par,punar: pun; punar: pʰun,both
+but,Maithili,,punar: pun; punar: punu,rival
+but,Marathi,par,punar: paṇ,both
+but,Odia,,punar: puṇa; punar: pʰeṇ; punar: pʰiṇ,rival
+but,Punjabi,pare; pareḍe,,tracked
+go,Assamese,zāiba,,tracked
+go,Awadhi,jāib,,tracked
+go,Bengali,java; jāoyā,,tracked
+go,Gujarati,javũ; jāvũ,,tracked
+go,Hindi-Urdu,jao; jā; jānā; jāo,vrajati: bagnā,both
+go,Maithili,jāeb,,tracked
+go,Marathi,ʣāṇẽ,,tracked
+go,Marwari,jā; jāo,,tracked
+go,Odia,jiba; jibā,,tracked
+go,Punjabi,jā; jāṇā,vrajati: vañjṇā,both
+eat,Assamese,,khādati: kʰāiba,rival
+eat,Awadhi,,khādati: kʰābᵘ,rival
+eat,Bengali,,khādati: kʰava; khādati: kʰāoyā,rival
+eat,Gujarati,jamvũ,khādati: kʰādʰũ; khādati: kʰāvũ,both
+eat,Hindi-Urdu,em; jemnā; jevnā; jīmnā,khādati: kʰānā; khādati: kʰāo; khādati: kʰāū,both
+eat,Maithili,em; ẽv,khādati: kʰāeb; khādati: kʰāy,both
+eat,Marathi,,khādati: kʰāṇẽ,rival
+eat,Marwari,jīmɔ; jīmṇa,khādati: kʰā; khādati: kʰābo; khādati: kʰāle; khādati: kʰālo; khādati: kʰāɔ,both
+eat,Odia,,khādati: kaiba; khādati: kʰiāibā; khādati: kʰā pi; khādati: kʰāibā,rival
+eat,Punjabi,jeuṇā,khādati: kʰādʰā; khādati: kʰāvɔ; khādati: kʰāṇā,both
+sit,Assamese,upaviṣṭa; vásati,,tracked
+sit,Bengali,baisā; baiṭʰā; basā; upaviṣṭa,,tracked
+sit,Gujarati,bɛsvũ; bɛṭʰo,,tracked
+sit,Hindi-Urdu,baisnā; baiṭʰnā; baiṭʰā; baīṭo,,tracked
+sit,Maithili,baiṭʰab,,tracked
+sit,Marathi,baisṇẽ; basṇẽ,,tracked
+sit,Marwari,baīṭʰɔ; beyṭʰɔ; beṭo; bo,upaviṣṭa: bayṭo,both
+sit,Odia,baiṭʰibā; baiṭʰā; upaviṣṭa; vásati,,tracked
+sit,Punjabi,baiṭʰvā̃; baiṭʰṇā; vaiṭʰvā̃,,tracked
+house,Assamese,gʰar,vāṭa: bār,both
+house,Awadhi,gʰar,,tracked
+house,Bengali,gʰar,vāṭa: bāṛī,both
+house,Gujarati,gʰar,,tracked
+house,Hindi-Urdu,gʰar,,tracked
+house,Maithili,gʰar; gʰaro; gʰaur,vāṭa: bāṛī,both
+house,Marathi,gʰar,,tracked
+house,Marwari,gʰar,,tracked
+house,Odia,gʰara,vāṭa: bāṛi,both
+house,Punjabi,gʰar; kʰār,,tracked
+high,Bengali,uc; ũc,,tracked
+high,Gujarati,ū̃cũ,,tracked
+high,Hindi-Urdu,ū̃c; ū̃cā,,tracked
+high,Maithili,ūñc,,tracked
+high,Marathi,ũʦ; ũʦā; ũʦāvṇẽ,,tracked
+high,Odia,ucā; uñcā,,tracked
+high,Punjabi,ucc; uccā; īc-nīc; ūc,,tracked
+far,Assamese,dur,,tracked
+far,Bengali,dur; durɛ,,tracked
+far,Hindi-Urdu,dūr,,tracked
+far,Maithili,dur; duri; dūr; dūri,,tracked
+far,Marathi,dūr,,tracked
+far,Odia,dura; dūra; ḍuṛo,,tracked
+far,Punjabi,dūr,,tracked
+come,Gujarati,āvvũ,,tracked
+come,Hindi-Urdu,ābo; ānā; āv; āvo,,tracked
+come,Marwari,a; ā; āvɔ,,tracked
+come,Odia,āibā,,tracked
+come,Punjabi,āuṇā,,tracked
+stand,Assamese,,ūrdhva: ubʰiba,rival
+stand,Awadhi,ṭʰaṛʰiyāvab; ṭʰāṛʰ,,tracked
+stand,Bengali,ṭʰāṛa; ṭʰāṛā,khaḍa: kʰāṛā; ūrdhva: ubu; ūrdhva: ubʰā,both
+stand,Gujarati,,khaḍa: kʰaṛũ; ūrdhva: ūbʰũ,rival
+stand,Hindi-Urdu,ṭʰaṛʰā; ṭʰāṛ; ṭʰāṛā; ṭʰāṛʰ,khaḍa: kʰaṛā; ūrdhva: ūbʰ; ūrdhva: ūbʰnā,both
+stand,Maithili,ṭʰāṛʰ; ṭʰāṛʰab,,tracked
+stand,Marathi,ṭʰāḍā,khaḍa: kʰaḍā; ūrdhva: ubʰā,both
+stand,Marwari,,khaḍa: kʰaṛo,rival
+stand,Odia,ṭʰāḍ,khaḍa: kʰāṛā; sthita: ṭʰiā; ūrdhva: ubu; ūrdhva: ubʰā,both
+stand,Punjabi,ṭʰāḍʰā,khaḍa: kʰaṛā,both
+run,Assamese,dāuriba,bhajyatē: bʰāgiba; dhāvati: dʰāiba,both
+run,Awadhi,daurab,bhajyatē: bʰāgab; bhajyatē: bʰājab,both
+run,Bengali,dauṛana; dauṛā; dauṛāna,bhajyatē: bʰāgā; dhāvati: dʰāoyā,both
+run,Gujarati,doṛvũ,bhajyatē: bʰāgvũ; dhāvati: dʰāvũ,both
+run,Hindi-Urdu,dauṛnā; daūro; daūrɔ; daūḍ,bhajyatē: bʰāgnā; bhajyatē: bʰāgo; bhajyatē: bʰāgā; bhajyatē: bʰājnā; bhajyatē: bʰājo,both
+run,Maithili,,bhajyatē: bʰāgab; dhāvati: dʰāeb,rival
+run,Marathi,dauḍṇẽ; davaḍṇẽ,dhāvati: dʰāvṇẽ; dhāvati: dʰā̃vṇẽ,both
+run,Marwari,doḍ; doṛṇo; dɔūḍɔ,bhajyatē: bāgɔ; bhajyatē: bʰāgɔ,both
+run,Odia,daüṛibā,bhajyatē: bʰāgibā; bhajyatē: bʰājibā; dhāvati: dʰupibā; dhāvati: dʰuāĩbā; dhāvati: dʰā̃ibā,both
+run,Punjabi,dauṛṇā,bhajyatē: bʰaggᵃnā; bhajyatē: bʰajjᵃnā; bhajyatē: bʰajjṇā; dhāvati: dʰāuṇā,both

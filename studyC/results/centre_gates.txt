@@ -1,0 +1,6 @@
+one 100 model with centre median x0.23, 5% x0.15, 95% x0.77 | above x20: 1, below 1/20: 0, below x1: 95
+one 100 model without   median x0.33, 5% x0.18, 95% x28 | above x20: 6, below 1/20: 0, below x1: 77
+two15 100 model with centre median x12, 5% x0.2, 95% x2.5e+11 | above x20: 47, below 1/20: 0, below x1: 38
+two15 100 model without   median x39, 5% x0.24, 95% x2.3e+11 | above x20: 54, below 1/20: 0, below x1: 28
+two30 100 model with centre median x8.4e+10, 5% x1.1e+02, 95% x6.7e+20 | above x20: 98, below 1/20: 0, below x1: 0
+two30 100 model without   median x2.8e+13, 5% x6.1e+03, 95% x3.9e+23 | above x20: 99, below 1/20: 0, below x1: 0
