@@ -144,7 +144,7 @@ So everything depends on how easy the crossings were. Four tests, planned:
 | A long arc | The sum of its borders, compared with the way through the middle | from the above |
 
 **Order of work**
-1. Score the 71 borders in about seven periods, **without looking at any word map.** Rules written down first.
+1. Score the 71 borders in eight periods, **without looking at any word map.** Rules written down first. *Started: rules and shared-state scores are in `16`.*
 2. Check that the scores predict how *late* words spread (Persian loans, *cā̃dī*, *nē*). Late words cannot come from an early migration. If the scores fail here, they are not used.
 3. Set the weights of the factors on late words only, then fix them.
 4. Put the prices in place of the learnt borders. Add dates and older texts: a form found in the middle at some date must be explained there by both stories.
@@ -244,7 +244,7 @@ Siddhant asked for the lists and maps to be built without further simulations. T
 | B | ~~Run questions 1, 2 and 3a~~ **Done, reopened 2026-12-25** (`14`): a shared line round the middle exists. One or two migrations is undecided until D is done | D |
 | B2 | ~~A boundary, a shaded map and an explanation for each form~~ **Done** (`15`): 48 forms are middle against edges; 5 newer words sit on opposite edges | |
 | C | Search older texts of the in-between languages, Vedic and Ashokan first. Start with the past *-l-*, the future *-lā*, *chāī* "ashes", *pahāṛ* and *jaṅgal* (`15` section 3) | can start now |
-| **D** | **A price for every step** (section 5): states, terrain, routes and centres for the 71 borders, by period. Then the arcs, starting with the *-l-* past | **next** |
+| **D** | **A price for every step** (section 5): states, terrain, routes and centres for the 71 borders, by period. Then the arcs, starting with the *-l-* past | **started** (`16`) |
 | D2 | A list of forms that resist borrowing: verb endings, pronouns, pronominal suffixes | can start now |
 | E | 3b: links outside India, DNA, archaeology | only if a split is found |
 

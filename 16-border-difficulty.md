@@ -18,3 +18,44 @@
 - **P5. Score for a period:** the average over every tenth year. At least a third of those years must be known, otherwise the period is unknown for that border.
 - **P6. Empires held together loosely** count the same as tight kingdoms. That is a weakness, not a choice about any border.
 - **P7.** *Added after opening the data, before any border was scored.* Entries in brackets, such as "(Mahajanapadas)" and "(Delhi Sultanate)", are umbrella labels laid over the separate states or dynasties they contain. They are left out, and so are "relations" (alliances, nominal overlords). Only single states count.
+
+**Terrain** (*written before any elevation data was fetched*)
+- **T1. Source:** ETOPO 2022, height of the land about every 2 km (US government, NOAA).
+- **T2. Walking time:** the standard hiking rule (Tobler) turns slope into walking speed. The sea cannot be crossed on foot.
+- **T3. Two scores per border:** hours on the quickest route between the two language points, and how much slower that route is than flat ground of the same length. The first is mostly distance, the second mostly mountains.
+- **T4. The same for all periods.** Rivers, desert and forest are not in this score and need their own sources.
+
+## 2. Shared states: the scores
+![How often neighbouring areas were in the same state](studyC/results/border_states.png)
+
+*State borders: [Cliopatria v0.2.2](https://zenodo.org/records/24518977) (Bennett and others 2025, CC BY 4.0), overlaid on our language areas. Scores: `studyC/results/border_states.csv`.*
+
+| Period | Borders with a score, of 71 | Land in a recorded state | Average score |
+|---|---|---|---|
+| 1500-500 BCE | 0 | 0% | unknown |
+| 500-200 BCE | 46 | 45% | 0.97 |
+| 200 BCE-300 CE | 65 | 57% | 0.74 |
+| 300-700 | 59 | 62% | 0.72 |
+| 700-1200 | 38 | 57% | 0.46 |
+| 1200-1525 | 50 | 56% | 0.64 |
+| 1525-1750 | 70 | 80% | 0.84 |
+| 1750-1900 | 71 | 88% | 0.72 |
+
+**These have not been compared with any word map yet** (rule 2).
+
+**What the source cannot tell us**
+1. **Nothing before about 500 BCE.** That is the very period in which a second migration would have arrived. State borders can price the *later* spread of words, not the first settlement.
+2. **500-200 BCE is empty of information.** Almost the only recorded state is the Maurya empire, so every known border scores near 1.
+3. **Many regional states are missing.** Not in the file by name: Ahom, Mewar, Marwar, Amber (Jaipur), the Gujarat, Malwa and Khandesh sultanates, Gajapati, the Kalachuris, Garhwal, the Gond kingdoms and Koch. Large empires are recorded better than small kingdoms. So the scores lean towards "same state", most of all for 700-1525.
+4. **The missing states are mostly around Rajasthan, Gujarat, Malwa, Odisha and Assam,** so the gap is not even across the map. It must not be read as those areas being joined or separate.
+5. **Today's language areas** are used for all periods.
+
+**Checks.** All 399 scores were computed again by drawing random pairs of points: largest difference 0.006. The list of missing states is a name search (`results/border_states_check.txt`); a state could be there under another name.
+
+## 3. Next
+1. Terrain, by the rules above.
+2. Pull of centres. Candidate source: a published list of historical city sizes (Reba and others 2016). Not yet checked for India.
+3. Fill the missing states from a printed historical atlas, by fixed rules, or leave 700-1525 out.
+4. Test all scores on words known to have spread late. Only then compare them with the wall round the middle (`14`).
+
+**Files.** `studyC/code/`: `border_states.py`, `border_states_check.py`, `border_states_map.py`. The downloaded borders file stays in `studyC/data/` and is not uploaded.

@@ -1,0 +1,27 @@
+brute force, all 399 scored border-periods: largest difference 0.006, average 0.0009
+Ahom: ABSENT
+Gujarat: ABSENT
+Malwa: ABSENT
+Mewar: ABSENT
+Marwar: ABSENT
+Rathore: ABSENT
+Amber: ABSENT
+Jaipur: ABSENT
+Khandesh: ABSENT
+Gond: ABSENT
+Gajapati: ABSENT
+Kalachuri: ABSENT
+Harsha|Vardhana|Pushyabhuti: ["Harsha's Empire"]
+Jaunpur: ['Jaunpur Sultanate']
+Kachwaha: ABSENT
+Garhwal: ABSENT
+Kumaon|Katyuri|Chand: ['Chandela Kingdom', 'Chandra Dynasty']
+Tomara: ABSENT
+Langah|Multan: ABSENT
+Koch|Kamata: ABSENT
+Mithila|Karnat: ABSENT
+Nanda: ['Nanda Empire']
+Ror|Jat|Bharatpur: ABSENT
+Maukhari: ['Maukhari Dynasty']
+Gauda: ['Gauda Kingdom']
+Soma|Bhauma: ['Federal Republic of Somalia']
