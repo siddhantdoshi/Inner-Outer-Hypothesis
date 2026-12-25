@@ -1,0 +1,29 @@
+3D against flat, straight line: extra length median 0.004%, above 0.5% in 4, above 0.1% in 12 of 71; rank correlation of 3D with flat length 0.9999
+   Kumaoni-Nepali: 515 km flat, 520 km in 3D (+0.9%), climb 27,584 m; quickest route: +0.12%, climb 10,534 m
+   Kashmiri-Garhwali: 579 km flat, 584 km in 3D (+0.8%), climb 28,516 m; quickest route: +0.21%, climb 15,135 m
+   Dogri-Kashmiri: 221 km flat, 222 km in 3D (+0.5%), climb 8,508 m; quickest route: +0.18%, climb 5,183 m
+   Garhwali-Kumaoni: 164 km flat, 165 km in 3D (+0.5%), climb 6,569 m; quickest route: +0.17%, climb 3,943 m
+   Dogri-Garhwali: 364 km flat, 366 km in 3D (+0.5%), climb 13,284 m; quickest route: +0.21%, climb 9,164 m
+   Maithili-Nepali: 217 km flat, 217 km in 3D (+0.3%), climb 4,460 m; quickest route: +0.11%, climb 2,843 m
+   Bhojpuri-Nepali: 172 km flat, 173 km in 3D (+0.2%), climb 3,363 m; quickest route: +0.06%, climb 1,852 m
+   Hindi-Urdu-Garhwali: 255 km flat, 255 km in 3D (+0.2%), climb 3,348 m; quickest route: +0.06%, climb 1,943 m
+   Punjabi-Garhwali: 298 km flat, 298 km in 3D (+0.2%), climb 4,004 m; quickest route: +0.06%, climb 2,484 m
+3D along the quickest route: largest extra 0.21%
+   Kumaoni-Nepali, extra length with a height every 2, 4, 7, 15 km: 0.88%, 0.62%, 0.26%, 0.12%
+   Kashmiri-Garhwali, extra length with a height every 2, 4, 7, 15 km: 0.76%, 0.50%, 0.24%, 0.09%
+   Dogri-Kashmiri, extra length with a height every 2, 4, 7, 15 km: 0.53%, 0.42%, 0.22%, 0.08%
+total climb on the quickest route, metres per 100 km: median 189 ; highest: Kashmiri-Garhwali 2446, Dogri-Garhwali 2344, Dogri-Kashmiri 2242, Garhwali-Kumaoni 2236, Kumaoni-Nepali 1834, Maithili-Nepali 1240, Marathi-Konkani 1070, Bhojpuri-Nepali 1009, Awadhi-Nepali 981, Awadhi-Kumaoni 963, Lahnda-Kashmiri 836, Punjabi-Garhwali 785, Hindi-Urdu-Garhwali 738, Kannauji-Kumaoni 642, Hindi-Urdu-Kumaoni 616, Magahi-Sadri 451
+   Marathi-Nimadi: 3D +0.01% on the line, climb 1,742 m; route climb 1,737 m, 396 m per 100 km
+   Malvi-Nimadi: 3D +0.00% on the line, climb 541 m; route climb 598 m, 205 m per 100 km
+   Bundeli-Malvi: 3D +0.00% on the line, climb 1,021 m; route climb 1,189 m, 240 m per 100 km
+   Marathi-Chhattisgarhi: 3D +0.00% on the line, climb 2,005 m; route climb 2,446 m, 250 m per 100 km
+   Odia-Chhattisgarhi: 3D +0.01% on the line, climb 1,291 m; route climb 1,025 m, 322 m per 100 km
+   Magahi-Sadri: 3D +0.01% on the line, climb 825 m; route climb 786 m, 451 m per 100 km
+   Marathi-Konkani: 3D +0.09% on the line, climb 5,600 m; route climb 3,967 m, 1070 m per 100 km
+   Braj-Kannauji: 3D +0.00% on the line, climb 97 m; route climb 105 m, 51 m per 100 km
+one slope, two measures: 0% slope: 3D +0.00%, time +0%, 2% slope: 3D +0.02%, time +0%, 5% slope: 3D +0.12%, time +2%, 10% slope: 3D +0.50%, time +21%, 20% slope: 3D +1.98%, time +72%, 30% slope: 3D +4.40%, time +144%
+
+point against the middle of its area, km: Marathi 252, Marwari 213, Assamese 155, Bagheli 134, Dogri 122, Nimadi 120, Bhojpuri 119, Punjabi 96, Braj 95, Gujarati 95, Bengali 93, Hindi-Urdu 92 ; median 79
+rank correlation, point-to-point with average distance between the two areas: 0.78
+point distance too long: Braj-Hindi-Urdu 265 against 186, Bengali-Assamese 675 against 480, Marathi-Chhattisgarhi 906 against 678, Hindi-Urdu-Kumaoni 299 against 224, Bundeli-Nimadi 537 against 410 | too short: Marwari-Dhundari 96 against 388, Haryanvi-Hindi-Urdu 75 against 201, Maithili-Bhojpuri 140 against 304, Bhojpuri-Nepali 172 against 373, Maithili-Nepali 217 against 405, Haryanvi-Marwari 248 against 423, Hindi-Urdu-Punjabi 203 against 345
+areas that touch (gap under 25 km): 61 of 71; largest gaps: Kashmiri-Garhwali 244, Awadhi-Kumaoni 135, Chhattisgarhi-Bundeli 133, Bagheli-Sadri 122, Braj-Malvi 107, Bagheli-Kannauji 93, Punjabi-Garhwali 81, Hindi-Urdu-Punjabi 70, Awadhi-Bagheli 53, Magahi-Bagheli 51

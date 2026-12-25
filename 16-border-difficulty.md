@@ -72,9 +72,52 @@
 
 **Checks.** All 142 routes were walked again step by step (same times). A separate search found the same quickest times for six hilly borders in both directions. Made-up flat land gives the time expected by formula.
 
-## 4. Next
-1. **Where people lived.** Words travel through people, so thinly settled land is a better barrier than slope. HYDE 3.4 (Utrecht University) maps estimated population from 10,000 BCE on. It also shows the big centres. Before about 1800 it is a model, not a record. *Its site checks for robots, so it must be downloaded by hand.*
-2. Fill the missing states from a printed historical atlas, by fixed rules, or leave 700-1525 out.
-3. Test all scores on words known to have spread late. Only then compare them with the wall round the middle (`14`).
+## 4. Would 3D distance be better? (Siddhant's question)
+**The idea:** measure distance over the surface of the land, not on a flat map.
 
-**Files.** `studyC/code/`: `border_states.py`, `border_states_check.py`, `border_states_map.py`, `border_terrain.py`, `border_terrain_check.py`, `border_terrain_map.py`. The downloaded files stay in `studyC/data/` and are not uploaded.
+**As a length, it changes almost nothing.** Over the 71 borders the 3D line is longer than the flat one by 0.004% in the middle case and 0.9% at most (Kumaoni-Nepali). The order of the borders stays the same (rank correlation 0.9999).
+
+**Why:** height differences are tiny next to horizontal ones. What slope costs a walker is time and effort, not length.
+
+| Slope | Extra length in 3D | Extra walking time |
+|---|---|---|
+| 5% | 0.1% | 2% |
+| 10% | 0.5% | 21% |
+| 20% | 2% | 72% |
+| 30% | 4% | 144% |
+
+3D length also has no fixed value. Like a coastline, it grows with finer maps: 0.12% extra with a height every 15 km, 0.88% with one every 2 km.
+
+**The useful form of the idea is total climb,** adding up all the uphill metres. **T6.** *Added 2026-12-25, not compared with any word map.* Climb on the quickest route, metres per 100 km:
+
+| Border | Climb per 100 km |
+|---|---|
+| Kashmiri-Garhwali | 2,446 |
+| Garhwali-Kumaoni | 2,236 |
+| Marathi-Konkani | 1,070 |
+| Magahi-Sadri | 451 |
+| Marathi-Nimadi | 396 |
+| Odia-Chhattisgarhi | 322 |
+| Middle of all 71 | 189 |
+| Braj-Kannauji | 51 |
+
+Unlike walking time, this does see the Ghats, the Satpuras and the Chota Nagpur edge. It also depends on how fine the map is, so only the comparison between borders counts. Scores: `studyC/results/border_3d.csv`.
+
+## 5. One point per language is too crude
+**Found while checking the 3D idea.** Every language has been one point on the map. The median point lies 79 km from the middle of its language's area. Marathi is 252 km off (its point is Pune) and Marwari 213 km. Marwari-Dhundari is 96 km between points, but 388 km between average places in the two areas.
+
+**It matters because neighbours were chosen from those points.** Compared with areas that really touch:
+- **14 links were missing:** Sindhi-Lahnda, Marathi-Bagheli, Bengali-Nepali, Maithili-Sadri, Magahi-Chhattisgarhi, Bhojpuri-Chhattisgarhi, Bhojpuri-Bundeli, Awadhi-Bundeli, Bagheli-Nimadi, Bundeli-Dhundari, Braj-Haryanvi, Kannauji-Nepali, Haryanvi-Dogri, Hindi-Dogri.
+- **10 links join areas that do not touch,** such as Kashmiri-Garhwali and Braj-Malvi.
+
+What this does to the odds is in `14` section 1. **From now on both networks are reported.** The areas are approximate and modern, and the word maps do not clearly prefer either network (list A fits slightly worse with areas, list C better).
+
+**Distances and climbs in sections 3 and 4 have the same weakness.** They will be redone from people to people, not point to point, once population maps are in.
+
+## 6. Next
+1. **One cost map instead of separate scores.** Give every square of land a cost (climb, empty country, state border), then ask how easily words flow from one area to the next. Counting *all* routes, not only the best, is more realistic: a wide plain lets more through than a single pass.
+2. **Where people lived.** Words travel through people, so thinly settled land is a better barrier than slope. HYDE 3.4 (Utrecht University) maps estimated population from 10,000 BCE on. It also shows the big centres. Before about 1800 it is a model, not a record. *Its site checks for robots, so it must be downloaded by hand.*
+3. Fill the missing states from a printed historical atlas, by fixed rules, or leave 700-1525 out.
+4. Test all scores on words known to have spread late. Only then compare them with the wall round the middle (`14`).
+
+**Files.** `studyC/code/`: `border_states.py`, `border_states_check.py`, `border_states_map.py`, `border_terrain.py`, `border_terrain_check.py`, `border_terrain_map.py`, `border_3d.py`, `graph_areas.py`. The downloaded files stay in `studyC/data/` and are not uploaded.

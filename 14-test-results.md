@@ -22,6 +22,16 @@ Above 1 favours two migrations. The bar for a claim is 100.
 - **The second row is fairer, but not free of the problem.** If a second migration made the borders look hard, it did so in both lists.
 - **The third row favours two.** Borders are not equally hard, and pretending so gives false alarms (`12` section 6).
 
+**With neighbours defined by touching areas** (added 2026-12-25). The table above links languages by one point each, which missed 14 real neighbours, Sindhi-Lahnda among them, and linked 10 pairs that do not touch (`16` section 5).
+
+| How hard is each border? | A | A + S | C |
+|---|---|---|---|
+| Learnt from the same maps | x0.24 | x0.27 | x0.30 |
+| Learnt from the other list | x111 | x247 | x112 |
+| All borders equally hard | x363,000 | not run | x37,200 |
+
+The two readings move further apart: the first now leans to one in all three lists, and the second passes 100 in all three. So the verdict stays *undecided*, and border difficulty matters even more. *The checks against invented worlds below are for the first network. Those for this one are still running.*
+
 **How hard are the borders round the middle?** 22 borders run between the middle and the edges. Their average ease is 0.60 in list A and 0.63 in list C, against 1.04 for the other 49 in both. So both lists see the same wall. Distance does not explain which borders are hard (correlation -0.1).
 
 **Against invented one-migration worlds** (100 of each kind, same counts and gaps as the real lists):

@@ -38,7 +38,7 @@ def score():
         k=(yrs>=p[0])&(yrs<p[1]+(p[1]==1900)); q=Y[k]; ok=(~np.isnan(q)).mean(0)>=1/3
         with np.errstate(all='ignore'): R[lab(p)]=np.where(ok,np.nanmean(np.where(np.isnan(q),np.nan,q),0),np.nan).round(3)
         K[lab(p)]=C[k].mean(0).round(2)
-    R.to_csv('results/border_states.csv',index=False); K.to_csv('results/border_states_coverage.csv',index=False); return R,K
+    G='_areas' if os.environ.get('GRAPH')=='areas' else ''; R.to_csv(f'results/border_states{G}.csv',index=False); K.to_csv('results/border_states_coverage.csv',index=False); return R,K
 if __name__=='__main__':
     if sys.argv[1]=='extract': extract(sys.argv[2])
     if sys.argv[1]=='score':
