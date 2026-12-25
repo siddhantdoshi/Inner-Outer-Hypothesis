@@ -66,7 +66,7 @@ So forms count together only if they agree on *where* the line is. In list A (bo
 | An arc along the edge | **Only in part** | Each link counts as a pair of neighbours. The path, its direction and its order in time do not count |
 | Older texts | **No** | Used only in the explanations in `15` |
 | States, terrain, routes, culture | **No** | Section 5 |
-| Date of a form | **No** | A form from 1600 counts as much as one from 1000 BCE, though it cannot come from an early migration |
+| Date of a form | **No** | A first record from 1600 says little about age, so it is not used against a form. Only finding a form in the other group's older texts counts (`17`, D8) |
 | Independent rise of the same form | **Only roughly** | All forms are treated as equally likely to arise twice |
 
 **Starting belief:** 10% for TWO. Results are always shown as a Bayes factor too, so anyone can use their own.

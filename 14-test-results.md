@@ -8,7 +8,7 @@
 - **There is a shared line in the data.** Many forms change at the same place, between a middle (Braj, Bundeli, Kannauji, Awadhi, Bhojpuri, Magahi and their neighbours) and the edges. The first version said no single line fits. That was wrong.
 - **Why it was missed.** The one-migration story learnt how hard each border is *from the same maps it was judged on*. So it learnt that the borders round the middle are hard, and then nothing was left for a second migration to explain.
 - **What the line is, the maps cannot say.** A second migration, a belt of hard borders, and a strong centre that spread its words would all leave it.
-- **Even the high odds are not evidence for two** (added 2026-12-25). Persian and Arabic loans, which no early migration carried, score x5,500 by the same method (`16` section 7). High odds rule out plain spread between neighbours, not a strong centre. A centre can go with one migration or two, so it belongs in both stories (`16` section 8).
+- **The high odds alone do not prove two** (added 2026-12-25, reworded 2026-12-26). Persian and Arabic loans, which no early migration carried, score x5,500 by the same method (`16` section 7). High odds rule out plain spread between neighbours, not a strong centre. A centre can go with one migration or two, so it belongs in both stories (`16` section 8).
 - **Grierson's and Southworth's exact maps still do badly.**
 
 ## 1. The main result
@@ -56,7 +56,7 @@ So ordinary spread between neighbours rarely gives list A's x118. But these worl
 **The x118 is not a claim.** It fails rule 10:
 - **It rests on four forms:** *sē* "from", *sā̃ṛ* "bull", *nīce* "down" and *bēṭā* "son". Without either of the first two it is x11.
 - **Leaving out one language** gives x16 (Nepali) to x580 (Awadhi).
-- **In all four, it is the middle that shares the word.** At least *sē* looks too young for an early migration: such markers replaced the Sanskrit endings, long after 1500 BCE **[memory]**. Only dates from older texts can settle this.
+- **In all four, it is the middle that shares the word.** *(An earlier version called *sē* too young for an early migration. Withdrawn: a late record does not show a late origin.)*
 
 **Where is the line?** In list A the best single split puts Bengali, Maithili, Magahi, Bhojpuri, Awadhi, Bagheli, Chhattisgarhi, Bundeli, Braj, Kannauji, Marwari, Dhundari, Malvi, Nimadi and Sadri on one side, and Hindi-Urdu with the edges on the other. In list C the edges are Sindhi, Lahnda, Kashmiri, Marathi, Konkani, Odia, Bengali and Assamese, and Hindi-Urdu is in the middle. The two agree on Sindhi, Lahnda, Kashmiri, Marathi, Konkani, Odia and Assamese.
 

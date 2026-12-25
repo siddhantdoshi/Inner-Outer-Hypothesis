@@ -48,7 +48,7 @@ The rules for steps 1 to 3 were written down and published before the scores wer
 ### What it means
 - **Border difficulty is still not measured from outside.** We cannot yet say whether the borders round the middle were hard.
 - **The line round the middle can probably form without a migration.** The late loans show much the same line.
-- **The high odds (x111 and x118) are not evidence for a second migration.** They rule out simple spread between neighbours. A strong centre that sent its words outwards could probably score just as high, but that is not tested yet.
+- **The high odds (x111 and x118) do not prove a second migration.** *(Reworded 2026-12-26: the loans show that a hard wall existed after 1000 CE. They do not show what made it, and an old migration is one possibility.)* They rule out simple spread between neighbours. A strong centre that sent its words outwards could probably score just as high, but that is not tested yet.
 - **The verdict stays undecided.** The next step is to add a strong centre to the way words spread, under one migration and under two alike (section 8).
 
 ## 2. How a word map becomes a test

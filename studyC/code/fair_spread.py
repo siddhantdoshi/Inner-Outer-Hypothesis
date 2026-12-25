@@ -119,6 +119,27 @@ def odds(t,O,J,st,N=300,T=25,seed=0):
     """log odds TWO:ONE at these borders, with carried words free to spread"""
     e,w,Tq,P,cf,_=t.one(O,J); keep=np.sort(np.argsort(-w)[:4000]); p=prepare(t,O,J,st); bf,z,th,q,R=anneal(t.X.astype(float),p['E'],p['cb'],p['ch'],p['L0'],p['qu'],p['un'],p['S'],GG,VAR,NS,PAR,MAP,p['R1'],p['R2'],Tq[keep],P[keep],np.cumsum(w[keep]/w[keep].sum()),t.rec,t.LR,C.AD,C.TH,C.LW,C.BZ,N,T,seed+1,2**(W+1))
     s=C.TH[th][:,None]; B=Tq[keep][q]; mix=(1-s)*B+s*R; kp=np.array([c[2] for c in cf])[keep][q][:,None]; return bf,dict(share=C.TH[th],z=z,mig=(s*R/mix).mean(0),ordi=((1-s)*(1-kp)/mix).mean(0))
+# F5: centre words start from a ring and then spread like any other word
+@nb.njit(cache=True,parallel=True,fastmath=True)
+def many(Zs,X,E,cb,ch,L0,qu,un,S,GG,VAR,NS,PAR,MAP,R1,R2,W2):
+    n=X.shape[1]; out=np.zeros((len(Zs),X.shape[0]))
+    for r in nb.prange(len(Zs)):
+        o=np.zeros(X.shape[0]); carry(Zs[r],E,cb,ch,L0,qu,un,X@Zs[r].astype(np.float64),S,GG,VAR,NS,PAR,MAP,R1,R2,o,np.ones((n+2,W2)),np.ones(n)); out[r]=o
+    return out
+NOW={}
+def centres(X,M,tab,J):
+    """replaces centre_model.centres: log chance per form and centre, averaged over reach and the two distances"""
+    t,O,st=NOW['t'],NOW['O'],NOW['st']; p=prepare(t,O,J,st); Zs=np.zeros((V*2*(V-1),V),np.int64); r=0
+    for c in range(V):
+        for cost in (C.KM,C.KM/J):
+            o=C.order(c,cost)
+            for k in range(1,V): Zs[r,o[:k]]=1; r+=1
+    R=many(Zs,t.X.astype(float),p['E'],p['cb'],p['ch'],p['L0'],p['qu'],p['un'],p['S'],GG,VAR,NS,PAR,MAP,p['R1'],p['R2'],2**(W+1)).reshape(V,2*(V-1),-1).mean(1); return np.log(np.maximum(R.T,1e-300))+O[:,None]
+_one=C.Test.one; _fit=C.Ordinary.fit
+def fit(s,*a,**k): r=_fit(s,*a,**k); s.last=(r[0],r[3]); return r
+def one(s,O,J): NOW.update(t=s,O=O,st=s.ord.last[1]); return _one(s,O,J)
+def ring(on=True): C.centres=centres if on else CENTRES; C.Test.one=one; C.Ordinary.fit=fit
+CENTRES=C.centres
 if __name__=='__main__': # exactness check by brute force on small numbers: the normaliser against direct sampling of the g=0 case and of one field case
     import time,real_test as TT,bayes_masked as K; print('width',W,'steps',V); F.switch(True); X,M,_=TT.data('A'); t=C.Test(X,M); O,J,pr,st=t.ord.fit(); p=prepare(t,O,J,st); print('cells',len(p['ch']),'weights kept')
     buf=np.ones((V+2,2**(W+1))); lz=F.logZsel(torch.tensor(J).double()).numpy(); BBn,HHn=F.BB.numpy(),F.HH.numpy()

@@ -8,6 +8,7 @@ The forms are grouped by what the evidence shows so far. **The groups are not co
 
 ---
 ## A. The languages in between had it too (10)
+*Caution added 2026-12-26: several of these lean on Pali, Prakrit or Ashokan records. Those show that a form existed, not that the middle in particular had it, unless the text is tied to a place there. Only forms found in an older language of the middle itself (such as Old Awadhi) are firm. The "firm" labels below mix the two.*
 
 ### 1. *chh-* "is" (*chhe, āchhe, achhi*): firm
 - **Map:** Gujarati 100%, Nepali 99, Bengali 96, Odia 93, Assamese 90, Garhwali and Angika 86, Maithili 63. Nearly absent in Marwari (6) and Hindi (1).
