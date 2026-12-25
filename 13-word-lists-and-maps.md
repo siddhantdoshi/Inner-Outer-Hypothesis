@@ -1,6 +1,6 @@
 # Word lists and maps
 
-*Built 2026-12-24 under the rules in `12` section 7, which were committed before any map was drawn (one later amendment is marked there). The maps show single words. The test on these lists is in `14`.*
+*Built 2026-12-24 under the rules in `12` section 7, which were committed before any map was drawn (one later amendment is marked there). The test on these lists is in `14`. **Shaded maps of every form in Lists A, S and C, each with its own boundary, are in `15`.** They replace the dot maps that were here.*
 
 ## In short
 - **List A is ready: 62 forms in 31 languages**, from Grierson's 1928 questionnaire. 95% of the cells are known.
@@ -83,13 +83,6 @@
 | past: he beat, he went | -l- | *tyānē̃ mārilā*, *tāṇẽ mārlo* | *vō gayō* | 9 of 31 |
 | future | -iṣya- | *vō mārăsē*, *maĩ mārihaũ* | *hū̃ kūṭū̃lā*, *ham mārab* | 10 of 31 |
 
-**Maps** (filled = has the word, open = has a different word, cross = unknown):
-
-![List A, 1 of 4](studyC/results/list_a_maps_1.png)
-![List A, 2 of 4](studyC/results/list_a_maps_2.png)
-![List A, 3 of 4](studyC/results/list_a_maps_3.png)
-![List A, 4 of 4](studyC/results/list_a_maps_4.png)
-
 **Limits**
 1. "Has a different word" means Grierson's informant gave another word. The language may still have the word in another sense, as Hindi has *māthā* "forehead" beside *sir* "head".
 2. One compiled answer per language, collected around 1900 **[memory]**. Other speakers may have said something else.
@@ -98,11 +91,19 @@
 5. Kashmiri *tohi* "you" was first grouped with Bihari *tohanī*. No source supports that, so it is now unknown. Two exact ties ("head", "why") had been broken by accent marks instead of alphabetically and were corrected. These three changes came after the first maps were drawn.
 
 ## 2. List B: deśī words
-157 words passed the meaning check (`12` section 9). 40 can be mapped: \*sākʰal-, \*śēlla, \*sarā, \*stūbʰa, \*utkāsayati, \*kubbaḍa-, \*kulla, \*kōmʰ, \*kʰavaka, \*kʰēḍ, \*guptʰa, \*cilla, \*appa, \*cʰāśī, \*ṭipp-, \*ṭʰalla, \*ṭʰīkkara, \*ḍaŋga, \*nānna, \*pilla†, \*pʰōkka, \*pʰōkayati, \*bukka, \*bʰukkati, \*maḍʰ, \*māḍa†, \*lasa, \*vyāgʰuṭati, \*sāhuḍa, \*haḍappʰa, \*kakṣapaṭṭa, \*kaṭṭōra, \*kʰuṭṭa, \*grāmadāra, \*cuppa, \*cʰupti, \*jʰilla, \*dʰagg, \*pakṣātōdya, \*bʰiyantara. († = Turner mentions a possible Dravidian, Munda or other source.)
+**"Deśī" does not mean "not from Sanskrit".** It means that the Prakrit grammarians could not derive the word. Later scholars often could. Siddhant noticed this from *grāmadāra*, which is plainly *grāma* "village" plus *dāra*. The first maps put all 40 words under one "deśī" title, which was misleading. They are now split:
 
-![List B, 1 of 3](studyC/results/list_b_maps_1.png)
-![List B, 2 of 3](studyC/results/list_b_maps_2.png)
-![List B, 3 of 3](studyC/results/list_b_maps_3.png)
+| Group | Words | |
+|---|---|---|
+| **No known source** | 12 | \*sarā, \*stūbʰa, \*kulla, \*kōmʰ, \*kʰavaka, \*cilla, \*appa, \*ṭʰalla, \*ṭʰīkkara, \*nānna, \*bukka, \*maḍʰ |
+| **Possibly Dravidian** (Turner) | 2 | \*pilla, \*māḍa |
+| **Turner links it to a Sanskrit word or root** | 26 | \*sākʰal-, \*śēlla, \*utkāsayati, \*kubbaḍa-, \*kʰēḍ, \*guptʰa, \*cʰāśī, \*ṭipp-, \*ḍaŋga, \*pʰōkka, \*pʰōkayati, \*bʰukkati, \*lasa, \*vyāgʰuṭati, \*sāhuḍa, \*haḍappʰa, \*kakṣapaṭṭa, \*kaṭṭōra, \*kʰuṭṭa, \*grāmadāra, \*cuppa, \*cʰupti, \*jʰilla, \*dʰagg, \*pakṣātōdya, \*bʰiyantara |
+
+A star marks a form Turner reconstructed. His links are not all certain, and words like *nānna* "mother's father" and *appa* "father" are nursery words that arise anywhere. 157 words passed the meaning check (`12` section 9); these 40 can be mapped, in 13 languages. **List B was never used in the test, so no result changes.**
+
+![No known source](studyC/results/list_b_no_source.png)
+![Linked to Sanskrit, 1 of 2](studyC/results/list_b_sanskrit_1.png)
+![Linked to Sanskrit, 2 of 2](studyC/results/list_b_sanskrit_2.png)
 
 **Why it is not evidence yet.** The share of these words a language "has" follows the size of its Turner record: rank correlation 0.84 across 31 languages and **0.94 among the 13 best recorded**. List A shows nothing like it (-0.44). Hindi has the most because its dictionaries are the largest. Haryanvi is known for only 27 of the 157.
 
@@ -126,14 +127,14 @@ So the earlier statement that about 100 forms are enough was too optimistic (`12
 ## 4. List S: sound patterns
 **15 patterns in 31 languages**, Siddhant's idea. One sound change is one form, however many words show it. 31 patterns were tried; 16 are left out, mostly because fewer than 3 languages show them.
 
-![List S](studyC/results/list_s_maps.png)
-
 **Checks**
 - **Against Turner's spellings:** 154 of 164 cells agree (94%).
 - ***ḷ* against the audio map (`08`):** 8 of 9 languages agree. The exception is Haryanvi, where the audio rests on 3 local speakers. Punjabi was mixed in the audio and was left out of this check.
 - **Shuffled data:** Lists A and S together give no false sign of two migrations (3 of 3 runs).
 
 **Too rare or too thinly recorded to use:** s > h at the start of a word, s > ś, old ś kept, ch > ts, double consonants kept, nd > nn, breath lost at the end (*hāt*) or in *gh, bh, dh*, ṛ > r, d > ḍ at the start, h- lost, ai > ē, l- > n-, r̥ > u, kṣ > ch, implosives.
+
+**Next pattern to add: long *ā* said like "aw"** (*pauṇī* for *pāṇī*, `02` item 27). It needs a check in each language's sketch in Grierson's Survey, since his comparative list does not write it.
 
 **Limits**
 1. **Fifteen patterns are fewer than fifteen independent clues.** Some exclude each other: a language that turned l into r cannot also show *ḷ* in the same word. "h lost" and "breath moved" both use "sister".
@@ -167,12 +168,16 @@ So the earlier statement that about 100 forms are enough was too optimistic (`12
 
 **Shuffled data:** no false sign of two migrations (3 of 3 runs). That does not remove the two problems above.
 
-![List C, 1 of 5](studyC/results/list_c_maps_1.png)
-![List C, 2 of 5](studyC/results/list_c_maps_2.png)
-![List C, 3 of 5](studyC/results/list_c_maps_3.png)
-![List C, 4 of 5](studyC/results/list_c_maps_4.png)
-![List C, 5 of 5](studyC/results/list_c_maps_5.png)
-
 **What it can do:** act as a second, separate look. Lists A and S together are 77 forms, still enough only for a strong second migration.
 
-**Files.** `studyC/results/`: `list_a_matrix.csv` (1 has it, 0 different word, -1 unknown), `list_a_turner_check.csv`, `list_b_matrix_13.csv`, `list_s_matrix.csv`, `list_c_matrix.csv`, `list_c_words.csv`, `list_nodes.csv`, maps, `bayes_sim_scatter.txt`. `studyC/code/`: `list_columns.py`, `list_a_load.py`, `list_a_groups.py` (every grouping decision), `list_a_build.py`, `list_a_check.py`, `list_b_build.py`, `list_s.py`, `list_s_check.py`, `list_c_meanings.txt`, `list_c_sources.py`, `list_c_load.py`, `list_c_groups.py`, `list_c_build.py`, `list_c_check.py`, `list_c_shift.py`, `list_maps.py`, `list_dry_run.py`, `bayes_sim_scatter.py`.
+## 6. How far can the maps be trusted?
+| List | Is the sorting right? | Main doubt |
+|---|---|---|
+| A | Agrees with Turner on 94% of pairs; endings unchecked | One answer per language, from around 1900 |
+| S | Agrees with Turner's spellings in 94% of cells | Few test words per sound |
+| C | Agrees with Kogan on 93% and Turner on 95% of pairs | Two kinds of source agree in only 81% of cells |
+| B | Origin labels are Turner's | **Low.** What a language "has" follows how well it was recorded |
+
+A single coloured area can be wrong. Patterns over many forms are safer. The language areas themselves are approximate (`15` section 6).
+
+**Files.** `studyC/results/`: `list_a_matrix.csv` (1 has it, 0 different word, -1 unknown), `list_a_turner_check.csv`, `list_b_matrix_13.csv`, `list_s_matrix.csv`, `list_c_matrix.csv`, `list_c_words.csv`, `list_nodes.csv`, maps, `bayes_sim_scatter.txt`. `studyC/code/`: `list_columns.py`, `list_a_load.py`, `list_a_groups.py` (every grouping decision), `list_a_build.py`, `list_a_check.py`, `list_b_build.py`, `list_s.py`, `list_s_check.py`, `list_c_meanings.txt`, `list_c_sources.py`, `list_c_load.py`, `list_c_groups.py`, `list_c_build.py`, `list_c_check.py`, `list_c_shift.py`, `list_maps.py` (places), `shaded_maps_b.py`, `list_dry_run.py`, `bayes_sim_scatter.py`.

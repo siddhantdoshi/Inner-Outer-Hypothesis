@@ -29,6 +29,10 @@ studyC/audio_check/answer_key_2.csv
 studyC/results/desi_linked.csv
 studyC/results/desi_core_raw.csv
 studyC/results/list_b_absent_evidence.csv
+studyC/results/form_history.txt
+
+# --- Working copy of the tables in note 15
+studyC/results/form_explanations.md
 
 # --- Local copies of notes from before the 2026-12-24 trim
 backup-notes-*/

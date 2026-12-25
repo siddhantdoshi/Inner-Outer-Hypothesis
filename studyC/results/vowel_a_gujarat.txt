@@ -1,0 +1,48 @@
+speaker column: speakerID
+               speakers  vowels
+district    g                  
+Gandhinagar f        37    1310
+            m        40    1401
+Navsari     f         3      53
+            m         7     543
+Valsad      f        16     527
+            m        15     364
+
+All ā (ā against each speaker's own ī): speakers north 63, south 31
+  height F1: north minus south -0.94 semitones (-2.56 to +0.60); shuffled as large 0.320
+  front-back F2: north minus south +1.62 semitones (+0.61 to +2.65); shuffled as large 0.005
+
+ā before n, ṇ, m (ā against each speaker's own ī): speakers north 46, south 19
+  height F1: north minus south -1.10 semitones (-2.96 to +0.79); shuffled as large 0.327
+  front-back F2: north minus south +1.94 semitones (+0.59 to +3.31); shuffled as large 0.006
+
+ā elsewhere (ā against each speaker's own ī): speakers north 62, south 29
+  height F1: north minus south -1.03 semitones (-2.61 to +0.52); shuffled as large 0.267
+  front-back F2: north minus south +1.19 semitones (+0.08 to +2.40); shuffled as large 0.092
+
+Check: short a (a against each speaker's own ī): speakers north 63, south 30
+  height F1: north minus south -0.52 semitones (-1.93 to +0.83); shuffled as large 0.554
+  front-back F2: north minus south +2.12 semitones (+1.07 to +3.20); shuffled as large 0.001
+
+Check: ō (ō against each speaker's own ī): speakers north 41, south 20
+  height F1: north minus south -0.26 semitones (-2.15 to +1.53); shuffled as large 0.840
+  front-back F2: north minus south +2.47 semitones (+0.56 to +4.39); shuffled as large 0.017
+
+pāṇī-type words:                n  speakers     F1      F2
+district    g                            
+Gandhinagar f  2         2  910.0  1707.0
+            m  1         1  612.0  1298.0
+Navsari     m  2         2  687.0  1403.0
+Valsad      m  1         1  480.0  1022.0
+district  Gandhinagar  Navsari  Valsad  min
+word                                       
+ā                  38        6      13   13
+dēkhāya            46        7      10   10
+dēkhāī             13        5       9    9
+bājumāṁ            17        2       8    8
+nā                 10        3       5    5
+lāgē                5        0       5    5
+rahyā              20        1       4    4
+tyāṁ               17        1       4    4
+nānā                4        2       6    4
+tēmāṁ               9        0       3    3

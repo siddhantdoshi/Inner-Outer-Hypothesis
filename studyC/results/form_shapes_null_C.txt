@@ -1,0 +1,11 @@
+C 71 forms; fewer than 100 different partners: []
+  chance of a middle shape at least 50%, either: real 21, clumpy random forms median 20 (90%: 13 to 26), as many or more in 49 of 100
+  chance of a middle shape at least 50%, MIDDLE shares the form: real 17, clumpy random forms median 6 (90%: 3 to 10), as many or more in 0 of 100
+  chance of a middle shape at least 50%, EDGES share the form: real 4, clumpy random forms median 14 (90%: 10 to 19), as many or more in 100 of 100
+  chance of a middle shape at least 80%, either: real 6, clumpy random forms median 4 (90%: 2 to 8), as many or more in 36 of 100
+  chance of a middle shape at least 80%, MIDDLE shares the form: real 5, clumpy random forms median 1 (90%: 0 to 3), as many or more in 1 of 100
+  chance of a middle shape at least 80%, EDGES share the form: real 1, clumpy random forms median 3 (90%: 1 to 6), as many or more in 95 of 100
+  how often each language falls inside the middle, forms the MIDDLE shares: Braj 0.76, Kannauji 0.75, Bundeli 0.75, Bagheli 0.74, Awadhi 0.71, Hindi-Urdu 0.69, Dhundari 0.66, Magahi 0.66, Bhojpuri 0.64, Kumaoni 0.63, Haryanvi 0.60, Marwari 0.59, Malvi 0.57, Sadri 0.57, Chhattisgarhi 0.55, Nepali 0.55, Garhwali 0.54, Maithili 0.50, Nimadi 0.50, Punjabi 0.47, Gujarati 0.29, Odia 0.26, Lahnda 0.22, Dogri 0.21, Sindhi 0.20, Kutchi 0.18, Marathi 0.15, Bengali 0.14, Konkani 0.01, Kashmiri 0.01, Assamese 0.00
+  same, forms the EDGES share: Malvi 0.49, Marwari 0.44, Dhundari 0.43, Nimadi 0.40, Bhojpuri 0.33, Magahi 0.33, Maithili 0.32, Nepali 0.29, Sadri 0.29, Chhattisgarhi 0.26, Bagheli 0.24, Bundeli 0.23, Awadhi 0.22, Odia 0.22, Braj 0.21, Kannauji 0.20, Gujarati 0.20, Marathi 0.20, Haryanvi 0.19, Bengali 0.18, Hindi-Urdu 0.17, Kumaoni 0.17, Garhwali 0.16, Punjabi 0.14, Dogri 0.09, Kutchi 0.08, Lahnda 0.08, Sindhi 0.07, Kashmiri 0.01, Konkani 0.00, Assamese 0.00
+  size of the middle (languages), forms >=50%: [ 4.1  8.4 12.2 17.3 24.5]
+  do the forms agree on which languages are the middle? mean correlation 0.46; random forms 0.30 (90%: 0.26 to 0.36), as high in 0 of 100

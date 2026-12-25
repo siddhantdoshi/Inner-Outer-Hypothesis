@@ -1,0 +1,4 @@
+"""Do the middles pile up in one place more than chance? A point in the centre of the map falls inside any patch more often, so each language is compared with the same count in 100 sets of invented clumpy forms. Only forms the MIDDLE shares. Usage: form_shapes_centre.py RUN"""
+import sys; sys.path.insert(0,'code'); from form_shapes_null import *
+run=sys.argv[1]; X,M,names=matrix(run); W=np.array([partners(x,m)[0] for x,m in zip(X,M)]); f=lambda P,out,oh:(lambda w:(w[:,None]*(1-out)).sum(0)/w.sum())(P[:,2]*(oh<.5)); real=f(*fit(X,M)); z=np.array([f(*fit(W[:,i],M)) for i in range(100)]); top=(z>=real).sum(0)
+print(run,'how often inside the middle: real / usual for invented forms / invented sets as high, of 100'); print(', '.join(f'{NM[i]} {real[i]:.2f}/{np.median(z[:,i]):.2f}/{top[i]}' for i in np.argsort(-real)))

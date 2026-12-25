@@ -129,6 +129,13 @@ Basis: N/H. Status: **partly documented** (the distribution of *ḷ* in Marathi,
 - **Marwari is under-recorded, as you said,** though in Vaani it is mostly written as plain *l*, only rarely as *ṛ*.
 - **Open:** Pali already has *kāḷa* "black", so the sound may be old and once wider (`11`, form 17). Dravidian contact is still to be checked.
 
+**27. Long *ā* said like "aw":** in northern Gujarat and parts of Rajasthan, *pauṇī* for *pāṇī* "water". It reminds me of *a* becoming *o* in the east.
+Basis: H. Status: **documented (checked 2026-12-25).** An [*Indian Antiquary* article of January 1933](https://jainqq.org/explore/032554/294), citing Grierson's Survey (vol. IX part ii, p. 394), describes this broad *ā* in northern Gujarati, with "water" as an example. It also gives it for Bagri, for Marwari plural endings, for Punchi Lahnda and for some Bhil speech.
+- **It is not the same change as in the east.** There the *short* a became o or ɔ, and long *ā* stayed. Here the *long* ā changes. The two mirror each other, so they are not a shared outer sound.
+- **Where it is found is one western belt of neighbours,** which points to spread.
+- **Our recordings give a hint, not a confirmation.** Transcripts hide the sound (4 of 4,224 spellings), so it was measured from audio. In Gandhinagar, where northern Gujarati is spoken, *ā* sits about 27% of the way from the usual *ā* to *ō* (range 10 to 42%). In the south it does not: Valsad -12% (-30 to 23), Navsari -26% (-53 to 7). But measured against each speaker's own *ī*, Gandhinagar's *ā* is not further back. So the *ō* may be what differs, not the *ā*.
+- **What would settle it:** recordings from Mehsana, Patan or Banaskantha. Vaani has none. Rajasthan was too uneven to say. Code: `vowel_a_*.py`.
+
 ## F. Overall view
 
 **25. My intuition favours Southworth's grouping over Grierson's.**

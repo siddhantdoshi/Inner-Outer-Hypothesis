@@ -4,7 +4,7 @@
 
 ## In short
 - **No sign of a second migration.** Every list leans to one, by about 3 or 4 to 1. That is a mild lean, not proof.
-- **No inner and outer groups appear.** Left to find a split by itself, the model could not place a single language with 80% confidence (Hindi only marks which side is called inner).
+- **No single inner-outer line fits all forms together.** Left to find one, the model could not place a single language with 80% confidence (Hindi only marks which side is called inner). *Corrected 2026-12-25: this note first said "no inner and outer groups appear". That was too strong. Taken one form at a time, a middle does appear (`15`).*
 - **Grierson's and Southworth's maps do no better than chance.** One-migration history is 6 to 10 times better at explaining the data than either map.
 - **What this rules out:** a second migration along either of those maps that is still well preserved in about 10% or more of these forms.
 - **What it does not rule out:** a second migration that has since been mostly worn away, or one that was never strong in everyday words.
@@ -53,20 +53,26 @@ All three are ordinary scores for a world with one migration.
 - **With no map given,** the model has to search. It then finds a 30% migration 19 times in 20 with list A and 20 in 20 with A + S, but a 15% one only 0 and 3 times in 20.
 - These worlds were made with the model's own assumptions, so the detection rates are optimistic.
 
-## 3. Your questions, one by one
-**1. Are there similarities that only outer languages share?** Some single forms look that way, but they do not agree with each other on who is outer.
+## 3. How much do the starting belief and the bar matter?
+**Where they came from.** Both were Claude's choices. 10% was a way to put the burden of proof on two migrations. 100 is a common mark for very strong evidence. Neither was worked out from data.
 
-| Form | Outer (Grierson) | Inner (Grierson) | Fit to his map | Fit to Southworth's |
-|---|---|---|---|---|
-| *rūpya* for "silver" (not *cā̃dī*) | 10 of 12 | 2 of 15 | x10 | x54 |
-| au became ō (*nō*, not *nau*) | 5 of 8 | 2 of 12 | x6 | x5 |
-| past tense in *-l-* | 9 of 12 | 0 of 15 | x0.1 | x0.3 |
+**The measured odds do not depend on either.** They come from the forms alone. The starting belief only changes what one concludes from them:
 
-**2. How strong are they?** Not stronger than chance. The best form out of 77 is as good or better in 61 of 100 one-migration worlds for Grierson's map, and 28 of 100 for Southworth's.
+| Belief in TWO before | After, at odds x0.30 (A) | After, at x0.24 (A + S) | At the most favourable setting (x1.0) |
+|---|---|---|---|
+| 10% | 3% | 3% | 10% |
+| 25% | 9% | 7% | 26% |
+| 50% | 23% | 19% | 51% |
+| 75% | 47% | 42% | 76% |
+| 90% | 73% | 68% | 90% |
 
-**Why the *-l-* past does not count for more.** It is the classic argument, and it does fit: nine outer languages, no inner one. But its languages form two solid blocks, Marathi-Konkani and the whole east, where neighbours always agree. Ordinary spread explains that at least as well. It is also missing from Lahnda, Sindhi and Kutchi, which Grierson counts as outer. The model cannot say whether an arc like this is spread or a migration path. That needs the arc study (`12` section 5).
+**So the direction is safe and the size is not.** The data never raise belief in two migrations. But someone who starts at 90% still ends near 70%, because odds of 3 or 4 to 1 are mild. No bar above 1 would have been passed.
 
-**3. Do two migrations explain it better than one?** No, on this evidence. Since no old split was found (3a), there is nothing yet to date to before or after arrival (3b).
+**What does move the odds:** the model's settings, from x0.09 to x1.0 (section 1). Assuming that groups keep only 60 or 65% of their words gives x0.24 to x0.28, no different from the main result.
+
+**A flaw in the rule.** Starting at 10% *and* asking for 100 counts the burden of proof twice. **Suggested change, waiting for Siddhant's decision:** start even (50%) and ask for 20, which means ending at 95% belief. None of the 300 matched one-migration worlds reached 20 (highest: x1.0), so the lower bar would not have raised a false alarm here.
+
+*This section replaces one that sorted forms by Grierson's outer and inner languages. Siddhant pointed out that this defeats the purpose. Each form's own boundary is in `15`.*
 
 ## 4. What went wrong along the way
 1. **Assamese had no neighbours in the first run.** Bengali is just beyond the 650 km limit, so nothing connected them. It was found after the first results and published-map scores had been seen. After linking them everything was rerun. The first run gave A x0.41, A + S x0.41 and C x0.24, so by the rules A was "undecided" then and leans to one now. The conclusion does not depend on it: neither version comes near 100. First-run files end in `_old`.
@@ -81,8 +87,8 @@ All three are ordinary scores for a world with one migration.
 - **Two groups with no in-between.** A gradual outer-ness, as Zoller proposes, was not tested.
 
 ## 6. What would change the answer
-1. **Older texts.** They can show whether forms such as *rūpya* or *-l-* were once in the middle. This is the best way to see a worn-down split.
+1. **Older texts.** They can show whether *-l-* and the four newer edge words (`15` section 3) were ever in the middle, and when. This is the best way to see a worn-down split.
 2. **The arc study:** is the *-l-* arc spread or a path? Dates and contact at each border.
 3. **Forms that resist borrowing:** endings, pronouns and pronominal suffixes, gathered for all languages by the same questions.
 
-**Files.** `studyC/code/`: `real_test.py`, `real_test_forms.py`, `real_test_best_forms.py`, `real_test_power.py`, `real_test_power_maps.py`, `bayes_masked.py`. `studyC/results/`: `test_*.json` (scores, each language's placing, each form), `test_worlds_*.txt`, `test_stress_*.txt`, `test_maps_*.txt`, `test_forms_by_map.csv`, `test_power*.txt`, `test_best_forms.txt`.
+**Files.** `studyC/code/`: `real_test.py`, `real_test_forms.py`, `real_test_best_forms.py`, `real_test_power.py`, `real_test_power_maps.py`, `bayes_masked.py`. `studyC/results/`: `test_*.json` (scores, each language's placing, each form), `test_worlds_*.txt`, `test_stress_*.txt`, `test_maps_*.txt`, `test_forms_by_map.csv`, `test_power*.txt`, `test_best_forms.txt`, `prior_table.txt`.

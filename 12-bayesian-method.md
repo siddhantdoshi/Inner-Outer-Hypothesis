@@ -156,13 +156,20 @@ Siddhant asked for the lists and maps to be built without further simulations. T
 16. **Reading the number:** 100 or more = supports TWO, if it passes rules 10 and 13. Below 1/3 = leans to one. Anything else = undecided. With 62 to 77 forms, "one" cannot rule out a weak second migration.
 17. **Published maps last.** After the results above are saved, three fixed maps are tested directly against ONE: Grierson's, Southworth's, and a plain east-west divide (Turner's view, with the line drawn between Western and Eastern Hindi). Membership is in `real_test.py`; disputed languages are left open. A good score for Grierson's map on Grierson's own data is partly circular.
 
+*Rules 18 to 20 were added 2026-12-25, after the first result, at Siddhant's request.*
+
+18. **Every form gets its own boundary,** fitted from that form alone, with its uncertainty, and a shaded map. Forms are not sorted by anyone's published groups.
+19. **Every form whose own boundary is middle against edges gets an explanation without a second migration,** with the evidence for it and how far it can be trusted. If there is none, the form is listed as open.
+20. **Starting belief and bar** (rule 10, and the 10% start) are under review: together they count the burden of proof twice (`14` section 3). Until Siddhant decides, both are reported.
+
 ## 8. What remains
 | Step | What | Depends on |
 |---|---|---|
 | A | ~~Build the rule-chosen list and its three-state maps~~ **Done** (`13`): 62 forms, 31 languages | |
 | A2 | ~~Add more forms~~ **Done** (`13`): 15 sound patterns (List S), 71 more words (List C) | |
-| B | ~~Run questions 1, 2 and 3a~~ **Done** (`14`): leans mildly to one migration, no inner or outer group found | |
-| C | Search older texts of the in-between languages, Vedic and Ashokan first. Start with *-l-* and *rūpya* "silver" | can start now |
+| B | ~~Run questions 1, 2 and 3a~~ **Done** (`14`): leans mildly to one migration, no single line fits all forms | |
+| B2 | ~~A boundary, a shaded map and an explanation for each form~~ **Done** (`15`): 48 forms are middle against edges, 4 words stay open | |
+| C | Search older texts of the in-between languages, Vedic and Ashokan first. Start with the past *-l-*, the future *-lā*, *chāī* "ashes", *pahāṛ* and *jaṅgal* (`15` section 3) | can start now |
 | D | Arc study: dates and contact for each border, starting with the *-l-* past | can start now |
 | D2 | A list of forms that resist borrowing: verb endings, pronouns, pronominal suffixes | can start now |
 | E | 3b: links outside India, DNA, archaeology | only if a split is found |

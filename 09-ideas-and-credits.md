@@ -62,6 +62,7 @@
 | Dictionary gaps read as "absent" create a false second migration | Claude | Found in simulations; gaps now count as unknown |
 | The deśī list leans towards Gujarati; shared words may be Dravidian or Munda loans | Claude | Checks planned |
 | Whether a language "has" a deśī word mostly reflects how well it was recorded | Claude | Rank correlation 0.94; the list is mapped but not used as evidence |
+| ***Grāmadāra* is plainly Sanskrit, so the "deśī" map label is wrong** | You | 26 of the 40 mapped words have a Sanskrit link in Turner; maps split (`13`) |
 | The model favoured two migrations on data with no geography | Claude | Found with shuffled data, then fixed (`13`) |
 | Assamese had no neighbours in the first real run | Claude | Claude's own slip; fixed and rerun (`14`) |
 
@@ -81,6 +82,11 @@
 | Choose each form by how many languages have it, never by where | Claude | |
 | **Build the real lists now, without more simulations** | You | Led to List A: 62 forms, 31 languages |
 | Read "two" as inner-outer only if the split has that shape; compare with one-migration worlds matched to the real lists; plant a known second migration to see what a "no" can rule out | Claude | Used in `14` |
+| **Each form should get its own boundary from the data, not be sorted by Grierson's or Southworth's map** | You | Claude had sorted forms by Grierson's groups in `14`. Redone in `15`, where a middle does appear |
+| **Shaded maps, so a reader can see at once whether a form is inner-outer** | You | `15` section 6 |
+| **"No evidence for a second migration" is not enough: explain why each inner-outer form is spread as it is** | You | 48 explanations in `15`; four words stay open |
+| **Is a 10% start too low, and where does 100 to 1 come from?** | You | Both were Claude's picks and count the burden of proof twice (`14` section 3) |
+| Compare each form with invented patchy forms; ask whether the middle or the edges share it; look for *new* words on opposite edges | Claude | `15` sections 2 and 3 |
 | Successive waves can overwrite earlier ones and leave false links | Claude | (standard) |
 | Compare boundaries using methods from hybrid zones in biology | Claude | Not used yet |
 | Write rules and predictions down before seeing results | Claude | (standard) |
@@ -115,6 +121,7 @@
 | Possessive *ko*, as in Nepali | Heard in kit clips; not tested |
 | *lageda* and *lagelo* may be related | Open |
 | Marathi retroflex l can sound like Tamil zh | Separate project, `../marathi-retroflex-lateral/` |
+| ***pauṇī* for *pāṇī* in north Gujarat and Rajasthan** | Confirmed in print (1933, from Grierson's Survey). A western belt; not the eastern change, which affects short *a* |
 | *-l-* participle present in Gujarati, Marathi and Bihari, absent in Marwari | Claude, from Southworth's list, checked in Vaani |
 | That *-l-* form runs through Bastar and Odisha as one arc | Claude. A judgement from which languages touch; the distance test split it into 5 blocks |
 | No retroflex l in Chhattisgarhi or Halbi transcripts | Claude, following your Odia remark |
