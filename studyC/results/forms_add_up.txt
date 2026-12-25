@@ -1,0 +1,23 @@
+list A, borders own: total x0.404. Each form alone x0.81 to x2.51; those multiplied together x0.0014
+   running total after [1, 5, 10, 20, 30, 40, 50] and all 62 forms, four random orders:
+      x0.81 x0.47 x0.46 x5.8 x3 x1.9 x0.74 x0.4
+      x0.81 x1.2 x0.77 x0.71 x0.46 x0.54 x0.45 x0.4
+      x0.81 x0.73 x0.47 x0.52 x0.38 x0.4 x0.29 x0.4
+      x1.1 x0.87 x0.9 x5.4 x1.2 x1.5 x0.63 x0.4
+   what a form adds, most: deer (hariṇá) x1.97, bull (ṣaṇḍá) x1.52, from a father (s-) x1.41, child (chō-) x1.35, far (dūrá) x1.21, eat (jēmati) x1.20, down (nīcá) x1.19, why (kāh-) x1.18
+   least: who (ká-) x0.97, moon (jyṓtsnā) x0.98, go (yā́ti) x0.98, back (pr̥ṣṭhá) x0.99, near (níkaṭa) x0.99, fire (agní) x0.99, bird (caṭaka) x0.99, plural of -ā nouns (-ā) x0.99
+   raise the total: 17, lower it: 2, about nothing: 43
+list A, borders C: total x117. Each form alone x0.81 to x1.46; those multiplied together x0.0074
+   running total after [1, 5, 10, 20, 30, 40, 50] and all 62 forms, four random orders:
+      x0.81 x1.7 x8.6 x4.7e+02 x1.6e+03 x7.6e+02 x1.7e+02 x1.2e+02
+      x0.81 x0.8 x0.65 x0.51 x0.57 x8.8 x5.1 x1.2e+02
+      x0.82 x0.69 x0.54 x0.43 x0.31 x0.55 x0.58 x1.2e+02
+      x1.2 x1.1 x24 x4.9e+02 x64 x4.6e+02 x6.3e+02 x1.2e+02
+   what a form adds, most: from a father (s-) x11.53, bull (ṣaṇḍá) x11.39, down (nīcá) x7.33, son (*bēṭṭa) x3.13, deer (hariṇá) x1.68, shepherd (gaḍḍara) x1.62, before (sammukhá) x1.59, why (kāh-) x1.33
+   least: past: he beat, he went (-l-) x0.87, belly (*pēṭṭa) x0.88, iron (lōhá) x0.88, twenty (kōḍi) x0.88, eye (ákṣi) x0.88, goat (barkara) x0.88, behind (paścā́) x0.88, I (ahám) x0.88
+   raise the total: 14, lower it: 47, about nothing: 1
+
+borders: 71. Ease learnt from A against C: rank correlation 0.39 (p=0.0009). Ease against distance: A -0.13, C -0.10
+   hardest (ease in A, in C; 1 = average): Bengali-Magahi (0.64, 0.32), Marathi-Nimadi (0.40, 0.51), Bengali-Sadri (0.53, 0.39), Odia-Chhattisgarhi (0.52, 0.43), Kashmiri-Garhwali (0.46, 0.55), Lahnda-Marwari (0.42, 0.63), Marathi-Chhattisgarhi (0.43, 0.65), Hindi-Urdu-Punjabi (0.50, 0.57), Punjabi-Garhwali (0.51, 0.57), Dogri-Kashmiri (0.57, 0.51), Awadhi-Nepali (0.53, 0.55), Punjabi-Marwari (0.35, 0.83), Maithili-Nepali (0.60, 0.51), Bundeli-Malvi (0.47, 0.68)
+   easiest: Garhwali-Kumaoni (3.30, 3.24), Malvi-Nimadi (2.00, 3.12), Bengali-Assamese (1.78, 2.61), Odia-Bengali (1.75, 2.18), Bagheli-Bundeli (0.89, 3.79), Awadhi-Bagheli (2.02, 1.58), Awadhi-Kannauji (1.29, 2.39), Haryanvi-Hindi-Urdu (1.94, 1.58), Magahi-Sadri (2.20, 1.28), Punjabi-Lahnda (1.36, 1.88)
+   average ease, borders between middle and edges (22): A 0.60, C 0.63; borders inside either (49): A 1.04, C 1.04

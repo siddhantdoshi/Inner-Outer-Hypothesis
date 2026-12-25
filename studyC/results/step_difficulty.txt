@@ -1,0 +1,25 @@
+48 middle-shaped forms, each on its OWN boundary. Price of crossing one border (arising again = 1): one cheaper / tie / two cheaper
+   0   :  4 / 35 /  9
+   0.02: 12 /  1 / 35
+   0.05: 12 /  1 / 35
+   0.1 :  9 /  3 / 36
+   0.15:  9 /  2 / 37
+   0.2 :  7 /  2 / 39
+   0.3 :  7 /  2 / 39
+   0.5 :  6 /  3 / 39
+   1.0 :  6 /  5 / 37
+
+ONE shared boundary for all 189 meanings of the word lists: total saved by the best ring and the best line; then a ring or line chosen on one list and tried on the other (share of rings or lines OF THE SAME SIZE, give or take one language, that do at least as well there)
+   0   : ring saves 52.0 in 47 forms (A->C 3%, C->A 0%); line saves 47.0 in 43 forms (A->C 24%, C->A 1%)
+   0.02: ring saves 54.8 in 93 forms (A->C 2%, C->A 0%); line saves 50.3 in 90 forms (A->C 17%, C->A 0%)
+   0.05: ring saves 59.0 in 95 forms (A->C 2%, C->A 39%); line saves 54.5 in 90 forms (A->C 3%, C->A 5%)
+   0.1 : ring saves 65.0 in 83 forms (A->C 1%, C->A 10%); line saves 56.4 in 85 forms (A->C 4%, C->A 32%)
+   0.15: ring saves 65.9 in 81 forms (A->C 0%, C->A 0%); line saves 52.4 in 75 forms (A->C 5%, C->A 10%)
+   0.2 : ring saves 65.4 in 70 forms (A->C 1%, C->A 0%); line saves 50.2 in 58 forms (A->C 5%, C->A 8%)
+   0.3 : ring saves 66.9 in 67 forms (A->C 0%, C->A 0%); line saves 54.1 in 60 forms (A->C 2%, C->A 7%)
+   0.5 : ring saves 71.5 in 53 forms (A->C 3%, C->A 1%); line saves 66.5 in 45 forms (A->C 1%, C->A 12%)
+   1.0 : ring saves 97.0 in 35 forms (A->C 8%, C->A 42%); line saves 103.0 in 34 forms (A->C 4%, C->A 21%)
+best ring at 0.1, outside: Sindhi, Kutchi, Gujarati, Marathi, Konkani, Odia, Assamese, Punjabi, Lahnda, Dogri, Kashmiri
+best ring at 0.3, outside: Sindhi, Kutchi, Marathi, Konkani, Odia, Bengali, Assamese, Lahnda, Kashmiri
+best line at 0.1, outside: Sindhi, Odia, Bengali, Assamese, Maithili, Punjabi, Lahnda, Dogri, Kashmiri
+best line at 0.3, outside: Sindhi, Kutchi, Gujarati, Marathi, Konkani, Punjabi, Lahnda, Dogri, Kashmiri

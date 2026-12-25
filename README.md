@@ -4,7 +4,7 @@ Do the Indo-Aryan languages at the edges of the region (such as Gujarati, Marath
 
 The idea goes back to Hoernle (1880) and Grierson, and is still disputed. This project tests it with recordings and transcripts of present-day speech, historical dictionaries, and explicit statistics.
 
-**Status (December 2026): first results, still in progress.** The first test finds no sign of a second migration and leans mildly to one. Taken one at a time, a third of the forms do show a middle against its edges, but it is the middle that shares new things, not the edges. An old split that has mostly worn away cannot be ruled out.
+**Status (December 2026): undecided, still in progress.** Many words, endings and sounds change along roughly the same line, between a middle (Braj, Awadhi, Bhojpuri and neighbours) and the edges. A second migration could have made that line. So could a belt of borders that were hard to cross, or a strong centre that spread its words. The answer depends on how hard each border was, which has to come from outside the language data. That is the next step.
 
 ## Approach
 - **No groups are assumed.** Which languages count as "inner" or "outer", if any, is estimated from the data, with uncertainty. Published groupings are compared only at the end.
@@ -16,8 +16,8 @@ The idea goes back to Hoernle (1880) and Grierson, and is still disputed. This p
 The method and next steps are in [12-bayesian-method.md](12-bayesian-method.md).
 
 ## Findings so far
-- **One migration or two?** On 62 words and endings, two migrations are about 3 times less likely than one; with 15 sound patterns added, about 4 times. A separate list of 71 modern words is undecided. No single inner-outer line fits all forms, and Grierson's and Southworth's maps fit no better than chance ([result and limits](14-test-results.md)).
-- **A boundary for each form:** 48 of 148 forms look like a middle against its edges, more than chance. The middle, around Braj, Bundeli, Kannauji and Awadhi, shares them; the edges mostly keep old Sanskrit words or each have their own. Each has [a shaded map and is explained with one migration and with two](15-boundaries-and-reasons.md). One is the shorter story for 31, two for 1, and 16 tie. The best leads for two are the future in *-lā* and *chāī* "ashes".
+- **One migration or two? Undecided.** For 62 words and endings the odds for two are x0.43 if the difficulty of each border is learnt from the same maps, and x118 if it is learnt from a separate list of 71 words. An earlier verdict, "leans mildly to one", is withdrawn ([why](14-test-results.md)). Grierson's and Southworth's exact maps do badly either way.
+- **A boundary for each form:** 48 of 148 forms look like a middle against its edges, more than chance. The middle, around Braj, Bundeli, Kannauji and Awadhi, shares them; the edges mostly keep old Sanskrit words or each have their own. Each has [a shaded map and is explained with one migration and with two](15-boundaries-and-reasons.md). Which story is simpler depends on how hard it was for words to cross each border. The best leads for two are the future in *-lā* and *chāī* "ashes".
 - **Lists:** [62 words and endings, 15 sound patterns and 71 more words in 31 languages](13-word-lists-and-maps.md), all chosen by rule. The 71 come from modern sources and are kept separate.
 - **Shift to Hindi since about 1900:** in 44% of the cases where a language had a different word from Hindi, it now has Hindi's. The rate looks higher where Hindi is the official language (a lead, not a result).
 - **Simulations:** 62 forms can reveal a strong second migration but not a modest one. Reading a gap in a dictionary as "this language lacks the word" can create strong false evidence for two migrations.

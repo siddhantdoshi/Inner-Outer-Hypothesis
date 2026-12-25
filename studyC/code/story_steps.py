@@ -1,4 +1,5 @@
-"""One migration or two: which tells a shorter story for each map? (Siddhant's idea, 2026-12-25)
+"""SUPERSEDED by step_difficulty.py (2026-12-25): here spreading is free in ONE but a leak costs a step in TWO, which is unfair. Kept for its word lists (which words are old) and helper functions.
+One migration or two: which tells a shorter story for each map? (Siddhant's idea, 2026-12-25)
 Count the steps each story needs, by the same rule:
   a step = one separate patch of neighbours that has a word it did not start with (a new word can arise once and spread to neighbours; to turn up in two separate places it must arise twice).
   ONE: every language starts with the same word (whichever is cheapest).

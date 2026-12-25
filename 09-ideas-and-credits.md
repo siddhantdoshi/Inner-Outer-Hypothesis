@@ -85,7 +85,9 @@
 | **Each form should get its own boundary from the data, not be sorted by Grierson's or Southworth's map** | You | Claude had sorted forms by Grierson's groups in `14`. Redone in `15`, where a middle does appear |
 | **Shaded maps, so a reader can see at once whether a form is inner-outer** | You | `15` section 6 |
 | **"No evidence for a second migration" is not enough: explain why each inner-outer form is spread as it is** | You | 48 explanations in `15` |
-| **Explain each map with one migration and with two; the form favours the simpler story** | You | `15` section 4. One is shorter for 31 forms, two for 1, 16 tie |
+| **Explain each map with one migration and with two; the form favours the simpler story** | You | `15` section 4 |
+| **Steps are not equally hard: weigh them by geography, politics, society and culture** | You | Changed the main result. It exposed an unfair step count and borders learnt from the maps being judged (`14`). Plan in `12` section 5 |
+| Express every step as a chance, so the step count and the odds become one calculation; score borders before looking at word maps; test the scores on late words first | Claude | Planned |
 | **Many explanations did not fit their heading** (*dhaulā* "white") | You | All 48 rewritten. Headings now have rules that code checks |
 | **Marwari *kaṭhe* "where" may come from *kutra*** | You | It had been left out of that family by mistake. Fixing it uncovered a second fault in List C (`14` section 4) |
 | **Is a 10% start too low, and where does 100 to 1 come from?** | You | Both were Claude's picks and count the burden of proof twice (`14` section 3) |
@@ -149,5 +151,7 @@
 | About 100 forms are enough to detect a modest second migration | Claude | Came from the flawed model; with 100 forms it is found 3 times in 10 |
 | Nimadi and Magahi are missing from Grierson's list | Claude | Filed under other names; both are in |
 | "The edges share nothing" in the marker "of" | Claude | Bengali, Odia, Assamese and Marwari share *-r* |
-| List C "leans to one" | Claude | Undecided once ties were broken by a fixed rule |
+| "Leans mildly to one migration" | Claude | The model had learnt the difficulty of borders from the same maps it judged. Undecided |
+| "One is the shorter story for 31 forms, two for 1" and "no shared ring shows up" | Claude | Spreading was free in one story and not in the other |
+| "No single line fits all forms" | Claude | A shared line round the middle does appear |
 | Gujarati *orḍo* as a deśī word (Turner 2550) | The source you pasted | Turner has it under Sanskrit *apavaraka* (450) |

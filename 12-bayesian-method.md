@@ -40,6 +40,33 @@ What follows from this:
 - **Two migrations wins only if many forms agree on the same split.** One striking form is not enough.
 - **Occam's razor is partly built in:** TWO has more freedom and pays for it, because its odds are averaged over every possible split.
 
+### How single forms add up
+**Each form is a new piece of evidence, but only for one particular split at a time.** The calculation has three layers:
+1. **Fix a split** (these languages on one side, those on the other) and a share *θ*. Now the forms can be multiplied: each gives (1 − θ) + θ · R_f.
+2. **Repeat for every split and share.** 31 languages allow about two billion splits. Those that many forms support are searched for and added up exactly, the rest are sampled.
+3. **Average,** weighted by the starting belief in each split. That average is the total.
+
+So forms count together only if they agree on *where* the line is. In list A (borders from the same list), multiplying the 62 forms tested one by one gives x0.0014, while testing them together gives x0.40 to x0.43. The first is wrong, because it lets every form pick its own split.
+
+| Borders from | Typical form adds | The most useful forms add |
+|---|---|---|
+| the same list | x0.98 to x1.00 | *hariṇ* "deer" x2.0, *sā̃ṛ* "bull" x1.5, *sē* "from" x1.4 |
+| list C | x0.88 | *sē* x11.5, *sā̃ṛ* x11.4, *nīce* "down" x7.3, *bēṭā* "son" x3.1 |
+
+*A form's value is the total with it, divided by the total without it.* It depends on which other forms are present, so forms have no fixed value of their own.
+
+### What the total includes, and what it does not
+| Evidence | In the odds? | How |
+|---|---|---|
+| Neighbours sharing words | **Yes** | ONE expects neighbours to agree, more across easy borders |
+| How hard each border is | **Yes, but from the wrong place** | Learnt from the word maps themselves. This decides the answer (`14` section 1) |
+| Unknown cells | **Yes** | Counted as no evidence |
+| An arc along the edge | **Only in part** | Each link counts as a pair of neighbours. The path, its direction and its order in time do not count |
+| Older texts | **No** | Used only in the explanations in `15` |
+| States, terrain, routes, culture | **No** | Section 5 |
+| Date of a form | **No** | A form from 1600 counts as much as one from 1000 BCE, though it cannot come from an early migration |
+| Independent rise of the same form | **Only roughly** | All forms are treated as equally likely to arise twice |
+
 **Starting belief:** 10% for TWO. Results are always shown as a Bayes factor too, so anyone can use their own.
 
 | Combined Bayes factor | Belief in TWO, starting from 10% |
@@ -64,7 +91,7 @@ What follows from this:
 
 **Step 4. The boundary itself.** Each boundary keeps its share of the weight. The best one has 16%, the best twenty 77%. Adding up the weight of those that put a language outside gives its chance of being outside. That is the shaded strip on the map.
 
-**This says only what shape the map has, not why.** One or two migrations is a separate calculation (above): all forms together must follow *one* hidden split. "Sit" fits that badly (x0.02), the old future in *-h-, -s-* well (x19). Together the 62 forms give x0.30.
+**This says only what shape the map has, not why.** One or two migrations is a separate calculation (above): all forms together must follow *one* hidden split. *Corrected 2026-12-25: this note gave "sit" x0.02 and the future x19 as their share in it. Those numbers were averages over different splits and do not measure what a form adds.*
 
 ## 4. How older texts change the strength
 Your rule holds: finding the form in an old in-between language weakens it, and not finding it strengthens it more the further back we look. The two are far from equal.
@@ -84,7 +111,8 @@ Most that "searched and not found" can multiply the odds against "the middle had
 - **Medieval texts are for ruling forms out.** Real support has to come from Ashokan and Vedic evidence.
 - **Text length matters.** To be 95% sure of seeing a form, we need about three times its spacing. *Jūṭh-* occurs about once in 44,000 words of Chhattisgarhi web text, so a word like it needs about 130,000 words. *Is* needs very few.
 
-## 5. Arc of neighbours: spread or migration?
+## 5. How hard was each step?
+### Arc of neighbours: spread or migration?
 An arc does not settle a form. A longer chain is less likely to be spread, *if* borders are equally hard to cross:
 
 | Chance of crossing each border | 2 borders | 4 | 6 | 8 |
@@ -97,7 +125,32 @@ So everything depends on how easy the crossings were. Four tests, planned:
 1. **Partial arcs.** Spread leaves many forms stopped partway along the arc. Migration fills the whole arc, with holes in random places. The model already uses this.
 2. **Leaks inward.** A form spreading along the edge should also leak into the middle. The more inward borders it failed to cross, the less it looks like spread.
 3. **Dates.** Spread gives first records that get later along the chain. Migration gives no such order.
-4. **Contact.** For each border: shared rulers, trade and pilgrimage routes, terrain, by century. Scored before looking at which forms cross it, and checked against forms known to have arisen after 1000 CE, which cannot come from an early migration.
+4. **Contact.** For each border, by century: see the plan below.
+
+### A price for every step (Siddhant's objection, 2026-12-25)
+**The objection:** counting steps does not show which story is simpler. Steps differ in difficulty, and that depends on geography, politics, society and culture. He is right, and it applies to both the step count (`15` section 4) and the odds (`14` section 1).
+
+**The price of a step is how unlikely it is** (minus the logarithm of its chance). Then the prices in a story add up, and the difference between the two stories *is* the log of the Bayes factor. The step count and the odds become one calculation.
+
+| Step | What sets its price | Source |
+|---|---|---|
+| A word crosses a border | Same state or not, century by century | Historical state borders ([Cliopatria](https://zenodo.org/records/24518977), open data, 3400 BCE to today) |
+| | Mountains, desert, large rivers, forest | Elevation and river maps |
+| | Trade, pilgrimage and army routes | Historical atlas, coded by hand |
+| | Pull of a centre: court, literary language, holy city. Words travel *out* from it more easily than in | List of centres with dates, coded by hand |
+| | Contact between people: marriage area, migrant work, bilinguals | Early censuses, if usable |
+| A word arises | Is it a common change ("seated" > "sit", *l* > *r*) or a one-off? How often do other languages do it? | Lists of common sound and meaning changes |
+| A word is lost | Everyday words are lost more slowly | Word frequency |
+| A long arc | The sum of its borders, compared with the way through the middle | from the above |
+
+**Order of work**
+1. Score the 71 borders in about seven periods, **without looking at any word map.** Rules written down first.
+2. Check that the scores predict how *late* words spread (Persian loans, *cā̃dī*, *nē*). Late words cannot come from an early migration. If the scores fail here, they are not used.
+3. Set the weights of the factors on late words only, then fix them.
+4. Put the prices in place of the learnt borders. Add dates and older texts: a form found in the middle at some date must be explained there by both stories.
+5. Recompute the odds.
+
+**What would decide it.** If terrain, states and centres explain the wall round the middle, one migration is enough. If the middle is more separate than they predict, especially for old forms, that supports two. A barrier nobody recorded could look the same.
 
 ## 6. Does it work? Simulated histories with a known answer
 Forms spread, were lost or arose twice across 36 real language locations. For ordinary forms the simulator works differently from the model; carried forms are simulated much as the model expects, and every hidden split is a ring, so detection rates may be optimistic. "Carried" = share of forms that came with a group.
@@ -178,23 +231,24 @@ Siddhant asked for the lists and maps to be built without further simulations. T
 18. **Every form gets its own boundary,** fitted from that form alone, with its uncertainty, and a shaded map. Forms are not sorted by anyone's published groups.
 19. **Every form whose own boundary is middle against edges gets an explanation without a second migration,** with the evidence for it and how far it can be trusted. If there is none, the form is listed as open.
 20. **Starting belief and bar** (rule 10, and the 10% start) are under review: together they count the burden of proof twice (`14` section 3). Until Siddhant decides, both are reported.
-21. **Both stories for every form** (Siddhant's idea). Each form in rule 19 is explained with one migration and with two, on its own boundary. The steps are counted by one rule (`15` section 4), and the form favours the shorter story. A tie favours neither. *This is a second opinion, not part of the odds: it uses the same maps, so it must not be multiplied in.*
+21. **Both stories for every form** (Siddhant's idea). Each form in rule 19 is explained with one migration and with two, on its own boundary. ~~The steps are counted by one rule, and the form favours the shorter story.~~ *Changed 2026-12-25: steps are not equally hard (Siddhant), and the first count also let words spread for free in one story but not in the other. The cheaper story is now given for two prices of spreading (`15` section 4), until section 5 supplies real prices. It uses the same maps as the odds, so it must not be multiplied in.*
 22. **An explanation must fit its heading.** Each heading has a rule in numbers, and `form_explanations.py` stops if an entry breaks it.
 23. **Ties between equally common words** in List C go to a word shared with other languages, then by alphabet (`14` section 4).
+24. **The odds are always given for borders from the same list and from the other list,** until borders are scored from outside (section 5). No claim either way before that. *Added 2026-12-25, after seeing both.*
 
 ## 8. What remains
 | Step | What | Depends on |
 |---|---|---|
 | A | ~~Build the rule-chosen list and its three-state maps~~ **Done** (`13`): 62 forms, 31 languages | |
 | A2 | ~~Add more forms~~ **Done** (`13`): 15 sound patterns (List S), 71 more words (List C) | |
-| B | ~~Run questions 1, 2 and 3a~~ **Done** (`14`): leans mildly to one migration, no single line fits all forms | |
+| B | ~~Run questions 1, 2 and 3a~~ **Done, reopened 2026-12-25** (`14`): a shared line round the middle exists. One or two migrations is undecided until D is done | D |
 | B2 | ~~A boundary, a shaded map and an explanation for each form~~ **Done** (`15`): 48 forms are middle against edges; 5 newer words sit on opposite edges | |
 | C | Search older texts of the in-between languages, Vedic and Ashokan first. Start with the past *-l-*, the future *-lā*, *chāī* "ashes", *pahāṛ* and *jaṅgal* (`15` section 3) | can start now |
-| D | Arc study: dates and contact for each border, starting with the *-l-* past | can start now |
+| **D** | **A price for every step** (section 5): states, terrain, routes and centres for the 71 borders, by period. Then the arcs, starting with the *-l-* past | **next** |
 | D2 | A list of forms that resist borrowing: verb endings, pronouns, pronominal suffixes | can start now |
 | E | 3b: links outside India, DNA, archaeology | only if a split is found |
 
-Code: `studyC/code/bayes_graph.py`, `bayes_model.py`, `bayes_borders.py`, `bayes_masked.py` (the version to use), `bayes_history.py`, `bayes_sim.py`, `bayes_sim_masked.py`. Results: `studyC/results/bayes_sim.txt`, `bayes_sim_masked.txt`.
+Code: `studyC/code/split_total.py` (the odds), `bayes_graph.py`, `bayes_model.py`, `bayes_borders.py`, `bayes_masked.py`, `bayes_history.py`, `bayes_sim.py`, `bayes_sim_masked.py`. Results: `studyC/results/bayes_sim.txt`, `bayes_sim_masked.txt`.
 
 ## 9. Word lists: sources
 *The finished lists and maps are in `13`.*
