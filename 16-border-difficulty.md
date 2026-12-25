@@ -53,10 +53,28 @@
 
 **Checks.** All 399 scores were computed again by drawing random pairs of points: largest difference 0.006. The list of missing states is a name search (`results/border_states_check.txt`); a state could be there under another name.
 
-## 3. Next
-1. Terrain, by the rules above.
-2. Pull of centres. Candidate source: a published list of historical city sizes (Reba and others 2016). Not yet checked for India.
-3. Fill the missing states from a printed historical atlas, by fixed rules, or leave 700-1525 out.
-4. Test all scores on words known to have spread late. Only then compare them with the wall round the middle (`14`).
+## 3. Terrain: the scores
+![Quickest walking routes](studyC/results/border_terrain.png)
 
-**Files.** `studyC/code/`: `border_states.py`, `border_states_check.py`, `border_states_map.py`. The downloaded borders file stays in `studyC/data/` and is not uploaded.
+*Heights: [ETOPO 2022](https://www.ncei.noaa.gov/products/etopo-global-relief-model) (NOAA). Scores: `studyC/results/border_terrain.csv`.*
+
+- **Walking hours** (first score of T3) run from 16 (Haryanvi-Hindi) to 194 (Marathi-Chhattisgarhi). They are almost pure distance: rank correlation with straight-line walking time 0.999.
+- **"Slower than flat ground"** (second score) **tells us almost nothing.** It is 1.000 or 1.001 for 56 of the 71 borders, and at most 1.07.
+- **T5.** *Added after seeing that.* Delay against a map with no hills and no sea, so that detours count too. Above 5% for only six borders: Gujarati-Marathi 13%, Kashmiri-Garhwali 10%, Garhwali-Kumaoni, Dogri-Garhwali and Dogri-Kashmiri 7%, Kumaoni-Nepali 6%.
+
+**Why so little?**
+1. **The heights are too smooth.** Averaged over 2 km, a steep valley side becomes a gentle slope. Kashmiri-Garhwali is delayed 10% at 2 km, 5% at 4 km and 1% at 7 km, so finer data would show more, but only in the mountains.
+2. **A walker goes round hills.** The Vindhyas and Satpuras have gaps, and the route finds them.
+3. **Slope was not the main obstacle in central India.** Forest, desert, rivers in flood and empty country were **[general knowledge, no source yet]**. None of these is in this score.
+4. **Boats are left out.** The largest delay is the walk around the Gulf of Khambhat, which people crossed by sea. For Gujarati-Marathi this score is probably wrong.
+
+**What can be said:** distance and slope, measured this way, cannot be what makes the borders round the middle hard. *The distance half was already known: `14` section 1 compared distance with the word maps before these rules existed.* Mountains may still matter for about a dozen northern borders.
+
+**Checks.** All 142 routes were walked again step by step (same times). A separate search found the same quickest times for six hilly borders in both directions. Made-up flat land gives the time expected by formula.
+
+## 4. Next
+1. **Where people lived.** Words travel through people, so thinly settled land is a better barrier than slope. HYDE 3.4 (Utrecht University) maps estimated population from 10,000 BCE on. It also shows the big centres. Before about 1800 it is a model, not a record. *Its site checks for robots, so it must be downloaded by hand.*
+2. Fill the missing states from a printed historical atlas, by fixed rules, or leave 700-1525 out.
+3. Test all scores on words known to have spread late. Only then compare them with the wall round the middle (`14`).
+
+**Files.** `studyC/code/`: `border_states.py`, `border_states_check.py`, `border_states_map.py`, `border_terrain.py`, `border_terrain_check.py`, `border_terrain_map.py`. The downloaded files stay in `studyC/data/` and are not uploaded.

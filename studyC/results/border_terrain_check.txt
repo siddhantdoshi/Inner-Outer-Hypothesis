@@ -1,0 +1,19 @@
+1. 142 routes walked again: largest difference 0.00%
+2. separate search: Garhwali-Kumaoni 36.53 h against 36.53, Kumaoni-Garhwali 37.38 h against 37.38, Dogri-Kashmiri 48.84 h against 48.84, Kashmiri-Dogri 47.95 h against 47.95, Maithili-Nepali 48.10 h against 48.10, Nepali-Maithili 46.28 h against 46.28, Hindi-Urdu-Garhwali 54.16 h against 54.16, Garhwali-Hindi-Urdu 52.68 h against 52.68, Kannauji-Kumaoni 58.06 h against 58.06, Kumaoni-Kannauji 57.31 h against 57.31, Punjabi-Garhwali 64.88 h against 64.88, Garhwali-Punjabi 63.28 h against 63.28
+3. flat land, Sindhi-Kutchi: search 48.20 h, by formula 48.20 h
+4. slower than an all-flat map, heights averaged over about 2 km, 4 km, 7 km, 15 km:
+   Dogri-Garhwali: 1.07, 1.03, 1.01, 1.00
+   Kashmiri-Garhwali: 1.10, 1.05, 1.01, 1.00
+   Garhwali-Kumaoni: 1.07, 1.03, 1.01, 1.00
+   Dogri-Kashmiri: 1.07, 1.03, 1.02, 1.00
+   Maithili-Nepali: 1.04, 1.02, 1.01, 1.00
+   Kumaoni-Nepali: 1.06, 1.03, 1.01, 1.01
+   Hindi-Urdu-Garhwali: 1.04, 1.01, 1.01, 1.00
+   Lahnda-Kashmiri: 1.02, 1.02, 1.00, 1.00
+   Kannauji-Kumaoni: 1.02, 1.00, 1.00, 1.00
+   Punjabi-Garhwali: 1.02, 1.01, 1.01, 1.00
+   Marathi-Nimadi: 1.00, 1.00, 1.00, 1.00
+   Bundeli-Malvi: 1.00, 1.00, 1.00, 1.00
+   Malvi-Nimadi: 1.00, 1.00, 1.00, 1.00
+5. slower than an all-flat map, detours included: Gujarati-Marathi 1.13, Kashmiri-Garhwali 1.10, Garhwali-Kumaoni 1.07, Dogri-Garhwali 1.07, Dogri-Kashmiri 1.07, Kumaoni-Nepali 1.06, Bhojpuri-Nepali 1.04, Maithili-Nepali 1.04, Hindi-Urdu-Garhwali 1.04, Awadhi-Kumaoni 1.03, Lahnda-Kashmiri 1.02, Kannauji-Kumaoni 1.02, Punjabi-Garhwali 1.02, Awadhi-Nepali 1.02, Marathi-Konkani 1.01, Hindi-Urdu-Kumaoni 1.01, Hindi-Urdu-Punjabi 1.00, Haryanvi-Hindi-Urdu 1.00, Punjabi-Dogri 1.00, Magahi-Bhojpuri 1.00, Marwari-Malvi 1.00, Haryanvi-Dhundari 1.00, Hindi-Urdu-Dhundari 1.00, Braj-Dhundari 1.00
+   above 1.05: 6, above 1.02: 12 of 71; rank correlation of hours with straight-line hours 0.999
