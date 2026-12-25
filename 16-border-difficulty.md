@@ -23,6 +23,7 @@
 - **T1. Source:** ETOPO 2022, height of the land about every 2 km (US government, NOAA).
 - **T2. Walking time:** the standard hiking rule (Tobler) turns slope into walking speed. The sea cannot be crossed on foot.
 - **T3. Two scores per border:** hours on the quickest route between the two language points, and how much slower that route is than flat ground of the same length. The first is mostly distance, the second mostly mountains.
+- **T3a.** *Technical choices added after download, before any border was scored.* Steps go to the eight neighbouring points. Uphill and downhill differ, so both directions are averaged. Sea = land below 0 m that connects to the open ocean.
 - **T4. The same for all periods.** Rivers, desert and forest are not in this score and need their own sources.
 
 ## 2. Shared states: the scores
