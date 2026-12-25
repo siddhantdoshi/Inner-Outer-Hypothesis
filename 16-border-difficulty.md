@@ -17,3 +17,4 @@
 - **P4. When a year counts:** at least half of both areas must lie in some recorded state. Otherwise that year is unknown for that border.
 - **P5. Score for a period:** the average over every tenth year. At least a third of those years must be known, otherwise the period is unknown for that border.
 - **P6. Empires held together loosely** count the same as tight kingdoms. That is a weakness, not a choice about any border.
+- **P7.** *Added after opening the data, before any border was scored.* Entries in brackets, such as "(Mahajanapadas)" and "(Delhi Sultanate)", are umbrella labels laid over the separate states or dynasties they contain. They are left out, and so are "relations" (alliances, nominal overlords). Only single states count.
