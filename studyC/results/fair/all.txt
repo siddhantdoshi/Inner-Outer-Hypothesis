@@ -1,0 +1,69 @@
+Ahindi 61 1 own 6.935 4.439 8.163 5.682 7.136 0.326 | Magahi 1.0 Chhattisgarhi 1.0 Bundeli 1.0 Braj 1.0 Kannauji 1.0 Hindi-Urdu 1.0 Marwari 1.0 Malvi 1.0 Nimadi 1.0 Sadri 1.0 Awadhi 1.0 Lahnda 1.0 Dhundari 1.0 Bengali 1.0 Haryanvi 1.0 Dogri 1.0 Bhojpuri 0.9 Garhwali 0.7 Bagheli 0.6 Kumaoni 0.6 Maithili 0.4 Gujarati 0.0 Punjabi 0.0 Sindhi 0.0 Kutchi 0.0 Marathi 0.0 Konkani 0.0 Odia 0.0 Assamese 0.0 Kashmiri 0.0 Nepali 0.0
+C 71 1 own -0.036 0.806 1.313 1.878 3.707 0.119 | Hindi-Urdu 1.0 Magahi 0.8 Awadhi 0.8 Marwari 0.8 Maithili 0.8 Kannauji 0.8 Braj 0.7 Bhojpuri 0.6 Haryanvi 0.6 Bengali 0.6 Nimadi 0.6 Punjabi 0.5 Kumaoni 0.5 Gujarati 0.5 Bundeli 0.5 Dhundari 0.5 Sadri 0.5 Chhattisgarhi 0.5 Garhwali 0.4 Malvi 0.4 Sindhi 0.4 Odia 0.4 Bagheli 0.4 Nepali 0.3 Dogri 0.3 Kutchi 0.3 Assamese 0.3 Kashmiri 0.3 Marathi 0.3 Lahnda 0.3 Konkani 0.2
+A 62 1 own 4.980 3.480 7.063 4.656 7.236 0.378 | Hindi-Urdu 1.0 Magahi 1.0 Chhattisgarhi 1.0 Bundeli 1.0 Braj 1.0 Kannauji 1.0 Lahnda 1.0 Marwari 1.0 Malvi 1.0 Nimadi 1.0 Sadri 1.0 Awadhi 1.0 Haryanvi 1.0 Bagheli 0.9 Kumaoni 0.9 Bhojpuri 0.4 Dogri 0.3 Dhundari 0.3 Bengali 0.3 Garhwali 0.2 Maithili 0.1 Gujarati 0.0 Assamese 0.0 Sindhi 0.0 Kutchi 0.0 Marathi 0.0 Konkani 0.0 Odia 0.0 Punjabi 0.0 Kashmiri 0.0 Nepali 0.0
+A 62 2 own 5.334 3.995 7.591 4.735 6.417 0.412 | Magahi 1.0 Chhattisgarhi 1.0 Bundeli 1.0 Braj 1.0 Hindi-Urdu 1.0 Malvi 1.0 Nimadi 1.0 Sadri 1.0 Awadhi 1.0 Kannauji 1.0 Marwari 1.0 Haryanvi 1.0 Lahnda 1.0 Bagheli 0.9 Kumaoni 0.9 Bhojpuri 0.3 Garhwali 0.1 Dhundari 0.0 Maithili 0.0 Bengali 0.0 Dogri 0.0 Sindhi 0.0 Kutchi 0.0 Gujarati 0.0 Marathi 0.0 Konkani 0.0 Odia 0.0 Assamese 0.0 Punjabi 0.0 Kashmiri 0.0 Nepali 0.0
+loans 34 1 own 7.831 3.808 9.757 4.594 7.401 0.558 | Magahi 1.0 Bhojpuri 1.0 Awadhi 1.0 Bagheli 1.0 Braj 1.0 Kannauji 1.0 Hindi-Urdu 1.0 Kashmiri 1.0 Nimadi 1.0 Haryanvi 1.0 Malvi 1.0 Bundeli 0.9 Sadri 0.9 Dogri 0.6 Gujarati 0.5 Punjabi 0.4 Lahnda 0.3 Nepali 0.1 Garhwali 0.0 Sindhi 0.0 Chhattisgarhi 0.0 Kumaoni 0.0 Marwari 0.0 Kutchi 0.0 Marathi 0.0 Konkani 0.0 Odia 0.0 Bengali 0.0 Assamese 0.0 Maithili 0.0 Dhundari 0.0
+loansurveyed 21 1 own 3.277 2.746 4.442 4.911 2.842 0.663 | Magahi 1.0 Bhojpuri 1.0 Awadhi 1.0 Bagheli 1.0 Braj 1.0 Kannauji 1.0 Hindi-Urdu 1.0 Kashmiri 1.0 Haryanvi 1.0 Malvi 1.0 Nimadi 1.0 Sadri 1.0 Bundeli 0.8 Kumaoni 0.6 Kutchi 0.5 Garhwali 0.5 Punjabi 0.5 Gujarati 0.5 Konkani 0.5 Marathi 0.5 Sindhi 0.5 Lahnda 0.4 Assamese 0.2 Dogri 0.0 Nepali 0.0 Chhattisgarhi 0.0 Marwari 0.0 Odia 0.0 Bengali 0.0 Maithili 0.0 Dhundari 0.0
+oneS 0 -1.735 -0.737 -1.557 1.975 0.049
+spread30 0 19.614 18.653 22.362 22.636 0.422
+spread15 0 10.008 9.821 10.719 11.309 0.238
+A 62 1 other 4.305 3.142 6.215 4.656 7.236 0.327 | Hindi-Urdu 1.0 Magahi 1.0 Chhattisgarhi 1.0 Bundeli 1.0 Braj 1.0 Kannauji 1.0 Marwari 1.0 Malvi 1.0 Nimadi 1.0 Sadri 1.0 Awadhi 1.0 Lahnda 1.0 Haryanvi 0.9 Dogri 0.7 Dhundari 0.7 Bengali 0.7 Bhojpuri 0.7 Bagheli 0.7 Kumaoni 0.6 Garhwali 0.5 Maithili 0.2 Gujarati 0.0 Assamese 0.0 Sindhi 0.0 Kutchi 0.0 Marathi 0.0 Konkani 0.0 Odia 0.0 Punjabi 0.0 Kashmiri 0.0 Nepali 0.0
+AS 77 1 own 3.560 2.738 5.229 4.804 10.244 0.293 | Hindi-Urdu 1.0 Magahi 1.0 Chhattisgarhi 1.0 Bundeli 1.0 Braj 1.0 Kannauji 1.0 Marwari 1.0 Nimadi 1.0 Sadri 1.0 Awadhi 1.0 Lahnda 1.0 Dogri 1.0 Malvi 0.9 Bengali 0.9 Bhojpuri 0.9 Dhundari 0.9 Haryanvi 0.8 Bagheli 0.7 Garhwali 0.6 Kumaoni 0.4 Maithili 0.2 Assamese 0.0 Sindhi 0.0 Kutchi 0.0 Gujarati 0.0 Marathi 0.0 Konkani 0.0 Odia 0.0 Punjabi 0.0 Kashmiri 0.0 Nepali 0.0
+A 62 1 equal 4.985 3.709 7.571 4.656 7.236 0.431 | Magahi 1.0 Awadhi 1.0 Chhattisgarhi 1.0 Bundeli 1.0 Braj 1.0 Kannauji 1.0 Haryanvi 1.0 Hindi-Urdu 1.0 Malvi 1.0 Nimadi 1.0 Sadri 1.0 Lahnda 1.0 Bagheli 1.0 Marwari 1.0 Kumaoni 0.9 Bhojpuri 0.4 Garhwali 0.1 Maithili 0.0 Dhundari 0.0 Sindhi 0.0 Kutchi 0.0 Gujarati 0.0 Marathi 0.0 Konkani 0.0 Odia 0.0 Bengali 0.0 Assamese 0.0 Punjabi 0.0 Dogri 0.0 Kashmiri 0.0 Nepali 0.0
+oneS 1 -1.874 -1.011 -1.741 0.534 0.049
+spread15 1 1.486 3.559 2.606 6.600 0.058
+spread30 1 17.786 19.734 19.346 26.799 0.406
+oneS 2 -0.753 -0.231 -0.220 1.738 0.057
+spread30 2 19.517 16.788 21.207 26.207 0.383
+spread15 2 6.285 5.316 6.284 2.924 0.242
+oneS 3 -0.260 0.154 0.263 1.780 0.071
+spread30 3 26.081 25.572 27.835 32.529 0.458
+spread15 3 7.811 7.511 9.146 12.345 0.224
+oneS 4 1.827 0.939 2.328 2.227 0.204
+spread30 4 29.357 28.942 30.777 29.728 0.512
+spread15 4 3.243 2.575 5.074 11.826 0.200
+oneS 5 -1.058 -0.442 -0.629 2.714 0.051
+spread30 5 18.803 17.785 18.413 20.460 0.475
+spread15 5 12.881 12.240 12.427 15.026 0.252
+spread15 6 13.183 12.686 16.391 14.157 0.301
+oneS 6 -1.677 -0.243 -1.181 1.084 0.067
+spread30 6 23.248 19.948 24.087 31.373 0.460
+spread30 7 27.155 26.195 30.209 25.009 0.450
+oneS 7 -0.602 -0.376 -0.271 0.889 0.061
+spread15 7 6.055 4.950 7.846 11.095 0.276
+spread30 8 18.087 16.802 20.033 29.928 0.431
+spread15 8 10.599 9.887 13.117 15.497 0.268
+oneS 8 -0.766 -0.241 -0.607 -0.083 0.041
+spread30 9 23.925 22.339 24.801 30.900 0.461
+oneS 9 -0.457 -0.004 0.078 0.929 0.051
+oneS 10 0.044 0.647 0.302 0.188 0.048
+spread30 10 24.669 23.658 24.427 28.666 0.451
+spread15 9 4.632 3.837 5.006 8.308 0.218
+spread15 10 12.058 11.480 14.130 15.884 0.280
+oneS 11 -0.487 -0.396 -0.073 2.368 0.048
+spread30 11 24.653 26.639 28.276 29.778 0.518
+oneS 12 0.096 0.767 0.260 0.432 0.043
+spread15 11 11.146 10.370 12.920 12.696 0.259
+spread15 12 7.842 7.461 11.187 11.205 0.307
+spread30 12 30.516 29.556 32.536 34.176 0.459
+oneS 13 -0.610 -0.291 -0.250 -0.050 0.040
+spread30 13 12.740 11.126 13.479 12.766 0.392
+spread30 14 11.426 10.504 12.539 23.138 0.371
+spread15 13 7.031 6.293 6.830 8.886 0.272
+spread15 14 4.506 4.039 6.474 6.030 0.229
+oneS 14 -0.905 0.438 0.785 3.446 0.127
+oneS 15 -0.577 -0.354 -0.218 1.594 0.053
+spread15 15 -0.995 -0.469 -0.277 2.437 0.103
+spread30 15 16.579 14.992 17.852 19.672 0.362
+oneS 16 -0.313 0.487 0.875 3.310 0.124
+spread30 16 26.383 25.474 27.672 27.376 0.504
+spread15 16 9.474 8.789 10.887 12.345 0.299
+oneS 17 0.713 1.268 3.680 6.489 0.239
+spread30 17 23.119 21.827 25.988 24.440 0.413
+spread15 17 4.953 4.484 6.412 9.213 0.205
+spread30 18 18.702 17.439 18.833 21.182 0.407
+oneS 18 -0.567 0.214 0.002 0.847 0.056
+spread15 18 8.203 7.582 8.582 10.690 0.254
+oneS 19 -0.847 -0.464 -0.436 1.831 0.058
+spread30 19 15.353 16.159 16.527 33.148 0.585
+spread15 19 5.803 5.894 8.222 8.437 0.234

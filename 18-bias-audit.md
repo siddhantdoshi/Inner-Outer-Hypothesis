@@ -1,6 +1,17 @@
 # Audit: was the study tilted towards one migration?
 
-*Started 2026-12-25 at Siddhant's request. Sections A to C were pushed before any correction was measured.*
+*Started 2026-12-25 at Siddhant's request, finished 2026-12-26. Sections A to C were pushed before any correction was measured; later additions are marked.*
+
+## Overview
+**The question.** Siddhant noticed that results favouring two migrations were searched for flaws, while results favouring one were not. Was that so, and did it change the answer?
+
+**Yes, to both.** The study leaned towards one migration in how results were judged (section A) and in how they were calculated (section B).
+
+**What changed.** The main list went from about 4 to 1 *for one* to about 100,000 to 1 *against one as modelled*. The largest cause was F3: a word brought by a migration could never spread afterwards, though every ordinary word could.
+
+**The verdict is still "undecided", for a different reason.** Late loanwords, which no early migration carried, score just as high. This test was fixed before the main list was run, and it failed then too. Results: `17` section 1.
+
+**Not every error favoured one.** F4, F5 and F6 favoured two. F5 and F6 came in with the repair of F3 and were caught because its results looked too good. That is itself a check set off by a high number, the habit criticised here. The safeguard is that both stories now go through the same steps and the same invented histories.
 
 ## A. Unequal scrutiny
 | What happened | Why it is unequal |
@@ -29,5 +40,6 @@
 
 ## C. How the corrected result will be read
 - **Symmetric:** above x20 or below x1/20 supports a story, above x3 or below x1/3 leans, the rest is undecided. The same words are used in both directions.
-- **Symmetric gates:** invented worlds with one migration *and* with two are run through the corrected model. If it misses a planted migration often, a low result is not read as evidence for one.
-- **All corrections are applied together** and also one at a time, whichever way they push.
+- **Symmetric gates:** invented worlds with one migration *and* with two are run through the corrected model. *(Done, 20 of each kind: one migration was wrongly called two in 1 of 20. Two migrations were missed in 1 of 20 when 15% of words were carried, and never at 30%.)* If it misses a planted migration often, a low result is not read as evidence for one.
+- **All corrections are applied together** and also one at a time, whichever way they push. *(F1, F2 and F4 were measured singly on the earlier model: `studyC/results/fair_steps.txt`. F3, F5 and F6 were measured only as they were added.)*
+- **Added after seeing the main results, before running it: is it the same line as the late loans'?** The old words are cut into random halves. The line for one half is predicted (a) by the other half, (b) by the late loans, each with a 10% chance that any language is on the wrong side. Both are scored as odds against one migration. If the loans predict about as well as the other half does, it is the same line. If they do much worse, the lines differ.

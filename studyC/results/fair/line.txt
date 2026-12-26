@@ -1,0 +1,12 @@
+half 1 0 | own line 4.53 | other half's line 5.64 | loans' line 3.80 | surveyed loans' line 1.59
+half 1 1 | own line 1.05 | other half's line 3.18 | loans' line 1.57 | surveyed loans' line 0.44
+half 2 0 | own line 3.48 | other half's line 4.12 | loans' line 0.88 | surveyed loans' line 1.69
+half 2 1 | own line 1.11 | other half's line 3.96 | loans' line 3.73 | surveyed loans' line 2.55
+half 3 0 | own line 2.93 | other half's line 4.54 | loans' line 5.39 | surveyed loans' line 0.17
+half 3 1 | own line 2.54 | other half's line 2.82 | loans' line 1.48 | surveyed loans' line 1.37
+half 4 0 | own line 0.60 | other half's line 4.30 | loans' line 1.89 | surveyed loans' line 0.13
+half 4 1 | own line 2.62 | other half's line 6.11 | loans' line 3.31 | surveyed loans' line 2.97
+half 5 0 | own line -0.08 | other half's line 1.57 | loans' line 0.77 | surveyed loans' line 0.58
+half 5 1 | own line 5.49 | other half's line 4.00 | loans' line 2.92 | surveyed loans' line 2.29
+half 6 0 | own line 2.53 | other half's line 4.14 | loans' line 4.03 | surveyed loans' line 2.09
+half 6 1 | own line 2.81 | other half's line 3.75 | loans' line 4.03 | surveyed loans' line 0.59

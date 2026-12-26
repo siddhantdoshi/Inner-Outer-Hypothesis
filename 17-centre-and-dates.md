@@ -1,35 +1,50 @@
 # One migration or two, with a strong centre and with dates
 
-> **Under revision, 26 December 2026.** An audit (`18-bias-audit.md`) found errors here that tilted the test towards one migration. The lean to one is withdrawn. The numbers below are out of date until the audit ends.
-
-*2026-12-25. Both tests were asked for by Siddhant, who also set the frame: a strong centre belongs in both stories. The rules (appendix) were pushed before the results; additions made along the way are marked.*
+*Section 1 was rewritten on 2026-12-26 after an audit found errors that tilted the test (`18-bias-audit.md`). Sections 3 to 6 describe the earlier run and are kept as a record. Their odds are out of date.*
 
 ## 1. Overview
 
-**The challenge.** Many words change along one line, between the middle (Braj, Awadhi, Bhojpuri and neighbours) and the edges. A second migration could have drawn that line. So could a strong centre whose words spread outwards until they met hard borders. The earlier test had no centre in it and gave contradictory answers: x0.24 to x363,000 for two migrations, depending on how hard each border was assumed to be (`14`).
+**The challenge.** Many words change along one line, between the middle (Braj, Awadhi, Magahi and neighbours) and the edges. A second migration could have drawn that line. So could a strong centre whose words spread outwards until they met hard borders. Which explains the word maps better?
 
-**The method.** Two additions.
-- **A strong centre, in both stories.** *One migration* now has hard borders and a centre. *Two migrations* has the same, plus a second migration. So the question becomes: once borders and a centre have done their work, is there anything left for a second migration to explain?
-- **Older records.** Some forms are found in medieval stages of the same languages. If a form thought to belong to one group is *found* in the older stage of a language from the other group, a migration is an unlikely source for it.
+**The method.** Both stories contain hard borders, a strong centre and ordinary spread between neighbours. The two-migration story adds one thing: some words were first laid down along a single line, and then spread like any other word. The same steps were run on the real lists, on late loanwords, and on 60 invented histories where the right answer is known.
 
-*Corrected 2026-12-25 after Siddhant's objection.* The first version barred ten forms from counting as carried because they have no record before 1000 CE. That was wrong: a missing record does not show that a form was missing. Now only finds count (rule D8).
+**The result: undecided.** The one-migration story *as modelled here* does not explain the main word list. But the late loanwords break it too, so this does not show an ancient second migration.
 
-**The results.** Above 1 favours two migrations, below 1 favours one.
+| | Odds for two migrations |
+|---|---|
+| **Main list, 62 words and endings** | **about 100,000 to 1** (20,000 to 200,000 in four runs) |
+| Main list with standard Hindi | about 9 million to 1 |
+| Main list with 15 sound patterns | about 4,000 to 1 |
+| Separate list of 71 modern words | x0.9 (no preference) |
+| 34 late Persian and Arabic loans | about 70 million to 1 |
+| 21 of them from surveyed languages | about 2,000 to 1 |
+| 20 invented histories, one migration | x0.01 to x67 |
+| 20 with two, 15% of words carried | x0.1 to 15 trillion |
+| 20 with two, 30% carried | above 200 billion |
 
-| How hard is each border? | No centre | Centre in both | Centre and older finds |
-|---|---|---|---|
-| **Each story learns its own (main)** | x0.22 | x0.27 | **x0.23** |
-| Taken from the other word list | x96 | x5.5 | x2.3 |
-| All equal | x357,000 | x3 to x13 | x1.4 |
+*Each story learns its own borders and pays for tuning them. Older finds (rule D8) are not included in these figures; in the earlier run they lowered the odds slightly.*
 
-*Last column: finds must have the right meaning, and Old Punjabi is left out, since its records come largely from the Guru Granth Sahib, whose language is mixed. With Old Punjabi in: x0.2, x0.7 and x0.3.*
+**What follows**
+1. **The earlier lean to one migration is withdrawn.** It came from errors. None of the 20 one-migration histories scored near the real list.
+2. **Something divided the middle from the edges beyond ordinary borders and one centre.** A second migration that left a modest mark would do: 17 of the 20 histories with 15% carried scored as high as the real list or higher. With 30% carried, all scored far higher, so a mark that large looks unlikely, if about 80% of its words survived.
+3. **It need not be an ancient migration.** The loans came thousands of years too late for one and score just as high. By the rule fixed in advance (S7), high odds are therefore not read as evidence for two.
+4. **Nor do the loans count against two.** They show that a strong division existed after 1000 CE, not what made it. An old migration could have left it.
 
-- **Main reading: about 4 to 1 for one migration,** starting from 50:50.
-- **It is not robust.** With the two other ways of setting the borders, the odds are close to even or slightly for two. The earlier statement that all three agree depended on the barring rule and is withdrawn.
-- **The huge odds for two are gone in any case.** They came from leaving out the centre.
-- **A large second migration is unlikely.** In invented worlds where it carried 30% of forms, none of 100 scored as low as the real list in the main reading; at 22%, about 1 in 10 did; at 15%, about 1 in 4.
+**Is it the same line as the loans'?** *Partly.* The main list was cut into random halves, six times.
 
-**The conclusion.** *Hard borders and a strong centre can explain this evidence without a second migration, and the main test leans that way. The lean is modest and depends on how border difficulty is set.* By the rule fixed in advance the verdict is still "undecided".
+| Line used to predict one half | Typical odds against one migration | Better than an unknown line |
+|---|---|---|
+| Unknown line | 400 | |
+| Line of the late loans | 1,300 | 8 of 12 |
+| Line of the surveyed loans | 30 | 3 of 12 |
+| Line of the other half | 12,000 | 11 of 12 |
+
+So the main list has a line of its own that the loans match only in part. Both put Awadhi, Magahi, Braj, Kannauji and Malvi in the middle. Marwari, Chhattisgarhi, Lahnda and Kumaoni side with the middle in the main list but not in the loans, and Kashmiri does the reverse. This leaves room for an older cause but does not prove one. The halves overlap, so the 12 rows are not independent.
+
+**What is not known**
+- **What the model lacks.** Something real produced the loans' pattern without an early migration, and the one-migration story has no place for it. Prestige or rule that favoured the same languages for centuries is a guess, not tested.
+- **Whether one variety carries the result.** Rule 10 (`12`) asks for each to be left out in turn. That has not been done for the new model.
+- **Why the modern list shows nothing.** Its sources are mixed, and Hindi has replaced words since.
 
 ## 2. How a centre and a migration can be told apart
 Both leave a middle that differs from the edges, but not in the same way:
@@ -40,7 +55,7 @@ The model uses that difference. It does not assume where the centre was: all 31 
 
 **Where does it put the centre?** Somewhere in the middle every time, but the exact place changes with the settings (Bagheli, Magahi, Awadhi or Dhundari). So "a centre in the middle" is supported and a particular city is not. Allowing two centres changes little (main reading x0.17).
 
-## 3. Checks passed and failed before the main run
+## 3. Checks passed and failed before the earlier run
 | Check | Result |
 |---|---|
 | Does the new code give the old numbers with the centre switched off? | **Yes** (x0.21, x100, x300,000) |
@@ -95,7 +110,7 @@ Three hundred worlds were invented with the real gaps, unequal borders, a centre
 - **6 or fewer:** the test cannot tell. That would be a second migration whose words were almost all replaced later.
 - **Why not a firmer yes for one?** Worlds with one migration typically give x0.24. Any map could also have come out of a second migration that left almost nothing, so maps alone never get far below that.
 
-## 6. What could still change this
+## 6. What could still change this (written for the earlier run)
 - **"Hindi-Urdu" in List A is not standard Hindi.** It is Grierson's *vernacular* Hindostani from the upper Doab (*bāppū tē̃* "from a father", *taḷē* "down"), because the rule was "spoken over written". With his standard Hindi instead (15 forms differ), the main reading is x0.26 to x0.45. With the other borders it rises (x32 to x215), and falls back to x0.4 to x0.5 once the young forms cannot count. One of two main runs with the young forms out gave x1.5, so that reading is less steady.
 - **Sound patterns and modern words agree.** With a centre, List A + S gives x0.2 and List C x0.5 when each story learns its own borders. With borders from the other list: x4 and x19. They have no dates yet.
 - **The equal-borders readings are noisy** and the least realistic, since borders were not equal. They are given as ranges.
@@ -105,7 +120,7 @@ Three hundred worlds were invented with the real gaps, unequal borders, a centre
 
 **What would settle the rest:** older texts of the middle languages, read for the forms that split middle from edges today; and more forms that resist borrowing (verb endings, pronouns), since those can show a small second migration where ordinary words cannot.
 
-Code: `centre_model.py` (the model), `centre_main.py`, `centre_gate1.py`, `centre_worlds.py`, `centre_matched.py`, `centre_starts.py`, `centre_hindi.py`, `old_records.py`, `old_change.py`, `old_line.py`, `old_line_control.py`, `centre_dates.py`, `centre_removal.py`, `centre_young.py`, `centre_two_words.py`, `centre_dates_worlds.py`, `centre_finds.py`, `centre_finds_check.py` (corrected rule). Results have the same names in `studyC/results/`.
+Code for section 1: `fair_spread.py` (the model), `fair_model.py`, `fair_real.py`, `fair_worlds.py`, `fair_line.py`, `fair_read.py`; output in `studyC/results/fair/`. Code for the earlier run: `centre_model.py` (the model), `centre_main.py`, `centre_gate1.py`, `centre_worlds.py`, `centre_matched.py`, `centre_starts.py`, `centre_hindi.py`, `old_records.py`, `old_change.py`, `old_line.py`, `old_line_control.py`, `centre_dates.py`, `centre_removal.py`, `centre_young.py`, `centre_two_words.py`, `centre_dates_worlds.py`, `centre_finds.py`, `centre_finds_check.py` (corrected rule). Results have the same names in `studyC/results/`.
 
 ## Appendix: the rules, written first
 *S1 to S9 and D1 to D7 were pushed before any result. S10 and S11 were added after the gates and before List A was run. Added after the main run, so not fixed in advance: the starting-point check, the random-removal control, the standard-Hindi check and the worlds of section 5.*
