@@ -243,12 +243,12 @@ Siddhant asked for the lists and maps to be built without further simulations. T
 |---|---|---|
 | A | ~~Build the rule-chosen list and its three-state maps~~ **Done** (`13`): 62 forms, 31 languages | |
 | A2 | ~~Add more forms~~ **Done** (`13`): 15 sound patterns (List S), 71 more words (List C) | |
-| B | ~~Run questions 1, 2 and 3a~~ **Done, reopened 2026-12-25** (`14`): a shared line round the middle exists. With a centre in both stories the main reading leans to one, about 4 to 1, but two checks are near even (`17`) | |
+| B | ~~Run questions 1, 2 and 3a~~ **Done, reopened 2026-12-25** (`14`): a shared line round the middle exists. The latest reading, after the audit (`18`), leans towards two (`17`) | |
 | B2 | ~~A boundary, a shaded map and an explanation for each form~~ **Done** (`15`): 48 forms are middle against edges; 5 newer words sit on opposite edges | |
 | C | Search older texts of the in-between languages, Vedic and Ashokan first. Start with the past *-l-*, the future *-lā*, *chāī* "ashes", *pahāṛ* and *jaṅgal* (`15` section 3) | can start now |
 | **D** | **A price for every step** (section 5): states, terrain, routes and centres for the 71 borders, by period. Then the arcs, starting with the *-l-* past | Scores **tried and dropped** (`16`); a centre is in the model (`17`). The arcs are still open |
 | D2 | A list of forms that resist borrowing: verb endings, pronouns, pronominal suffixes | can start now |
-| E | 3b: links outside India, DNA, archaeology | only if a split is found |
+| E | 3b: links outside India, DNA, archaeology | **Proposal written: `19`.** The archaeological scoring can start now |
 
 Code: `studyC/code/split_total.py` (the odds), `bayes_graph.py`, `bayes_model.py`, `bayes_borders.py`, `bayes_masked.py`, `bayes_history.py`, `bayes_sim.py`, `bayes_sim_masked.py`. Results: `studyC/results/bayes_sim.txt`, `bayes_sim_masked.txt`.
 

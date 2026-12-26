@@ -1,0 +1,9 @@
+A survival90 1 4.28 1.88 0.20
+A survival67 1 2.31 1.73 0.64
+A survival58 1 -0.67 -2.60 0.71
+A borders_alike 1 5.19 4.81 0.39
+A line_compact 1 5.38 3.31 0.33
+A line_any 1 4.77 3.52 0.42
+A no_centre 1 6.29 5.11 0.42
+A borders_unequal 1 4.40 3.81 0.34
+A share_flat 1 5.09 3.36 0.45

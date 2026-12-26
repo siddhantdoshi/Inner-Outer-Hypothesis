@@ -47,6 +47,7 @@ None of these is proof. They are what the evidence so far supports.
 | [16](16-border-difficulty.md) | How hard each border was to cross: scores from outside the language data, and their test on late loans |
 | [17](17-centre-and-dates.md) | **Main result: one migration or two, with a strong centre and with dates** |
 | [18](18-bias-audit.md) | Audit: how the study was tilted towards one migration, and what was corrected |
+| [19](19-other-evidence.md) | **Proposal: testing the result with genes and archaeology** (not started) |
 | [studyC/code](studyC/code) | All scripts |
 | [studyC/results](studyC/results) | Tables, maps and simulation output |
 | [studyC/audio_check](studyC/audio_check) | Listening tests (pages and answers; recordings not included) |

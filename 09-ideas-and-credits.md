@@ -17,6 +17,7 @@
 | **Assume no groupings in advance; let the data decide, with confidence intervals** | You | Replaced the plan to compare Grierson's, Southworth's and Zoller's maps |
 | Test whether groups exist at all before counting them | Claude | Added to the idea above (standard) |
 | Let the data show where each form spread from, with no assumed centre | Both | Claude proposed it by extending your objection to assumed centres; you agreed |
+| **Check the result against genes and archaeology** | You | Claude wrote the plan, predictions and scoring rules (`19`) |
 | **Frame the study as one migration vs two, with one preferred and the burden of proof on two** | You | (standard formulation of the hypothesis) |
 | **Three plain questions: is there an outer-only likeness, what is it and how strong, and do two migrations explain it better?** | You | Replaced Claude's labels |
 | Maps cannot tell two migrations from one that split early, so question 3 needs two parts | Claude | |
