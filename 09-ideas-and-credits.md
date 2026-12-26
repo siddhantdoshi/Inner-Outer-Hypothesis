@@ -17,6 +17,7 @@
 | **Assume no groupings in advance; let the data decide, with confidence intervals** | You | Replaced the plan to compare Grierson's, Southworth's and Zoller's maps |
 | Test whether groups exist at all before counting them | Claude | Added to the idea above (standard) |
 | Let the data show where each form spread from, with no assumed centre | Both | Claude proposed it by extending your objection to assumed centres; you agreed |
+| **Test how far the result depends on the spreading rules** | You | Claude chose the rules to vary and ran them. The survival of migration words turned out to decide it (`17`) |
 | **Check the result against genes and archaeology** | You | Claude wrote the plan, predictions and scoring rules (`19`) |
 | **Frame the study as one migration vs two, with one preferred and the burden of proof on two** | You | (standard formulation of the hypothesis) |
 | **Three plain questions: is there an outer-only likeness, what is it and how strong, and do two migrations explain it better?** | You | Replaced Claude's labels |
@@ -161,6 +162,7 @@
 | About 100 forms are enough to detect a modest second migration | Claude | Came from the flawed model; with 100 forms it is found 3 times in 10 |
 | Nimadi and Magahi are missing from Grierson's list | Claude | Filed under other names; both are in |
 | "The edges share nothing" in the marker "of" | Claude | Bengali, Odia, Assamese and Marwari share *-r* |
+| "5 to 1 for one" if only 58% of migration words survive | Claude | A single run. Two repeats gave 3 to 1 for two, so it is about even (`17`) |
 | "Undecided" as the audit's first verdict | Claude | You asked why this was not called a lean when 4 to 1 for one had been. It now reads "leans towards two" (`17`) |
 | "Modest lean to one migration", 4 to 1 (`17`) | Claude | You noticed that only results for two were being checked for flaws. The audit found six errors; the lean is withdrawn (`18`) |
 | Words with a late first record cannot come from an early migration | Claude | You objected: the older records may simply be missing |

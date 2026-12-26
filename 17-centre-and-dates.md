@@ -57,10 +57,47 @@
 
 So the main list has a line of its own that the loans match only in part. Both put Awadhi, Magahi, Braj, Kannauji and Malvi in the middle. Marwari, Chhattisgarhi, Lahnda and Kumaoni side with the middle in the main list but not in the loans, and Kashmiri does the reverse. This leaves room for an older cause but does not prove one. The halves overlap, so the 12 rows are not independent.
 
+**How sensitive is this to the spreading rules?** *It depends on one of them: how well migration words survived.* One rule was changed at a time, and the reading was fixed beforehand (`18` section C).
+
+| Rule changed | Main list, odds for two | 34 late loans |
+|---|---|---|
+| None | about 100,000 | 70 million |
+| Dividing line can have any shape | 59,000 | 14 million |
+| Dividing line must be compact | 240,000 | 4 million |
+| Borders nearly equal | 150,000 | 3 million |
+| Borders very unequal | 25,000 | 1 million |
+| Any share of migration words equally likely | 120,000 | 150 million |
+| No strong centre | 2 million | 130 million |
+| Two centres | 100,000 | 17 million |
+| Survival 90% | 19,000 / 28,000 / 41,000 | 900 / 1,500 |
+| Survival 80% | 430,000 / 31,000 | 90 million |
+| Survival 67% | 200 / 18 / 12 | 500 / 1,700 |
+| **Survival 58%** | **0.2 / 3 / 3** | 6 / 16 |
+
+*Several figures in a cell are repeats with new random numbers. The other rows were run once, and repeats can differ about tenfold.*
+
+- **Survival** is the chance that a migration word is still found in its own group before neighbours act. 50% means it is as common outside the group as inside, so no mark is left.
+- **At 58% the main list is undecided** (repeats on both sides of even). So the lean depends on this rule. The standard run averages over 67%, 80% and 90%, which were chosen, not measured.
+- **What it means:** a second migration that left a *clear* mark fits the maps better than one migration does. One that left a *faint* mark explains them no better, because it cannot make a strong line.
+- **The loans score high under every rule.** No rule removes that problem.
+- **The size of the odds is fragile.** Dropping 14 random forms of 62, six times, gave from 9 to 100,000. All favour two, but "100,000" is not to be taken literally.
+
+**Why does the modern list show nothing?** *Only partly explained.* Its weaknesses were put into the main list one at a time. The figures are odds for two, one per repeat:
+
+| Weakness put into the main list | Odds that remain |
+|---|---|
+| Its missing entries | 20 million / 69,000 / 4,600 |
+| No pronouns, endings or markers (14 forms) | 35 / 25 |
+| 14 random forms left out instead | 9 to 100,000 (six sets) |
+| Hindi replacing words since 1900 | 220 / 16 |
+| Missing entries and Hindi together | 370 / 22 |
+
+Hindi's spread weakens the signal most, but nothing brings it to even. Leaving out grammar does no more than leaving out random forms can. By the rule fixed beforehand, **the modern list disagrees with the main list to some extent, and that counts against the lean.**
+
 **What is not known**
 - **What the model lacks.** Something real produced the loans' pattern without an early migration, and the one-migration story has no place for it. Prestige or rule that favoured the same languages for centuries is a guess, not tested.
 - **Whether one variety carries the result.** Rule 10 (`12`) asks for each to be left out in turn. That has not been done for the new model.
-- **Why the modern list shows nothing.** Its sources are mixed, and Hindi has replaced words since.
+- **How well a migration's words survive.** The lean depends on it, and no figure from a known migration has been used yet.
 
 ## 2. How a centre and a migration can be told apart
 Both leave a middle that differs from the edges, but not in the same way:
@@ -136,7 +173,7 @@ Three hundred worlds were invented with the real gaps, unequal borders, a centre
 
 **What would settle the rest:** older texts of the middle languages, read for the forms that split middle from edges today; and more forms that resist borrowing (verb endings, pronouns), since those can show a small second migration where ordinary words cannot.
 
-Code for section 1: `fair_spread.py` (the model), `fair_model.py`, `fair_real.py`, `fair_worlds.py`, `fair_line.py`, `fair_read.py`; output in `studyC/results/fair/`. Code for the earlier run: `centre_model.py` (the model), `centre_main.py`, `centre_gate1.py`, `centre_worlds.py`, `centre_matched.py`, `centre_starts.py`, `centre_hindi.py`, `old_records.py`, `old_change.py`, `old_line.py`, `old_line_control.py`, `centre_dates.py`, `centre_removal.py`, `centre_young.py`, `centre_two_words.py`, `centre_dates_worlds.py`, `centre_finds.py`, `centre_finds_check.py` (corrected rule). Results have the same names in `studyC/results/`.
+Code for section 1: `fair_spread.py` (the model), `fair_model.py`, `fair_real.py`, `fair_worlds.py`, `fair_line.py`, `fair_read.py`, `fair_rules.py`, `fair_whyc.py`; output in `studyC/results/fair/`. Code for the earlier run: `centre_model.py` (the model), `centre_main.py`, `centre_gate1.py`, `centre_worlds.py`, `centre_matched.py`, `centre_starts.py`, `centre_hindi.py`, `old_records.py`, `old_change.py`, `old_line.py`, `old_line_control.py`, `centre_dates.py`, `centre_removal.py`, `centre_young.py`, `centre_two_words.py`, `centre_dates_worlds.py`, `centre_finds.py`, `centre_finds_check.py` (corrected rule). Results have the same names in `studyC/results/`.
 
 ## Appendix: the rules, written first
 *S1 to S9 and D1 to D7 were pushed before any result. S10 and S11 were added after the gates and before List A was run. Added after the main run, so not fixed in advance: the starting-point check, the random-removal control, the standard-Hindi check and the worlds of section 5.*

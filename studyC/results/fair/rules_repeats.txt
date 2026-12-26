@@ -1,0 +1,12 @@
+A survival80 1 5.63 4.59 0.38
+A survival80 2 4.49 3.70 0.38
+A survival58 3 0.44 -0.80 0.67
+A survival58 2 0.44 -0.98 0.70
+A survival67 3 1.26 0.71 0.64
+A survival67 2 1.07 0.63 0.64
+A survival90 2 4.45 2.78 0.20
+A survival90 3 4.61 2.57 0.20
+loans survival90 2 3.17 2.07 0.25
+loans survival58 2 1.21 -0.53 0.48
+loans survival80 1 7.96 5.24 0.51
+loans survival67 2 3.23 2.90 0.77
