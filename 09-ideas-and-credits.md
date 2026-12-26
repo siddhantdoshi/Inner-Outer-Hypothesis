@@ -160,6 +160,7 @@
 | About 100 forms are enough to detect a modest second migration | Claude | Came from the flawed model; with 100 forms it is found 3 times in 10 |
 | Nimadi and Magahi are missing from Grierson's list | Claude | Filed under other names; both are in |
 | "The edges share nothing" in the marker "of" | Claude | Bengali, Odia, Assamese and Marwari share *-r* |
+| "Undecided" as the audit's first verdict | Claude | You asked why this was not called a lean when 4 to 1 for one had been. It now reads "leans towards two" (`17`) |
 | "Modest lean to one migration", 4 to 1 (`17`) | Claude | You noticed that only results for two were being checked for flaws. The audit found six errors; the lean is withdrawn (`18`) |
 | Words with a late first record cannot come from an early migration | Claude | You objected: the older records may simply be missing |
 | "Leans mildly to one migration" | Claude | The model had learnt the difficulty of borders from the same maps it judged. Undecided |

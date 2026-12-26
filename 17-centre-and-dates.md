@@ -8,7 +8,23 @@
 
 **The method.** Both stories contain hard borders, a strong centre and ordinary spread between neighbours. The two-migration story adds one thing: some words were first laid down along a single line, and then spread like any other word. The same steps were run on the real lists, on late loanwords, and on 60 invented histories where the right answer is known.
 
-**The result: undecided.** The one-migration story *as modelled here* does not explain the main word list. But the late loanwords break it too, so this does not show an ancient second migration.
+**The result: it leans towards two migrations.** The one-migration story *as modelled here* does not explain the main word list. The late loanwords break it too, so high odds can arise without an early migration, and the lean is far weaker than the raw number.
+
+*Corrected later on 2026-12-26: this note first said "undecided". Siddhant asked why 4 to 1 for one had been called a lean and this had not. There was no good reason.*
+
+**Why a lean, and why not more.** What matters is how often each story gives a score this high.
+- *With two migrations,* often: 37 of the 40 invented histories did (17 of 20 with 15% of words carried, 20 of 20 with 30%).
+- *With one,* never in 20 invented histories. But the loans show that the real world can do it in a way those histories lack.
+- So the loans can pull the odds *down towards even*, but not below even. They are no evidence *for* one migration.
+
+| If one migration gave such a score by some loan-like cause... | Odds for two, from an even start |
+|---|---|
+| 1 time in 10 | about 9 to 1 |
+| 1 time in 4 | about 4 to 1 |
+| 1 time in 2 | about 2 to 1 |
+| always | even |
+
+*Nobody knows which row is right, so no single figure is claimed. "Two" here means that some words were laid down along one line by a second group. It does not date that group.*
 
 | | Odds for two migrations |
 |---|---|
@@ -27,7 +43,7 @@
 **What follows**
 1. **The earlier lean to one migration is withdrawn.** It came from errors. None of the 20 one-migration histories scored near the real list.
 2. **Something divided the middle from the edges beyond ordinary borders and one centre.** A second migration that left a modest mark would do: 17 of the 20 histories with 15% carried scored as high as the real list or higher. With 30% carried, all scored far higher, so a mark that large looks unlikely, if about 80% of its words survived.
-3. **It need not be an ancient migration.** The loans came thousands of years too late for one and score just as high. By the rule fixed in advance (S7), high odds are therefore not read as evidence for two.
+3. **It need not be an ancient migration.** The loans came thousands of years too late for one and score just as high. The rule fixed in advance (S7) said high odds would then not count as evidence for two at all. That was too strong, and one-sided: no rule cancelled low odds. The loans weaken the evidence, they do not remove it.
 4. **Nor do the loans count against two.** They show that a strong division existed after 1000 CE, not what made it. An old migration could have left it.
 
 **Is it the same line as the loans'?** *Partly.* The main list was cut into random halves, six times.

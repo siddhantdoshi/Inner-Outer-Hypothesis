@@ -9,7 +9,9 @@
 
 **What changed.** The main list went from about 4 to 1 *for one* to about 100,000 to 1 *against one as modelled*. The largest cause was F3: a word brought by a migration could never spread afterwards, though every ordinary word could.
 
-**The verdict is still "undecided", for a different reason.** Late loanwords, which no early migration carried, score just as high. This test was fixed before the main list was run, and it failed then too. Results: `17` section 1.
+**The verdict is now a lean towards two migrations.** Late loanwords, which no early migration carried, score just as high. That makes the lean much weaker than the raw number, but does not cancel it. Results: `17` section 1.
+
+**The bias showed up once more at the end.** The first version of this audit concluded "undecided", although 4 to 1 for one had earlier been called a lean, with two checks against it and a failed gate. Siddhant noticed. Rule S7 had been used to set the evidence for two at zero, and nothing similar existed for one.
 
 **Not every error favoured one.** F4, F5 and F6 favoured two. F5 and F6 came in with the repair of F3 and were caught because its results looked too good. That is itself a check set off by a high number, the habit criticised here. The safeguard is that both stories now go through the same steps and the same invented histories.
 
