@@ -154,11 +154,11 @@ def charge(t,st,d=None,K=4,sd=.8):
     """minus half the log determinant of the information on the 75 log borders; d: the two story's result, or None for one"""
     a0,wb,wh=[x.clone().detach() for x in st]; lw=(torch.log_softmax(wb,0)[:,None]+torch.log_softmax(wh,0)[None]).reshape(-1); mig=np.zeros(t.F) if d is None else d['mig']; wo=torch.tensor(1-mig).double(); wm=torch.tensor(mig).double(); use=torch.argsort(-lw); use=use[:int(np.searchsorted(torch.exp(lw[use]).cumsum(0).numpy(),.98))+1]; parts=[]
     if d is not None:
-        X=torch.tensor(t.X).double(); S=X.sum(1); go=torch.tensor([g*o for g in GG for o in (1,-1)]).double(); nc=len(use); bb=F.BB[use].repeat_interleave(6); hh=F.HH[use].repeat_interleave(6); gg=go.repeat(nc)
+        X=torch.tensor(t.X).double(); S=X.sum(1); go=torch.tensor([g*o for g in GG for o in (1,-1)]).double(); nc=len(use); bb=F.BB[use].repeat_interleave(len(go)); hh=F.HH[use].repeat_interleave(len(go)); gg=go.repeat(nc)
         for r in np.linspace(0,len(d['z'])-1,K).astype(int): z=torch.tensor(d['z'][r]).double(); parts.append((hh[:,None]+gg[:,None]*(2*z-1)[None],gg[None]*(2*(X@z)-S)[:,None]))
     def f(a):
         J=torch.exp(a); fl=t.ord.fill(J); l=(torch.logsumexp(fl-C.logZ(J)[None]+lw[None],1)*wo).sum()
-        for fld,tilt in parts: l=l+(torch.logsumexp((fl[:,use]+lw[use][None]).repeat_interleave(6,1)+tilt-lognorm(J,bb,fld)[None],1)*wm).sum()/K
+        for fld,tilt in parts: l=l+(torch.logsumexp((fl[:,use]+lw[use][None]).repeat_interleave(2*len(GG),1)+tilt-lognorm(J,bb,fld)[None],1)*wm).sum()/K
         return -l+(a**2).sum()/(2*sd**2)
     H=torch.autograd.functional.hessian(f,a0); e=torch.linalg.eigvalsh((H+H.T)/2); return float(-.5*torch.log(torch.clamp(e*sd**2,min=1e-3)).sum())
 def whole(t,J0,seed=0,its=3,N=120,T_=16,final=(250,22)):
