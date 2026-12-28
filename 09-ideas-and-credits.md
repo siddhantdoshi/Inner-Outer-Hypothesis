@@ -18,6 +18,9 @@
 | Test whether groups exist at all before counting them | Claude | Added to the idea above (standard) |
 | Let the data show where each form spread from, with no assumed centre | Both | Claude proposed it by extending your objection to assumed centres; you agreed |
 | **Test how far the result depends on the spreading rules** | You | Claude chose the rules to vary and ran them. The survival of migration words turned out to decide it (`17`) |
+| **The present model assumes an equilibrium. Add time as a perturbation, and treat classes of words by how easily they spread** | You | Claude wrote the equations and checked the approximation (`20`) |
+| Borders should come from geography, politics and culture through history, and centres from real powers | You | Tried once and dropped too easily by Claude; back in the new design (`20`) |
+| Dating a migration from classes that change at different rates (isochron) | Claude | Came from your question about adiabatic invariants (`20`) |
 | **Check the result against genes and archaeology** | You | Claude wrote the plan, predictions and scoring rules (`19`) |
 | **Frame the study as one migration vs two, with one preferred and the burden of proof on two** | You | (standard formulation of the hypothesis) |
 | **Three plain questions: is there an outer-only likeness, what is it and how strong, and do two migrations explain it better?** | You | Replaced Claude's labels |

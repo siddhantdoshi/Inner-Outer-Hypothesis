@@ -1,0 +1,222 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\title{One migration or two: a model with time in it}
+\author{Siddhant Doshi, with Claude (Anthropic)}
+\date{Draft of 28 December 2026}
+\begin{document}
+\maketitle
+
+\noindent\textbf{Status.} This is a design. It has not been fitted to any real word. Choices still to be made are marked \textbf{(open)}.
+
+\section{Overview}
+\textbf{The challenge.} The present model treats the word maps as an equilibrium. It has no time in it, no kingdoms and no real centres. A migration is modelled as a push that never stops, although it was an event that must fade.
+
+\textbf{The method.} Words are replaced at some rate and follow their neighbours. Borders and power centres change with history. A second migration is only a different \emph{starting condition}. Classes of words (endings, basic words, culture words) differ in how fast they change and how easily they are borrowed.
+
+\textbf{What it could show.} An old migration should mark slow, borrowing-resistant words most. Late contact should mark easily borrowed words most. The present model cannot see this difference.
+
+\section{Notation}
+\begin{tabular}{ll}
+\toprule
+Symbol & Meaning \\
+\midrule
+$i,j = 1,\dots,N$ & languages ($N=31$) \\
+$f$, $c(f)$ & a word, and its class \\
+$x_i \in \{0,1\}$ & language $i$ lacks or has the word; $s_i = 2x_i-1$ \\
+$t_0$, $t_1$ & time of the second arrival, and the time of the maps (about 1900) \\
+$T = t_1-t_0$ & time since the second arrival \\
+$\lambda_c$ & rate at which a language reconsiders a word of class $c$ \\
+$K_c$ & how strongly class $c$ follows its neighbours \\
+$J_{ij}(t)$ & ease of crossing border $ij$ in year $t$ \\
+$h_f$ & how common the word is in general \\
+$u_i(t)$ & pull of a power centre on language $i$ \\
+$\zeta_i = \pm 1$ & side of the migration line on which language $i$ lies \\
+$g_0$, $\theta$ & strength of the migration's mark at $t_0$, and share of words marked \\
+$\gamma_i(t)$ & all that is left at time $t$ of past pushes on language $i$ \\
+\bottomrule
+\end{tabular}
+
+\section{How words change}\label{sec:change}
+At rate $\lambda_c$ a language reconsiders a word. It then has the word with probability
+\begin{equation}
+p_i(x,t) = \sigma\Big( h_f + K_c \sum_{j} J_{ij}(t)\, s_j + u_i(t) \Big), \qquad \sigma(z) = \frac{1}{1+e^{-z}} .
+\end{equation}
+If $J$ and $u$ are constant, this settles into the model used so far:
+\begin{equation}
+P_{\mathrm{eq}}(x) \propto \exp\Big( -K_c \sum_{i<j} J_{ij}\,[x_i \neq x_j] + \sum_i (h_f + u_i)\, x_i \Big) .
+\end{equation}
+
+\section{Borders from history}
+\begin{equation}
+\ln J_{ij}(t) = \sum_k \beta_k\, z^{(k)}_{ij}(t) + \varepsilon_{ij}, \qquad \varepsilon_{ij} \sim \mathcal{N}(0,\tau^2) .
+\end{equation}
+The scores $z^{(k)}$ are: same state in year $t$, distance, climb, empty land, and shared culture \textbf{(open: how to score culture)}. The strengths $\beta_k$ are learnt. The term $\varepsilon_{ij}$ lets the words overrule history, at a cost.
+
+Words respond slowly, while states last a few centuries. So a word feels a weighted average of the past:
+\begin{equation}
+\bar J_{ij,c} = \frac{\int_{t_0}^{t_1} \lambda_c\, e^{-\lambda_c (t_1-t)}\, J_{ij}(t)\, dt}{1-e^{-\lambda_c T}} .
+\end{equation}
+
+\section{Power centres}
+\begin{equation}
+u_i(t) = \eta_f\, \kappa\, B_c\, \sum_m b_{fm}\, A_{im}(t), \qquad \eta_f = \pm 1 .
+\end{equation}
+Here $A_{im}(t)=1$ if language $i$ lies in the territory of centre $m$ in year $t$, and $0$ otherwise. $B_c$ is how easily class $c$ is borrowed, from outside research. At most one $b_{fm}$ is $1$ for a word: the centre it came from, with probability $\pi_m$. Centres, dates and territories are fixed by rule before any word is looked at.
+
+\section{The migration as a starting condition}
+\begin{equation}
+\gamma_i(t_0) = \alpha_f + a_f\, \eta'_f\, g_0\, \zeta_i, \qquad a_f \sim \mathrm{Bernoulli}(\theta), \quad \eta'_f = \pm 1 .
+\end{equation}
+\begin{itemize}
+\item $\alpha_f$ is a common starting level. It is in both stories.
+\item \textbf{One migration is the case $\theta = 0$.} Nothing else differs.
+\item $\zeta$, $g_0$ and $\theta$ are the \emph{same for every class}. This is an assumption, and the comparison between classes rests on it.
+\end{itemize}
+
+\section{How the mark fades}\label{sec:fade}
+Following all $2^{31}$ possible maps through time is out of reach. So at each moment the maps are described by the equilibrium form plus a field $\gamma(t)$:
+\begin{equation}
+P_\gamma(x) \propto \exp\Big( -K_c \sum_{i<j} \bar J_{ij}\,[x_i \neq x_j] + \sum_i (h_f + \gamma_i)\, x_i \Big) .
+\end{equation}
+Write $E_\gamma$ for averages over $P_\gamma$, and $m_i = E_\gamma[x_i]$ for the chance that language $i$ has the word. The rule of Section~\ref{sec:change} then gives
+\begin{equation}
+\label{eq:fade}
+\frac{dm_i}{dt} = \lambda_c \big( E_\gamma[p_i(x,t)] - m_i \big), \qquad \text{with } \gamma(t) \text{ chosen so that } E_\gamma[x] = m(t) .
+\end{equation}
+
+\textbf{Weak marks.} To first order in $\gamma$ and $u$ this becomes
+\begin{equation}
+\frac{d\gamma}{dt} = -\lambda_c R\, (\gamma - u), \qquad R = C^{-1} D ,
+\end{equation}
+\begin{equation}
+C_{ij} = \mathrm{Cov}(x_i,x_j), \qquad D_{ii} = E\big[p_i(1-p_i)\big] ,
+\end{equation}
+with the solution
+\begin{equation}
+\gamma(t_1) = \underbrace{e^{-\lambda_c R T}\, \gamma(t_0)}_{\text{fading migration}} + \underbrace{\int_{t_0}^{t_1} \lambda_c R\, e^{-\lambda_c R (t_1-t)}\, u(t)\, dt}_{\text{accumulated effect of centres}} .
+\end{equation}
+\begin{itemize}
+\item Without neighbours, $R = 1$ and the mark fades as $e^{-\lambda_c T}$.
+\item With neighbours, broad patterns fade slowly and isolated islands fade fast.
+\item The first-order form is for understanding only. For strong marks it keeps too much, which would favour two migrations (Appendix~\ref{app:check}). \textbf{Calculations use equation~\eqref{eq:fade}.}
+\end{itemize}
+
+\section{The chance of a map}
+Let $O_f$ be the languages with a known answer and $S_f$ the event that the map could have been selected at all. For given settings $\Theta$,
+\begin{equation}
+P(x_f \mid \Theta) = \sum_{a,\,b,\,\eta,\,\eta'} P(a,b,\eta,\eta' \mid \Theta)\; \frac{\sum_{x_i,\; i \notin O_f} P_{\gamma(t_1)}(x)}{P_{\gamma(t_1)}(S_f)} .
+\end{equation}
+Unknown languages are summed over. The sums are exact, by the same elimination method as now.
+
+\section{Comparing the two stories}
+The words are split beforehand into a broad set $\mathcal{B}$, which teaches the borders, and a set $\mathcal{W}$, which tests the stories:
+\begin{equation}
+\mathrm{Odds} = \frac{P(x_{\mathcal{W}} \mid x_{\mathcal{B}}, \text{two})}{P(x_{\mathcal{W}} \mid x_{\mathcal{B}}, \text{one})}, \qquad
+P(x_{\mathcal{W}} \mid x_{\mathcal{B}}, \cdot) = \int \prod_{f \in \mathcal{W}} P(x_f \mid \Theta)\; p(\Theta \mid x_{\mathcal{B}}, \cdot)\, d\Theta .
+\end{equation}
+Every unknown is \textbf{averaged, not optimised}, borders included. Two migrations therefore pays for its extra freedom.
+
+\medskip
+\noindent\begin{tabular}{p{0.36\textwidth}p{0.56\textwidth}}
+\toprule
+Quantity & How it is set \\
+\midrule
+$h_f, \alpha_f, K_c, \beta, \varepsilon, \tau, \kappa, \pi_m$ & averaged, guided by the words; same starting beliefs in both stories \\
+$g_0, \theta, \zeta$ & averaged over a wide range that includes almost no mark; only in the two-migration story \\
+$\lambda_c$, $B_c$ & from outside research, with their uncertainty \\
+$t_0$ & averaged over about 2000 to 1000 BCE \textbf{(open)} \\
+$A_{im}(t)$, $z^{(k)}_{ij}(t)$ & from historical sources, by rule \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\noindent\textbf{Late loans} are the control. They have $\theta = 0$, and they start absent everywhere at the date they arrived, after about 1000 CE.
+
+\section{What would count as evidence}
+\textbf{Isochron.} Let $\Delta_c$ be the contrast between the two sides, $\Delta_c = \sum_i \zeta_i\, (m_i - m_i^{\mathrm{eq}})$. For a mark left by a migration, approximately
+\begin{equation}
+\ln \Delta_c(t_1) \approx \ln \Delta_c(t_0) - \lambda_c \bar R_c T, \qquad \bar R_c = \frac{\zeta^{\top} D\, \zeta}{\zeta^{\top} C\, \zeta} .
+\end{equation}
+If classes start with a similar contrast, plotting $\ln \Delta_c$ against $\lambda_c \bar R_c$ gives a straight line with slope $-T$. The starting strength is not needed.
+
+\textbf{Order of classes.}
+
+\medskip
+\noindent\begin{tabular}{lll}
+\toprule
+Class & Old migration & Late centre \\
+\midrule
+Endings, pronouns & strongest mark & weak \\
+Basic words & medium & medium \\
+Culture and trade words & mostly erased & strongest mark \\
+Late loans & none & yes \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\textbf{Dated finds.} A word found in language $i$ in a text of year $t$ multiplies the chance by $m_i(t)$. A word that is \emph{not} found counts for nothing.
+
+\section{Extension: all words for a meaning (open)}
+At present a language either has the word or ``has another''. Let $y_i \in \{1,\dots,q\}$ be the word language $i$ uses for a meaning:
+\begin{equation}
+P(y) \propto \exp\Big( -K_c \sum_{i<j} \bar J_{ij}\,[y_i \neq y_j] + \sum_i \sum_{w=1}^{q} (h_w + \gamma_{iw})\,[y_i = w] \Big) .
+\end{equation}
+This is a Potts model. No single word has to be picked for each meaning, and edge languages with five different words no longer look alike. It is recommended if the calculation stays manageable.
+
+\section{Known weaknesses}
+\begin{enumerate}
+\item \textbf{Only the product $\lambda_c T$ can be learnt from the maps.} Any date depends on outside rates.
+\item \textbf{$\lambda_c$ is not the published replacement rate.} A language may reconsider and keep its word. The observed rate of loss is $r_c = \lambda_c\, E[\,1-p_i \mid x_i=1\,]$.
+\item \textbf{$g_0$ and $\theta$ trade off.} Many weakly marked words look like a few strongly marked ones.
+\item \textbf{Languages do not move.} Late expansions, such as Nepali's, are not included.
+\item \textbf{Gains and losses follow one rule.} A word that has vanished everywhere can reappear.
+\item \textbf{Early history is thin.} State borders before about 500 BCE are unknown.
+\item \textbf{There are few endings} (14 at present), and the comparison of classes depends on them.
+\end{enumerate}
+
+\section{Tests before any real word is used}
+\begin{enumerate}
+\item Simulate histories with the full rule of Section~\ref{sec:change}, not with the approximation of Section~\ref{sec:fade}: one migration, two migrations, and one migration with a lasting centre.
+\item The model must recover the right story, and must not call a lasting centre a migration.
+\item The late loans must not favour two migrations.
+\item If any of these fails, the odds are not reported as evidence.
+\end{enumerate}
+
+\appendix
+\section{Where $R = C^{-1}D$ comes from}
+Start close to equilibrium, $P = P_{\mathrm{eq}}\,(1+\sum_j \gamma_j (x_j - E[x_j]))$ with small $\gamma$, and take $u=0$. The change in the chance that language $i$ has the word is
+\begin{equation}
+\delta m = C \gamma .
+\end{equation}
+Its rate of change is
+\begin{equation}
+\frac{d\,\delta m_i}{dt} = \lambda \sum_j \gamma_j\, E\big[x_j\,(p_i - x_i)\big] .
+\end{equation}
+Since $p_i$ is the average of $x_i$ given all other languages, every term with $j \neq i$ is zero. The term $j = i$ gives $E[p_i^2]-E[p_i] = -E[p_i(1-p_i)] = -D_{ii}$. So
+\begin{equation}
+\frac{d\,\delta m}{dt} = -\lambda D \gamma \quad\Longrightarrow\quad \frac{d\gamma}{dt} = -\lambda\, C^{-1} D\, \gamma .
+\end{equation}
+
+\section{Check of the approximation}\label{app:check}
+A network of 7 invented languages is small enough to solve exactly. The table shows how much of a broad migration line's mark is left at $\lambda T = 0.7$.
+
+\medskip
+\noindent\begin{tabular}{cccccc}
+\toprule
+$K$ & $g_0$ & Exact & Equation \eqref{eq:fade} & First order & Largest error in probability, eq.\ \eqref{eq:fade} \\
+\midrule
+0 & 1.4 & 0.442 & 0.442 & 0.497 & 0.000 \\
+0.6 & 0.1 & 0.679 & 0.678 & 0.679 & 0.001 \\
+0.6 & 1.4 & 0.554 & 0.554 & 0.679 & 0.047 \\
+0.6 & 2.2 & 0.444 & 0.444 & 0.679 & 0.057 \\
+1.2 & 2.2 & 0.546 & 0.546 & 0.804 & 0.075 \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\noindent ``Exact'' is the field that reproduces the true chance for each language. The last column is the largest difference in the probability of any set of maps (total variation). Equation~\eqref{eq:fade} gets each language right, and the remaining error is in how languages vary together. The first-order form keeps too much when the mark is strong. The check covers constant borders and no centre; it must be repeated for changing borders and for 31 languages.
+
+\end{document}
