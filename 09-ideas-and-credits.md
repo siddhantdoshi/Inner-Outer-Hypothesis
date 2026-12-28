@@ -21,6 +21,7 @@
 | **The present model assumes an equilibrium. Add time as a perturbation, and treat classes of words by how easily they spread** | You | Claude wrote the equations and checked the approximation (`20`) |
 | Borders should come from geography, politics and culture through history, and centres from real powers | You | Tried once and dropped too easily by Claude; back in the new design (`20`) |
 | Learn how fast each class changes instead of assuming it, sort words into classes by a vetted rule, and keep a literature folder | You | Claude had assumed the order of the classes (`20`, `references/`) |
+| Dense areas should influence their neighbours more; trace words back in time as a second model | Claude | From reading Burridge and Kauhanen (`references/reading-notes.md`) |
 | Dating a migration from classes that change at different rates (isochron) | Claude | Came from your question about adiabatic invariants (`20`) |
 | **Check the result against genes and archaeology** | You | Claude wrote the plan, predictions and scoring rules (`19`) |
 | **Frame the study as one migration vs two, with one preferred and the burden of proof on two** | You | (standard formulation of the hypothesis) |

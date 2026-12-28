@@ -16,10 +16,10 @@ What each source is for, and how far it has been read. **Nothing counts as evide
 ## Models like ours
 | Source | What it is for | Read |
 |---|---|---|
-| Kauhanen, Gopal, Galla & Bermúdez-Otero 2021, *Geospatial distributions reflect temperatures of linguistic features*, Science Advances 7: eabe6540. [Free copy](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7775759/) | Measures how prone a feature is to change **from its map alone** | summary |
+| Kauhanen, Gopal, Galla & Bermúdez-Otero 2021, *Geospatial distributions reflect temperatures of linguistic features*, Science Advances 7: eabe6540. [Free copy](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7775759/) | Measures how prone a feature is to change **from its map alone** | **full** ([notes](reading-notes.md)) |
 | Murawaki & Yamauchi 2018, *A statistical model for the joint inference of vertical stability and horizontal diffusibility of typological features*, J. Language Evolution 3(1): 13–25 | Same kind of model (autologistic), with descent and neighbours together and missing data | summary |
 | Towner, Grote, Venti & Borgerhoff Mulder 2012, *Cultural macroevolution on neighbor graphs*, Human Nature 23: 283–305 | The same idea for cultural traits in 172 societies | summary |
-| Burridge 2017, *Spatial evolution of human dialects*, Physical Review X 7: 031008. [Preprint](https://arxiv.org/abs/1703.00533) | Dialect borders as surface tension; why many borders bundle together **without** a migration | summary |
+| Burridge 2017, *Spatial evolution of human dialects*, Physical Review X 7: 031008. [Preprint](https://arxiv.org/abs/1703.00533) | Dialect borders as surface tension; why many borders bundle together **without** a migration | **main text** ([notes](reading-notes.md)) |
 
 ## Rates of change and borrowing
 | Source | What it is for | Read |
@@ -41,7 +41,7 @@ Genetic and archaeological sources are in note `19`; sources on borders in note 
 ## Local copies (downloaded 28 December 2026)
 | Folder in `texts/` | What it holds |
 |---|---|
-| `kauhanen-2021`, `burridge-2017`, `cathcart-2020` | arXiv versions of the three papers (44, 27 and 100 pages). **Not read in full yet** |
+| `kauhanen-2021`, `burridge-2017`, `cathcart-2020` | arXiv versions of the three papers (44, 27 and 100 pages). Cathcart not read in full yet |
 | `concepticon` | Published identity, semantic field and type for each meaning, and Grierson's 168 items matched to them |
 | `norare` | Published ratings of meanings. Holds the replacement rates of Pagel & Meade 2018 for 200 meanings, and only a *ranking* from the 2007 paper |
 | `wold` | Borrowing score, age score and part of speech for 1,460 meanings |
