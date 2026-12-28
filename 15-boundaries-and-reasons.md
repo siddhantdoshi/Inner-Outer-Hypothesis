@@ -188,7 +188,7 @@ List C gives the same centre, with Hindi-Urdu inside it too (71%). C is modern, 
 **The past in *-l-*.** This is the classic argument for Inner-Outer. By its own boundary it is not middle against edges (4%) but **one side against the other (96%)**: Marathi, Konkani and the whole east. It probably began as an ordinary adjective ending, as in Hindi *rangīlā* **[memory, not yet read at source]**, and Gujarati has it in a participle. So the raw material was not limited to the outer languages. Either one southern belt turned it into a past tense, joined through Halbi, which our list lacks, or two areas did so separately. Old texts and the arc study should decide.
 
 ## 6. Shaded maps
-Blue = has the form, orange = has another, hatched = unknown. The line is that form's own boundary. The darker strip is where it could lie (20 to 80%). The surest shapes come first. Language areas are approximate: Indian districts go to the nearest listed language of their state, and Nepal, Bangladesh and Pakistan are drawn by hand. They are for reading only, not used in any calculation, and are not political borders.
+Blue = has the form, orange = has another, hatched = unknown. The line is that form's own boundary. The darker strip is where it could lie (20 to 80%). The surest shapes come first. Language areas are approximate: Indian districts go to the nearest listed language of their state, and Nepal, Bangladesh and Pakistan are drawn by hand. They are not political borders. *Corrected 2026-12-28: this said the areas are used in no calculation. That holds for the shapes and boundaries in this note. But later runs do use the areas, to decide which languages are neighbours (`14`, `16`, `17`).*
 
 **Middle against edges**
 ![1 of 4](studyC/results/shapes_middle_1.png)

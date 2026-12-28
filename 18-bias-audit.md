@@ -2,6 +2,8 @@
 
 *Started 2026-12-25 at Siddhant's request, finished 2026-12-26. Sections A to C were pushed before any correction was measured; later additions are marked.*
 
+> **One more error, found 2026-12-27 (F8), after this audit was finished.** The two-migration story learnt its borders from more words than the one-migration story did. *It favoured two wrongly.* In a trial run with that put right, the main list falls from about 100,000 to 1 to roughly 20 to 850 to 1. The 100,000 below is out of date. See the box in `17`.
+
 ## Overview
 **The question.** Siddhant noticed that results favouring two migrations were searched for flaws, while results favouring one were not. Was that so, and did it change the answer?
 

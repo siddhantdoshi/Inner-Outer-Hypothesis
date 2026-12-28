@@ -26,6 +26,7 @@
 | **Check the result against genes and archaeology** | You | Claude wrote the plan, predictions and scoring rules (`19`) |
 | **Frame the study as one migration vs two, with one preferred and the burden of proof on two** | You | (standard formulation of the hypothesis) |
 | **Three plain questions: is there an outer-only likeness, what is it and how strong, and do two migrations explain it better?** | You | Replaced Claude's labels |
+| **Likenesses between outer languages are a finding in themselves, whatever caused them, and should be documented** (28 December) | You | Claude had let question 3 take over the study |
 | Maps cannot tell two migrations from one that split early, so question 3 needs two parts | Claude | |
 
 ## 2. Where the evidence comes from
