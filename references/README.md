@@ -37,3 +37,17 @@ What each source is for, and how far it has been read. **Nothing counts as evide
 | [NoRaRe](https://norare.clld.org/) | Ties those identities to published rates and ratings | page seen |
 
 Genetic and archaeological sources are in note `19`; sources on borders in note `16`.
+
+## Local copies (downloaded 28 December 2026)
+| Folder in `texts/` | What it holds |
+|---|---|
+| `kauhanen-2021`, `burridge-2017`, `cathcart-2020` | arXiv versions of the three papers (44, 27 and 100 pages). **Not read in full yet** |
+| `concepticon` | Published identity, semantic field and type for each meaning, and Grierson's 168 items matched to them |
+| `norare` | Published ratings of meanings. Holds the replacement rates of Pagel & Meade 2018 for 200 meanings, and only a *ranking* from the 2007 paper |
+| `wold` | Borrowing score, age score and part of speech for 1,460 meanings |
+| `afbo` | Borrowed endings, version 2.0.2 (CC BY 4.0). Checksum matches the publisher's |
+
+**First look at what they cover**
+- Of Grierson's 168 items, 102 have a published identity. The 66 without one are all inflected phrases ("to a father", "he went") or derived forms ("daughters", "female deer"), so grammar largely separates from vocabulary by itself.
+- 86 of the 102 have a borrowing score.
+- Average replacement rate over the 200 meanings: 0.20 per 1,000 years, spread 0.10.
