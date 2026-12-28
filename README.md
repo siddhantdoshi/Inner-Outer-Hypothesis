@@ -65,6 +65,7 @@ None of these is proof. They are what the evidence so far supports.
 | [18](18-bias-audit.md) | Audit: how the study was tilted towards one migration, and what was corrected |
 | [19](19-other-evidence.md) | **Proposal: testing the result with genes and archaeology** (not started) |
 | [20](20-dynamic-model.pdf) ([LaTeX](20-dynamic-model.tex)) | **Design of a new model with time in it** (not built or fitted yet) |
+| [21](21-outer-similarities.md) | **Questions 1 and 2: catalogue of what the outer languages share** (rules fixed, results to come) |
 | [references](references/README.md) | Literature, what each source is for, and how far it was read |
 | [studyC/code](studyC/code) | All scripts |
 | [studyC/results](studyC/results) | Tables, maps and simulation output |
