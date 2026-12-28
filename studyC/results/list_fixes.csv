@@ -1,0 +1,273 @@
+meaning,current_group,proposed_group,forms,languages,confidence
+all,ALONE,jammo (new group),2,1,sure
+all,ALONE,kull L,1,1,sure
+all,ALONE,pūrṇá,3,3,sure
+all,ALONE,sakala,3,2,probable/sure
+all,ALONE,samasta L,1,1,sure
+all,ALONE,sā́ra,1,1,sure
+all,sárva,sā́ra,9,5,sure
+ant,kīṭá,*karmin,1,1,sure
+ashes,ALONE,khēha,1,1,probable
+bark,challi,*chilla,3,3,probable
+bite,ALONE,*kartta,1,1,probable
+bite,ALONE,khā́dati,1,1,sure
+bite,ALONE,ṭhoḍ- (new group),2,1,sure
+black,kā́la,kajjala,1,1,sure
+black,kā́la,kr̥ṣṇá,1,1,sure
+blood,ALONE,khūn L,1,1,sure
+blood,raktá,ALONE,1,1,sure
+bone,ásthi,haḍḍa,4,2,probable/sure
+breast,*chātti L,*chātti,1,1,probable
+burn,ALONE,jválati,1,1,sure
+burn,jválati,*dvalati,31,12,sure
+cloth,ALONE,*lakta,3,3,probable/sure
+cloth,ALONE,*onhā (new group),11,4,probable/sure
+cloth,ALONE,cītrā (new group),3,1,sure
+cloth,ALONE,gābā (new group),5,3,sure
+cold,*ṭhaṇḍha,*sthāra,1,1,probable
+cold,ALONE,jāḍya,1,1,probable
+cold,ALONE,śītalá,2,1,sure
+cut,ALONE,bahrā- (new group),2,1,sure
+cut,kalpáyati,*kartta,1,1,sure
+cut,kalpáyati,EXCLUDE,1,1,sure
+day,ALONE,divasá,4,3,probable/sure
+day,ALONE,madhyāhna L,1,1,sure
+dirty,ALONE,sūgl- (new group),4,3,sure
+dirty,ghr̥ṇā,ghrāṇá,1,1,sure
+door,ALONE,*aḍḍ,3,2,sure
+door,ALONE,darvāza L,1,1,sure
+door,ALONE,dvā́ra,1,1,probable
+door,ALONE,takhta L,1,1,sure
+door,dvā́ra,dēhalī́,1,1,sure
+drink,ALONE,píbati,2,1,probable
+dry,ALONE,*jhūra,5,2,sure
+dry,ALONE,khušk L,1,1,sure
+dry,ALONE,śúṣka,1,1,sure
+egg,ALONE,gār (new group),2,1,sure
+eggplant,ALONE,bhaṇṭākī,3,2,probable/sure
+eggplant,ALONE,riṅgaṇī,2,2,sure
+eggplant,vr̥ntāka,bhaṇṭākī,3,2,probable
+eggplant,vr̥ntāka,riṅgaṇī,1,1,sure
+face,ALONE,mukhatuṇḍaka,1,1,probable
+face,ALONE,múkha,1,1,sure
+face,ALONE,rūpá,2,2,probable
+face,ALONE,šakl L,3,3,sure
+face,múkha,mukhatuṇḍaka,8,4,probable
+fear,bhayá,bhayá L,3,3,probable
+fear,bhayá,bibhḗti,2,2,sure
+fear,dárati,dīryátē,1,1,sure
+feather,ALONE,pakṣá,2,1,probable
+feather,ALONE,par L,1,1,probable
+feather,ALONE,ḍayana,3,3,sure
+few,ALONE,*ghaṭṭ-,2,2,probable
+few,ALONE,cannīsā (new group),3,1,sure
+few,ALONE,ekkanī (new group),3,1,sure
+few,ALONE,stōká,1,1,sure
+few,ALONE,tanú,2,2,sure
+few,kiṁcid,káṇa,1,1,sure
+fight,*laḍ-,ALONE,1,1,sure
+fight,ALONE,*laḍ-,1,1,sure
+fingernail,nakhá,nāxun L,5,5,sure
+fish,mátsya,mīna L,1,1,probable
+forest,ALONE,áraṇya,1,1,probable
+fruit,ALONE,phála,3,2,sure
+fruit,ALONE,rasāla,4,3,sure
+grass,ALONE,ghāsá,1,1,sure
+green,hárita,*hiru,1,1,probable
+green,śyāvá,śāka,1,1,probable
+heart,ALONE,EXCLUDE,2,2,sure
+heart,ALONE,dil L,2,2,probable/sure
+heart,ALONE,hŕ̥daya (learned) L,1,1,sure
+heart,ALONE,jīvá,1,1,probable
+heart,ALONE,mánas,2,2,sure
+heart,dil L,jigar L,2,2,sure
+here,*yahā̃,idhar,1,1,probable
+hold,ALONE,*pakkaḍ-,1,1,sure
+hold,ALONE,samāt- (new group),2,1,probable
+hold,ALONE,spāśa,4,3,sure
+horn,ALONE,EXCLUDE,10,10,sure
+how,*kikk-,*kēma,2,2,probable
+how,ALONE,kiyā̃ (new group),4,3,probable
+husband,ALONE,EXCLUDE,2,1,probable
+husband,ALONE,dāūkā (new group),2,1,sure
+husband,ALONE,gr̥há,1,1,sure
+husband,ALONE,mā́nuṣa,1,1,sure
+husband,ALONE,pati L,1,1,sure
+husband,ALONE,páti,2,2,sure
+husband,gr̥há,gṓha,1,1,sure
+husband,xasam L,khānadār L,1,1,sure
+husband,xasam L,khāvand L,2,1,sure
+in,ALONE,mádhya,2,2,sure
+kill,mārayati,mr̥tá,1,1,probable
+know,ALONE,paricita L,1,1,sure
+laugh,ALONE,*khill-,2,2,sure
+left side,ALONE,*ullaṭṭ-,4,3,sure
+left side,ALONE,*ḍēra,5,2,sure
+left side,ALONE,EXCLUDE,2,1,sure
+left side,ALONE,leŋgā (new group),2,1,sure
+left side,ALONE,vā́ma,1,1,sure
+lie down,ALONE,*aḍḍ-,4,2,probable
+lie down,ALONE,patati,7,4,probable/sure
+lie down,ALONE,svápiti,1,1,probable
+lie down,ALONE,ḍalag- (new group),3,1,sure
+lie down,ALONE,ḍharak- (new group),2,1,sure
+liver,ALONE,gurda L,2,2,sure
+liver,kālēya,kr̥ṣṇá,2,1,sure
+liver,yákr̥t (learned) L,jigar L,2,2,sure
+liver,yákr̥t (learned) L,liver L,1,1,sure
+many,ALONE,beginī (new group),2,1,probable
+many,ALONE,ghaná,2,2,sure
+many,ALONE,khūb L,1,1,sure
+many,ALONE,narɔ (new group),3,2,sure
+many,bahutva,bahura,1,1,sure
+many,bahutva,bahú,2,2,sure
+many,ghaná,*gañja,2,2,probable
+milk,ALONE,goras (new group),2,1,sure
+milk,dugdhá,duhati,5,5,sure
+monkey,markáṭa,mūlyɔ (new group),3,1,probable
+mountain,ALONE,kōh L,1,1,sure
+narrow,*saruka,*sakuṭa,2,2,sure
+narrow,ALONE,-runda (new group),2,1,probable
+narrow,ALONE,kocyār (new group),2,1,sure
+narrow,saṁkaṭa,saṁkīrṇa (learned) L,1,1,probable
+narrow,saṁkīrṇa (learned) L,saṁkucita L,1,1,sure
+neck,ALONE,dhamáni,2,2,sure
+neck,ghā̆ṭā,*ghiñca,1,1,sure
+neck,nāḍī,snasā,2,2,probable
+new,náva,navīna L,1,1,sure
+new,náva,nūtana L,1,1,sure
+old,purāṇá,prōḍha,1,1,sure
+old,purāṇá,purātana L,1,1,sure
+person,ALONE,lōká,1,1,probable
+person,ALONE,šaxṣ L,1,1,sure
+person,ādmī L,banda L,1,1,sure
+person,ādmī L,insān L,1,1,sure
+person,ādmī L,nafar L,1,1,sure
+pull,*khiñc-,śikyà,1,1,probable
+pull,ALONE,*avakaḍḍhati,2,2,sure
+pull,ALONE,śikyà,2,2,sure
+push,*dhakk-,marammat L,1,1,sure
+push,*ṭhēl-,*dhakk-,1,1,sure
+rain,ALONE,pānī́ya,4,3,sure
+rain,varṣá,varṣā́ (learned) ?,2,2,probable
+red,ALONE,surx L,1,1,probable
+road,*gatilla,*galī,4,3,probable
+road,ALONE,*padadaṇḍa,6,4,sure
+road,ALONE,gola (new group),2,2,probable
+road,ALONE,patha L,1,1,probable
+road,ALONE,ḍahar (new group),2,2,sure
+road,rāsta L,rāh L,2,1,sure
+roof,ALONE,*chatti,1,1,sure
+roof,ALONE,*jhōppa,2,2,probable
+roof,ALONE,*thaṭṭha,2,2,sure
+roof,ALONE,ḍāgḷā (new group),3,2,sure
+roof,chādana,*chatti,1,1,sure
+root,ALONE,jáṭā,1,1,probable
+root,mū́la,músala,2,2,sure
+rope,*jēvaḍī,yūna,1,1,sure
+rope,ALONE,*jēvaḍī,3,3,probable
+rope,ALONE,*lējju,1,1,probable
+rope,ALONE,raśmí,2,1,probable
+rope,dōra,dāman,1,1,sure
+rotten,ALONE,galita,1,1,sure
+rotten,ALONE,pacyátē,2,2,sure
+rub,mr̥d-,*maṣ-,1,1,sure
+sand,*rētra,*rēva,1,1,sure
+sand,ALONE,*rētra,1,1,sure
+sand,ALONE,bhūḍ- (new group),2,1,probable
+sand,ALONE,kudhar- (new group),2,1,sure
+sand,ALONE,mŕ̥ttikā,2,2,sure
+say,ALONE,*bōll-,1,1,sure
+say,ALONE,goṭhiyā- (new group),5,1,sure
+sharp,tīkṣṇá,tīkṣṇá (learned) L,1,1,sure
+short,*choṭṭa,*ōccha,2,2,sure
+short,ALONE,*naṇḍha,1,1,sure
+short,ALONE,*nikka,3,2,sure
+short,ALONE,*ōccha,1,1,sure
+short,ALONE,*ṭhiṅga,3,3,sure
+short,ALONE,stōká,1,1,sure
+short,ALONE,vāmaná,4,4,probable/sure
+short,ALONE,ślakṣṇá,3,3,sure
+skin,ALONE,cárman,1,1,sure
+skin,ALONE,mɨslɨ (new group),2,1,sure
+sleep,ALONE,prásarati,2,2,sure
+sleep,svápiti,sust L,1,1,probable
+sleep,svápiti,svapnāyatē,3,3,probable
+small,*choṭṭa,*ōccha,2,2,sure
+small,ALONE,goṭyo (new group),2,1,sure
+small,ALONE,ślakṣṇá,2,2,probable
+small,laghú,*lukka,1,1,sure
+small,ślakṣṇá,*naṇḍha,2,2,sure
+smell,ALONE,gandhá,2,2,probable
+smell,ALONE,śiṅkhati,1,1,sure
+smoke,ALONE,dhūmá,1,1,probable
+smoke,ALONE,kuhēḍī,1,1,sure
+snake,ALONE,kīṭá,4,2,sure
+snake,ALONE,lūṇdī (new group),2,1,sure
+some,ALONE,alpa L,1,1,sure
+some,ALONE,xālī L,2,2,sure
+spider,ALONE,galḍ (new group),2,1,probable
+split,sphāṭáyati,pāṭáyati,2,2,sure
+stick,ALONE,geḍī (new group),2,2,sure
+stone,ALONE,karkara,1,1,sure
+stone,kaṇa,karkara,1,1,sure
+suck,ALONE,*cōkkh-,2,2,sure
+suck,ALONE,cū́ṣati,1,1,probable
+suck,cū́ṣati,*cupp-,3,3,probable
+swell,phullati,*phugg-,1,1,sure
+swell,śūyátē,śūná,1,1,probable
+swim,plav-,*praturati,8,4,probable
+swim,plav-,právahati,2,2,sure
+swim,tarati,sáṁtarati,2,2,sure
+swim,tarati,tirátē,11,9,probable
+tail,ALONE,chamṭi (new group),2,1,sure
+tail,lāṅgūla,*laṭṭa,1,1,sure
+that,ō/vah,ALONE,2,2,probable
+that,ō/vah,sá/tá-,2,2,sure
+that,ō/vah,yá-,1,1,sure
+thick,ALONE,*draṭṭ,2,2,probable
+thick,ghaná,*ghaṭṭ-,1,1,sure
+tie,bándhati,vaṅka,1,1,probable
+tie,bándhati,vēṇī,1,1,sure
+tree,ALONE,*būṭṭa,3,2,sure
+tree,ALONE,*pēḍa,2,2,sure
+tree,ALONE,jhāṭa,5,2,sure
+tree,ALONE,vr̥kṣá,2,2,sure
+tree,ALONE,ṭhāṅśā (new group),2,1,probable
+vomit,ALONE,*ōkk-,1,1,probable
+walk,ALONE,*calyati,2,1,sure
+walk,ALONE,*hallati,4,2,probable/sure
+walk,ALONE,*phirati,3,2,sure
+walk,ALONE,ríṅgati,6,2,sure
+walk,ALONE,turáti,2,2,sure
+warm,ALONE,EXCLUDE,1,1,sure
+warm,taptá,tīkṣṇá,1,1,probable
+wash,ALONE,mārjati,2,2,sure
+wash,ALONE,sāf L,2,2,sure
+wet,ALONE,*tinta,4,3,sure
+wet,ALONE,kaccā (new group),3,1,sure
+wet,ārdrá,*ōdra,8,5,sure
+when,ALONE,*kab-,3,1,probable
+when,ALONE,katkāber (new group),3,1,sure
+when,ALONE,kaṇe (new group),2,1,probable
+when,ALONE,yadā́,1,1,probable
+where,*kahā̃,kidhar,1,1,probable
+where,ALONE,kalen (new group),2,1,probable
+where,ALONE,kaḍe (new group),6,2,probable
+where,ALONE,kidhar,2,2,probable
+white,ALONE,*bhrūra,3,2,sure
+white,ALONE,dhavalá,2,2,sure
+white,ALONE,safēd L,2,2,sure
+white,dhavalá,*dhava,1,1,probable
+wind,ALONE,hawā L,1,1,sure
+wind,ALONE,pávana L,3,3,sure
+wind,vā́ta,*vātatrāsa,5,5,probable
+wind,vā́ta,hawā L,1,1,sure
+wind,vā́ta,vāyú,2,2,sure
+wind,vā́ta,vāyú L,3,3,sure
+year,ALONE,sāl L,1,1,probable
+year,ALONE,varṣá,4,1,sure
+year,varṣá,bārah + mahīnā,2,2,sure
+yellow,pītalá,piṅgalá,1,1,sure
+yesterday,ALONE,EXCLUDE,3,1,probable
+yesterday,ALONE,kalyá,2,2,probable/sure

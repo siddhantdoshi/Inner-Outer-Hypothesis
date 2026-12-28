@@ -1,0 +1,407 @@
+list,meaning,word,ways,outer_at_5,outer_at_20,outer_median,inner_at_5,inner_median
+A,twenty,viṁśati,11,0,0,1.0,0,1.0
+A,twenty,kōḍi,11,0,0,1.0,0,1.0
+A,I,máyā,11,0,0,1.0,0,1.0
+A,I,ahám,11,0,3,0.289,0,1.0
+A,I,asmá pl. as sg.,11,0,0,1.0,0,1.0
+A,my,mōr-,11,0,0,1.0,0,0.225
+A,my,mēr-,11,0,0,1.0,0,0.623
+A,my,hamār-,11,0,0,1.0,0,1.0
+A,my,mhār-,11,0,0,1.0,0,0.176
+A,we,asmá,11,0,0,1.0,0,1.0
+A,our,asmá+kara,11,0,0,1.0,9,0.004
+A,our,k- with we,11,0,0,1.0,9,0.023
+A,our,asmá+ḍa,11,0,0,1.0,0,1.0
+A,thou,tvám,11,0,0,1.0,0,1.0
+A,you,tuṣmá,11,0,0,1.0,0,1.0
+A,you,toh-,11,0,0,1.0,0,1.0
+A,he,ō/vah,11,0,0,1.0,0,1.0
+A,he,sá/tá-,11,4,11,0.061,0,1.0
+A,foot,pā́da,11,0,0,1.0,0,1.0
+A,foot,*gōḍḍa,11,0,0,1.0,5,0.056
+A,foot,*padara,11,0,0,1.0,0,1.0
+A,foot,padga,11,0,0,1.0,0,1.0
+A,eye,ákṣi,11,0,0,1.0,0,1.0
+A,mouth,múkha,11,0,0,1.0,0,1.0
+A,hair,vā́la,11,0,0,1.0,0,1.0
+A,hair,kḗśa,11,0,0,1.0,0,1.0
+A,head,mūrdhán,11,0,0,1.0,3,0.085
+A,head,másta,11,0,1,1.0,0,1.0
+A,head,śíras,11,0,0,1.0,0,1.0
+A,belly,*pēṭṭa,11,0,0,1.0,0,1.0
+A,belly,*ḍhiḍḍha,11,0,0,1.0,0,1.0
+A,back,pr̥ṣṭhá,11,0,0,1.0,0,1.0
+A,iron,lōhá,11,0,0,1.0,0,1.0
+A,silver,*cāndī,11,0,0,1.0,0,1.0
+A,silver,rū́pya,11,0,0,1.0,0,1.0
+A,cultivator,kr̥ṣāṇa,11,0,0,1.0,11,0.001
+A,cultivator,kṣḗtra,11,0,0,1.0,0,1.0
+A,shepherd,gaḍḍara,11,0,0,1.0,11,0.004
+A,shepherd,car-,11,0,0,1.0,0,1.0
+A,moon,candrá,11,0,0,1.0,0,1.0
+A,moon,jyṓtsnā,11,0,0,1.0,1,0.115
+A,fire,agní,11,0,0,1.0,0,1.0
+A,fire,bāsde,11,0,0,1.0,5,0.058
+A,ass,gardabhá,11,0,0,1.0,0,1.0
+A,ass,*khōtta,11,0,0,1.0,0,1.0
+A,dog,*kutta,11,0,0,1.0,0,1.0
+A,dog,kukkura,11,0,0,1.0,0,0.116
+A,cat,biḍāla,11,0,0,1.0,0,1.0
+A,cat,minnī,11,0,0,1.0,3,0.273
+A,cat,mārjārá,11,0,0,1.0,0,1.0
+A,bird,caṭaka,11,0,0,1.0,0,0.09
+A,bird,pakṣín,11,0,1,0.209,0,1.0
+A,father,*bāppa,11,0,0,1.0,0,1.0
+A,father,*dādda,11,0,0,1.0,2,0.071
+A,father,pitŕ̥,11,0,0,1.0,0,1.0
+A,of a father,k-,11,0,0,1.0,11,0.002
+A,of a father,r-,11,0,0,1.0,0,1.0
+A,of a father,d-,11,0,0,1.0,0,1.0
+A,to a father,k-,11,0,0,1.0,0,1.0
+A,to a father,n-,11,0,0,1.0,1,1.0
+A,from a father,s-,11,0,0,1.0,11,0.001
+A,from a father,t-,11,0,0,1.0,0,0.136
+A,from a father,th-,11,5,5,1.0,0,1.0
+A,mother,mātŕ̥,11,0,0,1.0,0,1.0
+A,mother,āyikā,11,0,2,0.261,0,1.0
+A,mother,*mahattārī,11,0,0,1.0,11,0.006
+A,mother,ambā,11,0,0,1.0,0,1.0
+A,man,mā́nuṣa,10,0,0,1.0,0,1.0
+A,man,jána,10,0,0,1.0,0,1.0
+A,woman,lugāī,11,0,0,1.0,3,0.164
+A,woman,baiyar,11,0,0,1.0,0,1.0
+A,wife,vadhū́,11,0,0,1.0,0,0.587
+A,wife,gr̥há,11,0,0,1.0,0,1.0
+A,wife,mehar-,11,0,0,1.0,8,0.022
+A,wife,māug,11,0,0,1.0,0,1.0
+A,wife,lugāī,11,0,0,1.0,3,0.095
+A,wife,bāī,11,0,0,1.0,0,1.0
+A,child,bāla,11,0,0,1.0,0,1.0
+A,son,putrá,11,5,6,0.086,0,1.0
+A,daughter,*bēṭṭa,11,0,0,1.0,11,0.0
+A,daughter,duhitŕ̥,11,7,11,0.029,0,1.0
+A,daughter,chō-,11,0,0,1.0,0,1.0
+A,plural of -ā nouns,-ā,11,0,0,1.0,0,1.0
+A,plural of -ā nouns,-ē,11,0,10,0.118,0,1.0
+A,plural of -ā nouns,-n,11,0,0,1.0,1,0.271
+A,bull,ṣaṇḍá,11,0,0,1.0,0,1.0
+A,bull,balivárda,11,0,0,1.0,0,0.293
+A,bull,dāntá,11,0,0,1.0,0,1.0
+A,goat,barkara,11,0,0,1.0,0,1.0
+A,goat,chāgala,11,0,6,0.186,0,1.0
+A,deer,hariṇá,11,0,0,1.0,0,1.0
+A,deer,mr̥gá,11,0,0,1.0,0,1.0
+A,good,*bhalla,11,0,0,1.0,0,1.0
+A,good,nikkā,11,0,0,1.0,7,0.042
+A,good,accha,11,0,0,1.0,0,0.09
+A,good,caṅga,11,4,6,0.052,0,1.0
+A,bad,*bura,11,0,0,1.0,0,1.0
+A,bad,*bhuṇḍa,11,0,0,1.0,0,1.0
+A,boy,chō-,11,0,0,1.0,0,1.0
+A,boy,laṛ-,11,0,0,1.0,11,0.002
+A,up,upári,11,0,0,1.0,0,1.0
+A,up,másta,11,0,0,1.0,0,1.0
+A,down,tala,11,0,0,1.0,0,0.275
+A,down,nīcá,11,0,0,1.0,5,0.055
+A,down,adhástāt,11,0,0,1.0,0,1.0
+A,down,khāl,11,0,0,1.0,0,1.0
+A,near,níkaṭa,11,0,0,1.0,3,0.081
+A,near,lagna,11,0,0,1.0,0,1.0
+A,near,pārśvá,11,0,0,1.0,0,1.0
+A,before,ágra,11,0,0,1.0,0,1.0
+A,before,sammukhá,11,0,0,1.0,0,0.125
+A,before,*prathilla,11,0,0,1.0,8,0.034
+A,behind,paścā́,11,0,0,1.0,0,1.0
+A,behind,pr̥ṣṭhá,11,1,11,0.051,0,1.0
+A,who,kaḥ punar,11,0,1,1.0,0,1.0
+A,who,ká-,11,0,0,1.0,0,1.0
+A,why,kāh-,11,0,0,1.0,6,0.045
+A,why,kyõ,11,0,0,1.0,6,0.047
+A,and,ápara,11,0,0,1.0,0,1.0
+A,and,anyá,11,0,0,1.0,0,1.0
+A,but,para,11,0,0,1.0,0,1.0
+A,but,punar,11,0,0,1.0,0,1.0
+A,go,yā́ti,11,0,0,1.0,0,1.0
+A,go,vrajati,11,0,0,1.0,0,1.0
+A,eat,khā́dati,11,0,0,1.0,0,1.0
+A,eat,jēmati,11,0,0,1.0,0,0.29
+A,sit,upaviṣṭa,11,0,0,1.0,11,0.0
+A,sit,upaviśati,11,11,11,0.0,0,1.0
+A,star,tā́rā,11,0,0,1.0,0,1.0
+A,water,pānī́ya,11,0,0,1.0,0,1.0
+A,house,gr̥há,11,0,0,1.0,0,1.0
+A,high,uccá,11,0,0,1.0,0,1.0
+A,far,dūrá,11,0,0,1.0,0,1.0
+A,come,āvai,11,0,0,1.0,0,1.0
+A,come,ās-,11,0,0,1.0,0,1.0
+A,come,yē-,11,0,2,0.288,0,1.0
+A,stand,*ṭhāḍḍha,11,0,0,1.0,11,0.014
+A,stand,*khaḍa,11,0,0,1.0,0,1.0
+A,stand,ūrdhvá,11,0,0,1.0,0,1.0
+A,give,dádāti,11,0,0,1.0,0,1.0
+A,run,*dravaḍati,11,0,0,1.0,0,1.0
+A,run,bhajyátē,11,0,0,1.0,7,0.039
+A,is,hai/āhē,11,0,0,1.0,0,1.0
+A,is,*acchati,11,0,5,0.225,0,1.0
+A,was,h- (bhū/as),11,0,0,1.0,0,1.0
+A,was,sthitá,11,0,0,1.0,0,0.211
+A,was,*rahati,11,0,0,1.0,10,0.018
+A,was,*acchati,11,0,0,1.0,0,1.0
+A,present: he beats,old present,11,0,0,1.0,0,1.0
+A,present: he beats,-t- participle,11,0,11,0.11,0,1.0
+A,agent marker: he beat,nē,11,0,0,1.0,0,0.212
+A,"past: he beat, he went",no -l-,11,0,0,1.0,0,1.0
+A,"past: he beat, he went",-l-,11,0,0,0.507,0,1.0
+A,future,-iṣya-,11,0,0,1.0,2,0.127
+A,future,-b-,11,0,0,1.0,0,0.265
+A,future,-lā,11,0,0,1.0,0,1.0
+A,future,-gā,11,0,0,1.0,0,1.0
+C,all,sárva,11,0,0,1.0,0,1.0
+C,all,sā́ra,11,0,0,1.0,0,1.0
+C,all,sakala,11,0,0,1.0,0,1.0
+C,ashes,rakṣā,11,0,0,1.0,1,1.0
+C,ashes,*chāyikā,11,0,4,0.211,0,1.0
+C,ashes,suāh,11,0,0,1.0,0,1.0
+C,ashes,kṣāra,11,0,0,1.0,0,1.0
+C,ashes,*bāṇī,11,0,0,1.0,0,1.0
+C,big,vaḍra,11,0,0,1.0,0,1.0
+C,big,mōṭṭa,11,0,0,1.0,0,1.0
+C,bite,*kartta,11,0,0,1.0,10,0.006
+C,bite,carv-,11,0,0,1.0,0,1.0
+C,bite,*kāmaḍ-,11,0,0,1.0,0,1.0
+C,bite,khā́dati,11,0,0,1.0,3,0.087
+C,black,kā́la,11,0,0,1.0,0,1.0
+C,blood,lōhita,9,0,0,1.0,0,1.0
+C,bone,haḍḍa,11,0,0,1.0,0,1.0
+C,breast,*chātti,11,0,0,1.0,0,1.0
+C,burn,jválati,11,0,0,1.0,0,1.0
+C,burn,*dvalati,11,0,0,1.0,0,1.0
+C,burn,*pōḍ-,11,0,0,1.0,0,1.0
+C,burn,*saṭ-,11,0,0,1.0,0,1.0
+C,cloud,vārdala,11,0,0,1.0,0,1.0
+C,cloud,mēghá,11,0,0,1.0,0,1.0
+C,cold,*ṭhaṇḍha,11,0,0,1.0,0,1.0
+C,cold,śītalá,11,0,0,1.0,0,0.133
+C,cold,jāḍya,11,0,0,1.0,0,1.0
+C,count,gaṇayati,10,0,0,1.0,0,1.0
+C,cut,*kartta,10,0,0,1.0,0,1.0
+C,cut,kalpáyati,10,4,10,0.092,0,1.0
+C,day,dína,11,0,0,1.0,0,1.0
+C,day,divasá,11,5,10,0.061,0,1.0
+C,drink,píbati,11,0,0,1.0,0,1.0
+C,dry,śúṣka,11,0,0,1.0,0,1.0
+C,earth,dharitrī,10,0,0,1.0,1,1.0
+C,earth,bhū́mi,10,0,9,0.106,0,1.0
+C,earth,mŕ̥ttikā,10,0,0,1.0,0,1.0
+C,egg,āṇḍá,11,0,0,1.0,0,1.0
+C,egg,ḍimba,11,0,0,1.0,0,1.0
+C,fear,dárati,10,0,0,1.0,0,1.0
+C,feather,pakṣá,10,0,0,1.0,0,1.0
+C,feather,ḍayana,10,0,0,1.0,0,1.0
+C,few,stōká,11,0,0,1.0,0,1.0
+C,few,kiṁcid,11,0,0,1.0,0,1.0
+C,fingernail,nakhá,11,0,0,1.0,0,1.0
+C,fish,mátsya,11,0,0,1.0,0,1.0
+C,flower,phulla,11,0,0,1.0,0,1.0
+C,forest,jaṅgala,10,0,0,1.0,0,1.0
+C,forest,vána,10,0,0,1.0,0,1.0
+C,forest,áraṇya,10,0,0,1.0,0,1.0
+C,fruit,phála,11,0,0,1.0,0,1.0
+C,full,bhr̥tá,10,0,0,1.0,0,1.0
+C,full,pūrṇá,10,0,0,1.0,0,1.0
+C,grass,ghāsá,8,0,0,1.0,0,1.0
+C,green,hárita,10,0,0,1.0,10,0.002
+C,green,śyāvá,10,0,0,1.0,0,1.0
+C,hear,śr̥ṇṓti,11,0,0,1.0,0,1.0
+C,here,*ittha,10,2,8,0.086,0,1.0
+C,here,*yahā̃,10,0,0,1.0,4,0.07
+C,here,idhar,10,0,0,1.0,5,0.058
+C,hold,*pakkaḍ-,10,0,0,1.0,0,1.0
+C,hold,dhárati,10,0,0,1.0,0,1.0
+C,hold,spāśa,10,0,0,1.0,0,0.064
+C,hold,*jhāl-,10,0,0,1.0,0,1.0
+C,horn,śŕ̥ṅga,11,0,0,1.0,0,1.0
+C,how,kīdŕ̥śa,10,0,0,1.0,7,0.041
+C,how,*kēma,10,7,9,0.026,0,1.0
+C,how,kiyā̃,10,0,0,1.0,0,1.0
+C,husband,gr̥há,7,0,0,1.0,0,0.598
+C,in,mádhya,10,0,0,1.0,0,1.0
+C,in,abhyantara,10,0,4,0.685,0,1.0
+C,kill,mārayati,11,0,0,1.0,0,1.0
+C,know,jānā́ti,10,0,0,1.0,0,1.0
+C,leaf,páttra,11,0,0,1.0,0,1.0
+C,leaf,parṇá,11,0,0,1.0,0,1.0
+C,left side,vā́ma,11,0,0,1.0,0,1.0
+C,left side,*khabba,11,0,0,1.0,0,1.0
+C,left side,*ḍābba,11,0,0,1.0,0,1.0
+C,lie down,patati,11,0,0,1.0,0,1.0
+C,lie down,*lēṭṭ-,11,0,0,1.0,0,1.0
+C,long,lamba,11,0,0,1.0,0,1.0
+C,long,dīrghá,11,0,6,0.175,0,1.0
+C,many,bahutva,11,0,0,1.0,0,0.224
+C,many,ghaná,11,0,0,1.0,0,1.0
+C,mountain,*pāhāḍa,10,0,0,1.0,0,1.0
+C,name,nā́man,11,0,0,1.0,0,1.0
+C,narrow,saṁkaṭa,10,0,0,1.0,0,0.208
+C,narrow,pattrala,10,0,0,1.0,2,0.062
+C,neck,gala,10,0,2,0.244,0,1.0
+C,neck,ghā̆ṭā,10,0,0,1.0,0,0.579
+C,neck,*gicca,10,0,0,1.0,0,1.0
+C,new,náva,11,0,0,1.0,0,1.0
+C,night,rā́trī,11,0,0,1.0,0,1.0
+C,old,purāṇá,11,0,0,1.0,0,1.0
+C,old,jūrṇá,11,0,0,1.0,0,0.235
+C,old,vr̥ddhá,11,0,0,1.0,0,1.0
+C,play,*khēl-,10,0,0,1.0,0,1.0
+C,pull,*khiñc-,10,0,0,1.0,6,0.007
+C,pull,tānayati,10,0,0,1.0,0,1.0
+C,pull,śikyà,10,0,0,1.0,0,1.0
+C,push,*dhakk-,10,0,0,1.0,0,1.0
+C,push,*ṭhēl-,10,0,0,1.0,0,1.0
+C,rain,varṣá,11,0,0,1.0,0,1.0
+C,rain,mēghá,11,0,0,1.0,0,1.0
+C,red,*lālla,11,0,0,1.0,0,1.0
+C,red,raktá,11,0,0,1.0,0,1.0
+C,right side,dákṣiṇa,11,0,0,1.0,0,1.0
+C,right side,jēmana,11,0,0,1.0,0,0.14
+C,right side,*sajja,11,0,0,1.0,0,1.0
+C,root,jáṭā,11,0,0,1.0,0,1.0
+C,root,mū́la,11,10,11,0.01,0,1.0
+C,rope,raśmí,11,0,0,1.0,0,1.0
+C,rope,dōra,11,1,7,0.094,0,1.0
+C,rope,*jēvaḍī,11,0,0,1.0,2,0.058
+C,rotten,śáṭati,10,0,0,1.0,6,0.014
+C,rotten,galita,10,0,5,0.193,0,1.0
+C,rub,ghárṣati,10,0,0,1.0,0,1.0
+C,rub,*ragg-,10,0,0,1.0,0,0.212
+C,salt,lavaṇá,11,0,0,1.0,0,1.0
+C,salt,mr̥ṣṭá,11,0,0,1.0,0,1.0
+C,sand,vā́lukā,11,0,0,1.0,0,1.0
+C,sand,*rētra,11,0,0,1.0,0,1.0
+C,say,*bōll-,11,0,0,1.0,0,1.0
+C,say,kathayati,11,0,0,1.0,1,1.0
+C,say,bháṇati,11,0,0,1.0,0,1.0
+C,short,*choṭṭa,11,0,0,1.0,7,0.001
+C,skin,cárman,11,0,0,1.0,0,1.0
+C,skin,khalla,11,0,0,1.0,0,1.0
+C,skin,challi,11,0,0,1.0,0,1.0
+C,sleep,svápiti,11,0,0,1.0,1,1.0
+C,sleep,nídrā,11,0,0,1.0,0,1.0
+C,sleep,svapnāyatē,11,0,0,1.0,0,1.0
+C,small,*choṭṭa,11,0,0,1.0,0,1.0
+C,small,ślakṣṇá,11,0,0,1.0,0,1.0
+C,small,*nikka,11,0,0,1.0,0,1.0
+C,smell,śiṅkhati,10,0,0,1.0,0,1.0
+C,smell,vāsa,10,0,0,1.0,0,1.0
+C,smoke,dhūmá,11,0,0,1.0,0,1.0
+C,snake,sarpá,11,0,0,1.0,0,1.0
+C,snake,nāgá,11,0,0,1.0,0,1.0
+C,some,kiṁcid,10,0,0,1.0,0,1.0
+C,some,stōká,10,0,0,1.0,0,1.0
+C,spit,thukka,10,0,0,1.0,0,1.0
+C,split,*cīr-,10,0,0,1.0,0,1.0
+C,split,sphāṭáyati,10,0,0,1.0,0,0.649
+C,stick,daṇḍá,10,0,0,1.0,0,1.0
+C,stick,*chaṭa,10,0,0,1.0,8,0.036
+C,stick,*laṣṭi,10,0,0,1.0,0,1.0
+C,stick,*sōṭṭa,10,0,0,1.0,0,1.0
+C,stone,prastara,11,0,0,1.0,0,1.0
+C,stone,*bhāṭṭa,11,0,0,1.0,3,0.097
+C,stone,*ḍhuṅga,11,0,0,1.0,1,1.0
+C,stone,*dagga,11,0,0,1.0,0,1.0
+C,suck,cū́ṣati,10,0,0,1.0,0,1.0
+C,suck,*cupp-,10,0,10,0.095,0,1.0
+C,swell,phullati,10,0,0,1.0,0,1.0
+C,swell,śūyátē,10,0,0,1.0,0,1.0
+C,swim,tirátē,10,0,0,1.0,10,0.006
+C,swim,tarati,10,4,10,0.076,0,1.0
+C,swim,*praturati,10,0,0,1.0,0,1.0
+C,tail,púccha,11,0,0,1.0,0,1.0
+C,tail,lāṅgūla,11,0,0,1.0,0,1.0
+C,thick,mōṭṭa,10,0,0,1.0,0,1.0
+C,thick,jāḍya,10,0,0,1.0,0,1.0
+C,thin,pattrala,10,0,0,1.0,0,1.0
+C,thin,durbala,10,0,0,1.0,0,0.544
+C,throw,*phēṅk-,10,0,0,1.0,1,1.0
+C,tie,bándhati,10,0,0,1.0,0,1.0
+C,tree,*pēḍa,11,0,0,1.0,7,0.032
+C,tree,vr̥kṣá,11,0,0,1.0,0,1.0
+C,tree,jhāṭa,11,0,0,1.0,0,1.0
+C,tree,gaccha,11,0,0,1.0,0,1.0
+C,tree,vána,11,0,0,1.0,0,1.0
+C,vomit,*ullaṭṭ-,10,0,0,1.0,0,1.0
+C,vomit,*ōkk-,10,0,0,1.0,0,1.0
+C,vomit,*ubbak-,10,0,0,1.0,0,1.0
+C,walk,*calyati,11,0,0,1.0,0,1.0
+C,warm,taptá,11,0,0,1.0,0,1.0
+C,warm,uṣṇá,11,0,4,0.227,0,1.0
+C,warm,kṓṣṇa,11,0,0,1.0,0,1.0
+C,wash,dhāvati,10,0,0,1.0,0,1.0
+C,wet,*abhyajyatē,11,0,0,1.0,0,1.0
+C,wet,*gilla,11,0,0,1.0,2,0.096
+C,wet,ārdrá,11,0,0,1.0,0,0.16
+C,wet,*ōdra,11,0,0,1.0,0,1.0
+C,when,*kab-,11,0,0,1.0,10,0.019
+C,when,kadā́,11,0,6,0.197,0,1.0
+C,when,kṣaṇa,11,0,0,1.0,0,1.0
+C,where,kútra,11,0,3,1.0,0,1.0
+C,where,*kahā̃,11,0,0,1.0,11,0.007
+C,white,dhavalá,11,0,0,1.0,0,1.0
+C,white,ujjvala,11,0,0,1.0,0,0.083
+C,white,*bagga,11,0,4,1.0,0,1.0
+C,white,*citta,11,0,0,1.0,0,1.0
+C,year,varṣá,11,0,0,1.0,0,1.0
+C,year,vatsará,11,0,0,1.0,0,1.0
+C,yellow,pītalá,10,0,0,1.0,0,1.0
+C,yellow,haridrā,10,0,10,0.098,0,1.0
+S,v>b,has: old v- became b-,11,0,0,1.0,0,1.0
+S,v>b,has not: old v- became b-,11,0,11,0.09,0,1.0
+S,s>h end,"has: s became h or was lost in ten, twenty, fifty",11,0,11,0.172,0,1.0
+S,s>h end,"has not: s became h or was lost in ten, twenty, fifty",11,0,0,1.0,0,1.0
+S,s>h start,has not: s- became h- or x-,11,0,0,1.0,0,1.0
+S,s>ś,has not: old s is pronounced ś,11,0,0,1.0,0,1.0
+S,ś kept,"has not: old ś is still ś in hundred, ten, twenty, fifty",11,0,0,1.0,0,1.0
+S,c>ts,has not: ch and j became ts/s and dz/z,11,0,0,1.0,0,1.0
+S,l>r,has: l between vowels became r,10,0,0,1.0,1,0.125
+S,l>r,has not: l between vowels became r,10,1,1,1.0,0,1.0
+S,ḷ,has: l between vowels became retroflex ḷ,11,0,0,1.0,0,1.0
+S,ḷ,has not: l between vowels became retroflex ḷ,11,0,0,1.0,0,1.0
+S,ṇ,has: n between vowels is retroflex ṇ,11,0,3,1.0,0,1.0
+S,ṇ,has not: n between vowels is retroflex ṇ,11,0,0,1.0,0,1.0
+S,vowel lengthened,has: long vowel where Prakrit had a short vowel and a double consonant (hāth),11,0,0,1.0,0,1.0
+S,vowel lengthened,has not: long vowel where Prakrit had a short vowel and a double consonant (hāth),11,0,0,1.0,0,1.0
+S,double kept,has not: double consonant kept (hatth),11,0,0,1.0,0,1.0
+S,nasal added,has: nasal vowel added in eye and high,11,0,0,1.0,0,1.0
+S,nasal added,has not: nasal vowel added in eye and high,11,0,0,1.0,0,1.0
+S,nt>nd,"has: t, ch became voiced after a nasal (dand, panj)",11,0,0,1.0,0,1.0
+S,nt>nd,"has not: t, ch became voiced after a nasal (dand, panj)",11,0,0,1.0,0,1.0
+S,final vowel,"has: short vowel kept at the end of the word (hāthu, gharu)",11,0,0,1.0,0,1.0
+S,final vowel,"has not: short vowel kept at the end of the word (hāthu, gharu)",11,0,0,1.0,0,1.0
+S,th>t,"has not: breath lost at the end of the word (hāt, āṭ)",11,0,0,1.0,0,1.0
+S,gh>g,"has not: breath lost in gh, bh, dh",11,0,0,1.0,0,1.0
+S,cluster r,has: consonant + r kept at the start of the word,11,0,0,1.0,0,1.0
+S,cluster r,has not: consonant + r kept at the start of the word,11,0,0,1.0,0,1.0
+S,dv>b,has: two begins with b-,11,0,0,1.0,0,1.0
+S,dv>b,has not: two begins with b-,11,0,0,1.0,0,1.0
+S,ḍ>ṛ,has: ḍ between vowels became ṛ or r,11,0,0,1.0,0,1.0
+S,ḍ>ṛ,has not: ḍ between vowels became ṛ or r,11,0,5,1.0,0,1.0
+S,ṛ>r,has not: ṛ went on to plain r,11,0,0,1.0,0,1.0
+S,d>ḍ,has not: d- at the start of the word became retroflex,11,0,0,1.0,0,1.0
+S,h lost inside,"has: h between vowels lost (sister, iron, mouth)",10,0,3,1.0,0,1.0
+S,h lost inside,"has not: h between vowels lost (sister, iron, mouth)",10,0,0,1.0,0,1.0
+S,h moved,has: breath moved to the front of the word (bhain),11,0,0,1.0,0,1.0
+S,h moved,has not: breath moved to the front of the word (bhain),11,0,0,1.0,0,1.0
+S,h- lost,has not: h- lost at the start of the word,11,0,0,1.0,0,1.0
+S,au>ō,"has: a + u merged into ō (nine, hundred, who)",11,10,11,0.008,0,1.0
+S,au>ō,"has not: a + u merged into ō (nine, hundred, who)",11,0,0,1.0,6,0.008
+S,l>n,has not: l- became n- in iron,11,0,0,1.0,0,1.0
+S,r̥>u,has not: Sanskrit r̥ became u in back,11,0,0,1.0,0,1.0
+S,kṣ>ch,has not: Sanskrit kṣ became ch in eye,11,0,0,1.0,0,1.0
+S,implosive,"has not: b, d, g, j at the start are written double (implosive)",11,0,0,1.0,0,1.0
+C,wind,vā́ta,6,0,0,1.0,0,0.513
+C,wind,*vātatrāsa,6,0,0,1.0,0,1.0
+C,heart,kālēya,2,0,0,1.0,0,1.0
+C,heart,hŕ̥daya,2,0,2,0.079,0,1.0
+C,laugh,hásati,7,0,0,1.0,0,1.0
+C,sharp,dhār,7,0,0,1.0,0,1.0
+C,sharp,tīkṣṇá,7,0,3,0.24,0,1.0

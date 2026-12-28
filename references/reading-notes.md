@@ -1,7 +1,9 @@
 # Reading notes
 
 ## Overview
-**Two parts.** Kauhanen and Burridge first: do two published models of language maps change how we should test one migration against two?
+Three papers. Cathcart 2020, the closest earlier study, has its own overview [below](#cathcart-2020-main-text-read-in-full-appendix-tables-skimmed).
+
+**Kauhanen and Burridge.** Do two published models of language maps change how we should test one migration against two?
 
 **Answer:** yes, in three ways.
 1. Our model lets neighbours influence each other equally. Burridge shows that densely settled areas push their words outwards. That is a way to get a shared middle with *one* migration, and we left it out.

@@ -12,7 +12,7 @@ The first two stand on their own: a similarity is worth recording whatever cause
 ## Status, 28 December 2026
 | Question | Where it stands |
 |---|---|
-| 1 and 2 | **Being answered now.** The evidence is spread over several notes and is being brought together in one catalogue |
+| 1 and 2 | **Answered as far as our word lists allow** ([catalogue](21-outer-similarities.md)). There are a few clear outer similarities. Whether there are more than luck would give is not settled |
 | 3 | **Leaning towards two, not established, and under correction.** An error made the published odds too high ([main result](17-centre-and-dates.md)). A new model is being designed to replace the old one ([design](20-dynamic-model.pdf)) |
 
 ## Approach
@@ -25,10 +25,12 @@ The first two stand on their own: a similarity is worth recording whatever cause
 ## Findings so far
 
 ### Questions 1 and 2: what do the outer languages share?
+- **Two firm cases:** "sit" (*bais-*), and the pair "son, daughter" (*pūt, dhī*). *Th-* "from" and *mūl* "root" come next, each with a doubt. Most are old words for which the middle now uses another ([catalogue](21-outer-similarities.md)).
+- **More than luck? Not settled.** The fixed rules give 8 against 3 by luck, just over the line. Under most other ways of drawing the middle the lead goes away.
+- **The middle agrees with itself far more than luck would give:** 19 shared forms against 4. This is the strongest pattern in the data.
 - **A boundary for each form:** 48 of 148 forms look like a middle against its edges, more than chance. The middle, around Braj, Bundeli, Kannauji and Awadhi, shares them. The edges mostly keep old Sanskrit words or each have their own ([shaded maps](15-boundaries-and-reasons.md)).
-- **Clear cases exist,** such as *bais-* "sit" and *rūpā* "silver" at the edges, against *baiṭh-* and *cā̃dī* in the middle.
 - **Retroflex *ḷ*, measured from audio:** nearly universal in the Gujarati, Marathi, Konkani and Odia samples, partial in Rajasthan and Punjab, and not found in Chhattisgarhi, Halbi or Bengali ([map and limits](08-retroflex-map.md)).
-- **"Leftover food", *eṭho*:** found in the west and the east, with only *jūṭhā* found in between. Whether west and east have the same word is open ([search](10-five-step-test.md)).
+- **"Leftover food", *eṭho*:** found in the west and the east, also in Magahi, Maithili and Malvi, but not in the six other middle languages searched. Whether west and east have the same word is open ([search](10-five-step-test.md)).
 - **"Is" in *chh-*** (*chhe*, *achhi*): shared by west and east today, but older records show it in the middle too ([evidence for 20 forms](11-verdicts-explained.md)).
 
 ### Question 3: one migration or two?
@@ -65,7 +67,7 @@ None of these is proof. They are what the evidence so far supports.
 | [18](18-bias-audit.md) | Audit: how the study was tilted towards one migration, and what was corrected |
 | [19](19-other-evidence.md) | **Proposal: testing the result with genes and archaeology** (not started) |
 | [20](20-dynamic-model.pdf) ([LaTeX](20-dynamic-model.tex)) | **Design of a new model with time in it** (not built or fitted yet) |
-| [21](21-outer-similarities.md) | **Questions 1 and 2: catalogue of what the outer languages share** (rules fixed, results to come) |
+| [21](21-outer-similarities.md) | **Questions 1 and 2: catalogue of what the outer languages share.** With a [map for every form](studyC/results/outer_lookup.html) |
 | [references](references/README.md) | Literature, what each source is for, and how far it was read |
 | [studyC/code](studyC/code) | All scripts |
 | [studyC/results](studyC/results) | Tables, maps and simulation output |

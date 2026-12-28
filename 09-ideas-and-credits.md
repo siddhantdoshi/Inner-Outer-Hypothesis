@@ -27,6 +27,9 @@
 | **Frame the study as one migration vs two, with one preferred and the burden of proof on two** | You | (standard formulation of the hypothesis) |
 | **Three plain questions: is there an outer-only likeness, what is it and how strong, and do two migrations explain it better?** | You | Replaced Claude's labels |
 | **Likenesses between outer languages are a finding in themselves, whatever caused them, and should be documented** (28 December) | You | Claude had let question 3 take over the study |
+| **Independent auditors for each piece of work** | You | Their first round found a false hit, a missed similarity and wording that was too strong (`21`) |
+| Learn the middle from the other forms, never from the one judged | Claude | (`21`) |
+| Faster-changing meanings teach the borders, slower ones test the stories | Claude | From your request for two separate word sets and a vetted rule. Published rates predict our words; borrowing scores do not |
 | Maps cannot tell two migrations from one that split early, so question 3 needs two parts | Claude | |
 
 ## 2. Where the evidence comes from
@@ -130,7 +133,7 @@
 | Observation | Status so far |
 |---|---|
 | *chh-* "is" in Gujarati, Bengali, Maithili, Assamese, Odia and some Rajasthani | Confirmed in Vaani, Assamese included. The middle once had it too (Old Awadhi, Old Marwari) |
-| *eṭhu* (Gujarati) and *eṭho* (Bengali) for "leftover" | A real gap today (`10`). Open: is it one word in west and east? |
+| *eṭhu* (Gujarati) and *eṭho* (Bengali) for "leftover" | Also in Magahi, Maithili and Malvi; not found in six other middle languages (`10`). We found no earlier use of it for this hypothesis (`21`). Open: is it one word in west and east? |
 | Genitive for "me" in Bengali and Gujarati; *mare* = must, *mane* = want | Not tested in data |
 | *laag-*, *kaal* with a long vowel against Hindi *lag-*, *kal* | Known pattern. Claude's reading: standard Hindi is the odd one out |
 | Haryanvi *se*, and its link to *chhe* | Form confirmed; Claude first doubted it. Origin open |
@@ -141,7 +144,7 @@
 | Possessive *ko*, as in Nepali | Heard in kit clips; not tested |
 | *lageda* and *lagelo* may be related | Open |
 | Marathi retroflex l can sound like Tamil zh | Separate project, `../marathi-retroflex-lateral/` |
-| ***pauṇī* for *pāṇī* in north Gujarat and Rajasthan** | Confirmed in print (1933, from Grierson's Survey). A western belt. The well-known eastern change affects short *a* instead |
+| ***pauṇī* for *pāṇī* in north Gujarat and Rajasthan** | Confirmed in print. Grierson had already listed it (1908) among traces of the Outer languages in western Rajasthan (`21`). The well-known eastern change affects short *a* instead |
 | ***Paul* for *Pāl* and *Roy* for *Rāy* as a Bengali match for *pauṇī*** | Open. May be a real rounded *ā*, or English spelling habit (`02` item 27) |
 | **Bengali ā was once "au" everywhere, undone by contact, with surnames as relics** | Possible, not supported so far. A 1743 book already writes plain *a* (`02` item 27) |
 | *-l-* participle present in Gujarati, Marathi and Bihari, absent in Marwari | Claude, from Southworth's list, checked in Vaani |
