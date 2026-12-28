@@ -1,0 +1,14 @@
+setting,n_low,n_high,found_low,found_high,over20_low,over20_high,difference
+dialect differences at the start,8000,8000,0.7,0.3,0.46,0.05,0.4
+spread of word speeds,8000,8000,0.4,0.71,0.15,0.48,-0.3
+"time, in word changes",8000,8000,0.65,0.48,0.4,0.23,0.17
+speed of the test words,8000,8000,0.65,0.48,0.37,0.24,0.16
+borders easier in the middle,8000,8000,0.54,0.6,0.29,0.35,-0.06
+strength of the centre,8000,8000,0.59,0.55,0.34,0.3,0.04
+edges change slowly (low = slower),16955,7045,0.56,0.6,0.3,0.35,-0.04
+patchy start,14704,8000,0.59,0.55,0.31,0.32,0.04
+languages cut off,8000,8000,0.55,0.58,0.29,0.33,-0.03
+copying beyond neighbours,9231,8000,0.58,0.55,0.34,0.28,0.03
+second words,8000,8000,0.56,0.57,0.29,0.32,-0.01
+spread of language speeds,8000,8000,0.56,0.57,0.29,0.34,-0.01
+late loans,8000,8000,0.57,0.57,0.31,0.33,0.01

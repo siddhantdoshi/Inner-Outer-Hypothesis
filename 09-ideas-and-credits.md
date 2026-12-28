@@ -30,6 +30,13 @@
 | **Independent auditors for each piece of work** | You | Their first round found a false hit, a missed similarity and wording that was too strong (`21`) |
 | Learn the middle from the other forms, never from the one judged | Claude | (`21`) |
 | Faster-changing meanings teach the borders, slower ones test the stories | Claude | From your request for two separate word sets and a vetted rule. Published rates predict our words; borrowing scores do not |
+| Teach a network on invented histories instead of using one formula | Claude | Beat word tracing and the older formula on an auditor's own histories (`23`) |
+| Score one meaning at a time instead of adding them up | The auditor | Better than Claude's tracing method; reading every word gave the network nothing extra (`23`) |
+| Compare the invented histories with the real border words in ways they were not tuned to | Claude | They failed, and the generator was rebuilt (`23`) |
+| Late loans in the invented histories separated nobody, so results looked better than they were | The auditor | A bug. Earlier results were withdrawn and everything was rerun (`23`) |
+| **Vet a line with independent history (kingdoms, trade routes, records) instead of asking the model to discount its rivals** | You | Claude added the safeguards against picking an empire that happens to fit (`23`) |
+| Work out what the odds are worth if a later burst had some chance | The auditor | Even a 5% chance weakens strong odds a lot, so history has to settle it (`23`) |
+| **Late loans come from outside, changes such as *bais-* to *baiṭh-* from within** | You | Led to a test of whether late waves can be told from old splits (`23`) |
 | Maps cannot tell two migrations from one that split early, so question 3 needs two parts | Claude | |
 
 ## 2. Where the evidence comes from

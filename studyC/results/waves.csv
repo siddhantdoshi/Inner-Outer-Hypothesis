@@ -1,0 +1,11 @@
+network,case,one,two,one_past_5pct_bar,two_past_5pct_bar,two_strong_line,one_over_20,two_over_20,rank
+never shown waves,no wave,1288,1462,0.05,0.381,0.548,0.006,0.183,0.761
+never shown waves,wave a third of the way,503,458,0.475,0.6,0.633,0.243,0.334,0.574
+never shown waves,wave two thirds of the way,458,380,0.513,0.639,0.608,0.299,0.411,0.584
+never shown waves,wave at the end,251,200,0.661,0.75,0.765,0.47,0.505,0.529
+never shown waves,"strong wave (over half the words), same area for all",236,214,0.746,0.738,0.674,0.483,0.481,0.488
+taught on waves,no wave,1288,1462,0.05,0.225,0.361,0.0,0.0,0.712
+taught on waves,wave a third of the way,503,458,0.26,0.428,0.49,0.002,0.002,0.621
+taught on waves,wave two thirds of the way,458,380,0.266,0.437,0.477,0.002,0.0,0.626
+taught on waves,wave at the end,251,200,0.112,0.34,0.439,0.0,0.0,0.7
+taught on waves,"strong wave (over half the words), same area for all",236,214,0.453,0.495,0.457,0.008,0.005,0.549

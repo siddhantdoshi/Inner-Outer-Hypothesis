@@ -1,0 +1,171 @@
+list,meaning,known,type,rate,set
+A,twenty,31,vocabulary,,borders
+A,I,30,grammar,0.0242122,test
+A,my,31,grammar,,second test
+A,we,31,grammar,0.0380168,test
+A,our,31,grammar,,second test
+A,thou,31,grammar,0.0769114,test
+A,you,30,grammar,0.06506,test
+A,he,31,grammar,0.196944,borders
+A,foot,31,vocabulary,0.0768081,test
+A,eye,31,vocabulary,0.0611857,test
+A,mouth,27,vocabulary,0.183248,test
+A,hair,31,vocabulary,0.223414,borders
+A,head,31,vocabulary,0.126058,test
+A,belly,31,vocabulary,0.312297,borders
+A,back,31,vocabulary,0.279398,borders
+A,iron,31,vocabulary,,borders
+A,silver,31,vocabulary,,borders
+A,cultivator,26,vocabulary,,borders
+A,shepherd,29,vocabulary,,borders
+A,moon,27,vocabulary,,borders
+A,fire,31,vocabulary,0.163592,test
+A,ass,31,vocabulary,,borders
+A,dog,31,vocabulary,0.172762,test
+A,cat,31,vocabulary,,borders
+A,bird,27,vocabulary,0.177633,test
+A,cock,20,vocabulary,,borders
+A,father,31,vocabulary,0.179341,test
+A,of a father,31,grammar,,second test
+A,to a father,31,grammar,,second test
+A,from a father,31,grammar,,second test
+A,mother,31,vocabulary,0.111635,test
+A,man,21,vocabulary,0.273445,borders
+A,woman,23,vocabulary,0.241141,borders
+A,wife,27,vocabulary,0.352951,borders
+A,child,26,vocabulary,0.351751,borders
+A,son,29,vocabulary,,borders
+A,daughter,30,vocabulary,,borders
+A,plural of -ā nouns,31,grammar,,second test
+A,bull,31,vocabulary,,borders
+A,goat,28,vocabulary,,borders
+A,deer,29,vocabulary,,borders
+A,good,28,vocabulary,0.260401,borders
+A,bad,23,vocabulary,0.430415,borders
+A,boy,31,vocabulary,,borders
+A,up,30,grammar,,second test
+A,down,31,grammar,,second test
+A,near,26,grammar,0.364327,borders
+A,before,29,grammar,,second test
+A,behind,30,grammar,,second test
+A,who,31,grammar,0.00467,test
+A,why,31,grammar,,second test
+A,and,30,grammar,0.170797,test
+A,but,22,grammar,,second test
+A,go,31,vocabulary,,borders
+A,eat,31,vocabulary,0.0990258,test
+A,sit,31,vocabulary,0.116222,test
+A,star,29,vocabulary,0.0449683,test
+A,water,28,vocabulary,0.11256,test
+A,house,31,vocabulary,,borders
+A,high,31,vocabulary,,borders
+A,far,31,vocabulary,0.144701,test
+A,come,31,vocabulary,0.157998,test
+A,stand,31,vocabulary,0.189746,borders
+A,give,31,vocabulary,0.0736106,test
+A,run,31,vocabulary,,borders
+A,is,31,grammar,,second test
+A,was,31,grammar,,second test
+A,present: he beats,31,grammar,,second test
+A,agent marker: he beat,28,grammar,,second test
+A,"past: he beat, he went",31,grammar,,second test
+A,future,31,grammar,,second test
+C,all,31,vocabulary,0.185864,borders
+C,ant,21,vocabulary,,borders
+C,ashes,31,vocabulary,0.22033,borders
+C,banana,20,vocabulary,,borders
+C,big,29,vocabulary,0.269116,borders
+C,bite,29,vocabulary,0.344925,borders
+C,black,29,vocabulary,0.144405,test
+C,bone,31,vocabulary,0.110854,test
+C,breast,24,vocabulary,,borders
+C,burn,29,vocabulary,0.15978,test
+C,cloth,20,vocabulary,,borders
+C,cloud,30,vocabulary,0.190384,borders
+C,cold,31,vocabulary,0.192004,borders
+C,count,20,vocabulary,0.210452,borders
+C,cut,20,vocabulary,0.247422,borders
+C,day,28,vocabulary,0.0773722,test
+C,drink,31,vocabulary,0.11108,test
+C,dry,30,vocabulary,0.122853,test
+C,egg,28,vocabulary,0.152627,test
+C,eggplant,20,vocabulary,,borders
+C,feather,22,vocabulary,0.164691,test
+C,few,27,vocabulary,0.209557,borders
+C,fingernail,23,vocabulary,,borders
+C,firewood,21,vocabulary,,borders
+C,fish,31,vocabulary,0.081256,test
+C,flower,26,vocabulary,0.123561,test
+C,forest,23,vocabulary,0.364941,borders
+C,fruit,25,vocabulary,0.264135,borders
+C,full,23,vocabulary,,borders
+C,grass,20,vocabulary,0.169647,test
+C,green,20,vocabulary,0.175505,test
+C,hear,28,vocabulary,0.202906,borders
+C,here,22,grammar,0.285826,borders
+C,hold,21,vocabulary,0.225,borders
+C,horn,30,vocabulary,,borders
+C,how,22,grammar,0.0909425,test
+C,in,21,grammar,0.132633,test
+C,kill,26,vocabulary,0.231844,borders
+C,know,25,vocabulary,0.154281,test
+C,laugh,20,vocabulary,0.12791,test
+C,leaf,31,vocabulary,0.226195,borders
+C,left side,26,vocabulary,0.291936,borders
+C,lie down,21,vocabulary,0.226318,borders
+C,long,29,vocabulary,0.127153,test
+C,many,27,vocabulary,0.288312,borders
+C,milk,21,vocabulary,,borders
+C,monkey,20,vocabulary,,borders
+C,mountain,24,vocabulary,0.242354,borders
+C,name,31,vocabulary,0.042017,test
+C,neck,22,vocabulary,0.209337,borders
+C,new,30,vocabulary,0.0816636,test
+C,night,29,vocabulary,0.045387,test
+C,old,27,vocabulary,0.151154,test
+C,play,20,vocabulary,0.196869,borders
+C,pull,21,vocabulary,0.23025,borders
+C,push,20,vocabulary,0.462207,borders
+C,rain,25,vocabulary,0.119644,test
+C,red,30,vocabulary,0.199829,borders
+C,right side,20,vocabulary,0.232149,borders
+C,roof,21,vocabulary,,borders
+C,root,30,vocabulary,0.132058,test
+C,rope,28,vocabulary,0.371316,borders
+C,rotten,20,vocabulary,0.181007,test
+C,salt,26,vocabulary,0.109873,test
+C,sand,29,vocabulary,0.26224,borders
+C,say,31,vocabulary,0.262213,borders
+C,short,27,vocabulary,0.274735,borders
+C,skin,26,vocabulary,0.196501,borders
+C,sleep,30,vocabulary,0.159814,test
+C,small,31,vocabulary,0.220408,borders
+C,smell,21,vocabulary,0.361635,borders
+C,smoke,31,vocabulary,0.151871,test
+C,snake,20,vocabulary,0.211902,borders
+C,some,20,vocabulary,0.286801,borders
+C,spider,20,vocabulary,,borders
+C,spit,21,vocabulary,0.147271,test
+C,stick,22,vocabulary,0.387127,borders
+C,stone,31,vocabulary,0.177495,test
+C,suck,20,vocabulary,0.223639,borders
+C,swell,20,vocabulary,0.2814,borders
+C,swim,25,vocabulary,0.198864,borders
+C,tail,30,vocabulary,0.317786,borders
+C,that,30,grammar,0.122188,test
+C,thick,21,vocabulary,0.253794,borders
+C,thin,22,vocabulary,0.262963,borders
+C,throw,20,vocabulary,0.330094,borders
+C,tie,20,vocabulary,0.14509,test
+C,today,21,vocabulary,,borders
+C,tree,31,vocabulary,0.235251,borders
+C,vomit,21,vocabulary,0.271512,borders
+C,walk,28,vocabulary,0.295121,borders
+C,warm,25,vocabulary,0.129072,test
+C,wet,28,vocabulary,0.267485,borders
+C,when,28,grammar,0.0390543,test
+C,where,28,grammar,0.0530863,test
+C,white,25,vocabulary,0.180977,test
+C,year,23,vocabulary,0.156812,test
+C,yellow,25,vocabulary,0.176663,test
+C,yesterday,20,vocabulary,,borders

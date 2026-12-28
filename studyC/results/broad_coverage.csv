@@ -1,0 +1,2896 @@
+table,item,measure,value
+language,Sindhi,forms in jambu,5847.0
+language,Sindhi,forms linked to a Turner headword,5280.0
+language,Sindhi,distinct meanings (all sources),4898.0
+language,Sindhi,distinct meanings: dictionary (Turner),4697.0
+language,Sindhi,distinct meanings: published list or study,342.0
+source,Sindhi,CDIAL | dictionary (Turner),4697.0
+source,Sindhi,grierson-lsi1928 | published list or study,156.0
+source,Sindhi,zoller2023 | published list or study,187.0
+language,Kutchi,forms in jambu,1153.0
+language,Kutchi,forms linked to a Turner headword,940.0
+language,Kutchi,distinct meanings (all sources),994.0
+language,Kutchi,distinct meanings: dictionary (Turner),884.0
+language,Kutchi,distinct meanings: published list or study,157.0
+source,Kutchi,CDIAL | dictionary (Turner),884.0
+source,Kutchi,grierson-lsi1928 | published list or study,156.0
+language,Gujarati,forms in jambu,7764.0
+language,Gujarati,forms linked to a Turner headword,6882.0
+language,Gujarati,distinct meanings (all sources),5388.0
+language,Gujarati,distinct meanings: dictionary (Turner),5288.0
+language,Gujarati,distinct meanings: published list or study,197.0
+source,Gujarati,CDIAL | dictionary (Turner),5288.0
+source,Gujarati,grierson-lsi1928 | published list or study,156.0
+source,Gujarati,zoller2023 | published list or study,44.0
+language,Marathi,forms in jambu,59444.0
+language,Marathi,forms linked to a Turner headword,7947.0
+language,Marathi,distinct meanings (all sources),7512.0
+language,Marathi,distinct meanings: dictionary (Turner),5759.0
+language,Marathi,distinct meanings: field survey,2463.0
+language,Marathi,distinct meanings: published list or study,435.0
+source,Marathi,CDIAL | dictionary (Turner),5759.0
+source,Marathi,bundeli | field survey,225.0
+source,Marathi,ghatage-kasargod1970 | field survey,1195.0
+source,Marathi,ghatage-kudali1965 | field survey,1544.0
+source,Marathi,grierson-lsi1928 | published list or study,156.0
+source,Marathi,nihali-provisional2026 | field survey,380.0
+source,Marathi,sdml2026 | field survey,69.0
+source,Marathi,zoller2023 | published list or study,286.0
+language,Konkani,forms in jambu,2559.0
+language,Konkani,forms linked to a Turner headword,826.0
+language,Konkani,distinct meanings (all sources),1998.0
+language,Konkani,distinct meanings: dictionary (Turner),726.0
+language,Konkani,distinct meanings: field survey,1282.0
+language,Konkani,distinct meanings: published list or study,394.0
+source,Konkani,CDIAL | dictionary (Turner),726.0
+source,Konkani,IndoLanguages | published list or study,54.0
+source,Konkani,ghatage-konkani1963 | field survey,1282.0
+source,Konkani,grierson-lsi1928 | published list or study,156.0
+source,Konkani,zoller2023 | published list or study,192.0
+language,Odia,forms in jambu,7596.0
+language,Odia,forms linked to a Turner headword,6116.0
+language,Odia,distinct meanings (all sources),5191.0
+language,Odia,distinct meanings: dictionary (Turner),4662.0
+language,Odia,distinct meanings: field survey,1032.0
+language,Odia,distinct meanings: published list or study,200.0
+source,Odia,CDIAL | dictionary (Turner),4662.0
+source,Odia,beine2017bhatri | field survey,204.0
+source,Odia,census2002orissa | field survey,985.0
+source,Odia,grierson-lsi1928 | published list or study,156.0
+source,Odia,zoller2023 | published list or study,41.0
+language,Bengali,forms in jambu,7152.0
+language,Bengali,forms linked to a Turner headword,4853.0
+language,Bengali,distinct meanings (all sources),3993.0
+language,Bengali,distinct meanings: dictionary (Turner),3627.0
+language,Bengali,distinct meanings: field survey,624.0
+language,Bengali,distinct meanings: published list or study,275.0
+source,Bengali,CDIAL | dictionary (Turner),3627.0
+source,Bengali,census2016westbengal | field survey,490.0
+source,Bengali,grierson-lsi1928 | published list or study,156.0
+source,Bengali,kim-kim-sangma-ahmad2011tripura | field survey,296.0
+source,Bengali,kim-kim-sangma2012garo | field survey,264.0
+source,Bengali,zoller2023 | published list or study,127.0
+language,Assamese,forms in jambu,3717.0
+language,Assamese,forms linked to a Turner headword,3471.0
+language,Assamese,distinct meanings (all sources),3366.0
+language,Assamese,distinct meanings: dictionary (Turner),3257.0
+language,Assamese,distinct meanings: field survey,3.0
+language,Assamese,distinct meanings: published list or study,180.0
+source,Assamese,CDIAL | dictionary (Turner),3257.0
+source,Assamese,grierson-lsi1928 | published list or study,156.0
+language,Maithili,forms in jambu,4232.0
+language,Maithili,forms linked to a Turner headword,2242.0
+language,Maithili,distinct meanings (all sources),2209.0
+language,Maithili,distinct meanings: dictionary (Turner),1867.0
+language,Maithili,distinct meanings: field survey,559.0
+language,Maithili,distinct meanings: published list or study,160.0
+source,Maithili,CDIAL | dictionary (Turner),1867.0
+source,Maithili,census2020bihar | field survey,492.0
+source,Maithili,grierson-lsi1928 | published list or study,156.0
+source,Maithili,regmi2014bajjika | field survey,209.0
+language,Magahi,forms in jambu,2821.0
+language,Magahi,forms linked to a Turner headword,735.0
+language,Magahi,distinct meanings (all sources),537.0
+language,Magahi,distinct meanings: field survey,475.0
+language,Magahi,distinct meanings: published list or study,201.0
+source,Magahi,census2020bihar | field survey,463.0
+source,Magahi,census2023jharkhand | field survey,468.0
+source,Magahi,thakur-thakur2016magahi | published list or study,201.0
+language,Bhojpuri,forms in jambu,1982.0
+language,Bhojpuri,forms linked to a Turner headword,986.0
+language,Bhojpuri,distinct meanings (all sources),1334.0
+language,Bhojpuri,distinct meanings: dictionary (Turner),962.0
+language,Bhojpuri,distinct meanings: field survey,472.0
+language,Bhojpuri,distinct meanings: published list or study,157.0
+source,Bhojpuri,CDIAL | dictionary (Turner),962.0
+source,Bhojpuri,census2020bihar | field survey,472.0
+source,Bhojpuri,grierson-lsi1928 | published list or study,156.0
+language,Awadhi,forms in jambu,2469.0
+language,Awadhi,forms linked to a Turner headword,804.0
+language,Awadhi,distinct meanings (all sources),1179.0
+language,Awadhi,distinct meanings: dictionary (Turner),739.0
+language,Awadhi,distinct meanings: field survey,505.0
+language,Awadhi,distinct meanings: published list or study,164.0
+source,Awadhi,CDIAL | dictionary (Turner),739.0
+source,Awadhi,census2023uttarpradesh | field survey,505.0
+source,Awadhi,grierson-lsi1928 | published list or study,156.0
+language,Bagheli,forms in jambu,1978.0
+language,Bagheli,forms linked to a Turner headword,1000.0
+language,Bagheli,distinct meanings (all sources),339.0
+language,Bagheli,distinct meanings: field survey,237.0
+language,Bagheli,distinct meanings: published list or study,156.0
+source,Bagheli,bundeli | field survey,224.0
+source,Bagheli,grierson-lsi1928 | published list or study,156.0
+source,Bagheli,koshy2022bagheli | field survey,224.0
+language,Chhattisgarhi,forms in jambu,2577.0
+language,Chhattisgarhi,forms linked to a Turner headword,1895.0
+language,Chhattisgarhi,distinct meanings (all sources),323.0
+language,Chhattisgarhi,distinct meanings: field survey,220.0
+language,Chhattisgarhi,distinct meanings: published list or study,156.0
+source,Chhattisgarhi,chattisgarhi | field survey,220.0
+source,Chhattisgarhi,grierson-lsi1928 | published list or study,156.0
+language,Bundeli,forms in jambu,6290.0
+language,Bundeli,forms linked to a Turner headword,4199.0
+language,Bundeli,distinct meanings (all sources),665.0
+language,Bundeli,distinct meanings: field survey,584.0
+language,Bundeli,distinct meanings: published list or study,158.0
+source,Bundeli,bundeli | field survey,228.0
+source,Bundeli,census2011rajasthan | field survey,483.0
+source,Bundeli,grierson-lsi1928 | published list or study,156.0
+source,Bundeli,kannauji | field survey,203.0
+language,Braj,forms in jambu,2023.0
+language,Braj,forms linked to a Turner headword,533.0
+language,Braj,distinct meanings (all sources),929.0
+language,Braj,distinct meanings: dictionary (Turner),177.0
+language,Braj,distinct meanings: field survey,694.0
+language,Braj,distinct meanings: published list or study,172.0
+source,Braj,CDIAL | dictionary (Turner),177.0
+source,Braj,bundeli | field survey,225.0
+source,Braj,census2011rajasthan | field survey,490.0
+source,Braj,census2023uttarpradesh | field survey,504.0
+source,Braj,grierson-lsi1928 | published list or study,156.0
+language,Kannauji,forms in jambu,402.0
+language,Kannauji,forms linked to a Turner headword,185.0
+language,Kannauji,distinct meanings (all sources),305.0
+language,Kannauji,distinct meanings: field survey,198.0
+language,Kannauji,distinct meanings: published list or study,156.0
+source,Kannauji,grierson-lsi1928 | published list or study,156.0
+source,Kannauji,kannauji | field survey,198.0
+language,Haryanvi,forms in jambu,1755.0
+language,Haryanvi,forms linked to a Turner headword,1139.0
+language,Haryanvi,distinct meanings (all sources),341.0
+language,Haryanvi,distinct meanings: dictionary (Turner),7.0
+language,Haryanvi,distinct meanings: field survey,216.0
+language,Haryanvi,distinct meanings: published list or study,175.0
+source,Haryanvi,grierson-lsi1928 | published list or study,156.0
+source,Haryanvi,webster2024haryanvi | field survey,216.0
+language,Hindi-Urdu,forms in jambu,18408.0
+language,Hindi-Urdu,forms linked to a Turner headword,11255.0
+language,Hindi-Urdu,distinct meanings (all sources),7385.0
+language,Hindi-Urdu,distinct meanings: dictionary (Turner),6429.0
+language,Hindi-Urdu,distinct meanings: field survey,1386.0
+language,Hindi-Urdu,distinct meanings: published list or study,581.0
+source,Hindi-Urdu,CDIAL | dictionary (Turner),6429.0
+source,Hindi-Urdu,census2020bihar | field survey,496.0
+source,Hindi-Urdu,census2023jharkhand | field survey,479.0
+source,Hindi-Urdu,census2023uttarpradesh | field survey,505.0
+source,Hindi-Urdu,degener-shina2008 | published list or study,119.0
+source,Hindi-Urdu,grierson-lsi1928 | published list or study,156.0
+source,Hindi-Urdu,kannauji | field survey,204.0
+source,Hindi-Urdu,liljegren | field survey,412.0
+source,Hindi-Urdu,nihali-provisional2026 | field survey,401.0
+source,Hindi-Urdu,platts1884 | published list or study,41.0
+source,Hindi-Urdu,zoller2023 | published list or study,244.0
+language,Punjabi,forms in jambu,8948.0
+language,Punjabi,forms linked to a Turner headword,7514.0
+language,Punjabi,distinct meanings (all sources),5607.0
+language,Punjabi,distinct meanings: dictionary (Turner),5068.0
+language,Punjabi,distinct meanings: field survey,609.0
+language,Punjabi,distinct meanings: published list or study,515.0
+source,Punjabi,CDIAL | dictionary (Turner),5068.0
+source,Punjabi,bagri | field survey,220.0
+source,Punjabi,census2023uttarpradesh | field survey,500.0
+source,Punjabi,grierson-lsi1928 | published list or study,156.0
+source,Punjabi,zoller2023 | published list or study,343.0
+language,Lahnda,forms in jambu,4771.0
+language,Lahnda,forms linked to a Turner headword,4014.0
+language,Lahnda,distinct meanings (all sources),3339.0
+language,Lahnda,distinct meanings: dictionary (Turner),3238.0
+language,Lahnda,distinct meanings: published list or study,200.0
+source,Lahnda,CDIAL | dictionary (Turner),3238.0
+source,Lahnda,grierson-lsi1928 | published list or study,156.0
+language,Dogri,forms in jambu,1107.0
+language,Dogri,forms linked to a Turner headword,422.0
+language,Dogri,distinct meanings (all sources),673.0
+language,Dogri,distinct meanings: dictionary (Turner),101.0
+language,Dogri,distinct meanings: field survey,468.0
+language,Dogri,distinct meanings: published list or study,204.0
+source,Dogri,CDIAL | dictionary (Turner),101.0
+source,Dogri,brightbill-turner2007dogri | field survey,192.0
+source,Dogri,census2023himachal | field survey,394.0
+source,Dogri,grierson-lsi1928 | published list or study,156.0
+language,Kashmiri,forms in jambu,5081.0
+language,Kashmiri,forms linked to a Turner headword,3522.0
+language,Kashmiri,distinct meanings (all sources),3662.0
+language,Kashmiri,distinct meanings: dictionary (Turner),3176.0
+language,Kashmiri,distinct meanings: field survey,131.0
+language,Kashmiri,distinct meanings: published list or study,665.0
+source,Kashmiri,CDIAL | dictionary (Turner),3176.0
+source,Kashmiri,grierson-lsi1928 | published list or study,156.0
+source,Kashmiri,liljegren-hindukush | field survey,131.0
+source,Kashmiri,schmidt | published list or study,281.0
+source,Kashmiri,zoller2023 | published list or study,308.0
+language,Garhwali,forms in jambu,1661.0
+language,Garhwali,forms linked to a Turner headword,793.0
+language,Garhwali,distinct meanings (all sources),1675.0
+language,Garhwali,distinct meanings: dictionary (Turner),705.0
+language,Garhwali,distinct meanings: published list or study,1087.0
+source,Garhwali,CDIAL | dictionary (Turner),705.0
+source,Garhwali,grierson-lsi1928 | published list or study,155.0
+source,Garhwali,zoller2023 | published list or study,939.0
+language,Kumaoni,forms in jambu,4408.0
+language,Kumaoni,forms linked to a Turner headword,3965.0
+language,Kumaoni,distinct meanings (all sources),3513.0
+language,Kumaoni,distinct meanings: dictionary (Turner),3235.0
+language,Kumaoni,distinct meanings: published list or study,460.0
+source,Kumaoni,CDIAL | dictionary (Turner),3235.0
+source,Kumaoni,grierson-lsi1928 | published list or study,155.0
+source,Kumaoni,zoller2023 | published list or study,306.0
+language,Nepali,forms in jambu,8437.0
+language,Nepali,forms linked to a Turner headword,5316.0
+language,Nepali,distinct meanings (all sources),4721.0
+language,Nepali,distinct meanings: dictionary (Turner),4401.0
+language,Nepali,distinct meanings: field survey,509.0
+language,Nepali,distinct meanings: published list or study,310.0
+source,Nepali,CDIAL | dictionary (Turner),4401.0
+source,Nepali,census2012sikkim2 | field survey,489.0
+source,Nepali,census2016westbengal | field survey,488.0
+source,Nepali,census2023himachal | field survey,435.0
+source,Nepali,grierson-lsi1928 | published list or study,156.0
+source,Nepali,zoller2023 | published list or study,160.0
+language,Marwari,forms in jambu,3442.0
+language,Marwari,forms linked to a Turner headword,1808.0
+language,Marwari,distinct meanings (all sources),828.0
+language,Marwari,distinct meanings: dictionary (Turner),220.0
+language,Marwari,distinct meanings: field survey,582.0
+language,Marwari,distinct meanings: published list or study,181.0
+source,Marwari,CDIAL | dictionary (Turner),220.0
+source,Marwari,census2011rajasthan | field survey,493.0
+source,Marwari,grierson-lsi1928 | published list or study,156.0
+source,Marwari,marwari | field survey,225.0
+source,Marwari,mewari | field survey,224.0
+language,Dhundari,forms in jambu,1848.0
+language,Dhundari,forms linked to a Turner headword,782.0
+language,Dhundari,distinct meanings (all sources),671.0
+language,Dhundari,distinct meanings: field survey,576.0
+language,Dhundari,distinct meanings: published list or study,178.0
+source,Dhundari,census2011rajasthan | field survey,488.0
+source,Dhundari,dhundari | field survey,224.0
+source,Dhundari,grierson-lsi1928 | published list or study,156.0
+language,Malvi,forms in jambu,3760.0
+language,Malvi,forms linked to a Turner headword,1675.0
+language,Malvi,distinct meanings (all sources),675.0
+language,Malvi,distinct meanings: field survey,580.0
+language,Malvi,distinct meanings: published list or study,176.0
+source,Malvi,census2011rajasthan | field survey,490.0
+source,Malvi,grierson-lsi1928 | published list or study,156.0
+source,Malvi,mewari | field survey,224.0
+source,Malvi,varghese-john-samuel2009malvi | field survey,220.0
+language,Nimadi,forms in jambu,3208.0
+language,Nimadi,forms linked to a Turner headword,2477.0
+language,Nimadi,distinct meanings (all sources),221.0
+language,Nimadi,distinct meanings: field survey,221.0
+source,Nimadi,varkey-vunnamatla2018bareli | field survey,210.0
+source,Nimadi,vunnamatla-john-samuvel2012nimadi | field survey,219.0
+language,Sadri,forms in jambu,2457.0
+language,Sadri,forms linked to a Turner headword,0.0
+language,Sadri,distinct meanings (all sources),893.0
+language,Sadri,distinct meanings: field survey,868.0
+language,Sadri,distinct meanings: published list or study,30.0
+source,Sadri,behera2022korwakodaku | field survey,538.0
+source,Sadri,census2023jharkhand | field survey,496.0
+source,Sadri,zoller2023 | published list or study,30.0
+summary,meanings in >=15 languages,count,483.0
+summary,meanings in >=15 languages,count after also removing every dropped candidate,403.0
+language,Sindhi,meanings known (set >=15),380.0
+language,Sindhi,meanings known with a Turner link (set >=15),373.0
+language,Kutchi,meanings known (set >=15),203.0
+language,Kutchi,meanings known with a Turner link (set >=15),186.0
+language,Gujarati,meanings known (set >=15),405.0
+language,Gujarati,meanings known with a Turner link (set >=15),398.0
+language,Marathi,meanings known (set >=15),461.0
+language,Marathi,meanings known with a Turner link (set >=15),390.0
+language,Konkani,meanings known (set >=15),361.0
+language,Konkani,meanings known with a Turner link (set >=15),165.0
+language,Odia,meanings known (set >=15),480.0
+language,Odia,meanings known with a Turner link (set >=15),406.0
+language,Bengali,meanings known (set >=15),472.0
+language,Bengali,meanings known with a Turner link (set >=15),384.0
+language,Assamese,meanings known (set >=15),356.0
+language,Assamese,meanings known with a Turner link (set >=15),344.0
+language,Maithili,meanings known (set >=15),443.0
+language,Maithili,meanings known with a Turner link (set >=15),293.0
+language,Magahi,meanings known (set >=15),287.0
+language,Magahi,meanings known with a Turner link (set >=15),62.0
+language,Bhojpuri,meanings known (set >=15),412.0
+language,Bhojpuri,meanings known with a Turner link (set >=15),246.0
+language,Awadhi,meanings known (set >=15),357.0
+language,Awadhi,meanings known with a Turner link (set >=15),193.0
+language,Bagheli,meanings known (set >=15),95.0
+language,Bagheli,meanings known with a Turner link (set >=15),76.0
+language,Chhattisgarhi,meanings known (set >=15),91.0
+language,Chhattisgarhi,meanings known with a Turner link (set >=15),72.0
+language,Bundeli,meanings known (set >=15),313.0
+language,Bundeli,meanings known with a Turner link (set >=15),77.0
+language,Braj,meanings known (set >=15),346.0
+language,Braj,meanings known with a Turner link (set >=15),94.0
+language,Kannauji,meanings known (set >=15),90.0
+language,Kannauji,meanings known with a Turner link (set >=15),65.0
+language,Haryanvi,meanings known (set >=15),96.0
+language,Haryanvi,meanings known with a Turner link (set >=15),74.0
+language,Hindi-Urdu,meanings known (set >=15),482.0
+language,Hindi-Urdu,meanings known with a Turner link (set >=15),430.0
+language,Punjabi,meanings known (set >=15),470.0
+language,Punjabi,meanings known with a Turner link (set >=15),396.0
+language,Lahnda,meanings known (set >=15),367.0
+language,Lahnda,meanings known with a Turner link (set >=15),360.0
+language,Dogri,meanings known (set >=15),267.0
+language,Dogri,meanings known with a Turner link (set >=15),68.0
+language,Kashmiri,meanings known (set >=15),359.0
+language,Kashmiri,meanings known with a Turner link (set >=15),328.0
+language,Garhwali,meanings known (set >=15),227.0
+language,Garhwali,meanings known with a Turner link (set >=15),184.0
+language,Kumaoni,meanings known (set >=15),380.0
+language,Kumaoni,meanings known with a Turner link (set >=15),366.0
+language,Nepali,meanings known (set >=15),466.0
+language,Nepali,meanings known with a Turner link (set >=15),384.0
+language,Marwari,meanings known (set >=15),351.0
+language,Marwari,meanings known with a Turner link (set >=15),133.0
+language,Dhundari,meanings known (set >=15),313.0
+language,Dhundari,meanings known with a Turner link (set >=15),70.0
+language,Malvi,meanings known (set >=15),314.0
+language,Malvi,meanings known with a Turner link (set >=15),75.0
+language,Nimadi,meanings known (set >=15),74.0
+language,Nimadi,meanings known with a Turner link (set >=15),68.0
+language,Sadri,meanings known (set >=15),308.0
+language,Sadri,meanings known with a Turner link (set >=15),0.0
+pair,Sindhi - Kutchi,meanings both known (set >=15),182.0
+pair,Sindhi - Gujarati,meanings both known (set >=15),347.0
+pair,Sindhi - Lahnda,meanings both known (set >=15),328.0
+pair,Sindhi - Marwari,meanings both known (set >=15),258.0
+pair,Kutchi - Gujarati,meanings both known (set >=15),190.0
+pair,Gujarati - Marathi,meanings both known (set >=15),398.0
+pair,Gujarati - Marwari,meanings both known (set >=15),275.0
+pair,Gujarati - Malvi,meanings both known (set >=15),238.0
+pair,Gujarati - Nimadi,meanings both known (set >=15),58.0
+pair,Marathi - Konkani,meanings both known (set >=15),351.0
+pair,Marathi - Bagheli,meanings both known (set >=15),94.0
+pair,Marathi - Chhattisgarhi,meanings both known (set >=15),90.0
+pair,Marathi - Nimadi,meanings both known (set >=15),73.0
+pair,Odia - Bengali,meanings both known (set >=15),470.0
+pair,Odia - Chhattisgarhi,meanings both known (set >=15),90.0
+pair,Odia - Sadri,meanings both known (set >=15),306.0
+pair,Bengali - Assamese,meanings both known (set >=15),351.0
+pair,Bengali - Maithili,meanings both known (set >=15),433.0
+pair,Bengali - Magahi,meanings both known (set >=15),285.0
+pair,Bengali - Nepali,meanings both known (set >=15),459.0
+pair,Bengali - Sadri,meanings both known (set >=15),301.0
+pair,Maithili - Magahi,meanings both known (set >=15),287.0
+pair,Maithili - Bhojpuri,meanings both known (set >=15),383.0
+pair,Maithili - Nepali,meanings both known (set >=15),428.0
+pair,Maithili - Sadri,meanings both known (set >=15),307.0
+pair,Magahi - Bhojpuri,meanings both known (set >=15),264.0
+pair,Magahi - Chhattisgarhi,meanings both known (set >=15),74.0
+pair,Magahi - Sadri,meanings both known (set >=15),284.0
+pair,Bhojpuri - Awadhi,meanings both known (set >=15),329.0
+pair,Bhojpuri - Bagheli,meanings both known (set >=15),67.0
+pair,Bhojpuri - Chhattisgarhi,meanings both known (set >=15),66.0
+pair,Bhojpuri - Bundeli,meanings both known (set >=15),276.0
+pair,Bhojpuri - Nepali,meanings both known (set >=15),404.0
+pair,Awadhi - Bundeli,meanings both known (set >=15),244.0
+pair,Awadhi - Kannauji,meanings both known (set >=15),54.0
+pair,Awadhi - Nepali,meanings both known (set >=15),351.0
+pair,Bagheli - Chhattisgarhi,meanings both known (set >=15),91.0
+pair,Bagheli - Bundeli,meanings both known (set >=15),95.0
+pair,Bagheli - Nimadi,meanings both known (set >=15),74.0
+pair,Chhattisgarhi - Sadri,meanings both known (set >=15),79.0
+pair,Bundeli - Braj,meanings both known (set >=15),312.0
+pair,Bundeli - Kannauji,meanings both known (set >=15),90.0
+pair,Bundeli - Dhundari,meanings both known (set >=15),309.0
+pair,Bundeli - Malvi,meanings both known (set >=15),310.0
+pair,Bundeli - Nimadi,meanings both known (set >=15),74.0
+pair,Braj - Kannauji,meanings both known (set >=15),89.0
+pair,Braj - Haryanvi,meanings both known (set >=15),93.0
+pair,Braj - Hindi-Urdu,meanings both known (set >=15),346.0
+pair,Braj - Dhundari,meanings both known (set >=15),311.0
+pair,Kannauji - Hindi-Urdu,meanings both known (set >=15),90.0
+pair,Kannauji - Kumaoni,meanings both known (set >=15),73.0
+pair,Kannauji - Nepali,meanings both known (set >=15),82.0
+pair,Haryanvi - Hindi-Urdu,meanings both known (set >=15),96.0
+pair,Haryanvi - Punjabi,meanings both known (set >=15),94.0
+pair,Haryanvi - Dogri,meanings both known (set >=15),90.0
+pair,Haryanvi - Marwari,meanings both known (set >=15),91.0
+pair,Haryanvi - Dhundari,meanings both known (set >=15),89.0
+pair,Hindi-Urdu - Dogri,meanings both known (set >=15),266.0
+pair,Hindi-Urdu - Garhwali,meanings both known (set >=15),226.0
+pair,Hindi-Urdu - Kumaoni,meanings both known (set >=15),379.0
+pair,Hindi-Urdu - Dhundari,meanings both known (set >=15),313.0
+pair,Punjabi - Lahnda,meanings both known (set >=15),363.0
+pair,Punjabi - Dogri,meanings both known (set >=15),261.0
+pair,Punjabi - Marwari,meanings both known (set >=15),340.0
+pair,Lahnda - Dogri,meanings both known (set >=15),188.0
+pair,Lahnda - Kashmiri,meanings both known (set >=15),301.0
+pair,Lahnda - Marwari,meanings both known (set >=15),247.0
+pair,Dogri - Kashmiri,meanings both known (set >=15),185.0
+pair,Dogri - Garhwali,meanings both known (set >=15),115.0
+pair,Garhwali - Kumaoni,meanings both known (set >=15),208.0
+pair,Kumaoni - Nepali,meanings both known (set >=15),372.0
+pair,Marwari - Dhundari,meanings both known (set >=15),312.0
+pair,Marwari - Malvi,meanings both known (set >=15),314.0
+pair,Dhundari - Malvi,meanings both known (set >=15),312.0
+pair,Malvi - Nimadi,meanings both known (set >=15),74.0
+summary,meanings both known (set >=15),pair min,54.0
+summary,meanings both known (set >=15),pair median,261.0
+summary,meanings both known (set >=15),pairs under 50,0.0
+pair,Sindhi - Kutchi,meanings both linked (set >=15),163.0
+pair,Sindhi - Gujarati,meanings both linked (set >=15),338.0
+pair,Sindhi - Lahnda,meanings both linked (set >=15),318.0
+pair,Sindhi - Marwari,meanings both linked (set >=15),108.0
+pair,Kutchi - Gujarati,meanings both linked (set >=15),172.0
+pair,Gujarati - Marathi,meanings both linked (set >=15),357.0
+pair,Gujarati - Marwari,meanings both linked (set >=15),115.0
+pair,Gujarati - Malvi,meanings both linked (set >=15),57.0
+pair,Gujarati - Nimadi,meanings both linked (set >=15),54.0
+pair,Marathi - Konkani,meanings both linked (set >=15),159.0
+pair,Marathi - Bagheli,meanings both linked (set >=15),69.0
+pair,Marathi - Chhattisgarhi,meanings both linked (set >=15),65.0
+pair,Marathi - Nimadi,meanings both linked (set >=15),64.0
+pair,Odia - Bengali,meanings both linked (set >=15),367.0
+pair,Odia - Chhattisgarhi,meanings both linked (set >=15),67.0
+pair,Odia - Sadri,meanings both linked (set >=15),0.0
+pair,Bengali - Assamese,meanings both linked (set >=15),319.0
+pair,Bengali - Maithili,meanings both linked (set >=15),272.0
+pair,Bengali - Magahi,meanings both linked (set >=15),57.0
+pair,Bengali - Nepali,meanings both linked (set >=15),339.0
+pair,Bengali - Sadri,meanings both linked (set >=15),0.0
+pair,Maithili - Magahi,meanings both linked (set >=15),43.0
+pair,Maithili - Bhojpuri,meanings both linked (set >=15),189.0
+pair,Maithili - Nepali,meanings both linked (set >=15),264.0
+pair,Maithili - Sadri,meanings both linked (set >=15),0.0
+pair,Magahi - Bhojpuri,meanings both linked (set >=15),32.0
+pair,Magahi - Chhattisgarhi,meanings both linked (set >=15),56.0
+pair,Magahi - Sadri,meanings both linked (set >=15),0.0
+pair,Bhojpuri - Awadhi,meanings both linked (set >=15),151.0
+pair,Bhojpuri - Bagheli,meanings both linked (set >=15),35.0
+pair,Bhojpuri - Chhattisgarhi,meanings both linked (set >=15),32.0
+pair,Bhojpuri - Bundeli,meanings both linked (set >=15),33.0
+pair,Bhojpuri - Nepali,meanings both linked (set >=15),228.0
+pair,Awadhi - Bundeli,meanings both linked (set >=15),29.0
+pair,Awadhi - Kannauji,meanings both linked (set >=15),28.0
+pair,Awadhi - Nepali,meanings both linked (set >=15),178.0
+pair,Bagheli - Chhattisgarhi,meanings both linked (set >=15),69.0
+pair,Bagheli - Bundeli,meanings both linked (set >=15),72.0
+pair,Bagheli - Nimadi,meanings both linked (set >=15),67.0
+pair,Chhattisgarhi - Sadri,meanings both linked (set >=15),0.0
+pair,Bundeli - Braj,meanings both linked (set >=15),68.0
+pair,Bundeli - Kannauji,meanings both linked (set >=15),65.0
+pair,Bundeli - Dhundari,meanings both linked (set >=15),69.0
+pair,Bundeli - Malvi,meanings both linked (set >=15),73.0
+pair,Bundeli - Nimadi,meanings both linked (set >=15),66.0
+pair,Braj - Kannauji,meanings both linked (set >=15),61.0
+pair,Braj - Haryanvi,meanings both linked (set >=15),62.0
+pair,Braj - Hindi-Urdu,meanings both linked (set >=15),90.0
+pair,Braj - Dhundari,meanings both linked (set >=15),62.0
+pair,Kannauji - Hindi-Urdu,meanings both linked (set >=15),64.0
+pair,Kannauji - Kumaoni,meanings both linked (set >=15),50.0
+pair,Kannauji - Nepali,meanings both linked (set >=15),53.0
+pair,Haryanvi - Hindi-Urdu,meanings both linked (set >=15),73.0
+pair,Haryanvi - Punjabi,meanings both linked (set >=15),69.0
+pair,Haryanvi - Dogri,meanings both linked (set >=15),53.0
+pair,Haryanvi - Marwari,meanings both linked (set >=15),64.0
+pair,Haryanvi - Dhundari,meanings both linked (set >=15),61.0
+pair,Hindi-Urdu - Dogri,meanings both linked (set >=15),65.0
+pair,Hindi-Urdu - Garhwali,meanings both linked (set >=15),174.0
+pair,Hindi-Urdu - Kumaoni,meanings both linked (set >=15),351.0
+pair,Hindi-Urdu - Dhundari,meanings both linked (set >=15),68.0
+pair,Punjabi - Lahnda,meanings both linked (set >=15),333.0
+pair,Punjabi - Dogri,meanings both linked (set >=15),62.0
+pair,Punjabi - Marwari,meanings both linked (set >=15),125.0
+pair,Lahnda - Dogri,meanings both linked (set >=15),56.0
+pair,Lahnda - Kashmiri,meanings both linked (set >=15),279.0
+pair,Lahnda - Marwari,meanings both linked (set >=15),105.0
+pair,Dogri - Kashmiri,meanings both linked (set >=15),49.0
+pair,Dogri - Garhwali,meanings both linked (set >=15),32.0
+pair,Garhwali - Kumaoni,meanings both linked (set >=15),164.0
+pair,Kumaoni - Nepali,meanings both linked (set >=15),333.0
+pair,Marwari - Dhundari,meanings both linked (set >=15),69.0
+pair,Marwari - Malvi,meanings both linked (set >=15),74.0
+pair,Dhundari - Malvi,meanings both linked (set >=15),70.0
+pair,Malvi - Nimadi,meanings both linked (set >=15),68.0
+summary,meanings both linked (set >=15),pair min,0.0
+summary,meanings both linked (set >=15),pair median,68.0
+summary,meanings both linked (set >=15),pairs under 50,14.0
+pair,Sindhi - Kutchi,"meanings both known, strict removal (set >=15)",156.0
+pair,Sindhi - Gujarati,"meanings both known, strict removal (set >=15)",296.0
+pair,Sindhi - Lahnda,"meanings both known, strict removal (set >=15)",280.0
+pair,Sindhi - Marwari,"meanings both known, strict removal (set >=15)",202.0
+pair,Kutchi - Gujarati,"meanings both known, strict removal (set >=15)",164.0
+pair,Gujarati - Marathi,"meanings both known, strict removal (set >=15)",336.0
+pair,Gujarati - Marwari,"meanings both known, strict removal (set >=15)",219.0
+pair,Gujarati - Malvi,"meanings both known, strict removal (set >=15)",183.0
+pair,Gujarati - Nimadi,"meanings both known, strict removal (set >=15)",27.0
+pair,Marathi - Konkani,"meanings both known, strict removal (set >=15)",291.0
+pair,Marathi - Bagheli,"meanings both known, strict removal (set >=15)",50.0
+pair,Marathi - Chhattisgarhi,"meanings both known, strict removal (set >=15)",49.0
+pair,Marathi - Nimadi,"meanings both known, strict removal (set >=15)",32.0
+pair,Odia - Bengali,"meanings both known, strict removal (set >=15)",393.0
+pair,Odia - Chhattisgarhi,"meanings both known, strict removal (set >=15)",49.0
+pair,Odia - Sadri,"meanings both known, strict removal (set >=15)",233.0
+pair,Bengali - Assamese,"meanings both known, strict removal (set >=15)",289.0
+pair,Bengali - Maithili,"meanings both known, strict removal (set >=15)",357.0
+pair,Bengali - Magahi,"meanings both known, strict removal (set >=15)",217.0
+pair,Bengali - Nepali,"meanings both known, strict removal (set >=15)",384.0
+pair,Bengali - Sadri,"meanings both known, strict removal (set >=15)",231.0
+pair,Maithili - Magahi,"meanings both known, strict removal (set >=15)",218.0
+pair,Maithili - Bhojpuri,"meanings both known, strict removal (set >=15)",324.0
+pair,Maithili - Nepali,"meanings both known, strict removal (set >=15)",353.0
+pair,Maithili - Sadri,"meanings both known, strict removal (set >=15)",234.0
+pair,Magahi - Bhojpuri,"meanings both known, strict removal (set >=15)",211.0
+pair,Magahi - Chhattisgarhi,"meanings both known, strict removal (set >=15)",36.0
+pair,Magahi - Sadri,"meanings both known, strict removal (set >=15)",216.0
+pair,Bhojpuri - Awadhi,"meanings both known, strict removal (set >=15)",290.0
+pair,Bhojpuri - Bagheli,"meanings both known, strict removal (set >=15)",41.0
+pair,Bhojpuri - Chhattisgarhi,"meanings both known, strict removal (set >=15)",41.0
+pair,Bhojpuri - Bundeli,"meanings both known, strict removal (set >=15)",223.0
+pair,Bhojpuri - Nepali,"meanings both known, strict removal (set >=15)",345.0
+pair,Awadhi - Bundeli,"meanings both known, strict removal (set >=15)",208.0
+pair,Awadhi - Kannauji,"meanings both known, strict removal (set >=15)",38.0
+pair,Awadhi - Nepali,"meanings both known, strict removal (set >=15)",308.0
+pair,Bagheli - Chhattisgarhi,"meanings both known, strict removal (set >=15)",50.0
+pair,Bagheli - Bundeli,"meanings both known, strict removal (set >=15)",51.0
+pair,Bagheli - Nimadi,"meanings both known, strict removal (set >=15)",33.0
+pair,Chhattisgarhi - Sadri,"meanings both known, strict removal (set >=15)",39.0
+pair,Bundeli - Braj,"meanings both known, strict removal (set >=15)",239.0
+pair,Bundeli - Kannauji,"meanings both known, strict removal (set >=15)",48.0
+pair,Bundeli - Dhundari,"meanings both known, strict removal (set >=15)",237.0
+pair,Bundeli - Malvi,"meanings both known, strict removal (set >=15)",238.0
+pair,Bundeli - Nimadi,"meanings both known, strict removal (set >=15)",33.0
+pair,Braj - Kannauji,"meanings both known, strict removal (set >=15)",47.0
+pair,Braj - Haryanvi,"meanings both known, strict removal (set >=15)",51.0
+pair,Braj - Hindi-Urdu,"meanings both known, strict removal (set >=15)",271.0
+pair,Braj - Dhundari,"meanings both known, strict removal (set >=15)",238.0
+pair,Kannauji - Hindi-Urdu,"meanings both known, strict removal (set >=15)",48.0
+pair,Kannauji - Kumaoni,"meanings both known, strict removal (set >=15)",42.0
+pair,Kannauji - Nepali,"meanings both known, strict removal (set >=15)",44.0
+pair,Haryanvi - Hindi-Urdu,"meanings both known, strict removal (set >=15)",53.0
+pair,Haryanvi - Punjabi,"meanings both known, strict removal (set >=15)",52.0
+pair,Haryanvi - Dogri,"meanings both known, strict removal (set >=15)",50.0
+pair,Haryanvi - Marwari,"meanings both known, strict removal (set >=15)",49.0
+pair,Haryanvi - Dhundari,"meanings both known, strict removal (set >=15)",48.0
+pair,Hindi-Urdu - Dogri,"meanings both known, strict removal (set >=15)",208.0
+pair,Hindi-Urdu - Garhwali,"meanings both known, strict removal (set >=15)",196.0
+pair,Hindi-Urdu - Kumaoni,"meanings both known, strict removal (set >=15)",317.0
+pair,Hindi-Urdu - Dhundari,"meanings both known, strict removal (set >=15)",240.0
+pair,Punjabi - Lahnda,"meanings both known, strict removal (set >=15)",307.0
+pair,Punjabi - Dogri,"meanings both known, strict removal (set >=15)",204.0
+pair,Punjabi - Marwari,"meanings both known, strict removal (set >=15)",270.0
+pair,Lahnda - Dogri,"meanings both known, strict removal (set >=15)",148.0
+pair,Lahnda - Kashmiri,"meanings both known, strict removal (set >=15)",256.0
+pair,Lahnda - Marwari,"meanings both known, strict removal (set >=15)",197.0
+pair,Dogri - Kashmiri,"meanings both known, strict removal (set >=15)",138.0
+pair,Dogri - Garhwali,"meanings both known, strict removal (set >=15)",91.0
+pair,Garhwali - Kumaoni,"meanings both known, strict removal (set >=15)",184.0
+pair,Kumaoni - Nepali,"meanings both known, strict removal (set >=15)",310.0
+pair,Marwari - Dhundari,"meanings both known, strict removal (set >=15)",239.0
+pair,Marwari - Malvi,"meanings both known, strict removal (set >=15)",241.0
+pair,Dhundari - Malvi,"meanings both known, strict removal (set >=15)",239.0
+pair,Malvi - Nimadi,"meanings both known, strict removal (set >=15)",33.0
+summary,"meanings both known, strict removal (set >=15)",pair min,27.0
+summary,"meanings both known, strict removal (set >=15)",pair median,208.0
+summary,"meanings both known, strict removal (set >=15)",pairs under 50,19.0
+summary,links (set >=15),language-meaning cells,10026.0
+summary,links (set >=15),cells with a linked word,6760.0
+summary,links (set >=15),cells with all words linked,3975.0
+summary,links (set >=15),"word records (language, meaning, spelling)",30845.0
+summary,links (set >=15),word records linked,17499.0
+summary,links (set >=15),word records needing hand grouping,13346.0
+summary,links (set >=15),... of which same spelling as a linked form in that language,2359.0
+summary,links (set >=15),meanings with every cell linked,83.0
+summary,links (set >=15),meanings with >=80% of cells linked,221.0
+summary,links (set >=15),meanings with 50-80% linked,149.0
+summary,links (set >=15),meanings with under 50% linked,113.0
+summary,links (set >=15),meanings with under 25% linked,48.0
+meaning,act,languages,17.0
+meaning,act,share of cells linked,1.0
+meaning,afternoon,languages,16.0
+meaning,afternoon,share of cells linked,0.75
+meaning,again,languages,24.0
+meaning,again,share of cells linked,0.58
+meaning,alms,languages,16.0
+meaning,alms,share of cells linked,1.0
+meaning,always,languages,18.0
+meaning,always,share of cells linked,0.0
+meaning,ancestor,languages,15.0
+meaning,ancestor,share of cells linked,0.13
+meaning,anger,languages,17.0
+meaning,anger,share of cells linked,0.88
+meaning,annoy,languages,18.0
+meaning,annoy,share of cells linked,0.22
+meaning,answer,languages,17.0
+meaning,answer,share of cells linked,0.0
+meaning,arm,languages,28.0
+meaning,arm,share of cells linked,0.96
+meaning,armpit,languages,17.0
+meaning,armpit,share of cells linked,0.88
+meaning,arrive,languages,24.0
+meaning,arrive,share of cells linked,0.67
+meaning,ascend,languages,16.0
+meaning,ascend,share of cells linked,0.25
+meaning,ask,languages,26.0
+meaning,ask,share of cells linked,0.65
+meaning,at,languages,19.0
+meaning,at,share of cells linked,0.11
+meaning,axe,languages,26.0
+meaning,axe,share of cells linked,0.88
+meaning,bamboo,languages,21.0
+meaning,bamboo,share of cells linked,0.62
+meaning,barber,languages,16.0
+meaning,barber,share of cells linked,0.81
+meaning,barley,languages,15.0
+meaning,barley,share of cells linked,0.93
+meaning,bathe,languages,22.0
+meaning,bathe,share of cells linked,0.36
+meaning,beak,languages,18.0
+meaning,beak,share of cells linked,1.0
+meaning,bear,languages,16.0
+meaning,bear,share of cells linked,1.0
+meaning,beard,languages,25.0
+meaning,beard,share of cells linked,0.6
+meaning,bed,languages,24.0
+meaning,bed,share of cells linked,0.71
+meaning,between,languages,18.0
+meaning,between,share of cells linked,0.11
+meaning,bitter,languages,25.0
+meaning,bitter,share of cells linked,0.56
+meaning,blacksmith,languages,16.0
+meaning,blacksmith,share of cells linked,0.88
+meaning,blind,languages,25.0
+meaning,blind,share of cells linked,0.6
+meaning,blow,languages,26.0
+meaning,blow,share of cells linked,0.62
+meaning,blue,languages,22.0
+meaning,blue,share of cells linked,0.5
+meaning,boat,languages,17.0
+meaning,boat,share of cells linked,0.94
+meaning,body,languages,31.0
+meaning,body,share of cells linked,0.9
+meaning,boil,languages,19.0
+meaning,boil,share of cells linked,0.89
+meaning,boiled rice,languages,17.0
+meaning,boiled rice,share of cells linked,0.94
+meaning,book,languages,16.0
+meaning,book,share of cells linked,0.94
+meaning,bottom,languages,15.0
+meaning,bottom,share of cells linked,0.93
+meaning,bracelet,languages,16.0
+meaning,bracelet,share of cells linked,0.94
+meaning,brass,languages,22.0
+meaning,brass,share of cells linked,0.55
+meaning,bread,languages,15.0
+meaning,bread,share of cells linked,0.8
+meaning,break,languages,25.0
+meaning,break,share of cells linked,0.68
+meaning,brick,languages,15.0
+meaning,brick,share of cells linked,1.0
+meaning,bride,languages,22.0
+meaning,bride,share of cells linked,0.36
+meaning,bridegroom,languages,15.0
+meaning,bridegroom,share of cells linked,0.93
+meaning,bright,languages,19.0
+meaning,bright,share of cells linked,0.58
+meaning,bring,languages,22.0
+meaning,bring,share of cells linked,0.5
+meaning,broken,languages,25.0
+meaning,broken,share of cells linked,0.92
+meaning,broom,languages,27.0
+meaning,broom,share of cells linked,0.93
+meaning,brother,languages,28.0
+meaning,brother,share of cells linked,0.54
+meaning,brown,languages,22.0
+meaning,brown,share of cells linked,0.45
+meaning,buffalo,languages,28.0
+meaning,buffalo,share of cells linked,0.96
+meaning,bullet,languages,16.0
+meaning,bullet,share of cells linked,0.38
+meaning,bundle,languages,15.0
+meaning,bundle,share of cells linked,0.93
+meaning,burst,languages,15.0
+meaning,burst,share of cells linked,1.0
+meaning,bus,languages,17.0
+meaning,bus,share of cells linked,0.0
+meaning,butter,languages,18.0
+meaning,butter,share of cells linked,1.0
+meaning,buy,languages,24.0
+meaning,buy,share of cells linked,0.58
+meaning,by,languages,18.0
+meaning,by,share of cells linked,0.22
+meaning,cabbage,languages,22.0
+meaning,cabbage,share of cells linked,0.23
+meaning,calf,languages,16.0
+meaning,calf,share of cells linked,1.0
+meaning,call,languages,24.0
+meaning,call,share of cells linked,0.5
+meaning,camel,languages,28.0
+meaning,camel,share of cells linked,0.57
+meaning,carpenter,languages,16.0
+meaning,carpenter,share of cells linked,0.81
+meaning,carry,languages,23.0
+meaning,carry,share of cells linked,0.52
+meaning,cauliflower,languages,16.0
+meaning,cauliflower,share of cells linked,0.56
+meaning,change,languages,19.0
+meaning,change,share of cells linked,0.42
+meaning,cheat,languages,16.0
+meaning,cheat,share of cells linked,1.0
+meaning,cheek,languages,16.0
+meaning,cheek,share of cells linked,0.88
+meaning,chili,languages,21.0
+meaning,chili,share of cells linked,0.67
+meaning,chin,languages,15.0
+meaning,chin,share of cells linked,0.73
+meaning,choose,languages,22.0
+meaning,choose,share of cells linked,0.59
+meaning,churn,languages,16.0
+meaning,churn,share of cells linked,0.94
+meaning,clean,languages,22.0
+meaning,clean,share of cells linked,0.55
+meaning,climb,languages,22.0
+meaning,climb,share of cells linked,0.41
+meaning,coconut,languages,23.0
+meaning,coconut,share of cells linked,0.52
+meaning,collect,languages,15.0
+meaning,collect,share of cells linked,1.0
+meaning,comb,languages,23.0
+meaning,comb,share of cells linked,0.48
+meaning,cook,languages,23.0
+meaning,cook,share of cells linked,0.61
+meaning,copper,languages,17.0
+meaning,copper,share of cells linked,1.0
+meaning,corner,languages,15.0
+meaning,corner,share of cells linked,1.0
+meaning,cotton,languages,24.0
+meaning,cotton,share of cells linked,0.58
+meaning,courtyard,languages,15.0
+meaning,courtyard,share of cells linked,1.0
+meaning,cover,languages,19.0
+meaning,cover,share of cells linked,0.95
+meaning,cow,languages,31.0
+meaning,cow,share of cells linked,0.9
+meaning,crab,languages,18.0
+meaning,crab,share of cells linked,0.39
+meaning,creeper,languages,24.0
+meaning,creeper,share of cells linked,0.54
+meaning,crooked,languages,17.0
+meaning,crooked,share of cells linked,1.0
+meaning,cry,languages,22.0
+meaning,cry,share of cells linked,0.27
+meaning,cucumber,languages,15.0
+meaning,cucumber,share of cells linked,0.87
+meaning,cultivate,languages,20.0
+meaning,cultivate,share of cells linked,0.2
+meaning,daily,languages,17.0
+meaning,daily,share of cells linked,0.06
+meaning,dance,languages,23.0
+meaning,dance,share of cells linked,0.57
+meaning,darkness,languages,25.0
+meaning,darkness,share of cells linked,0.64
+meaning,dawn,languages,18.0
+meaning,dawn,share of cells linked,0.94
+meaning,deaf,languages,16.0
+meaning,deaf,share of cells linked,0.94
+meaning,debt,languages,22.0
+meaning,debt,share of cells linked,0.68
+meaning,deep,languages,20.0
+meaning,deep,share of cells linked,0.95
+meaning,devil,languages,28.0
+meaning,devil,share of cells linked,0.07
+meaning,die,languages,30.0
+meaning,die,share of cells linked,0.67
+meaning,different,languages,23.0
+meaning,different,share of cells linked,0.83
+meaning,dig,languages,24.0
+meaning,dig,share of cells linked,0.71
+meaning,divorce,languages,16.0
+meaning,divorce,share of cells linked,0.0
+meaning,do,languages,26.0
+meaning,do,share of cells linked,0.65
+meaning,double,languages,16.0
+meaning,double,share of cells linked,1.0
+meaning,drip,languages,23.0
+meaning,drip,share of cells linked,0.61
+meaning,drop,languages,16.0
+meaning,drop,share of cells linked,1.0
+meaning,drum,languages,16.0
+meaning,drum,share of cells linked,0.69
+meaning,duck,languages,28.0
+meaning,duck,share of cells linked,0.14
+meaning,dull,languages,18.0
+meaning,dull,share of cells linked,0.56
+meaning,dumb,languages,25.0
+meaning,dumb,share of cells linked,0.56
+meaning,dust,languages,28.0
+meaning,dust,share of cells linked,0.93
+meaning,ear,languages,31.0
+meaning,ear,share of cells linked,0.97
+meaning,earn,languages,25.0
+meaning,earn,share of cells linked,0.44
+meaning,east,languages,23.0
+meaning,east,share of cells linked,0.39
+meaning,eclipse,languages,20.0
+meaning,eclipse,share of cells linked,0.25
+meaning,eight,languages,31.0
+meaning,eight,share of cells linked,0.94
+meaning,elbow,languages,29.0
+meaning,elbow,share of cells linked,0.93
+meaning,elder,languages,15.0
+meaning,elder,share of cells linked,0.47
+meaning,eleven,languages,28.0
+meaning,eleven,share of cells linked,0.96
+meaning,empty,languages,16.0
+meaning,empty,share of cells linked,0.94
+meaning,end,languages,21.0
+meaning,end,share of cells linked,0.52
+meaning,enemy,languages,21.0
+meaning,enemy,share of cells linked,0.24
+meaning,enter,languages,23.0
+meaning,enter,share of cells linked,0.61
+meaning,escape,languages,22.0
+meaning,escape,share of cells linked,0.5
+meaning,evening,languages,29.0
+meaning,evening,share of cells linked,0.93
+meaning,excrement,languages,20.0
+meaning,excrement,share of cells linked,1.0
+meaning,fair,languages,15.0
+meaning,fair,share of cells linked,1.0
+meaning,fall,languages,26.0
+meaning,fall,share of cells linked,0.69
+meaning,family,languages,15.0
+meaning,family,share of cells linked,1.0
+meaning,fart,languages,16.0
+meaning,fart,share of cells linked,0.94
+meaning,fat,languages,27.0
+meaning,fat,share of cells linked,0.67
+meaning,fault,languages,15.0
+meaning,fault,share of cells linked,0.93
+meaning,feed,languages,20.0
+meaning,feed,share of cells linked,0.3
+meaning,festival,languages,23.0
+meaning,festival,share of cells linked,0.43
+meaning,fever,languages,24.0
+meaning,fever,share of cells linked,0.58
+meaning,field,languages,17.0
+meaning,field,share of cells linked,0.94
+meaning,fifty,languages,28.0
+meaning,fifty,share of cells linked,0.39
+meaning,finger,languages,29.0
+meaning,finger,share of cells linked,0.9
+meaning,fireplace,languages,15.0
+meaning,fireplace,share of cells linked,1.0
+meaning,first,languages,25.0
+meaning,first,share of cells linked,0.64
+meaning,five,languages,31.0
+meaning,five,share of cells linked,0.87
+meaning,flame,languages,15.0
+meaning,flame,share of cells linked,1.0
+meaning,flesh,languages,21.0
+meaning,flesh,share of cells linked,0.24
+meaning,float,languages,21.0
+meaning,float,share of cells linked,0.57
+meaning,flood,languages,17.0
+meaning,flood,share of cells linked,0.82
+meaning,flour,languages,17.0
+meaning,flour,share of cells linked,0.88
+meaning,flow,languages,22.0
+meaning,flow,share of cells linked,0.64
+meaning,flute,languages,22.0
+meaning,flute,share of cells linked,0.41
+meaning,fly,languages,30.0
+meaning,fly,share of cells linked,0.8
+meaning,foam,languages,15.0
+meaning,foam,share of cells linked,0.87
+meaning,fog,languages,22.0
+meaning,fog,share of cells linked,0.55
+meaning,food,languages,18.0
+meaning,food,share of cells linked,1.0
+meaning,for,languages,18.0
+meaning,for,share of cells linked,0.22
+meaning,forehead,languages,20.0
+meaning,forehead,share of cells linked,0.9
+meaning,forget,languages,18.0
+meaning,forget,share of cells linked,0.94
+meaning,fort,languages,16.0
+meaning,fort,share of cells linked,0.94
+meaning,forty,languages,15.0
+meaning,forty,share of cells linked,0.0
+meaning,four,languages,31.0
+meaning,four,share of cells linked,0.9
+meaning,fourteen,languages,15.0
+meaning,fourteen,share of cells linked,1.0
+meaning,fox,languages,24.0
+meaning,fox,share of cells linked,0.46
+meaning,freeze,languages,20.0
+meaning,freeze,share of cells linked,0.35
+meaning,friend,languages,25.0
+meaning,friend,share of cells linked,0.56
+meaning,frog,languages,16.0
+meaning,frog,share of cells linked,0.94
+meaning,from,languages,22.0
+meaning,from,share of cells linked,0.36
+meaning,gambling,languages,16.0
+meaning,gambling,share of cells linked,0.88
+meaning,garden,languages,21.0
+meaning,garden,share of cells linked,0.52
+meaning,garland,languages,20.0
+meaning,garland,share of cells linked,0.55
+meaning,garlic,languages,25.0
+meaning,garlic,share of cells linked,0.88
+meaning,get,languages,17.0
+meaning,get,share of cells linked,0.24
+meaning,get up,languages,21.0
+meaning,get up,share of cells linked,0.57
+meaning,ghee,languages,18.0
+meaning,ghee,share of cells linked,1.0
+meaning,god,languages,28.0
+meaning,god,share of cells linked,0.39
+meaning,gold,languages,31.0
+meaning,gold,share of cells linked,0.9
+meaning,goldsmith,languages,16.0
+meaning,goldsmith,share of cells linked,1.0
+meaning,grandfather,languages,16.0
+meaning,grandfather,share of cells linked,0.94
+meaning,graze,languages,26.0
+meaning,graze,share of cells linked,0.65
+meaning,grease,languages,15.0
+meaning,grease,share of cells linked,0.47
+meaning,grind,languages,16.0
+meaning,grind,share of cells linked,1.0
+meaning,guava,languages,18.0
+meaning,guava,share of cells linked,0.22
+meaning,guest,languages,17.0
+meaning,guest,share of cells linked,0.94
+meaning,gum,languages,21.0
+meaning,gum,share of cells linked,0.52
+meaning,half,languages,18.0
+meaning,half,share of cells linked,1.0
+meaning,hammer,languages,28.0
+meaning,hammer,share of cells linked,0.93
+meaning,hand,languages,30.0
+meaning,hand,share of cells linked,0.63
+meaning,handle,languages,15.0
+meaning,handle,share of cells linked,1.0
+meaning,happen,languages,16.0
+meaning,happen,share of cells linked,0.94
+meaning,hard,languages,15.0
+meaning,hard,share of cells linked,0.67
+meaning,harvest,languages,19.0
+meaning,harvest,share of cells linked,0.26
+meaning,heap,languages,18.0
+meaning,heap,share of cells linked,1.0
+meaning,heat,languages,17.0
+meaning,heat,share of cells linked,1.0
+meaning,heaven,languages,17.0
+meaning,heaven,share of cells linked,0.06
+meaning,heavy,languages,29.0
+meaning,heavy,share of cells linked,0.93
+meaning,hell,languages,17.0
+meaning,hell,share of cells linked,0.0
+meaning,hide,languages,22.0
+meaning,hide,share of cells linked,0.5
+meaning,hip,languages,15.0
+meaning,hip,share of cells linked,0.93
+meaning,hit,languages,19.0
+meaning,hit,share of cells linked,0.11
+meaning,hole,languages,18.0
+meaning,hole,share of cells linked,0.89
+meaning,hollow,languages,15.0
+meaning,hollow,share of cells linked,0.93
+meaning,honest,languages,20.0
+meaning,honest,share of cells linked,0.45
+meaning,horse,languages,30.0
+meaning,horse,share of cells linked,0.43
+meaning,hundred,languages,31.0
+meaning,hundred,share of cells linked,0.55
+meaning,hunger,languages,16.0
+meaning,hunger,share of cells linked,1.0
+meaning,hungry,languages,23.0
+meaning,hungry,share of cells linked,0.48
+meaning,hunt,languages,17.0
+meaning,hunt,share of cells linked,0.12
+meaning,hut,languages,16.0
+meaning,hut,share of cells linked,0.81
+meaning,ice,languages,19.0
+meaning,ice,share of cells linked,0.21
+meaning,if,languages,24.0
+meaning,if,share of cells linked,0.5
+meaning,increase,languages,15.0
+meaning,increase,share of cells linked,1.0
+meaning,ink,languages,19.0
+meaning,ink,share of cells linked,0.37
+meaning,is broken,languages,15.0
+meaning,is broken,share of cells linked,1.0
+meaning,island,languages,20.0
+meaning,island,share of cells linked,0.5
+meaning,jackal,languages,17.0
+meaning,jackal,share of cells linked,0.88
+meaning,joke,languages,17.0
+meaning,joke,share of cells linked,0.65
+meaning,jump,languages,25.0
+meaning,jump,share of cells linked,0.68
+meaning,keep,languages,25.0
+meaning,keep,share of cells linked,0.68
+meaning,kick,languages,16.0
+meaning,kick,share of cells linked,0.88
+meaning,kindle,languages,17.0
+meaning,kindle,share of cells linked,0.94
+meaning,kiss,languages,24.0
+meaning,kiss,share of cells linked,0.58
+meaning,knife,languages,26.0
+meaning,knife,share of cells linked,0.77
+meaning,knot,languages,18.0
+meaning,knot,share of cells linked,1.0
+meaning,labourer,languages,21.0
+meaning,labourer,share of cells linked,0.33
+meaning,lamp,languages,16.0
+meaning,lamp,share of cells linked,0.94
+meaning,lap,languages,15.0
+meaning,lap,share of cells linked,1.0
+meaning,late,languages,20.0
+meaning,late,share of cells linked,0.35
+meaning,learn,languages,25.0
+meaning,learn,share of cells linked,0.6
+meaning,lend,languages,19.0
+meaning,lend,share of cells linked,0.05
+meaning,leprosy,languages,15.0
+meaning,leprosy,share of cells linked,1.0
+meaning,lick,languages,19.0
+meaning,lick,share of cells linked,0.21
+meaning,life,languages,17.0
+meaning,life,share of cells linked,0.94
+meaning,light,languages,29.0
+meaning,light,share of cells linked,0.9
+meaning,lightning,languages,26.0
+meaning,lightning,share of cells linked,0.81
+meaning,like,languages,23.0
+meaning,like,share of cells linked,0.52
+meaning,lime,languages,22.0
+meaning,lime,share of cells linked,0.73
+meaning,lion,languages,21.0
+meaning,lion,share of cells linked,0.33
+meaning,lip,languages,25.0
+meaning,lip,share of cells linked,0.6
+meaning,live,languages,23.0
+meaning,live,share of cells linked,0.65
+meaning,load,languages,17.0
+meaning,load,share of cells linked,1.0
+meaning,look,languages,23.0
+meaning,look,share of cells linked,0.91
+meaning,loose,languages,16.0
+meaning,loose,share of cells linked,0.94
+meaning,lose,languages,16.0
+meaning,lose,share of cells linked,1.0
+meaning,louse,languages,22.0
+meaning,louse,share of cells linked,0.77
+meaning,love,languages,25.0
+meaning,love,share of cells linked,0.48
+meaning,lump,languages,17.0
+meaning,lump,share of cells linked,1.0
+meaning,lung,languages,23.0
+meaning,lung,share of cells linked,0.48
+meaning,mad,languages,16.0
+meaning,mad,share of cells linked,1.0
+meaning,make,languages,22.0
+meaning,make,share of cells linked,0.5
+meaning,mango,languages,23.0
+meaning,mango,share of cells linked,0.83
+meaning,mare,languages,28.0
+meaning,mare,share of cells linked,0.07
+meaning,mark,languages,15.0
+meaning,mark,share of cells linked,0.93
+meaning,marriage,languages,22.0
+meaning,marriage,share of cells linked,0.55
+meaning,master,languages,16.0
+meaning,master,share of cells linked,0.88
+meaning,maternal uncle,languages,21.0
+meaning,maternal uncle,share of cells linked,0.52
+meaning,measure,languages,17.0
+meaning,measure,share of cells linked,0.88
+meaning,meat,languages,23.0
+meaning,meat,share of cells linked,0.74
+meaning,meet,languages,24.0
+meaning,meet,share of cells linked,0.54
+meaning,melt,languages,16.0
+meaning,melt,share of cells linked,0.94
+meaning,middle,languages,21.0
+meaning,middle,share of cells linked,0.52
+meaning,millet,languages,25.0
+meaning,millet,share of cells linked,0.88
+meaning,mirror,languages,23.0
+meaning,mirror,share of cells linked,0.61
+meaning,mix,languages,25.0
+meaning,mix,share of cells linked,0.6
+meaning,modesty,languages,17.0
+meaning,modesty,share of cells linked,1.0
+meaning,molasses,languages,15.0
+meaning,molasses,share of cells linked,1.0
+meaning,money,languages,24.0
+meaning,money,share of cells linked,0.5
+meaning,money lender,languages,16.0
+meaning,money lender,share of cells linked,0.0
+meaning,mongoose,languages,15.0
+meaning,mongoose,share of cells linked,0.93
+meaning,month,languages,30.0
+meaning,month,share of cells linked,0.67
+meaning,morning,languages,27.0
+meaning,morning,share of cells linked,0.81
+meaning,mortar,languages,26.0
+meaning,mortar,share of cells linked,0.81
+meaning,mosquito,languages,28.0
+meaning,mosquito,share of cells linked,0.93
+meaning,mouse,languages,23.0
+meaning,mouse,share of cells linked,0.52
+meaning,moustache,languages,24.0
+meaning,moustache,share of cells linked,0.58
+meaning,move,languages,25.0
+meaning,move,share of cells linked,0.64
+meaning,mud,languages,30.0
+meaning,mud,share of cells linked,0.97
+meaning,naked,languages,16.0
+meaning,naked,share of cells linked,1.0
+meaning,navel,languages,19.0
+meaning,navel,share of cells linked,0.63
+meaning,needle,languages,26.0
+meaning,needle,share of cells linked,0.92
+meaning,nephew,languages,18.0
+meaning,nephew,share of cells linked,0.06
+meaning,nest,languages,22.0
+meaning,nest,share of cells linked,0.45
+meaning,net,languages,24.0
+meaning,net,share of cells linked,0.62
+meaning,niece,languages,16.0
+meaning,niece,share of cells linked,0.0
+meaning,nine,languages,31.0
+meaning,nine,share of cells linked,0.84
+meaning,no,languages,28.0
+meaning,no,share of cells linked,0.04
+meaning,noise,languages,15.0
+meaning,noise,share of cells linked,1.0
+meaning,noon,languages,18.0
+meaning,noon,share of cells linked,0.72
+meaning,north,languages,22.0
+meaning,north,share of cells linked,0.27
+meaning,nose,languages,31.0
+meaning,nose,share of cells linked,0.9
+meaning,not,languages,24.0
+meaning,not,share of cells linked,0.62
+meaning,oil,languages,30.0
+meaning,oil,share of cells linked,0.97
+meaning,oilman,languages,15.0
+meaning,oilman,share of cells linked,0.93
+meaning,older brother,languages,26.0
+meaning,older brother,share of cells linked,0.69
+meaning,older sister,languages,22.0
+meaning,older sister,share of cells linked,0.77
+meaning,one,languages,31.0
+meaning,one,share of cells linked,0.9
+meaning,onion,languages,22.0
+meaning,onion,share of cells linked,0.73
+meaning,open,languages,26.0
+meaning,open,share of cells linked,0.69
+meaning,other,languages,16.0
+meaning,other,share of cells linked,1.0
+meaning,out,languages,20.0
+meaning,out,share of cells linked,0.2
+meaning,paddy,languages,19.0
+meaning,paddy,share of cells linked,0.05
+meaning,pain,languages,23.0
+meaning,pain,share of cells linked,0.78
+meaning,palm,languages,25.0
+meaning,palm,share of cells linked,0.92
+meaning,pass,languages,16.0
+meaning,pass,share of cells linked,0.94
+meaning,peacock,languages,17.0
+meaning,peacock,share of cells linked,0.88
+meaning,penis,languages,16.0
+meaning,penis,share of cells linked,0.94
+meaning,pestle,languages,26.0
+meaning,pestle,share of cells linked,0.88
+meaning,pick,languages,22.0
+meaning,pick,share of cells linked,0.36
+meaning,pillar,languages,17.0
+meaning,pillar,share of cells linked,1.0
+meaning,pit,languages,15.0
+meaning,pit,share of cells linked,1.0
+meaning,place,languages,17.0
+meaning,place,share of cells linked,1.0
+meaning,plant,languages,24.0
+meaning,plant,share of cells linked,0.62
+meaning,plough,languages,25.0
+meaning,plough,share of cells linked,0.64
+meaning,poison,languages,16.0
+meaning,poison,share of cells linked,1.0
+meaning,pond,languages,18.0
+meaning,pond,share of cells linked,0.67
+meaning,potato,languages,23.0
+meaning,potato,share of cells linked,0.87
+meaning,potter,languages,23.0
+meaning,potter,share of cells linked,0.65
+meaning,pound,languages,21.0
+meaning,pound,share of cells linked,0.71
+meaning,pour,languages,16.0
+meaning,pour,share of cells linked,0.94
+meaning,powerful,languages,16.0
+meaning,powerful,share of cells linked,0.88
+meaning,pregnant,languages,17.0
+meaning,pregnant,share of cells linked,0.94
+meaning,press,languages,15.0
+meaning,press,share of cells linked,0.93
+meaning,price,languages,17.0
+meaning,price,share of cells linked,1.0
+meaning,put,languages,20.0
+meaning,put,share of cells linked,0.45
+meaning,put on,languages,15.0
+meaning,put on,share of cells linked,1.0
+meaning,quarter,languages,15.0
+meaning,quarter,share of cells linked,1.0
+meaning,queen,languages,17.0
+meaning,queen,share of cells linked,1.0
+meaning,quick,languages,23.0
+meaning,quick,share of cells linked,0.39
+meaning,rainbow,languages,23.0
+meaning,rainbow,share of cells linked,0.74
+meaning,raw,languages,22.0
+meaning,raw,share of cells linked,0.55
+meaning,read,languages,25.0
+meaning,read,share of cells linked,0.64
+meaning,reap,languages,21.0
+meaning,reap,share of cells linked,0.24
+meaning,recognize,languages,15.0
+meaning,recognize,share of cells linked,1.0
+meaning,repay,languages,16.0
+meaning,repay,share of cells linked,0.19
+meaning,request,languages,15.0
+meaning,request,share of cells linked,1.0
+meaning,rice,languages,23.0
+meaning,rice,share of cells linked,0.91
+meaning,ridicule,languages,20.0
+meaning,ridicule,share of cells linked,0.3
+meaning,ring,languages,27.0
+meaning,ring,share of cells linked,0.93
+meaning,ripe,languages,16.0
+meaning,ripe,share of cells linked,1.0
+meaning,river,languages,27.0
+meaning,river,share of cells linked,0.74
+meaning,row,languages,16.0
+meaning,row,share of cells linked,0.94
+meaning,same,languages,19.0
+meaning,same,share of cells linked,0.32
+meaning,saw,languages,22.0
+meaning,saw,share of cells linked,0.5
+meaning,school,languages,19.0
+meaning,school,share of cells linked,0.26
+meaning,scorpion,languages,17.0
+meaning,scorpion,share of cells linked,0.82
+meaning,scratch,languages,25.0
+meaning,scratch,share of cells linked,0.52
+meaning,sea,languages,17.0
+meaning,sea,share of cells linked,0.24
+meaning,season,languages,21.0
+meaning,season,share of cells linked,0.43
+meaning,second,languages,25.0
+meaning,second,share of cells linked,0.48
+meaning,see,languages,19.0
+meaning,see,share of cells linked,0.95
+meaning,seed,languages,18.0
+meaning,seed,share of cells linked,0.94
+meaning,sell,languages,24.0
+meaning,sell,share of cells linked,0.54
+meaning,send,languages,23.0
+meaning,send,share of cells linked,0.65
+meaning,seven,languages,31.0
+meaning,seven,share of cells linked,0.55
+meaning,sew,languages,15.0
+meaning,sew,share of cells linked,1.0
+meaning,shade,languages,15.0
+meaning,shade,share of cells linked,1.0
+meaning,shame,languages,18.0
+meaning,shame,share of cells linked,1.0
+meaning,share,languages,15.0
+meaning,share,share of cells linked,1.0
+meaning,shiver,languages,17.0
+meaning,shiver,share of cells linked,1.0
+meaning,shoe,languages,16.0
+meaning,shoe,share of cells linked,0.94
+meaning,shoot,languages,21.0
+meaning,shoot,share of cells linked,0.43
+meaning,shoulder,languages,19.0
+meaning,shoulder,share of cells linked,0.95
+meaning,shout,languages,24.0
+meaning,shout,share of cells linked,0.62
+meaning,show,languages,21.0
+meaning,show,share of cells linked,0.29
+meaning,shut,languages,22.0
+meaning,shut,share of cells linked,0.32
+meaning,sickle,languages,18.0
+meaning,sickle,share of cells linked,0.94
+meaning,side,languages,16.0
+meaning,side,share of cells linked,0.88
+meaning,sieve,languages,15.0
+meaning,sieve,share of cells linked,0.93
+meaning,sing,languages,18.0
+meaning,sing,share of cells linked,0.22
+meaning,sink,languages,25.0
+meaning,sink,share of cells linked,0.56
+meaning,sister,languages,30.0
+meaning,sister,share of cells linked,0.57
+meaning,six,languages,31.0
+meaning,six,share of cells linked,0.9
+meaning,sixteen,languages,24.0
+meaning,sixteen,share of cells linked,0.67
+meaning,sky,languages,28.0
+meaning,sky,share of cells linked,0.71
+meaning,slave,languages,28.0
+meaning,slave,share of cells linked,0.54
+meaning,slip,languages,23.0
+meaning,slip,share of cells linked,0.48
+meaning,slow,languages,15.0
+meaning,slow,share of cells linked,1.0
+meaning,smart,languages,19.0
+meaning,smart,share of cells linked,0.26
+meaning,smile,languages,16.0
+meaning,smile,share of cells linked,0.44
+meaning,smooth,languages,22.0
+meaning,smooth,share of cells linked,0.5
+meaning,snow,languages,19.0
+meaning,snow,share of cells linked,0.32
+meaning,so,languages,18.0
+meaning,so,share of cells linked,0.17
+meaning,soft,languages,25.0
+meaning,soft,share of cells linked,0.48
+meaning,sorrow,languages,17.0
+meaning,sorrow,share of cells linked,0.94
+meaning,sour,languages,25.0
+meaning,sour,share of cells linked,0.6
+meaning,south,languages,20.0
+meaning,south,share of cells linked,0.25
+meaning,sow,languages,24.0
+meaning,sow,share of cells linked,0.54
+meaning,spindle,languages,16.0
+meaning,spindle,share of cells linked,1.0
+meaning,spine,languages,18.0
+meaning,spine,share of cells linked,0.22
+meaning,spread,languages,16.0
+meaning,spread,share of cells linked,0.88
+meaning,spread out,languages,16.0
+meaning,spread out,share of cells linked,1.0
+meaning,sprinkle,languages,19.0
+meaning,sprinkle,share of cells linked,0.63
+meaning,sprout,languages,15.0
+meaning,sprout,share of cells linked,1.0
+meaning,squeeze,languages,23.0
+meaning,squeeze,share of cells linked,0.61
+meaning,stab,languages,19.0
+meaning,stab,share of cells linked,0.32
+meaning,steal,languages,15.0
+meaning,steal,share of cells linked,1.0
+meaning,steam,languages,15.0
+meaning,steam,share of cells linked,0.87
+meaning,stop,languages,25.0
+meaning,stop,share of cells linked,0.56
+meaning,storm,languages,21.0
+meaning,storm,share of cells linked,0.24
+meaning,straight,languages,25.0
+meaning,straight,share of cells linked,0.64
+meaning,straw,languages,16.0
+meaning,straw,share of cells linked,1.0
+meaning,strength,languages,21.0
+meaning,strength,share of cells linked,0.62
+meaning,strike,languages,16.0
+meaning,strike,share of cells linked,0.94
+meaning,string,languages,17.0
+meaning,string,share of cells linked,0.94
+meaning,student,languages,18.0
+meaning,student,share of cells linked,0.11
+meaning,sun,languages,31.0
+meaning,sun,share of cells linked,0.68
+meaning,sunshine,languages,15.0
+meaning,sunshine,share of cells linked,1.0
+meaning,surround,languages,15.0
+meaning,surround,share of cells linked,1.0
+meaning,sweat,languages,17.0
+meaning,sweat,share of cells linked,1.0
+meaning,sweet,languages,24.0
+meaning,sweet,share of cells linked,0.67
+meaning,swing,languages,23.0
+meaning,swing,share of cells linked,0.61
+meaning,take,languages,21.0
+meaning,take,share of cells linked,0.52
+meaning,take away,languages,15.0
+meaning,take away,share of cells linked,1.0
+meaning,taste,languages,24.0
+meaning,taste,share of cells linked,0.5
+meaning,teacher,languages,19.0
+meaning,teacher,share of cells linked,0.05
+meaning,tear,languages,26.0
+meaning,tear,share of cells linked,0.62
+meaning,ten,languages,31.0
+meaning,ten,share of cells linked,0.9
+meaning,theft,languages,25.0
+meaning,theft,share of cells linked,0.64
+meaning,then,languages,20.0
+meaning,then,share of cells linked,0.6
+meaning,there,languages,21.0
+meaning,there,share of cells linked,0.48
+meaning,thief,languages,17.0
+meaning,thief,share of cells linked,1.0
+meaning,thigh,languages,18.0
+meaning,thigh,share of cells linked,1.0
+meaning,think,languages,21.0
+meaning,think,share of cells linked,0.43
+meaning,third,languages,22.0
+meaning,third,share of cells linked,0.59
+meaning,thirst,languages,17.0
+meaning,thirst,share of cells linked,1.0
+meaning,thirteen,languages,16.0
+meaning,thirteen,share of cells linked,1.0
+meaning,thirty,languages,16.0
+meaning,thirty,share of cells linked,1.0
+meaning,this,languages,28.0
+meaning,this,share of cells linked,0.57
+meaning,thorn,languages,31.0
+meaning,thorn,share of cells linked,0.97
+meaning,thread,languages,30.0
+meaning,thread,share of cells linked,0.93
+meaning,three,languages,31.0
+meaning,three,share of cells linked,0.9
+meaning,throat,languages,19.0
+meaning,throat,share of cells linked,0.95
+meaning,thumb,languages,16.0
+meaning,thumb,share of cells linked,0.88
+meaning,thus,languages,17.0
+meaning,thus,share of cells linked,0.06
+meaning,tiger,languages,25.0
+meaning,tiger,share of cells linked,0.68
+meaning,time,languages,18.0
+meaning,time,share of cells linked,0.94
+meaning,tired,languages,22.0
+meaning,tired,share of cells linked,0.27
+meaning,toe,languages,15.0
+meaning,toe,share of cells linked,1.0
+meaning,tomato,languages,15.0
+meaning,tomato,share of cells linked,0.0
+meaning,tomorrow,languages,28.0
+meaning,tomorrow,share of cells linked,0.93
+meaning,tongue,languages,31.0
+meaning,tongue,share of cells linked,0.9
+meaning,tooth,languages,31.0
+meaning,tooth,share of cells linked,0.84
+meaning,tortoise,languages,23.0
+meaning,tortoise,share of cells linked,0.65
+meaning,touch,languages,21.0
+meaning,touch,share of cells linked,0.48
+meaning,trade,languages,16.0
+meaning,trade,share of cells linked,0.94
+meaning,trader,languages,16.0
+meaning,trader,share of cells linked,1.0
+meaning,true,languages,25.0
+meaning,true,share of cells linked,0.72
+meaning,tube,languages,15.0
+meaning,tube,share of cells linked,1.0
+meaning,turban,languages,15.0
+meaning,turban,share of cells linked,0.93
+meaning,turmeric,languages,30.0
+meaning,turmeric,share of cells linked,0.97
+meaning,turn,languages,24.0
+meaning,turn,share of cells linked,0.67
+meaning,twelve,languages,29.0
+meaning,twelve,share of cells linked,0.97
+meaning,two,languages,31.0
+meaning,two,share of cells linked,0.97
+meaning,understand,languages,17.0
+meaning,understand,share of cells linked,0.94
+meaning,urinate,languages,15.0
+meaning,urinate,share of cells linked,0.93
+meaning,urine,languages,20.0
+meaning,urine,share of cells linked,0.85
+meaning,village,languages,30.0
+meaning,village,share of cells linked,0.97
+meaning,virtue,languages,19.0
+meaning,virtue,share of cells linked,0.26
+meaning,waist,languages,22.0
+meaning,waist,share of cells linked,0.5
+meaning,wake up,languages,17.0
+meaning,wake up,share of cells linked,0.35
+meaning,wall,languages,24.0
+meaning,wall,share of cells linked,0.58
+meaning,wander,languages,17.0
+meaning,wander,share of cells linked,0.94
+meaning,waterpot,languages,15.0
+meaning,waterpot,share of cells linked,1.0
+meaning,wave,languages,23.0
+meaning,wave,share of cells linked,0.48
+meaning,weak,languages,25.0
+meaning,weak,share of cells linked,0.64
+meaning,wear,languages,25.0
+meaning,wear,share of cells linked,0.6
+meaning,weather,languages,18.0
+meaning,weather,share of cells linked,0.0
+meaning,weaver,languages,20.0
+meaning,weaver,share of cells linked,0.3
+meaning,week,languages,18.0
+meaning,week,share of cells linked,0.56
+meaning,wheat,languages,30.0
+meaning,wheat,share of cells linked,0.93
+meaning,wheel,languages,22.0
+meaning,wheel,share of cells linked,0.64
+meaning,whole,languages,22.0
+meaning,whole,share of cells linked,0.95
+meaning,wide,languages,21.0
+meaning,wide,share of cells linked,0.52
+meaning,widow,languages,25.0
+meaning,widow,share of cells linked,0.6
+meaning,wild,languages,21.0
+meaning,wild,share of cells linked,0.33
+meaning,window,languages,21.0
+meaning,window,share of cells linked,0.48
+meaning,winter,languages,15.0
+meaning,winter,share of cells linked,1.0
+meaning,wipe,languages,22.0
+meaning,wipe,share of cells linked,0.55
+meaning,wise,languages,24.0
+meaning,wise,share of cells linked,0.38
+meaning,wish,languages,19.0
+meaning,wish,share of cells linked,0.53
+meaning,witch,languages,15.0
+meaning,witch,share of cells linked,1.0
+meaning,with,languages,15.0
+meaning,with,share of cells linked,1.0
+meaning,work,languages,26.0
+meaning,work,share of cells linked,0.73
+meaning,worship,languages,20.0
+meaning,worship,share of cells linked,0.2
+meaning,write,languages,18.0
+meaning,write,share of cells linked,0.22
+meaning,yes,languages,28.0
+meaning,yes,share of cells linked,0.39
+meaning,younger brother,languages,24.0
+meaning,younger brother,share of cells linked,0.54
+meaning,younger sister,languages,22.0
+meaning,younger sister,share of cells linked,0.55
+summary,meanings in >=20 languages,count,255.0
+summary,meanings in >=20 languages,count after also removing every dropped candidate,190.0
+language,Sindhi,meanings known (set >=20),208.0
+language,Sindhi,meanings known with a Turner link (set >=20),201.0
+language,Kutchi,meanings known (set >=20),115.0
+language,Kutchi,meanings known with a Turner link (set >=20),98.0
+language,Gujarati,meanings known (set >=20),218.0
+language,Gujarati,meanings known with a Turner link (set >=20),211.0
+language,Marathi,meanings known (set >=20),252.0
+language,Marathi,meanings known with a Turner link (set >=20),214.0
+language,Konkani,meanings known (set >=20),208.0
+language,Konkani,meanings known with a Turner link (set >=20),86.0
+language,Odia,meanings known (set >=20),255.0
+language,Odia,meanings known with a Turner link (set >=20),221.0
+language,Bengali,meanings known (set >=20),253.0
+language,Bengali,meanings known with a Turner link (set >=20),206.0
+language,Assamese,meanings known (set >=20),197.0
+language,Assamese,meanings known with a Turner link (set >=20),185.0
+language,Maithili,meanings known (set >=20),255.0
+language,Maithili,meanings known with a Turner link (set >=20),155.0
+language,Magahi,meanings known (set >=20),233.0
+language,Magahi,meanings known with a Turner link (set >=20),60.0
+language,Bhojpuri,meanings known (set >=20),229.0
+language,Bhojpuri,meanings known with a Turner link (set >=20),112.0
+language,Awadhi,meanings known (set >=20),202.0
+language,Awadhi,meanings known with a Turner link (set >=20),90.0
+language,Bagheli,meanings known (set >=20),89.0
+language,Bagheli,meanings known with a Turner link (set >=20),72.0
+language,Chhattisgarhi,meanings known (set >=20),85.0
+language,Chhattisgarhi,meanings known with a Turner link (set >=20),68.0
+language,Bundeli,meanings known (set >=20),252.0
+language,Bundeli,meanings known with a Turner link (set >=20),72.0
+language,Braj,meanings known (set >=20),253.0
+language,Braj,meanings known with a Turner link (set >=20),73.0
+language,Kannauji,meanings known (set >=20),86.0
+language,Kannauji,meanings known with a Turner link (set >=20),63.0
+language,Haryanvi,meanings known (set >=20),89.0
+language,Haryanvi,meanings known with a Turner link (set >=20),70.0
+language,Hindi-Urdu,meanings known (set >=20),255.0
+language,Hindi-Urdu,meanings known with a Turner link (set >=20),236.0
+language,Punjabi,meanings known (set >=20),253.0
+language,Punjabi,meanings known with a Turner link (set >=20),220.0
+language,Lahnda,meanings known (set >=20),209.0
+language,Lahnda,meanings known with a Turner link (set >=20),202.0
+language,Dogri,meanings known (set >=20),220.0
+language,Dogri,meanings known with a Turner link (set >=20),59.0
+language,Kashmiri,meanings known (set >=20),197.0
+language,Kashmiri,meanings known with a Turner link (set >=20),175.0
+language,Garhwali,meanings known (set >=20),121.0
+language,Garhwali,meanings known with a Turner link (set >=20),92.0
+language,Kumaoni,meanings known (set >=20),209.0
+language,Kumaoni,meanings known with a Turner link (set >=20),197.0
+language,Nepali,meanings known (set >=20),250.0
+language,Nepali,meanings known with a Turner link (set >=20),203.0
+language,Marwari,meanings known (set >=20),253.0
+language,Marwari,meanings known with a Turner link (set >=20),93.0
+language,Dhundari,meanings known (set >=20),251.0
+language,Dhundari,meanings known with a Turner link (set >=20),67.0
+language,Malvi,meanings known (set >=20),251.0
+language,Malvi,meanings known with a Turner link (set >=20),70.0
+language,Nimadi,meanings known (set >=20),69.0
+language,Nimadi,meanings known with a Turner link (set >=20),65.0
+language,Sadri,meanings known (set >=20),237.0
+language,Sadri,meanings known with a Turner link (set >=20),0.0
+pair,Sindhi - Kutchi,meanings both known (set >=20),104.0
+pair,Sindhi - Gujarati,meanings both known (set >=20),185.0
+pair,Sindhi - Lahnda,meanings both known (set >=20),182.0
+pair,Sindhi - Marwari,meanings both known (set >=20),206.0
+pair,Kutchi - Gujarati,meanings both known (set >=20),107.0
+pair,Gujarati - Marathi,meanings both known (set >=20),216.0
+pair,Gujarati - Marwari,meanings both known (set >=20),216.0
+pair,Gujarati - Malvi,meanings both known (set >=20),214.0
+pair,Gujarati - Nimadi,meanings both known (set >=20),57.0
+pair,Marathi - Konkani,meanings both known (set >=20),207.0
+pair,Marathi - Bagheli,meanings both known (set >=20),89.0
+pair,Marathi - Chhattisgarhi,meanings both known (set >=20),85.0
+pair,Marathi - Nimadi,meanings both known (set >=20),69.0
+pair,Odia - Bengali,meanings both known (set >=20),253.0
+pair,Odia - Chhattisgarhi,meanings both known (set >=20),85.0
+pair,Odia - Sadri,meanings both known (set >=20),237.0
+pair,Bengali - Assamese,meanings both known (set >=20),196.0
+pair,Bengali - Maithili,meanings both known (set >=20),253.0
+pair,Bengali - Magahi,meanings both known (set >=20),232.0
+pair,Bengali - Nepali,meanings both known (set >=20),250.0
+pair,Bengali - Sadri,meanings both known (set >=20),235.0
+pair,Maithili - Magahi,meanings both known (set >=20),233.0
+pair,Maithili - Bhojpuri,meanings both known (set >=20),229.0
+pair,Maithili - Nepali,meanings both known (set >=20),250.0
+pair,Maithili - Sadri,meanings both known (set >=20),237.0
+pair,Magahi - Bhojpuri,meanings both known (set >=20),213.0
+pair,Magahi - Chhattisgarhi,meanings both known (set >=20),72.0
+pair,Magahi - Sadri,meanings both known (set >=20),231.0
+pair,Bhojpuri - Awadhi,meanings both known (set >=20),196.0
+pair,Bhojpuri - Bagheli,meanings both known (set >=20),67.0
+pair,Bhojpuri - Chhattisgarhi,meanings both known (set >=20),66.0
+pair,Bhojpuri - Bundeli,meanings both known (set >=20),226.0
+pair,Bhojpuri - Nepali,meanings both known (set >=20),228.0
+pair,Awadhi - Bundeli,meanings both known (set >=20),199.0
+pair,Awadhi - Kannauji,meanings both known (set >=20),53.0
+pair,Awadhi - Nepali,meanings both known (set >=20),202.0
+pair,Bagheli - Chhattisgarhi,meanings both known (set >=20),85.0
+pair,Bagheli - Bundeli,meanings both known (set >=20),89.0
+pair,Bagheli - Nimadi,meanings both known (set >=20),69.0
+pair,Chhattisgarhi - Sadri,meanings both known (set >=20),73.0
+pair,Bundeli - Braj,meanings both known (set >=20),251.0
+pair,Bundeli - Kannauji,meanings both known (set >=20),86.0
+pair,Bundeli - Dhundari,meanings both known (set >=20),250.0
+pair,Bundeli - Malvi,meanings both known (set >=20),250.0
+pair,Bundeli - Nimadi,meanings both known (set >=20),69.0
+pair,Braj - Kannauji,meanings both known (set >=20),85.0
+pair,Braj - Haryanvi,meanings both known (set >=20),89.0
+pair,Braj - Hindi-Urdu,meanings both known (set >=20),253.0
+pair,Braj - Dhundari,meanings both known (set >=20),250.0
+pair,Kannauji - Hindi-Urdu,meanings both known (set >=20),86.0
+pair,Kannauji - Kumaoni,meanings both known (set >=20),72.0
+pair,Kannauji - Nepali,meanings both known (set >=20),81.0
+pair,Haryanvi - Hindi-Urdu,meanings both known (set >=20),89.0
+pair,Haryanvi - Punjabi,meanings both known (set >=20),88.0
+pair,Haryanvi - Dogri,meanings both known (set >=20),85.0
+pair,Haryanvi - Marwari,meanings both known (set >=20),87.0
+pair,Haryanvi - Dhundari,meanings both known (set >=20),87.0
+pair,Hindi-Urdu - Dogri,meanings both known (set >=20),220.0
+pair,Hindi-Urdu - Garhwali,meanings both known (set >=20),121.0
+pair,Hindi-Urdu - Kumaoni,meanings both known (set >=20),209.0
+pair,Hindi-Urdu - Dhundari,meanings both known (set >=20),251.0
+pair,Punjabi - Lahnda,meanings both known (set >=20),209.0
+pair,Punjabi - Dogri,meanings both known (set >=20),218.0
+pair,Punjabi - Marwari,meanings both known (set >=20),251.0
+pair,Lahnda - Dogri,meanings both known (set >=20),178.0
+pair,Lahnda - Kashmiri,meanings both known (set >=20),165.0
+pair,Lahnda - Marwari,meanings both known (set >=20),207.0
+pair,Dogri - Kashmiri,meanings both known (set >=20),170.0
+pair,Dogri - Garhwali,meanings both known (set >=20),105.0
+pair,Garhwali - Kumaoni,meanings both known (set >=20),112.0
+pair,Kumaoni - Nepali,meanings both known (set >=20),208.0
+pair,Marwari - Dhundari,meanings both known (set >=20),251.0
+pair,Marwari - Malvi,meanings both known (set >=20),251.0
+pair,Dhundari - Malvi,meanings both known (set >=20),251.0
+pair,Malvi - Nimadi,meanings both known (set >=20),69.0
+summary,meanings both known (set >=20),pair min,53.0
+summary,meanings both known (set >=20),pair median,196.0
+summary,meanings both known (set >=20),pairs under 50,0.0
+pair,Sindhi - Kutchi,meanings both linked (set >=20),85.0
+pair,Sindhi - Gujarati,meanings both linked (set >=20),176.0
+pair,Sindhi - Lahnda,meanings both linked (set >=20),172.0
+pair,Sindhi - Marwari,meanings both linked (set >=20),74.0
+pair,Kutchi - Gujarati,meanings both linked (set >=20),89.0
+pair,Gujarati - Marathi,meanings both linked (set >=20),189.0
+pair,Gujarati - Marwari,meanings both linked (set >=20),78.0
+pair,Gujarati - Malvi,meanings both linked (set >=20),56.0
+pair,Gujarati - Nimadi,meanings both linked (set >=20),54.0
+pair,Marathi - Konkani,meanings both linked (set >=20),83.0
+pair,Marathi - Bagheli,meanings both linked (set >=20),66.0
+pair,Marathi - Chhattisgarhi,meanings both linked (set >=20),63.0
+pair,Marathi - Nimadi,meanings both linked (set >=20),61.0
+pair,Odia - Bengali,meanings both linked (set >=20),195.0
+pair,Odia - Chhattisgarhi,meanings both linked (set >=20),65.0
+pair,Odia - Sadri,meanings both linked (set >=20),0.0
+pair,Bengali - Assamese,meanings both linked (set >=20),167.0
+pair,Bengali - Maithili,meanings both linked (set >=20),143.0
+pair,Bengali - Magahi,meanings both linked (set >=20),56.0
+pair,Bengali - Nepali,meanings both linked (set >=20),177.0
+pair,Bengali - Sadri,meanings both linked (set >=20),0.0
+pair,Maithili - Magahi,meanings both linked (set >=20),42.0
+pair,Maithili - Bhojpuri,meanings both linked (set >=20),87.0
+pair,Maithili - Nepali,meanings both linked (set >=20),136.0
+pair,Maithili - Sadri,meanings both linked (set >=20),0.0
+pair,Magahi - Bhojpuri,meanings both linked (set >=20),32.0
+pair,Magahi - Chhattisgarhi,meanings both linked (set >=20),55.0
+pair,Magahi - Sadri,meanings both linked (set >=20),0.0
+pair,Bhojpuri - Awadhi,meanings both linked (set >=20),63.0
+pair,Bhojpuri - Bagheli,meanings both linked (set >=20),35.0
+pair,Bhojpuri - Chhattisgarhi,meanings both linked (set >=20),32.0
+pair,Bhojpuri - Bundeli,meanings both linked (set >=20),32.0
+pair,Bhojpuri - Nepali,meanings both linked (set >=20),104.0
+pair,Awadhi - Bundeli,meanings both linked (set >=20),27.0
+pair,Awadhi - Kannauji,meanings both linked (set >=20),27.0
+pair,Awadhi - Nepali,meanings both linked (set >=20),83.0
+pair,Bagheli - Chhattisgarhi,meanings both linked (set >=20),66.0
+pair,Bagheli - Bundeli,meanings both linked (set >=20),69.0
+pair,Bagheli - Nimadi,meanings both linked (set >=20),64.0
+pair,Chhattisgarhi - Sadri,meanings both linked (set >=20),0.0
+pair,Bundeli - Braj,meanings both linked (set >=20),64.0
+pair,Bundeli - Kannauji,meanings both linked (set >=20),63.0
+pair,Bundeli - Dhundari,meanings both linked (set >=20),67.0
+pair,Bundeli - Malvi,meanings both linked (set >=20),69.0
+pair,Bundeli - Nimadi,meanings both linked (set >=20),64.0
+pair,Braj - Kannauji,meanings both linked (set >=20),59.0
+pair,Braj - Haryanvi,meanings both linked (set >=20),61.0
+pair,Braj - Hindi-Urdu,meanings both linked (set >=20),72.0
+pair,Braj - Dhundari,meanings both linked (set >=20),60.0
+pair,Kannauji - Hindi-Urdu,meanings both linked (set >=20),63.0
+pair,Kannauji - Kumaoni,meanings both linked (set >=20),50.0
+pair,Kannauji - Nepali,meanings both linked (set >=20),53.0
+pair,Haryanvi - Hindi-Urdu,meanings both linked (set >=20),69.0
+pair,Haryanvi - Punjabi,meanings both linked (set >=20),65.0
+pair,Haryanvi - Dogri,meanings both linked (set >=20),50.0
+pair,Haryanvi - Marwari,meanings both linked (set >=20),63.0
+pair,Haryanvi - Dhundari,meanings both linked (set >=20),61.0
+pair,Hindi-Urdu - Dogri,meanings both linked (set >=20),58.0
+pair,Hindi-Urdu - Garhwali,meanings both linked (set >=20),86.0
+pair,Hindi-Urdu - Kumaoni,meanings both linked (set >=20),188.0
+pair,Hindi-Urdu - Dhundari,meanings both linked (set >=20),66.0
+pair,Punjabi - Lahnda,meanings both linked (set >=20),185.0
+pair,Punjabi - Dogri,meanings both linked (set >=20),55.0
+pair,Punjabi - Marwari,meanings both linked (set >=20),87.0
+pair,Lahnda - Dogri,meanings both linked (set >=20),48.0
+pair,Lahnda - Kashmiri,meanings both linked (set >=20),148.0
+pair,Lahnda - Marwari,meanings both linked (set >=20),73.0
+pair,Dogri - Kashmiri,meanings both linked (set >=20),42.0
+pair,Dogri - Garhwali,meanings both linked (set >=20),26.0
+pair,Garhwali - Kumaoni,meanings both linked (set >=20),81.0
+pair,Kumaoni - Nepali,meanings both linked (set >=20),175.0
+pair,Marwari - Dhundari,meanings both linked (set >=20),67.0
+pair,Marwari - Malvi,meanings both linked (set >=20),70.0
+pair,Dhundari - Malvi,meanings both linked (set >=20),67.0
+pair,Malvi - Nimadi,meanings both linked (set >=20),65.0
+summary,meanings both linked (set >=20),pair min,0.0
+summary,meanings both linked (set >=20),pair median,65.0
+summary,meanings both linked (set >=20),pairs under 50,15.0
+pair,Sindhi - Kutchi,"meanings both known, strict removal (set >=20)",80.0
+pair,Sindhi - Gujarati,"meanings both known, strict removal (set >=20)",140.0
+pair,Sindhi - Lahnda,"meanings both known, strict removal (set >=20)",139.0
+pair,Sindhi - Marwari,"meanings both known, strict removal (set >=20)",154.0
+pair,Kutchi - Gujarati,"meanings both known, strict removal (set >=20)",83.0
+pair,Gujarati - Marathi,"meanings both known, strict removal (set >=20)",163.0
+pair,Gujarati - Marwari,"meanings both known, strict removal (set >=20)",164.0
+pair,Gujarati - Malvi,"meanings both known, strict removal (set >=20)",162.0
+pair,Gujarati - Nimadi,"meanings both known, strict removal (set >=20)",26.0
+pair,Marathi - Konkani,"meanings both known, strict removal (set >=20)",156.0
+pair,Marathi - Bagheli,"meanings both known, strict removal (set >=20)",46.0
+pair,Marathi - Chhattisgarhi,"meanings both known, strict removal (set >=20)",45.0
+pair,Marathi - Nimadi,"meanings both known, strict removal (set >=20)",29.0
+pair,Odia - Bengali,"meanings both known, strict removal (set >=20)",190.0
+pair,Odia - Chhattisgarhi,"meanings both known, strict removal (set >=20)",45.0
+pair,Odia - Sadri,"meanings both known, strict removal (set >=20)",174.0
+pair,Bengali - Assamese,"meanings both known, strict removal (set >=20)",142.0
+pair,Bengali - Maithili,"meanings both known, strict removal (set >=20)",190.0
+pair,Bengali - Magahi,"meanings both known, strict removal (set >=20)",172.0
+pair,Bengali - Nepali,"meanings both known, strict removal (set >=20)",189.0
+pair,Bengali - Sadri,"meanings both known, strict removal (set >=20)",174.0
+pair,Maithili - Magahi,"meanings both known, strict removal (set >=20)",172.0
+pair,Maithili - Bhojpuri,"meanings both known, strict removal (set >=20)",183.0
+pair,Maithili - Nepali,"meanings both known, strict removal (set >=20)",189.0
+pair,Maithili - Sadri,"meanings both known, strict removal (set >=20)",174.0
+pair,Magahi - Bhojpuri,"meanings both known, strict removal (set >=20)",168.0
+pair,Magahi - Chhattisgarhi,"meanings both known, strict removal (set >=20)",34.0
+pair,Magahi - Sadri,"meanings both known, strict removal (set >=20)",171.0
+pair,Bhojpuri - Awadhi,"meanings both known, strict removal (set >=20)",168.0
+pair,Bhojpuri - Bagheli,"meanings both known, strict removal (set >=20)",41.0
+pair,Bhojpuri - Chhattisgarhi,"meanings both known, strict removal (set >=20)",41.0
+pair,Bhojpuri - Bundeli,"meanings both known, strict removal (set >=20)",181.0
+pair,Bhojpuri - Nepali,"meanings both known, strict removal (set >=20)",183.0
+pair,Awadhi - Bundeli,"meanings both known, strict removal (set >=20)",168.0
+pair,Awadhi - Kannauji,"meanings both known, strict removal (set >=20)",37.0
+pair,Awadhi - Nepali,"meanings both known, strict removal (set >=20)",170.0
+pair,Bagheli - Chhattisgarhi,"meanings both known, strict removal (set >=20)",45.0
+pair,Bagheli - Bundeli,"meanings both known, strict removal (set >=20)",46.0
+pair,Bagheli - Nimadi,"meanings both known, strict removal (set >=20)",29.0
+pair,Chhattisgarhi - Sadri,"meanings both known, strict removal (set >=20)",34.0
+pair,Bundeli - Braj,"meanings both known, strict removal (set >=20)",187.0
+pair,Bundeli - Kannauji,"meanings both known, strict removal (set >=20)",45.0
+pair,Bundeli - Dhundari,"meanings both known, strict removal (set >=20)",187.0
+pair,Bundeli - Malvi,"meanings both known, strict removal (set >=20)",187.0
+pair,Bundeli - Nimadi,"meanings both known, strict removal (set >=20)",29.0
+pair,Braj - Kannauji,"meanings both known, strict removal (set >=20)",44.0
+pair,Braj - Haryanvi,"meanings both known, strict removal (set >=20)",47.0
+pair,Braj - Hindi-Urdu,"meanings both known, strict removal (set >=20)",188.0
+pair,Braj - Dhundari,"meanings both known, strict removal (set >=20)",186.0
+pair,Kannauji - Hindi-Urdu,"meanings both known, strict removal (set >=20)",45.0
+pair,Kannauji - Kumaoni,"meanings both known, strict removal (set >=20)",42.0
+pair,Kannauji - Nepali,"meanings both known, strict removal (set >=20)",44.0
+pair,Haryanvi - Hindi-Urdu,"meanings both known, strict removal (set >=20)",47.0
+pair,Haryanvi - Punjabi,"meanings both known, strict removal (set >=20)",47.0
+pair,Haryanvi - Dogri,"meanings both known, strict removal (set >=20)",45.0
+pair,Haryanvi - Marwari,"meanings both known, strict removal (set >=20)",46.0
+pair,Haryanvi - Dhundari,"meanings both known, strict removal (set >=20)",46.0
+pair,Hindi-Urdu - Dogri,"meanings both known, strict removal (set >=20)",165.0
+pair,Hindi-Urdu - Garhwali,"meanings both known, strict removal (set >=20)",94.0
+pair,Hindi-Urdu - Kumaoni,"meanings both known, strict removal (set >=20)",158.0
+pair,Hindi-Urdu - Dhundari,"meanings both known, strict removal (set >=20)",187.0
+pair,Punjabi - Lahnda,"meanings both known, strict removal (set >=20)",160.0
+pair,Punjabi - Dogri,"meanings both known, strict removal (set >=20)",164.0
+pair,Punjabi - Marwari,"meanings both known, strict removal (set >=20)",188.0
+pair,Lahnda - Dogri,"meanings both known, strict removal (set >=20)",138.0
+pair,Lahnda - Kashmiri,"meanings both known, strict removal (set >=20)",126.0
+pair,Lahnda - Marwari,"meanings both known, strict removal (set >=20)",159.0
+pair,Dogri - Kashmiri,"meanings both known, strict removal (set >=20)",125.0
+pair,Dogri - Garhwali,"meanings both known, strict removal (set >=20)",81.0
+pair,Garhwali - Kumaoni,"meanings both known, strict removal (set >=20)",90.0
+pair,Kumaoni - Nepali,"meanings both known, strict removal (set >=20)",157.0
+pair,Marwari - Dhundari,"meanings both known, strict removal (set >=20)",187.0
+pair,Marwari - Malvi,"meanings both known, strict removal (set >=20)",187.0
+pair,Dhundari - Malvi,"meanings both known, strict removal (set >=20)",187.0
+pair,Malvi - Nimadi,"meanings both known, strict removal (set >=20)",29.0
+summary,"meanings both known, strict removal (set >=20)",pair min,26.0
+summary,"meanings both known, strict removal (set >=20)",pair median,154.0
+summary,"meanings both known, strict removal (set >=20)",pairs under 50,26.0
+summary,links (set >=20),language-meaning cells,6254.0
+summary,links (set >=20),cells with a linked word,3936.0
+summary,links (set >=20),cells with all words linked,1682.0
+summary,links (set >=20),"word records (language, meaning, spelling)",20911.0
+summary,links (set >=20),word records linked,10301.0
+summary,links (set >=20),word records needing hand grouping,10610.0
+summary,links (set >=20),... of which same spelling as a linked form in that language,1992.0
+summary,links (set >=20),meanings with every cell linked,1.0
+summary,links (set >=20),meanings with >=80% of cells linked,59.0
+summary,links (set >=20),meanings with 50-80% linked,135.0
+summary,links (set >=20),meanings with under 50% linked,61.0
+summary,links (set >=20),meanings with under 25% linked,12.0
+summary,meanings in >=25 languages,count,112.0
+summary,meanings in >=25 languages,count after also removing every dropped candidate,75.0
+language,Sindhi,meanings known (set >=25),108.0
+language,Sindhi,meanings known with a Turner link (set >=25),102.0
+language,Kutchi,meanings known (set >=25),77.0
+language,Kutchi,meanings known with a Turner link (set >=25),60.0
+language,Gujarati,meanings known (set >=25),108.0
+language,Gujarati,meanings known with a Turner link (set >=25),101.0
+language,Marathi,meanings known (set >=25),112.0
+language,Marathi,meanings known with a Turner link (set >=25),102.0
+language,Konkani,meanings known (set >=25),105.0
+language,Konkani,meanings known with a Turner link (set >=25),52.0
+language,Odia,meanings known (set >=25),112.0
+language,Odia,meanings known with a Turner link (set >=25),103.0
+language,Bengali,meanings known (set >=25),112.0
+language,Bengali,meanings known with a Turner link (set >=25),103.0
+language,Assamese,meanings known (set >=25),109.0
+language,Assamese,meanings known with a Turner link (set >=25),97.0
+language,Maithili,meanings known (set >=25),112.0
+language,Maithili,meanings known with a Turner link (set >=25),79.0
+language,Magahi,meanings known (set >=25),100.0
+language,Magahi,meanings known with a Turner link (set >=25),50.0
+language,Bhojpuri,meanings known (set >=25),99.0
+language,Bhojpuri,meanings known with a Turner link (set >=25),64.0
+language,Awadhi,meanings known (set >=25),90.0
+language,Awadhi,meanings known with a Turner link (set >=25),56.0
+language,Bagheli,meanings known (set >=25),73.0
+language,Bagheli,meanings known with a Turner link (set >=25),59.0
+language,Chhattisgarhi,meanings known (set >=25),70.0
+language,Chhattisgarhi,meanings known with a Turner link (set >=25),54.0
+language,Bundeli,meanings known (set >=25),112.0
+language,Bundeli,meanings known with a Turner link (set >=25),56.0
+language,Braj,meanings known (set >=25),112.0
+language,Braj,meanings known with a Turner link (set >=25),57.0
+language,Kannauji,meanings known (set >=25),72.0
+language,Kannauji,meanings known with a Turner link (set >=25),53.0
+language,Haryanvi,meanings known (set >=25),72.0
+language,Haryanvi,meanings known with a Turner link (set >=25),55.0
+language,Hindi-Urdu,meanings known (set >=25),112.0
+language,Hindi-Urdu,meanings known with a Turner link (set >=25),108.0
+language,Punjabi,meanings known (set >=25),112.0
+language,Punjabi,meanings known with a Turner link (set >=25),107.0
+language,Lahnda,meanings known (set >=25),105.0
+language,Lahnda,meanings known with a Turner link (set >=25),98.0
+language,Dogri,meanings known (set >=25),110.0
+language,Dogri,meanings known with a Turner link (set >=25),48.0
+language,Kashmiri,meanings known (set >=25),104.0
+language,Kashmiri,meanings known with a Turner link (set >=25),90.0
+language,Garhwali,meanings known (set >=25),77.0
+language,Garhwali,meanings known with a Turner link (set >=25),57.0
+language,Kumaoni,meanings known (set >=25),108.0
+language,Kumaoni,meanings known with a Turner link (set >=25),98.0
+language,Nepali,meanings known (set >=25),110.0
+language,Nepali,meanings known with a Turner link (set >=25),97.0
+language,Marwari,meanings known (set >=25),112.0
+language,Marwari,meanings known with a Turner link (set >=25),69.0
+language,Dhundari,meanings known (set >=25),112.0
+language,Dhundari,meanings known with a Turner link (set >=25),54.0
+language,Malvi,meanings known (set >=25),112.0
+language,Malvi,meanings known with a Turner link (set >=25),57.0
+language,Nimadi,meanings known (set >=25),55.0
+language,Nimadi,meanings known with a Turner link (set >=25),54.0
+language,Sadri,meanings known (set >=25),102.0
+language,Sadri,meanings known with a Turner link (set >=25),0.0
+pair,Sindhi - Kutchi,meanings both known (set >=25),76.0
+pair,Sindhi - Gujarati,meanings both known (set >=25),104.0
+pair,Sindhi - Lahnda,meanings both known (set >=25),102.0
+pair,Sindhi - Marwari,meanings both known (set >=25),108.0
+pair,Kutchi - Gujarati,meanings both known (set >=25),75.0
+pair,Gujarati - Marathi,meanings both known (set >=25),108.0
+pair,Gujarati - Marwari,meanings both known (set >=25),108.0
+pair,Gujarati - Malvi,meanings both known (set >=25),108.0
+pair,Gujarati - Nimadi,meanings both known (set >=25),52.0
+pair,Marathi - Konkani,meanings both known (set >=25),105.0
+pair,Marathi - Bagheli,meanings both known (set >=25),73.0
+pair,Marathi - Chhattisgarhi,meanings both known (set >=25),70.0
+pair,Marathi - Nimadi,meanings both known (set >=25),55.0
+pair,Odia - Bengali,meanings both known (set >=25),112.0
+pair,Odia - Chhattisgarhi,meanings both known (set >=25),70.0
+pair,Odia - Sadri,meanings both known (set >=25),102.0
+pair,Bengali - Assamese,meanings both known (set >=25),109.0
+pair,Bengali - Maithili,meanings both known (set >=25),112.0
+pair,Bengali - Magahi,meanings both known (set >=25),100.0
+pair,Bengali - Nepali,meanings both known (set >=25),110.0
+pair,Bengali - Sadri,meanings both known (set >=25),102.0
+pair,Maithili - Magahi,meanings both known (set >=25),100.0
+pair,Maithili - Bhojpuri,meanings both known (set >=25),99.0
+pair,Maithili - Nepali,meanings both known (set >=25),110.0
+pair,Maithili - Sadri,meanings both known (set >=25),102.0
+pair,Magahi - Bhojpuri,meanings both known (set >=25),89.0
+pair,Magahi - Chhattisgarhi,meanings both known (set >=25),58.0
+pair,Magahi - Sadri,meanings both known (set >=25),100.0
+pair,Bhojpuri - Awadhi,meanings both known (set >=25),88.0
+pair,Bhojpuri - Bagheli,meanings both known (set >=25),60.0
+pair,Bhojpuri - Chhattisgarhi,meanings both known (set >=25),59.0
+pair,Bhojpuri - Bundeli,meanings both known (set >=25),99.0
+pair,Bhojpuri - Nepali,meanings both known (set >=25),99.0
+pair,Awadhi - Bundeli,meanings both known (set >=25),90.0
+pair,Awadhi - Kannauji,meanings both known (set >=25),51.0
+pair,Awadhi - Nepali,meanings both known (set >=25),90.0
+pair,Bagheli - Chhattisgarhi,meanings both known (set >=25),70.0
+pair,Bagheli - Bundeli,meanings both known (set >=25),73.0
+pair,Bagheli - Nimadi,meanings both known (set >=25),55.0
+pair,Chhattisgarhi - Sadri,meanings both known (set >=25),60.0
+pair,Bundeli - Braj,meanings both known (set >=25),112.0
+pair,Bundeli - Kannauji,meanings both known (set >=25),72.0
+pair,Bundeli - Dhundari,meanings both known (set >=25),112.0
+pair,Bundeli - Malvi,meanings both known (set >=25),112.0
+pair,Bundeli - Nimadi,meanings both known (set >=25),55.0
+pair,Braj - Kannauji,meanings both known (set >=25),72.0
+pair,Braj - Haryanvi,meanings both known (set >=25),72.0
+pair,Braj - Hindi-Urdu,meanings both known (set >=25),112.0
+pair,Braj - Dhundari,meanings both known (set >=25),112.0
+pair,Kannauji - Hindi-Urdu,meanings both known (set >=25),72.0
+pair,Kannauji - Kumaoni,meanings both known (set >=25),68.0
+pair,Kannauji - Nepali,meanings both known (set >=25),70.0
+pair,Haryanvi - Hindi-Urdu,meanings both known (set >=25),72.0
+pair,Haryanvi - Punjabi,meanings both known (set >=25),72.0
+pair,Haryanvi - Dogri,meanings both known (set >=25),72.0
+pair,Haryanvi - Marwari,meanings both known (set >=25),72.0
+pair,Haryanvi - Dhundari,meanings both known (set >=25),72.0
+pair,Hindi-Urdu - Dogri,meanings both known (set >=25),110.0
+pair,Hindi-Urdu - Garhwali,meanings both known (set >=25),77.0
+pair,Hindi-Urdu - Kumaoni,meanings both known (set >=25),108.0
+pair,Hindi-Urdu - Dhundari,meanings both known (set >=25),112.0
+pair,Punjabi - Lahnda,meanings both known (set >=25),105.0
+pair,Punjabi - Dogri,meanings both known (set >=25),110.0
+pair,Punjabi - Marwari,meanings both known (set >=25),112.0
+pair,Lahnda - Dogri,meanings both known (set >=25),103.0
+pair,Lahnda - Kashmiri,meanings both known (set >=25),97.0
+pair,Lahnda - Marwari,meanings both known (set >=25),105.0
+pair,Dogri - Kashmiri,meanings both known (set >=25),102.0
+pair,Dogri - Garhwali,meanings both known (set >=25),75.0
+pair,Garhwali - Kumaoni,meanings both known (set >=25),76.0
+pair,Kumaoni - Nepali,meanings both known (set >=25),107.0
+pair,Marwari - Dhundari,meanings both known (set >=25),112.0
+pair,Marwari - Malvi,meanings both known (set >=25),112.0
+pair,Dhundari - Malvi,meanings both known (set >=25),112.0
+pair,Malvi - Nimadi,meanings both known (set >=25),55.0
+summary,meanings both known (set >=25),pair min,51.0
+summary,meanings both known (set >=25),pair median,99.0
+summary,meanings both known (set >=25),pairs under 50,0.0
+pair,Sindhi - Kutchi,meanings both linked (set >=25),57.0
+pair,Sindhi - Gujarati,meanings both linked (set >=25),96.0
+pair,Sindhi - Lahnda,meanings both linked (set >=25),93.0
+pair,Sindhi - Marwari,meanings both linked (set >=25),62.0
+pair,Kutchi - Gujarati,meanings both linked (set >=25),57.0
+pair,Gujarati - Marathi,meanings both linked (set >=25),95.0
+pair,Gujarati - Marwari,meanings both linked (set >=25),62.0
+pair,Gujarati - Malvi,meanings both linked (set >=25),51.0
+pair,Gujarati - Nimadi,meanings both linked (set >=25),49.0
+pair,Marathi - Konkani,meanings both linked (set >=25),51.0
+pair,Marathi - Bagheli,meanings both linked (set >=25),56.0
+pair,Marathi - Chhattisgarhi,meanings both linked (set >=25),52.0
+pair,Marathi - Nimadi,meanings both linked (set >=25),51.0
+pair,Odia - Bengali,meanings both linked (set >=25),99.0
+pair,Odia - Chhattisgarhi,meanings both linked (set >=25),53.0
+pair,Odia - Sadri,meanings both linked (set >=25),0.0
+pair,Bengali - Assamese,meanings both linked (set >=25),92.0
+pair,Bengali - Maithili,meanings both linked (set >=25),78.0
+pair,Bengali - Magahi,meanings both linked (set >=25),49.0
+pair,Bengali - Nepali,meanings both linked (set >=25),92.0
+pair,Bengali - Sadri,meanings both linked (set >=25),0.0
+pair,Maithili - Magahi,meanings both linked (set >=25),39.0
+pair,Maithili - Bhojpuri,meanings both linked (set >=25),54.0
+pair,Maithili - Nepali,meanings both linked (set >=25),74.0
+pair,Maithili - Sadri,meanings both linked (set >=25),0.0
+pair,Magahi - Bhojpuri,meanings both linked (set >=25),29.0
+pair,Magahi - Chhattisgarhi,meanings both linked (set >=25),45.0
+pair,Magahi - Sadri,meanings both linked (set >=25),0.0
+pair,Bhojpuri - Awadhi,meanings both linked (set >=25),41.0
+pair,Bhojpuri - Bagheli,meanings both linked (set >=25),32.0
+pair,Bhojpuri - Chhattisgarhi,meanings both linked (set >=25),29.0
+pair,Bhojpuri - Bundeli,meanings both linked (set >=25),29.0
+pair,Bhojpuri - Nepali,meanings both linked (set >=25),61.0
+pair,Awadhi - Bundeli,meanings both linked (set >=25),27.0
+pair,Awadhi - Kannauji,meanings both linked (set >=25),27.0
+pair,Awadhi - Nepali,meanings both linked (set >=25),53.0
+pair,Bagheli - Chhattisgarhi,meanings both linked (set >=25),54.0
+pair,Bagheli - Bundeli,meanings both linked (set >=25),56.0
+pair,Bagheli - Nimadi,meanings both linked (set >=25),54.0
+pair,Chhattisgarhi - Sadri,meanings both linked (set >=25),0.0
+pair,Bundeli - Braj,meanings both linked (set >=25),53.0
+pair,Bundeli - Kannauji,meanings both linked (set >=25),53.0
+pair,Bundeli - Dhundari,meanings both linked (set >=25),54.0
+pair,Bundeli - Malvi,meanings both linked (set >=25),56.0
+pair,Bundeli - Nimadi,meanings both linked (set >=25),53.0
+pair,Braj - Kannauji,meanings both linked (set >=25),51.0
+pair,Braj - Haryanvi,meanings both linked (set >=25),51.0
+pair,Braj - Hindi-Urdu,meanings both linked (set >=25),57.0
+pair,Braj - Dhundari,meanings both linked (set >=25),51.0
+pair,Kannauji - Hindi-Urdu,meanings both linked (set >=25),53.0
+pair,Kannauji - Kumaoni,meanings both linked (set >=25),46.0
+pair,Kannauji - Nepali,meanings both linked (set >=25),47.0
+pair,Haryanvi - Hindi-Urdu,meanings both linked (set >=25),55.0
+pair,Haryanvi - Punjabi,meanings both linked (set >=25),53.0
+pair,Haryanvi - Dogri,meanings both linked (set >=25),44.0
+pair,Haryanvi - Marwari,meanings both linked (set >=25),53.0
+pair,Haryanvi - Dhundari,meanings both linked (set >=25),51.0
+pair,Hindi-Urdu - Dogri,meanings both linked (set >=25),48.0
+pair,Hindi-Urdu - Garhwali,meanings both linked (set >=25),56.0
+pair,Hindi-Urdu - Kumaoni,meanings both linked (set >=25),97.0
+pair,Hindi-Urdu - Dhundari,meanings both linked (set >=25),54.0
+pair,Punjabi - Lahnda,meanings both linked (set >=25),95.0
+pair,Punjabi - Dogri,meanings both linked (set >=25),46.0
+pair,Punjabi - Marwari,meanings both linked (set >=25),67.0
+pair,Lahnda - Dogri,meanings both linked (set >=25),42.0
+pair,Lahnda - Kashmiri,meanings both linked (set >=25),84.0
+pair,Lahnda - Marwari,meanings both linked (set >=25),60.0
+pair,Dogri - Kashmiri,meanings both linked (set >=25),37.0
+pair,Dogri - Garhwali,meanings both linked (set >=25),23.0
+pair,Garhwali - Kumaoni,meanings both linked (set >=25),54.0
+pair,Kumaoni - Nepali,meanings both linked (set >=25),93.0
+pair,Marwari - Dhundari,meanings both linked (set >=25),54.0
+pair,Marwari - Malvi,meanings both linked (set >=25),57.0
+pair,Dhundari - Malvi,meanings both linked (set >=25),54.0
+pair,Malvi - Nimadi,meanings both linked (set >=25),54.0
+summary,meanings both linked (set >=25),pair min,0.0
+summary,meanings both linked (set >=25),pair median,53.0
+summary,meanings both linked (set >=25),pairs under 50,24.0
+pair,Sindhi - Kutchi,"meanings both known, strict removal (set >=25)",58.0
+pair,Sindhi - Gujarati,"meanings both known, strict removal (set >=25)",74.0
+pair,Sindhi - Lahnda,"meanings both known, strict removal (set >=25)",75.0
+pair,Sindhi - Marwari,"meanings both known, strict removal (set >=25)",75.0
+pair,Kutchi - Gujarati,"meanings both known, strict removal (set >=25)",57.0
+pair,Gujarati - Marathi,"meanings both known, strict removal (set >=25)",74.0
+pair,Gujarati - Marwari,"meanings both known, strict removal (set >=25)",74.0
+pair,Gujarati - Malvi,"meanings both known, strict removal (set >=25)",74.0
+pair,Gujarati - Nimadi,"meanings both known, strict removal (set >=25)",25.0
+pair,Marathi - Konkani,"meanings both known, strict removal (set >=25)",71.0
+pair,Marathi - Bagheli,"meanings both known, strict removal (set >=25)",41.0
+pair,Marathi - Chhattisgarhi,"meanings both known, strict removal (set >=25)",41.0
+pair,Marathi - Nimadi,"meanings both known, strict removal (set >=25)",25.0
+pair,Odia - Bengali,"meanings both known, strict removal (set >=25)",75.0
+pair,Odia - Chhattisgarhi,"meanings both known, strict removal (set >=25)",41.0
+pair,Odia - Sadri,"meanings both known, strict removal (set >=25)",65.0
+pair,Bengali - Assamese,"meanings both known, strict removal (set >=25)",74.0
+pair,Bengali - Maithili,"meanings both known, strict removal (set >=25)",75.0
+pair,Bengali - Magahi,"meanings both known, strict removal (set >=25)",64.0
+pair,Bengali - Nepali,"meanings both known, strict removal (set >=25)",74.0
+pair,Bengali - Sadri,"meanings both known, strict removal (set >=25)",65.0
+pair,Maithili - Magahi,"meanings both known, strict removal (set >=25)",64.0
+pair,Maithili - Bhojpuri,"meanings both known, strict removal (set >=25)",72.0
+pair,Maithili - Nepali,"meanings both known, strict removal (set >=25)",74.0
+pair,Maithili - Sadri,"meanings both known, strict removal (set >=25)",65.0
+pair,Magahi - Bhojpuri,"meanings both known, strict removal (set >=25)",62.0
+pair,Magahi - Chhattisgarhi,"meanings both known, strict removal (set >=25)",30.0
+pair,Magahi - Sadri,"meanings both known, strict removal (set >=25)",64.0
+pair,Bhojpuri - Awadhi,"meanings both known, strict removal (set >=25)",69.0
+pair,Bhojpuri - Bagheli,"meanings both known, strict removal (set >=25)",38.0
+pair,Bhojpuri - Chhattisgarhi,"meanings both known, strict removal (set >=25)",38.0
+pair,Bhojpuri - Bundeli,"meanings both known, strict removal (set >=25)",72.0
+pair,Bhojpuri - Nepali,"meanings both known, strict removal (set >=25)",72.0
+pair,Awadhi - Bundeli,"meanings both known, strict removal (set >=25)",69.0
+pair,Awadhi - Kannauji,"meanings both known, strict removal (set >=25)",35.0
+pair,Awadhi - Nepali,"meanings both known, strict removal (set >=25)",69.0
+pair,Bagheli - Chhattisgarhi,"meanings both known, strict removal (set >=25)",41.0
+pair,Bagheli - Bundeli,"meanings both known, strict removal (set >=25)",41.0
+pair,Bagheli - Nimadi,"meanings both known, strict removal (set >=25)",25.0
+pair,Chhattisgarhi - Sadri,"meanings both known, strict removal (set >=25)",31.0
+pair,Bundeli - Braj,"meanings both known, strict removal (set >=25)",75.0
+pair,Bundeli - Kannauji,"meanings both known, strict removal (set >=25)",41.0
+pair,Bundeli - Dhundari,"meanings both known, strict removal (set >=25)",75.0
+pair,Bundeli - Malvi,"meanings both known, strict removal (set >=25)",75.0
+pair,Bundeli - Nimadi,"meanings both known, strict removal (set >=25)",25.0
+pair,Braj - Kannauji,"meanings both known, strict removal (set >=25)",41.0
+pair,Braj - Haryanvi,"meanings both known, strict removal (set >=25)",41.0
+pair,Braj - Hindi-Urdu,"meanings both known, strict removal (set >=25)",75.0
+pair,Braj - Dhundari,"meanings both known, strict removal (set >=25)",75.0
+pair,Kannauji - Hindi-Urdu,"meanings both known, strict removal (set >=25)",41.0
+pair,Kannauji - Kumaoni,"meanings both known, strict removal (set >=25)",41.0
+pair,Kannauji - Nepali,"meanings both known, strict removal (set >=25)",40.0
+pair,Haryanvi - Hindi-Urdu,"meanings both known, strict removal (set >=25)",41.0
+pair,Haryanvi - Punjabi,"meanings both known, strict removal (set >=25)",41.0
+pair,Haryanvi - Dogri,"meanings both known, strict removal (set >=25)",41.0
+pair,Haryanvi - Marwari,"meanings both known, strict removal (set >=25)",41.0
+pair,Haryanvi - Dhundari,"meanings both known, strict removal (set >=25)",41.0
+pair,Hindi-Urdu - Dogri,"meanings both known, strict removal (set >=25)",73.0
+pair,Hindi-Urdu - Garhwali,"meanings both known, strict removal (set >=25)",60.0
+pair,Hindi-Urdu - Kumaoni,"meanings both known, strict removal (set >=25)",75.0
+pair,Hindi-Urdu - Dhundari,"meanings both known, strict removal (set >=25)",75.0
+pair,Punjabi - Lahnda,"meanings both known, strict removal (set >=25)",75.0
+pair,Punjabi - Dogri,"meanings both known, strict removal (set >=25)",73.0
+pair,Punjabi - Marwari,"meanings both known, strict removal (set >=25)",75.0
+pair,Lahnda - Dogri,"meanings both known, strict removal (set >=25)",73.0
+pair,Lahnda - Kashmiri,"meanings both known, strict removal (set >=25)",71.0
+pair,Lahnda - Marwari,"meanings both known, strict removal (set >=25)",75.0
+pair,Dogri - Kashmiri,"meanings both known, strict removal (set >=25)",69.0
+pair,Dogri - Garhwali,"meanings both known, strict removal (set >=25)",58.0
+pair,Garhwali - Kumaoni,"meanings both known, strict removal (set >=25)",60.0
+pair,Kumaoni - Nepali,"meanings both known, strict removal (set >=25)",74.0
+pair,Marwari - Dhundari,"meanings both known, strict removal (set >=25)",75.0
+pair,Marwari - Malvi,"meanings both known, strict removal (set >=25)",75.0
+pair,Dhundari - Malvi,"meanings both known, strict removal (set >=25)",75.0
+pair,Malvi - Nimadi,"meanings both known, strict removal (set >=25)",25.0
+summary,"meanings both known, strict removal (set >=25)",pair min,25.0
+summary,"meanings both known, strict removal (set >=25)",pair median,65.0
+summary,"meanings both known, strict removal (set >=25)",pairs under 50,26.0
+summary,links (set >=25),language-meaning cells,3086.0
+summary,links (set >=25),cells with a linked word,2240.0
+summary,links (set >=25),cells with all words linked,893.0
+summary,links (set >=25),"word records (language, meaning, spelling)",12049.0
+summary,links (set >=25),word records linked,6392.0
+summary,links (set >=25),word records needing hand grouping,5657.0
+summary,links (set >=25),... of which same spelling as a linked form in that language,1287.0
+summary,links (set >=25),meanings with every cell linked,0.0
+summary,links (set >=25),meanings with >=80% of cells linked,49.0
+summary,links (set >=25),meanings with 50-80% linked,51.0
+summary,links (set >=25),meanings with under 50% linked,12.0
+summary,links (set >=25),meanings with under 25% linked,4.0
+summary,descent sets in >=15 languages,headword gloss and under 25% of languages touch a test meaning,159.0
+language,Sindhi,descent sets present (set >=15),145.0
+language,Sindhi,"descent sets known, present or replaced (set >=15)",151.0
+language,Kutchi,descent sets present (set >=15),72.0
+language,Kutchi,"descent sets known, present or replaced (set >=15)",86.0
+language,Gujarati,descent sets present (set >=15),154.0
+language,Gujarati,"descent sets known, present or replaced (set >=15)",158.0
+language,Marathi,descent sets present (set >=15),152.0
+language,Marathi,"descent sets known, present or replaced (set >=15)",156.0
+language,Konkani,descent sets present (set >=15),93.0
+language,Konkani,"descent sets known, present or replaced (set >=15)",105.0
+language,Odia,descent sets present (set >=15),151.0
+language,Odia,"descent sets known, present or replaced (set >=15)",156.0
+language,Bengali,descent sets present (set >=15),147.0
+language,Bengali,"descent sets known, present or replaced (set >=15)",154.0
+language,Assamese,descent sets present (set >=15),143.0
+language,Assamese,"descent sets known, present or replaced (set >=15)",153.0
+language,Maithili,descent sets present (set >=15),128.0
+language,Maithili,"descent sets known, present or replaced (set >=15)",137.0
+language,Magahi,descent sets present (set >=15),40.0
+language,Magahi,"descent sets known, present or replaced (set >=15)",49.0
+language,Bhojpuri,descent sets present (set >=15),102.0
+language,Bhojpuri,"descent sets known, present or replaced (set >=15)",114.0
+language,Awadhi,descent sets present (set >=15),100.0
+language,Awadhi,"descent sets known, present or replaced (set >=15)",107.0
+language,Bagheli,descent sets present (set >=15),54.0
+language,Bagheli,"descent sets known, present or replaced (set >=15)",57.0
+language,Chhattisgarhi,descent sets present (set >=15),48.0
+language,Chhattisgarhi,"descent sets known, present or replaced (set >=15)",55.0
+language,Bundeli,descent sets present (set >=15),51.0
+language,Bundeli,"descent sets known, present or replaced (set >=15)",54.0
+language,Braj,descent sets present (set >=15),49.0
+language,Braj,"descent sets known, present or replaced (set >=15)",57.0
+language,Kannauji,descent sets present (set >=15),41.0
+language,Kannauji,"descent sets known, present or replaced (set >=15)",46.0
+language,Haryanvi,descent sets present (set >=15),47.0
+language,Haryanvi,"descent sets known, present or replaced (set >=15)",53.0
+language,Hindi-Urdu,descent sets present (set >=15),158.0
+language,Hindi-Urdu,"descent sets known, present or replaced (set >=15)",158.0
+language,Punjabi,descent sets present (set >=15),157.0
+language,Punjabi,"descent sets known, present or replaced (set >=15)",159.0
+language,Lahnda,descent sets present (set >=15),140.0
+language,Lahnda,"descent sets known, present or replaced (set >=15)",148.0
+language,Dogri,descent sets present (set >=15),34.0
+language,Dogri,"descent sets known, present or replaced (set >=15)",46.0
+language,Kashmiri,descent sets present (set >=15),120.0
+language,Kashmiri,"descent sets known, present or replaced (set >=15)",136.0
+language,Garhwali,descent sets present (set >=15),95.0
+language,Garhwali,"descent sets known, present or replaced (set >=15)",107.0
+language,Kumaoni,descent sets present (set >=15),144.0
+language,Kumaoni,"descent sets known, present or replaced (set >=15)",149.0
+language,Nepali,descent sets present (set >=15),153.0
+language,Nepali,"descent sets known, present or replaced (set >=15)",158.0
+language,Marwari,descent sets present (set >=15),67.0
+language,Marwari,"descent sets known, present or replaced (set >=15)",77.0
+language,Dhundari,descent sets present (set >=15),41.0
+language,Dhundari,"descent sets known, present or replaced (set >=15)",46.0
+language,Malvi,descent sets present (set >=15),53.0
+language,Malvi,"descent sets known, present or replaced (set >=15)",57.0
+language,Nimadi,descent sets present (set >=15),45.0
+language,Nimadi,"descent sets known, present or replaced (set >=15)",53.0
+language,Sadri,descent sets present (set >=15),0.0
+language,Sadri,"descent sets known, present or replaced (set >=15)",0.0
+pair,Sindhi - Kutchi,descent sets both known (set >=15),83.0
+pair,Sindhi - Gujarati,descent sets both known (set >=15),151.0
+pair,Sindhi - Lahnda,descent sets both known (set >=15),142.0
+pair,Sindhi - Marwari,descent sets both known (set >=15),71.0
+pair,Kutchi - Gujarati,descent sets both known (set >=15),86.0
+pair,Gujarati - Marathi,descent sets both known (set >=15),155.0
+pair,Gujarati - Marwari,descent sets both known (set >=15),76.0
+pair,Gujarati - Malvi,descent sets both known (set >=15),56.0
+pair,Gujarati - Nimadi,descent sets both known (set >=15),52.0
+pair,Marathi - Konkani,descent sets both known (set >=15),105.0
+pair,Marathi - Bagheli,descent sets both known (set >=15),56.0
+pair,Marathi - Chhattisgarhi,descent sets both known (set >=15),54.0
+pair,Marathi - Nimadi,descent sets both known (set >=15),52.0
+pair,Odia - Bengali,descent sets both known (set >=15),152.0
+pair,Odia - Chhattisgarhi,descent sets both known (set >=15),55.0
+pair,Odia - Sadri,descent sets both known (set >=15),0.0
+pair,Bengali - Assamese,descent sets both known (set >=15),150.0
+pair,Bengali - Maithili,descent sets both known (set >=15),134.0
+pair,Bengali - Magahi,descent sets both known (set >=15),48.0
+pair,Bengali - Nepali,descent sets both known (set >=15),153.0
+pair,Bengali - Sadri,descent sets both known (set >=15),0.0
+pair,Maithili - Magahi,descent sets both known (set >=15),43.0
+pair,Maithili - Bhojpuri,descent sets both known (set >=15),99.0
+pair,Maithili - Nepali,descent sets both known (set >=15),137.0
+pair,Maithili - Sadri,descent sets both known (set >=15),0.0
+pair,Magahi - Bhojpuri,descent sets both known (set >=15),37.0
+pair,Magahi - Chhattisgarhi,descent sets both known (set >=15),42.0
+pair,Magahi - Sadri,descent sets both known (set >=15),0.0
+pair,Bhojpuri - Awadhi,descent sets both known (set >=15),87.0
+pair,Bhojpuri - Bagheli,descent sets both known (set >=15),40.0
+pair,Bhojpuri - Chhattisgarhi,descent sets both known (set >=15),39.0
+pair,Bhojpuri - Bundeli,descent sets both known (set >=15),36.0
+pair,Bhojpuri - Nepali,descent sets both known (set >=15),114.0
+pair,Awadhi - Bundeli,descent sets both known (set >=15),31.0
+pair,Awadhi - Kannauji,descent sets both known (set >=15),28.0
+pair,Awadhi - Nepali,descent sets both known (set >=15),107.0
+pair,Bagheli - Chhattisgarhi,descent sets both known (set >=15),48.0
+pair,Bagheli - Bundeli,descent sets both known (set >=15),50.0
+pair,Bagheli - Nimadi,descent sets both known (set >=15),52.0
+pair,Chhattisgarhi - Sadri,descent sets both known (set >=15),0.0
+pair,Bundeli - Braj,descent sets both known (set >=15),48.0
+pair,Bundeli - Kannauji,descent sets both known (set >=15),46.0
+pair,Bundeli - Dhundari,descent sets both known (set >=15),45.0
+pair,Bundeli - Malvi,descent sets both known (set >=15),50.0
+pair,Bundeli - Nimadi,descent sets both known (set >=15),47.0
+pair,Braj - Kannauji,descent sets both known (set >=15),44.0
+pair,Braj - Haryanvi,descent sets both known (set >=15),46.0
+pair,Braj - Hindi-Urdu,descent sets both known (set >=15),57.0
+pair,Braj - Dhundari,descent sets both known (set >=15),43.0
+pair,Kannauji - Hindi-Urdu,descent sets both known (set >=15),45.0
+pair,Kannauji - Kumaoni,descent sets both known (set >=15),43.0
+pair,Kannauji - Nepali,descent sets both known (set >=15),45.0
+pair,Haryanvi - Hindi-Urdu,descent sets both known (set >=15),53.0
+pair,Haryanvi - Punjabi,descent sets both known (set >=15),53.0
+pair,Haryanvi - Dogri,descent sets both known (set >=15),39.0
+pair,Haryanvi - Marwari,descent sets both known (set >=15),47.0
+pair,Haryanvi - Dhundari,descent sets both known (set >=15),43.0
+pair,Hindi-Urdu - Dogri,descent sets both known (set >=15),46.0
+pair,Hindi-Urdu - Garhwali,descent sets both known (set >=15),107.0
+pair,Hindi-Urdu - Kumaoni,descent sets both known (set >=15),148.0
+pair,Hindi-Urdu - Dhundari,descent sets both known (set >=15),45.0
+pair,Punjabi - Lahnda,descent sets both known (set >=15),148.0
+pair,Punjabi - Dogri,descent sets both known (set >=15),46.0
+pair,Punjabi - Marwari,descent sets both known (set >=15),77.0
+pair,Lahnda - Dogri,descent sets both known (set >=15),45.0
+pair,Lahnda - Kashmiri,descent sets both known (set >=15),129.0
+pair,Lahnda - Marwari,descent sets both known (set >=15),73.0
+pair,Dogri - Kashmiri,descent sets both known (set >=15),39.0
+pair,Dogri - Garhwali,descent sets both known (set >=15),32.0
+pair,Garhwali - Kumaoni,descent sets both known (set >=15),104.0
+pair,Kumaoni - Nepali,descent sets both known (set >=15),149.0
+pair,Marwari - Dhundari,descent sets both known (set >=15),45.0
+pair,Marwari - Malvi,descent sets both known (set >=15),51.0
+pair,Dhundari - Malvi,descent sets both known (set >=15),45.0
+pair,Malvi - Nimadi,descent sets both known (set >=15),53.0
+summary,descent sets both known (set >=15),pair min,0.0
+summary,descent sets both known (set >=15),pair median,50.0
+summary,descent sets both known (set >=15),pairs under 50,36.0
+summary,descent sets (>=15),sets where 3 or more languages have another word instead (can tell languages apart),23.0
+summary,descent sets (>=15),rank correlation of sets present with all forms,0.78
+summary,descent sets (>=15),rank correlation of sets present with linked forms,0.83
+summary,descent sets in >=20 languages,headword gloss and under 25% of languages touch a test meaning,40.0
+language,Sindhi,descent sets present (set >=20),34.0
+language,Sindhi,"descent sets known, present or replaced (set >=20)",36.0
+language,Kutchi,descent sets present (set >=20),18.0
+language,Kutchi,"descent sets known, present or replaced (set >=20)",21.0
+language,Gujarati,descent sets present (set >=20),38.0
+language,Gujarati,"descent sets known, present or replaced (set >=20)",39.0
+language,Marathi,descent sets present (set >=20),38.0
+language,Marathi,"descent sets known, present or replaced (set >=20)",39.0
+language,Konkani,descent sets present (set >=20),25.0
+language,Konkani,"descent sets known, present or replaced (set >=20)",27.0
+language,Odia,descent sets present (set >=20),40.0
+language,Odia,"descent sets known, present or replaced (set >=20)",40.0
+language,Bengali,descent sets present (set >=20),39.0
+language,Bengali,"descent sets known, present or replaced (set >=20)",40.0
+language,Assamese,descent sets present (set >=20),35.0
+language,Assamese,"descent sets known, present or replaced (set >=20)",39.0
+language,Maithili,descent sets present (set >=20),34.0
+language,Maithili,"descent sets known, present or replaced (set >=20)",37.0
+language,Magahi,descent sets present (set >=20),31.0
+language,Magahi,"descent sets known, present or replaced (set >=20)",36.0
+language,Bhojpuri,descent sets present (set >=20),26.0
+language,Bhojpuri,"descent sets known, present or replaced (set >=20)",31.0
+language,Awadhi,descent sets present (set >=20),26.0
+language,Awadhi,"descent sets known, present or replaced (set >=20)",27.0
+language,Bagheli,descent sets present (set >=20),39.0
+language,Bagheli,"descent sets known, present or replaced (set >=20)",39.0
+language,Chhattisgarhi,descent sets present (set >=20),34.0
+language,Chhattisgarhi,"descent sets known, present or replaced (set >=20)",37.0
+language,Bundeli,descent sets present (set >=20),37.0
+language,Bundeli,"descent sets known, present or replaced (set >=20)",38.0
+language,Braj,descent sets present (set >=20),35.0
+language,Braj,"descent sets known, present or replaced (set >=20)",36.0
+language,Kannauji,descent sets present (set >=20),33.0
+language,Kannauji,"descent sets known, present or replaced (set >=20)",34.0
+language,Haryanvi,descent sets present (set >=20),37.0
+language,Haryanvi,"descent sets known, present or replaced (set >=20)",39.0
+language,Hindi-Urdu,descent sets present (set >=20),40.0
+language,Hindi-Urdu,"descent sets known, present or replaced (set >=20)",40.0
+language,Punjabi,descent sets present (set >=20),39.0
+language,Punjabi,"descent sets known, present or replaced (set >=20)",40.0
+language,Lahnda,descent sets present (set >=20),36.0
+language,Lahnda,"descent sets known, present or replaced (set >=20)",39.0
+language,Dogri,descent sets present (set >=20),25.0
+language,Dogri,"descent sets known, present or replaced (set >=20)",31.0
+language,Kashmiri,descent sets present (set >=20),28.0
+language,Kashmiri,"descent sets known, present or replaced (set >=20)",34.0
+language,Garhwali,descent sets present (set >=20),22.0
+language,Garhwali,"descent sets known, present or replaced (set >=20)",26.0
+language,Kumaoni,descent sets present (set >=20),37.0
+language,Kumaoni,"descent sets known, present or replaced (set >=20)",37.0
+language,Nepali,descent sets present (set >=20),39.0
+language,Nepali,"descent sets known, present or replaced (set >=20)",40.0
+language,Marwari,descent sets present (set >=20),37.0
+language,Marwari,"descent sets known, present or replaced (set >=20)",38.0
+language,Dhundari,descent sets present (set >=20),33.0
+language,Dhundari,"descent sets known, present or replaced (set >=20)",35.0
+language,Malvi,descent sets present (set >=20),38.0
+language,Malvi,"descent sets known, present or replaced (set >=20)",38.0
+language,Nimadi,descent sets present (set >=20),36.0
+language,Nimadi,"descent sets known, present or replaced (set >=20)",37.0
+language,Sadri,descent sets present (set >=20),0.0
+language,Sadri,"descent sets known, present or replaced (set >=20)",0.0
+pair,Sindhi - Kutchi,descent sets both known (set >=20),21.0
+pair,Sindhi - Gujarati,descent sets both known (set >=20),36.0
+pair,Sindhi - Lahnda,descent sets both known (set >=20),36.0
+pair,Sindhi - Marwari,descent sets both known (set >=20),34.0
+pair,Kutchi - Gujarati,descent sets both known (set >=20),21.0
+pair,Gujarati - Marathi,descent sets both known (set >=20),38.0
+pair,Gujarati - Marwari,descent sets both known (set >=20),37.0
+pair,Gujarati - Malvi,descent sets both known (set >=20),37.0
+pair,Gujarati - Nimadi,descent sets both known (set >=20),36.0
+pair,Marathi - Konkani,descent sets both known (set >=20),27.0
+pair,Marathi - Bagheli,descent sets both known (set >=20),38.0
+pair,Marathi - Chhattisgarhi,descent sets both known (set >=20),36.0
+pair,Marathi - Nimadi,descent sets both known (set >=20),36.0
+pair,Odia - Bengali,descent sets both known (set >=20),40.0
+pair,Odia - Chhattisgarhi,descent sets both known (set >=20),37.0
+pair,Odia - Sadri,descent sets both known (set >=20),0.0
+pair,Bengali - Assamese,descent sets both known (set >=20),39.0
+pair,Bengali - Maithili,descent sets both known (set >=20),37.0
+pair,Bengali - Magahi,descent sets both known (set >=20),36.0
+pair,Bengali - Nepali,descent sets both known (set >=20),40.0
+pair,Bengali - Sadri,descent sets both known (set >=20),0.0
+pair,Maithili - Magahi,descent sets both known (set >=20),33.0
+pair,Maithili - Bhojpuri,descent sets both known (set >=20),29.0
+pair,Maithili - Nepali,descent sets both known (set >=20),37.0
+pair,Maithili - Sadri,descent sets both known (set >=20),0.0
+pair,Magahi - Bhojpuri,descent sets both known (set >=20),29.0
+pair,Magahi - Chhattisgarhi,descent sets both known (set >=20),33.0
+pair,Magahi - Sadri,descent sets both known (set >=20),0.0
+pair,Bhojpuri - Awadhi,descent sets both known (set >=20),22.0
+pair,Bhojpuri - Bagheli,descent sets both known (set >=20),30.0
+pair,Bhojpuri - Chhattisgarhi,descent sets both known (set >=20),29.0
+pair,Bhojpuri - Bundeli,descent sets both known (set >=20),30.0
+pair,Bhojpuri - Nepali,descent sets both known (set >=20),31.0
+pair,Awadhi - Bundeli,descent sets both known (set >=20),25.0
+pair,Awadhi - Kannauji,descent sets both known (set >=20),22.0
+pair,Awadhi - Nepali,descent sets both known (set >=20),27.0
+pair,Bagheli - Chhattisgarhi,descent sets both known (set >=20),36.0
+pair,Bagheli - Bundeli,descent sets both known (set >=20),37.0
+pair,Bagheli - Nimadi,descent sets both known (set >=20),37.0
+pair,Chhattisgarhi - Sadri,descent sets both known (set >=20),0.0
+pair,Bundeli - Braj,descent sets both known (set >=20),36.0
+pair,Bundeli - Kannauji,descent sets both known (set >=20),34.0
+pair,Bundeli - Dhundari,descent sets both known (set >=20),35.0
+pair,Bundeli - Malvi,descent sets both known (set >=20),36.0
+pair,Bundeli - Nimadi,descent sets both known (set >=20),35.0
+pair,Braj - Kannauji,descent sets both known (set >=20),33.0
+pair,Braj - Haryanvi,descent sets both known (set >=20),36.0
+pair,Braj - Hindi-Urdu,descent sets both known (set >=20),36.0
+pair,Braj - Dhundari,descent sets both known (set >=20),34.0
+pair,Kannauji - Hindi-Urdu,descent sets both known (set >=20),34.0
+pair,Kannauji - Kumaoni,descent sets both known (set >=20),32.0
+pair,Kannauji - Nepali,descent sets both known (set >=20),34.0
+pair,Haryanvi - Hindi-Urdu,descent sets both known (set >=20),39.0
+pair,Haryanvi - Punjabi,descent sets both known (set >=20),39.0
+pair,Haryanvi - Dogri,descent sets both known (set >=20),31.0
+pair,Haryanvi - Marwari,descent sets both known (set >=20),37.0
+pair,Haryanvi - Dhundari,descent sets both known (set >=20),35.0
+pair,Hindi-Urdu - Dogri,descent sets both known (set >=20),31.0
+pair,Hindi-Urdu - Garhwali,descent sets both known (set >=20),26.0
+pair,Hindi-Urdu - Kumaoni,descent sets both known (set >=20),37.0
+pair,Hindi-Urdu - Dhundari,descent sets both known (set >=20),35.0
+pair,Punjabi - Lahnda,descent sets both known (set >=20),39.0
+pair,Punjabi - Dogri,descent sets both known (set >=20),31.0
+pair,Punjabi - Marwari,descent sets both known (set >=20),38.0
+pair,Lahnda - Dogri,descent sets both known (set >=20),31.0
+pair,Lahnda - Kashmiri,descent sets both known (set >=20),33.0
+pair,Lahnda - Marwari,descent sets both known (set >=20),37.0
+pair,Dogri - Kashmiri,descent sets both known (set >=20),26.0
+pair,Dogri - Garhwali,descent sets both known (set >=20),20.0
+pair,Garhwali - Kumaoni,descent sets both known (set >=20),26.0
+pair,Kumaoni - Nepali,descent sets both known (set >=20),37.0
+pair,Marwari - Dhundari,descent sets both known (set >=20),35.0
+pair,Marwari - Malvi,descent sets both known (set >=20),37.0
+pair,Dhundari - Malvi,descent sets both known (set >=20),35.0
+pair,Malvi - Nimadi,descent sets both known (set >=20),37.0
+summary,descent sets both known (set >=20),pair min,0.0
+summary,descent sets both known (set >=20),pair median,35.0
+summary,descent sets both known (set >=20),pairs under 50,75.0
+summary,descent sets (>=20),sets where 3 or more languages have another word instead (can tell languages apart),10.0
+summary,descent sets (>=20),rank correlation of sets present with all forms,0.69
+summary,descent sets (>=20),rank correlation of sets present with linked forms,0.73
+summary,descent sets in >=25 languages,headword gloss and under 25% of languages touch a test meaning,23.0
+language,Sindhi,descent sets present (set >=25),23.0
+language,Sindhi,"descent sets known, present or replaced (set >=25)",23.0
+language,Kutchi,descent sets present (set >=25),12.0
+language,Kutchi,"descent sets known, present or replaced (set >=25)",14.0
+language,Gujarati,descent sets present (set >=25),23.0
+language,Gujarati,"descent sets known, present or replaced (set >=25)",23.0
+language,Marathi,descent sets present (set >=25),23.0
+language,Marathi,"descent sets known, present or replaced (set >=25)",23.0
+language,Konkani,descent sets present (set >=25),18.0
+language,Konkani,"descent sets known, present or replaced (set >=25)",18.0
+language,Odia,descent sets present (set >=25),23.0
+language,Odia,"descent sets known, present or replaced (set >=25)",23.0
+language,Bengali,descent sets present (set >=25),23.0
+language,Bengali,"descent sets known, present or replaced (set >=25)",23.0
+language,Assamese,descent sets present (set >=25),22.0
+language,Assamese,"descent sets known, present or replaced (set >=25)",23.0
+language,Maithili,descent sets present (set >=25),22.0
+language,Maithili,"descent sets known, present or replaced (set >=25)",23.0
+language,Magahi,descent sets present (set >=25),19.0
+language,Magahi,"descent sets known, present or replaced (set >=25)",20.0
+language,Bhojpuri,descent sets present (set >=25),18.0
+language,Bhojpuri,"descent sets known, present or replaced (set >=25)",20.0
+language,Awadhi,descent sets present (set >=25),19.0
+language,Awadhi,"descent sets known, present or replaced (set >=25)",20.0
+language,Bagheli,descent sets present (set >=25),23.0
+language,Bagheli,"descent sets known, present or replaced (set >=25)",23.0
+language,Chhattisgarhi,descent sets present (set >=25),23.0
+language,Chhattisgarhi,"descent sets known, present or replaced (set >=25)",23.0
+language,Bundeli,descent sets present (set >=25),23.0
+language,Bundeli,"descent sets known, present or replaced (set >=25)",23.0
+language,Braj,descent sets present (set >=25),22.0
+language,Braj,"descent sets known, present or replaced (set >=25)",22.0
+language,Kannauji,descent sets present (set >=25),21.0
+language,Kannauji,"descent sets known, present or replaced (set >=25)",21.0
+language,Haryanvi,descent sets present (set >=25),23.0
+language,Haryanvi,"descent sets known, present or replaced (set >=25)",23.0
+language,Hindi-Urdu,descent sets present (set >=25),23.0
+language,Hindi-Urdu,"descent sets known, present or replaced (set >=25)",23.0
+language,Punjabi,descent sets present (set >=25),22.0
+language,Punjabi,"descent sets known, present or replaced (set >=25)",23.0
+language,Lahnda,descent sets present (set >=25),22.0
+language,Lahnda,"descent sets known, present or replaced (set >=25)",23.0
+language,Dogri,descent sets present (set >=25),18.0
+language,Dogri,"descent sets known, present or replaced (set >=25)",19.0
+language,Kashmiri,descent sets present (set >=25),20.0
+language,Kashmiri,"descent sets known, present or replaced (set >=25)",21.0
+language,Garhwali,descent sets present (set >=25),17.0
+language,Garhwali,"descent sets known, present or replaced (set >=25)",18.0
+language,Kumaoni,descent sets present (set >=25),23.0
+language,Kumaoni,"descent sets known, present or replaced (set >=25)",23.0
+language,Nepali,descent sets present (set >=25),23.0
+language,Nepali,"descent sets known, present or replaced (set >=25)",23.0
+language,Marwari,descent sets present (set >=25),23.0
+language,Marwari,"descent sets known, present or replaced (set >=25)",23.0
+language,Dhundari,descent sets present (set >=25),22.0
+language,Dhundari,"descent sets known, present or replaced (set >=25)",22.0
+language,Malvi,descent sets present (set >=25),23.0
+language,Malvi,"descent sets known, present or replaced (set >=25)",23.0
+language,Nimadi,descent sets present (set >=25),22.0
+language,Nimadi,"descent sets known, present or replaced (set >=25)",22.0
+language,Sadri,descent sets present (set >=25),0.0
+language,Sadri,"descent sets known, present or replaced (set >=25)",0.0
+pair,Sindhi - Kutchi,descent sets both known (set >=25),14.0
+pair,Sindhi - Gujarati,descent sets both known (set >=25),23.0
+pair,Sindhi - Lahnda,descent sets both known (set >=25),23.0
+pair,Sindhi - Marwari,descent sets both known (set >=25),23.0
+pair,Kutchi - Gujarati,descent sets both known (set >=25),14.0
+pair,Gujarati - Marathi,descent sets both known (set >=25),23.0
+pair,Gujarati - Marwari,descent sets both known (set >=25),23.0
+pair,Gujarati - Malvi,descent sets both known (set >=25),23.0
+pair,Gujarati - Nimadi,descent sets both known (set >=25),22.0
+pair,Marathi - Konkani,descent sets both known (set >=25),18.0
+pair,Marathi - Bagheli,descent sets both known (set >=25),23.0
+pair,Marathi - Chhattisgarhi,descent sets both known (set >=25),23.0
+pair,Marathi - Nimadi,descent sets both known (set >=25),22.0
+pair,Odia - Bengali,descent sets both known (set >=25),23.0
+pair,Odia - Chhattisgarhi,descent sets both known (set >=25),23.0
+pair,Odia - Sadri,descent sets both known (set >=25),0.0
+pair,Bengali - Assamese,descent sets both known (set >=25),23.0
+pair,Bengali - Maithili,descent sets both known (set >=25),23.0
+pair,Bengali - Magahi,descent sets both known (set >=25),20.0
+pair,Bengali - Nepali,descent sets both known (set >=25),23.0
+pair,Bengali - Sadri,descent sets both known (set >=25),0.0
+pair,Maithili - Magahi,descent sets both known (set >=25),20.0
+pair,Maithili - Bhojpuri,descent sets both known (set >=25),20.0
+pair,Maithili - Nepali,descent sets both known (set >=25),23.0
+pair,Maithili - Sadri,descent sets both known (set >=25),0.0
+pair,Magahi - Bhojpuri,descent sets both known (set >=25),18.0
+pair,Magahi - Chhattisgarhi,descent sets both known (set >=25),20.0
+pair,Magahi - Sadri,descent sets both known (set >=25),0.0
+pair,Bhojpuri - Awadhi,descent sets both known (set >=25),17.0
+pair,Bhojpuri - Bagheli,descent sets both known (set >=25),20.0
+pair,Bhojpuri - Chhattisgarhi,descent sets both known (set >=25),20.0
+pair,Bhojpuri - Bundeli,descent sets both known (set >=25),20.0
+pair,Bhojpuri - Nepali,descent sets both known (set >=25),20.0
+pair,Awadhi - Bundeli,descent sets both known (set >=25),20.0
+pair,Awadhi - Kannauji,descent sets both known (set >=25),18.0
+pair,Awadhi - Nepali,descent sets both known (set >=25),20.0
+pair,Bagheli - Chhattisgarhi,descent sets both known (set >=25),23.0
+pair,Bagheli - Bundeli,descent sets both known (set >=25),23.0
+pair,Bagheli - Nimadi,descent sets both known (set >=25),22.0
+pair,Chhattisgarhi - Sadri,descent sets both known (set >=25),0.0
+pair,Bundeli - Braj,descent sets both known (set >=25),22.0
+pair,Bundeli - Kannauji,descent sets both known (set >=25),21.0
+pair,Bundeli - Dhundari,descent sets both known (set >=25),22.0
+pair,Bundeli - Malvi,descent sets both known (set >=25),23.0
+pair,Bundeli - Nimadi,descent sets both known (set >=25),22.0
+pair,Braj - Kannauji,descent sets both known (set >=25),20.0
+pair,Braj - Haryanvi,descent sets both known (set >=25),22.0
+pair,Braj - Hindi-Urdu,descent sets both known (set >=25),22.0
+pair,Braj - Dhundari,descent sets both known (set >=25),21.0
+pair,Kannauji - Hindi-Urdu,descent sets both known (set >=25),21.0
+pair,Kannauji - Kumaoni,descent sets both known (set >=25),21.0
+pair,Kannauji - Nepali,descent sets both known (set >=25),21.0
+pair,Haryanvi - Hindi-Urdu,descent sets both known (set >=25),23.0
+pair,Haryanvi - Punjabi,descent sets both known (set >=25),23.0
+pair,Haryanvi - Dogri,descent sets both known (set >=25),19.0
+pair,Haryanvi - Marwari,descent sets both known (set >=25),23.0
+pair,Haryanvi - Dhundari,descent sets both known (set >=25),22.0
+pair,Hindi-Urdu - Dogri,descent sets both known (set >=25),19.0
+pair,Hindi-Urdu - Garhwali,descent sets both known (set >=25),18.0
+pair,Hindi-Urdu - Kumaoni,descent sets both known (set >=25),23.0
+pair,Hindi-Urdu - Dhundari,descent sets both known (set >=25),22.0
+pair,Punjabi - Lahnda,descent sets both known (set >=25),23.0
+pair,Punjabi - Dogri,descent sets both known (set >=25),19.0
+pair,Punjabi - Marwari,descent sets both known (set >=25),23.0
+pair,Lahnda - Dogri,descent sets both known (set >=25),19.0
+pair,Lahnda - Kashmiri,descent sets both known (set >=25),21.0
+pair,Lahnda - Marwari,descent sets both known (set >=25),23.0
+pair,Dogri - Kashmiri,descent sets both known (set >=25),17.0
+pair,Dogri - Garhwali,descent sets both known (set >=25),14.0
+pair,Garhwali - Kumaoni,descent sets both known (set >=25),18.0
+pair,Kumaoni - Nepali,descent sets both known (set >=25),23.0
+pair,Marwari - Dhundari,descent sets both known (set >=25),22.0
+pair,Marwari - Malvi,descent sets both known (set >=25),23.0
+pair,Dhundari - Malvi,descent sets both known (set >=25),22.0
+pair,Malvi - Nimadi,descent sets both known (set >=25),22.0
+summary,descent sets both known (set >=25),pair min,0.0
+summary,descent sets both known (set >=25),pair median,22.0
+summary,descent sets both known (set >=25),pairs under 50,75.0
+summary,descent sets (>=25),sets where 3 or more languages have another word instead (can tell languages apart),2.0
+summary,descent sets (>=25),rank correlation of sets present with all forms,0.6
+summary,descent sets (>=25),rank correlation of sets present with linked forms,0.65
+summary,descent sets in >=15 languages,no descendant at all touches a test meaning,93.0
+summary,descent sets in >=20 languages,no descendant at all touches a test meaning,27.0
+summary,descent sets in >=25 languages,no descendant at all touches a test meaning,18.0
+summary,split of 189,meanings in border half,94.0
+pair,Sindhi - Kutchi,"both known, all 189",118.0
+pair,Sindhi - Kutchi,"both known, border half (median)",59.0
+pair,Sindhi - Kutchi,"both known, border half (5th percentile)",53.0
+pair,Sindhi - Gujarati,"both known, all 189",162.0
+pair,Sindhi - Gujarati,"both known, border half (median)",81.0
+pair,Sindhi - Gujarati,"both known, border half (5th percentile)",77.0
+pair,Sindhi - Lahnda,"both known, all 189",164.0
+pair,Sindhi - Lahnda,"both known, border half (median)",82.0
+pair,Sindhi - Lahnda,"both known, border half (5th percentile)",78.0
+pair,Sindhi - Marwari,"both known, all 189",167.0
+pair,Sindhi - Marwari,"both known, border half (median)",83.0
+pair,Sindhi - Marwari,"both known, border half (5th percentile)",79.0
+pair,Kutchi - Gujarati,"both known, all 189",116.0
+pair,Kutchi - Gujarati,"both known, border half (median)",58.0
+pair,Kutchi - Gujarati,"both known, border half (5th percentile)",53.0
+pair,Gujarati - Marathi,"both known, all 189",159.0
+pair,Gujarati - Marathi,"both known, border half (median)",79.0
+pair,Gujarati - Marathi,"both known, border half (5th percentile)",75.0
+pair,Gujarati - Marwari,"both known, all 189",165.0
+pair,Gujarati - Marwari,"both known, border half (median)",82.0
+pair,Gujarati - Marwari,"both known, border half (5th percentile)",78.0
+pair,Gujarati - Malvi,"both known, all 189",161.0
+pair,Gujarati - Malvi,"both known, border half (median)",80.0
+pair,Gujarati - Malvi,"both known, border half (5th percentile)",76.0
+pair,Gujarati - Nimadi,"both known, all 189",117.0
+pair,Gujarati - Nimadi,"both known, border half (median)",58.0
+pair,Gujarati - Nimadi,"both known, border half (5th percentile)",53.0
+pair,Marathi - Konkani,"both known, all 189",152.0
+pair,Marathi - Konkani,"both known, border half (median)",76.0
+pair,Marathi - Konkani,"both known, border half (5th percentile)",71.0
+pair,Marathi - Bagheli,"both known, all 189",119.0
+pair,Marathi - Bagheli,"both known, border half (median)",59.0
+pair,Marathi - Bagheli,"both known, border half (5th percentile)",54.0
+pair,Marathi - Chhattisgarhi,"both known, all 189",115.0
+pair,Marathi - Chhattisgarhi,"both known, border half (median)",57.0
+pair,Marathi - Chhattisgarhi,"both known, border half (5th percentile)",52.0
+pair,Marathi - Nimadi,"both known, all 189",115.0
+pair,Marathi - Nimadi,"both known, border half (median)",57.0
+pair,Marathi - Nimadi,"both known, border half (5th percentile)",52.0
+pair,Odia - Bengali,"both known, all 189",166.0
+pair,Odia - Bengali,"both known, border half (median)",83.0
+pair,Odia - Bengali,"both known, border half (5th percentile)",79.0
+pair,Odia - Chhattisgarhi,"both known, all 189",129.0
+pair,Odia - Chhattisgarhi,"both known, border half (median)",64.0
+pair,Odia - Chhattisgarhi,"both known, border half (5th percentile)",59.0
+pair,Odia - Sadri,"both known, all 189",168.0
+pair,Odia - Sadri,"both known, border half (median)",84.0
+pair,Odia - Sadri,"both known, border half (5th percentile)",80.0
+pair,Bengali - Assamese,"both known, all 189",155.0
+pair,Bengali - Assamese,"both known, border half (median)",77.0
+pair,Bengali - Assamese,"both known, border half (5th percentile)",73.0
+pair,Bengali - Maithili,"both known, all 189",158.0
+pair,Bengali - Maithili,"both known, border half (median)",79.0
+pair,Bengali - Maithili,"both known, border half (5th percentile)",75.0
+pair,Bengali - Magahi,"both known, all 189",163.0
+pair,Bengali - Magahi,"both known, border half (median)",81.0
+pair,Bengali - Magahi,"both known, border half (5th percentile)",77.0
+pair,Bengali - Nepali,"both known, all 189",165.0
+pair,Bengali - Nepali,"both known, border half (median)",82.0
+pair,Bengali - Nepali,"both known, border half (5th percentile)",78.0
+pair,Bengali - Sadri,"both known, all 189",163.0
+pair,Bengali - Sadri,"both known, border half (median)",81.0
+pair,Bengali - Sadri,"both known, border half (5th percentile)",77.0
+pair,Maithili - Magahi,"both known, all 189",163.0
+pair,Maithili - Magahi,"both known, border half (median)",81.0
+pair,Maithili - Magahi,"both known, border half (5th percentile)",77.0
+pair,Maithili - Bhojpuri,"both known, all 189",162.0
+pair,Maithili - Bhojpuri,"both known, border half (median)",80.0
+pair,Maithili - Bhojpuri,"both known, border half (5th percentile)",77.0
+pair,Maithili - Nepali,"both known, all 189",163.0
+pair,Maithili - Nepali,"both known, border half (median)",81.0
+pair,Maithili - Nepali,"both known, border half (5th percentile)",77.0
+pair,Maithili - Sadri,"both known, all 189",163.0
+pair,Maithili - Sadri,"both known, border half (median)",81.0
+pair,Maithili - Sadri,"both known, border half (5th percentile)",77.0
+pair,Magahi - Bhojpuri,"both known, all 189",164.0
+pair,Magahi - Bhojpuri,"both known, border half (median)",82.0
+pair,Magahi - Bhojpuri,"both known, border half (5th percentile)",78.0
+pair,Magahi - Chhattisgarhi,"both known, all 189",125.0
+pair,Magahi - Chhattisgarhi,"both known, border half (median)",62.0
+pair,Magahi - Chhattisgarhi,"both known, border half (5th percentile)",57.0
+pair,Magahi - Sadri,"both known, all 189",166.0
+pair,Magahi - Sadri,"both known, border half (median)",83.0
+pair,Magahi - Sadri,"both known, border half (5th percentile)",79.0
+pair,Bhojpuri - Awadhi,"both known, all 189",151.0
+pair,Bhojpuri - Awadhi,"both known, border half (median)",75.0
+pair,Bhojpuri - Awadhi,"both known, border half (5th percentile)",71.0
+pair,Bhojpuri - Bagheli,"both known, all 189",130.0
+pair,Bhojpuri - Bagheli,"both known, border half (median)",65.0
+pair,Bhojpuri - Bagheli,"both known, border half (5th percentile)",60.0
+pair,Bhojpuri - Chhattisgarhi,"both known, all 189",127.0
+pair,Bhojpuri - Chhattisgarhi,"both known, border half (median)",63.0
+pair,Bhojpuri - Chhattisgarhi,"both known, border half (5th percentile)",58.0
+pair,Bhojpuri - Bundeli,"both known, all 189",129.0
+pair,Bhojpuri - Bundeli,"both known, border half (median)",64.0
+pair,Bhojpuri - Bundeli,"both known, border half (5th percentile)",59.0
+pair,Bhojpuri - Nepali,"both known, all 189",165.0
+pair,Bhojpuri - Nepali,"both known, border half (median)",82.0
+pair,Bhojpuri - Nepali,"both known, border half (5th percentile)",78.0
+pair,Awadhi - Bundeli,"both known, all 189",120.0
+pair,Awadhi - Bundeli,"both known, border half (median)",60.0
+pair,Awadhi - Bundeli,"both known, border half (5th percentile)",54.0
+pair,Awadhi - Kannauji,"both known, all 189",112.0
+pair,Awadhi - Kannauji,"both known, border half (median)",56.0
+pair,Awadhi - Kannauji,"both known, border half (5th percentile)",51.0
+pair,Awadhi - Nepali,"both known, all 189",155.0
+pair,Awadhi - Nepali,"both known, border half (median)",77.0
+pair,Awadhi - Nepali,"both known, border half (5th percentile)",73.0
+pair,Bagheli - Chhattisgarhi,"both known, all 189",132.0
+pair,Bagheli - Chhattisgarhi,"both known, border half (median)",66.0
+pair,Bagheli - Chhattisgarhi,"both known, border half (5th percentile)",61.0
+pair,Bagheli - Bundeli,"both known, all 189",136.0
+pair,Bagheli - Bundeli,"both known, border half (median)",68.0
+pair,Bagheli - Bundeli,"both known, border half (5th percentile)",63.0
+pair,Bagheli - Nimadi,"both known, all 189",130.0
+pair,Bagheli - Nimadi,"both known, border half (median)",65.0
+pair,Bagheli - Nimadi,"both known, border half (5th percentile)",60.0
+pair,Chhattisgarhi - Sadri,"both known, all 189",128.0
+pair,Chhattisgarhi - Sadri,"both known, border half (median)",64.0
+pair,Chhattisgarhi - Sadri,"both known, border half (5th percentile)",59.0
+pair,Bundeli - Braj,"both known, all 189",137.0
+pair,Bundeli - Braj,"both known, border half (median)",68.0
+pair,Bundeli - Braj,"both known, border half (5th percentile)",63.0
+pair,Bundeli - Kannauji,"both known, all 189",122.0
+pair,Bundeli - Kannauji,"both known, border half (median)",61.0
+pair,Bundeli - Kannauji,"both known, border half (5th percentile)",55.0
+pair,Bundeli - Dhundari,"both known, all 189",138.0
+pair,Bundeli - Dhundari,"both known, border half (median)",69.0
+pair,Bundeli - Dhundari,"both known, border half (5th percentile)",64.0
+pair,Bundeli - Malvi,"both known, all 189",135.0
+pair,Bundeli - Malvi,"both known, border half (median)",67.0
+pair,Bundeli - Malvi,"both known, border half (5th percentile)",62.0
+pair,Bundeli - Nimadi,"both known, all 189",129.0
+pair,Bundeli - Nimadi,"both known, border half (median)",64.0
+pair,Bundeli - Nimadi,"both known, border half (5th percentile)",59.0
+pair,Braj - Kannauji,"both known, all 189",124.0
+pair,Braj - Kannauji,"both known, border half (median)",62.0
+pair,Braj - Kannauji,"both known, border half (5th percentile)",57.0
+pair,Braj - Haryanvi,"both known, all 189",137.0
+pair,Braj - Haryanvi,"both known, border half (median)",68.0
+pair,Braj - Haryanvi,"both known, border half (5th percentile)",63.0
+pair,Braj - Hindi-Urdu,"both known, all 189",159.0
+pair,Braj - Hindi-Urdu,"both known, border half (median)",79.0
+pair,Braj - Hindi-Urdu,"both known, border half (5th percentile)",75.0
+pair,Braj - Dhundari,"both known, all 189",184.0
+pair,Braj - Dhundari,"both known, border half (median)",92.0
+pair,Braj - Dhundari,"both known, border half (5th percentile)",90.0
+pair,Kannauji - Hindi-Urdu,"both known, all 189",113.0
+pair,Kannauji - Hindi-Urdu,"both known, border half (median)",56.0
+pair,Kannauji - Hindi-Urdu,"both known, border half (5th percentile)",51.0
+pair,Kannauji - Kumaoni,"both known, all 189",96.0
+pair,Kannauji - Kumaoni,"both known, border half (median)",48.0
+pair,Kannauji - Kumaoni,"both known, border half (5th percentile)",42.0
+pair,Kannauji - Nepali,"both known, all 189",119.0
+pair,Kannauji - Nepali,"both known, border half (median)",59.0
+pair,Kannauji - Nepali,"both known, border half (5th percentile)",54.0
+pair,Haryanvi - Hindi-Urdu,"both known, all 189",119.0
+pair,Haryanvi - Hindi-Urdu,"both known, border half (median)",59.0
+pair,Haryanvi - Hindi-Urdu,"both known, border half (5th percentile)",54.0
+pair,Haryanvi - Punjabi,"both known, all 189",118.0
+pair,Haryanvi - Punjabi,"both known, border half (median)",59.0
+pair,Haryanvi - Punjabi,"both known, border half (5th percentile)",53.0
+pair,Haryanvi - Dogri,"both known, all 189",132.0
+pair,Haryanvi - Dogri,"both known, border half (median)",66.0
+pair,Haryanvi - Dogri,"both known, border half (5th percentile)",61.0
+pair,Haryanvi - Marwari,"both known, all 189",137.0
+pair,Haryanvi - Marwari,"both known, border half (median)",68.0
+pair,Haryanvi - Marwari,"both known, border half (5th percentile)",63.0
+pair,Haryanvi - Dhundari,"both known, all 189",138.0
+pair,Haryanvi - Dhundari,"both known, border half (median)",69.0
+pair,Haryanvi - Dhundari,"both known, border half (5th percentile)",64.0
+pair,Hindi-Urdu - Dogri,"both known, all 189",142.0
+pair,Hindi-Urdu - Dogri,"both known, border half (median)",71.0
+pair,Hindi-Urdu - Dogri,"both known, border half (5th percentile)",66.0
+pair,Hindi-Urdu - Garhwali,"both known, all 189",113.0
+pair,Hindi-Urdu - Garhwali,"both known, border half (median)",56.0
+pair,Hindi-Urdu - Garhwali,"both known, border half (5th percentile)",51.0
+pair,Hindi-Urdu - Kumaoni,"both known, all 189",103.0
+pair,Hindi-Urdu - Kumaoni,"both known, border half (median)",51.0
+pair,Hindi-Urdu - Kumaoni,"both known, border half (5th percentile)",46.0
+pair,Hindi-Urdu - Dhundari,"both known, all 189",158.0
+pair,Hindi-Urdu - Dhundari,"both known, border half (median)",79.0
+pair,Hindi-Urdu - Dhundari,"both known, border half (5th percentile)",75.0
+pair,Punjabi - Lahnda,"both known, all 189",158.0
+pair,Punjabi - Lahnda,"both known, border half (median)",79.0
+pair,Punjabi - Lahnda,"both known, border half (5th percentile)",74.0
+pair,Punjabi - Dogri,"both known, all 189",145.0
+pair,Punjabi - Dogri,"both known, border half (median)",72.0
+pair,Punjabi - Dogri,"both known, border half (5th percentile)",68.0
+pair,Punjabi - Marwari,"both known, all 189",162.0
+pair,Punjabi - Marwari,"both known, border half (median)",81.0
+pair,Punjabi - Marwari,"both known, border half (5th percentile)",77.0
+pair,Lahnda - Dogri,"both known, all 189",148.0
+pair,Lahnda - Dogri,"both known, border half (median)",74.0
+pair,Lahnda - Dogri,"both known, border half (5th percentile)",69.0
+pair,Lahnda - Kashmiri,"both known, all 189",112.0
+pair,Lahnda - Kashmiri,"both known, border half (median)",56.0
+pair,Lahnda - Kashmiri,"both known, border half (5th percentile)",50.0
+pair,Lahnda - Marwari,"both known, all 189",165.0
+pair,Lahnda - Marwari,"both known, border half (median)",82.0
+pair,Lahnda - Marwari,"both known, border half (5th percentile)",78.0
+pair,Dogri - Kashmiri,"both known, all 189",116.0
+pair,Dogri - Kashmiri,"both known, border half (median)",58.0
+pair,Dogri - Kashmiri,"both known, border half (5th percentile)",52.0
+pair,Dogri - Garhwali,"both known, all 189",123.0
+pair,Dogri - Garhwali,"both known, border half (median)",61.0
+pair,Dogri - Garhwali,"both known, border half (5th percentile)",56.0
+pair,Garhwali - Kumaoni,"both known, all 189",112.0
+pair,Garhwali - Kumaoni,"both known, border half (median)",56.0
+pair,Garhwali - Kumaoni,"both known, border half (5th percentile)",51.0
+pair,Kumaoni - Nepali,"both known, all 189",116.0
+pair,Kumaoni - Nepali,"both known, border half (median)",58.0
+pair,Kumaoni - Nepali,"both known, border half (5th percentile)",53.0
+pair,Marwari - Dhundari,"both known, all 189",185.0
+pair,Marwari - Dhundari,"both known, border half (median)",92.0
+pair,Marwari - Dhundari,"both known, border half (5th percentile)",90.0
+pair,Marwari - Malvi,"both known, all 189",178.0
+pair,Marwari - Malvi,"both known, border half (median)",89.0
+pair,Marwari - Malvi,"both known, border half (5th percentile)",86.0
+pair,Dhundari - Malvi,"both known, all 189",179.0
+pair,Dhundari - Malvi,"both known, border half (median)",89.0
+pair,Dhundari - Malvi,"both known, border half (5th percentile)",86.95
+pair,Malvi - Nimadi,"both known, all 189",131.0
+pair,Malvi - Nimadi,"both known, border half (median)",65.0
+pair,Malvi - Nimadi,"both known, border half (5th percentile)",60.0
+summary,split of 189,pair min (median),48.0
+summary,split of 189,pair median (median),68.0
+summary,split of 189,pairs under 50 (median),1.0
+summary,split of 189,pair min (5th percentile),42.0
+summary,split of 189,pair median (5th percentile),63.0
+summary,split of 189,pairs under 50 (5th percentile),2.0
+language,Sindhi,test meanings with a native word (of 189),170.0
+language,Kutchi,test meanings with a native word (of 189),120.0
+language,Gujarati,test meanings with a native word (of 189),167.0
+language,Marathi,test meanings with a native word (of 189),163.0
+language,Konkani,test meanings with a native word (of 189),161.0
+language,Odia,test meanings with a native word (of 189),178.0
+language,Bengali,test meanings with a native word (of 189),170.0
+language,Assamese,test meanings with a native word (of 189),169.0
+language,Maithili,test meanings with a native word (of 189),170.0
+language,Magahi,test meanings with a native word (of 189),171.0
+language,Bhojpuri,test meanings with a native word (of 189),171.0
+language,Awadhi,test meanings with a native word (of 189),160.0
+language,Bagheli,test meanings with a native word (of 189),141.0
+language,Chhattisgarhi,test meanings with a native word (of 189),136.0
+language,Bundeli,test meanings with a native word (of 189),139.0
+language,Braj,test meanings with a native word (of 189),185.0
+language,Kannauji,test meanings with a native word (of 189),124.0
+language,Haryanvi,test meanings with a native word (of 189),140.0
+language,Hindi-Urdu,test meanings with a native word (of 189),159.0
+language,Punjabi,test meanings with a native word (of 189),165.0
+language,Lahnda,test meanings with a native word (of 189),168.0
+language,Dogri,test meanings with a native word (of 189),166.0
+language,Kashmiri,test meanings with a native word (of 189),123.0
+language,Garhwali,test meanings with a native word (of 189),135.0
+language,Kumaoni,test meanings with a native word (of 189),121.0
+language,Nepali,test meanings with a native word (of 189),179.0
+language,Marwari,test meanings with a native word (of 189),186.0
+language,Dhundari,test meanings with a native word (of 189),187.0
+language,Malvi,test meanings with a native word (of 189),180.0
+language,Nimadi,test meanings with a native word (of 189),133.0
+language,Sadri,test meanings with a native word (of 189),176.0
+check,Kannauji,"meanings >=15, pandas",90.0
+check,Kannauji,"meanings >=15, SQL",90.0
+check,Sindhi,"meanings >=15, pandas",380.0
+check,Sindhi,"meanings >=15, SQL",380.0
+check,Marathi,"meanings >=15, pandas",461.0
+check,Marathi,"meanings >=15, SQL",461.0
+check,Kannauji,"linked forms, pandas",185.0
+check,Kannauji,"linked forms, SQL",185.0
+check,Sindhi,"linked forms, pandas",5280.0
+check,Sindhi,"linked forms, SQL",5280.0

@@ -1,0 +1,15 @@
+what,real,invented,low,high,real_is_above,inside 90%
+share a word: neighbours,0.67,0.679,0.64,0.713,0.364,True
+"share a word: not neighbours, under 600 km",0.686,0.655,0.63,0.702,0.86,True
+share a word: 600-900 km,0.587,0.566,0.537,0.607,0.811,True
+share a word: 900-1200 km,0.534,0.51,0.479,0.553,0.819,True
+share a word: over 1200 km,0.411,0.413,0.372,0.452,0.469,True
+meanings where under a quarter of pairs agree,0.14,0.086,0.032,0.151,0.922,True
+meanings where over three quarters agree,0.247,0.226,0.172,0.28,0.714,True
+spread between meanings,0.252,0.221,0.213,0.244,0.978,False
+spread between languages,0.096,0.086,0.071,0.106,0.793,True
+least connected language,0.239,0.298,0.216,0.336,0.116,True
+spread between borders,0.128,0.122,0.098,0.153,0.615,True
+weakest border,0.438,0.468,0.389,0.533,0.261,True
+strongest border,0.843,0.854,0.794,0.915,0.381,True
+central borders minus edge borders,0.137,0.122,0.068,0.188,0.648,True

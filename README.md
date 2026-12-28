@@ -13,7 +13,7 @@ The first two stand on their own: a similarity is worth recording whatever cause
 | Question | Where it stands |
 |---|---|
 | 1 and 2 | **Answered as far as our word lists allow** ([catalogue](21-outer-similarities.md)). There are a few clear outer similarities. Whether there are more than luck would give is not settled |
-| 3 | **Leaning towards two, not established, and under correction.** An error made the published odds too high ([main result](17-centre-and-dates.md)). A new model is being designed to replace the old one ([design](20-dynamic-model.pdf)) |
+| 3 | **Leaning towards two, not established, and under correction.** An error made the published odds too high ([main result](17-centre-and-dates.md)). A new method has been built and tested on invented histories only ([trial](23-new-method.md)). It has not seen the real test words |
 
 ## Approach
 - **No groups are assumed.** Which languages count as "inner" or "outer", if any, is estimated from the data, with uncertainty. Published groupings are compared only at the end.
@@ -37,7 +37,8 @@ The first two stand on their own: a similarity is worth recording whatever cause
 - **It leans towards two, weakly.** After correcting an error, the odds from 62 words and endings are roughly 20 to 850 to 1. But late Persian and Arabic loanwords score far higher, and they came much too late for an ancient migration. So such a line can arise without one. The lean also needs migration words to have survived fairly well ([details](17-centre-and-dates.md)).
 - **A separate list of 71 modern words shows no preference,** which counts against the lean.
 - **An earlier "modest lean to one migration" was withdrawn** after an [audit](18-bias-audit.md).
-- **Simulations:** 62 forms can reveal a strong second migration but not a modest one. Reading a gap in a dictionary as "this language lacks the word" can create strong false evidence for two.
+- **A new method** learns from invented histories. It rarely sees a second migration that isn't there, but often can't tell. It also can't separate an old split from a later burst of new words in the middle, so history has to rule that out ([trial](23-new-method.md)).
+- **Simulations of the old method:** 62 forms can reveal a strong second migration but not a modest one. Reading a gap in a dictionary as "this language lacks the word" can create strong false evidence for two.
 
 ### Along the way
 - **Lists:** [62 words and endings, 15 sound patterns and 71 more words in 31 languages](13-word-lists-and-maps.md), all chosen by rule.
@@ -66,8 +67,10 @@ None of these is proof. They are what the evidence so far supports.
 | [17](17-centre-and-dates.md) | **Question 3 so far: one migration or two** (odds under correction) |
 | [18](18-bias-audit.md) | Audit: how the study was tilted towards one migration, and what was corrected |
 | [19](19-other-evidence.md) | **Proposal: testing the result with genes and archaeology** (not started) |
-| [20](20-dynamic-model.pdf) ([LaTeX](20-dynamic-model.tex)) | **Design of a new model with time in it** (not built or fitted yet) |
+| [20](20-dynamic-model.pdf) ([LaTeX](20-dynamic-model.tex)) | Older design of a model with time in it, replaced by 23 |
 | [21](21-outer-similarities.md) | **Questions 1 and 2: catalogue of what the outer languages share.** With a [map for every form](studyC/results/outer_lookup.html) |
+| [22](22-word-sets-and-rates.md) | Which meanings teach the borders and which test question 3, and how fast words change |
+| [23](23-new-method.md) | **New method for question 3: how it works, its trial, and the rules for the real run** |
 | [references](references/README.md) | Literature, what each source is for, and how far it was read |
 | [studyC/code](studyC/code) | All scripts |
 | [studyC/results](studyC/results) | Tables, maps and simulation output |

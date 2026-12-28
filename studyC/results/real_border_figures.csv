@@ -1,0 +1,13 @@
+what,real,allowed
+neighbours,0.6699,0.05
+"not neighbours, under 600 km",0.6862,0.06
+600-900 km,0.5869,0.06
+900-1200 km,0.5339,0.06
+over 1200 km,0.4109,0.05
+spread between meanings,0.2522,0.04
+spread between languages,0.0964,0.03
+spread between borders,0.1281,0.04
+central borders minus edge borders,0.1369,0.08
+least connected language,0.239,0.1
+different words per meaning,7.7849,1.5
+"words found in one language only, per meaning",4.7419,1.2

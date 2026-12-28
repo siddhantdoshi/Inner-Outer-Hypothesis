@@ -1,0 +1,14 @@
+"""Do the invented histories look like the real BORDER words in ways they were not tuned to? No test word is read, and one- and two-migration histories are pooled, so this says nothing about which is right.
+history_realism.py [N]  -> results/history_realism.csv (round 4 histories; they failed)      KIND=w5 history_realism.py  -> results/history_realism_final.csv"""
+import sys,os; KIND=os.environ.get('KIND','w4w'); n=int(sys.argv[1]) if len(sys.argv)>1 else 3000; sys.path.insert(0,'code'); import numpy as np,pandas as pd
+def stats(E,K):
+    """E: words x languages x languages, do they share a word; K: which are known"""
+    import trace_model as T; V=T.V; D=T.D2; G=np.zeros((V,V),bool); G[T.EA[:,0],T.EA[:,1]]=1; G|=G.T; U=np.triu(np.ones((V,V),bool),1); k=(K[:,:,None]&K[:,None]); e=E&k; P=e.sum(0)/np.maximum(k.sum(0),1); o={}
+    for nm,m in (('neighbours',G),('not neighbours, under 600 km',~G&(D<600)),('600-900 km',~G&(D>=600)&(D<900)),('900-1200 km',~G&(D>=900)&(D<1200)),('over 1200 km',D>=1200)): m=m&U; o['share a word: '+nm]=e[:,m].sum()/k[:,m].sum()
+    u=~np.eye(V,dtype=bool); w=e[:,u].sum(1)/np.maximum(k[:,u].sum(1),1); o['meanings where under a quarter of pairs agree']=(w<.25).mean(); o['meanings where over three quarters agree']=(w>.75).mean(); o['spread between meanings']=w.std()
+    l=np.where(u,P,0).sum(1)/(V-1); o['spread between languages']=l.std(); o['least connected language']=l.min(); b=P[G&U]; o['spread between borders']=b.std(); o['weakest border']=np.quantile(b,.05); o['strongest border']=np.quantile(b,.95)
+    c=T.XY.mean(0); r=np.sqrt(((T.XY-c)**2).sum(1)); near=G&U; mid=(r[:,None]+r[None])/2; o['central borders minus edge borders']=P[near&(mid<np.median(mid[near]))].mean()-P[near&(mid>=np.median(mid[near]))].mean(); return o
+if __name__=='__main__':
+    import history_words as H; W=H.load(2_000_000,3_000_000,n,'W',KIND)[0][:,:93]; W=W if W.ndim==4 else np.stack([W,W],3); F=pd.DataFrame([stats((w[:,:,None,:,None]==w[:,None,:,None,:]).any((3,4)),w[...,0]<255) for w in W])
+    sys.argv=['x','lib']; import word_sets as S; t,_,D=S.sets(); b=t[t.set=='borders']; A=[[D[l,m].get(v) for v in S.NM] for l,m in zip(b.list,b.meaning)]; E=np.array([[[bool(x and y and x&y) for y in a] for x in a] for a in A]); K=np.array([[x is not None and len(x)>0 for x in a] for a in A]); R=stats(E,K); print('meanings with more than one word in a language: %.0f%% of answers'%(100*np.mean([len(x)>1 for a in A for x in a if x])))
+    o=pd.DataFrame([dict(what=k,real=R[k],invented=F[k].median(),low=F[k].quantile(.05),high=F[k].quantile(.95),real_is_above=(F[k]<R[k]).mean()) for k in R]).round(3); o['inside 90%']=o.real.between(o.low,o.high); o.to_csv('results/history_realism'+('' if KIND=='w4w' else '_final')+'.csv',index=False); print(o.to_string(index=False))

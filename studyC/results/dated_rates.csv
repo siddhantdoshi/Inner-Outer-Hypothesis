@@ -1,0 +1,14 @@
+group,date,changed,records,rate,low,high
+Awadhi,about 1500,12,24,1.74,1.03,2.7
+Bengali,about 1200 (few),6,12,0.99,0.46,1.82
+Gujarati,about 1400,6,20,0.72,0.34,1.31
+Hindi-Urdu,about 1500 (few),2,4,1.72,0.45,4.47
+Maithili,about 1350 (few),0,4,0.1,0.0,0.82
+Marathi,"Old Marathi, about 1300",7,17,0.89,0.45,1.57
+Marwari,about 1500,5,19,0.77,0.34,1.47
+Punjabi,"Adi Granth, about 1550",4,19,0.69,0.27,1.41
+all,,42,119,0.92,0.7,1.18
+"all, grammar",,14,33,1.15,0.71,1.73
+"all, vocabulary",,28,86,0.84,0.6,1.13
+published rate below 0.17,,12,38,0.78,0.47,1.21
+published rate 0.17 or more,,15,39,1.0,0.63,1.48

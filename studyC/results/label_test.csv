@@ -1,0 +1,180 @@
+list,meaning,differ,pairs,words,concepticon_id,concepticon_gloss,match_quality,match_note,type,type_note,ontological_category,semantic_field,concepticon_disagrees,replacement_rate,rate_concept,borrowed_score,age_score,wold_concept,grammar
+A,twenty,0.02666666666666667,75,2,1710.0,TWENTY,exact,,vocabulary,,Number,Quantity,,,,0.225609756098,0.821951219512,,0.0
+A,I,0.2602739726027397,73,3,1209.0,I,exact,,grammar,,Other,Kinship,,0.0242122,,0.0296610169492,0.876271186441,,1.0
+A,my,0.44,75,5,2090.0,MY,exact,,grammar,,Other,Possession,,,,,,,1.0
+A,we,0.0,75,2,1212.0,WE,exact,,grammar,,Other,Kinship,,0.0380168,,0.00882352941176,0.9,,1.0
+A,our,0.48,75,5,780.0,OUR,exact,,grammar,,Other,Miscellaneous function words,,,,,,,1.0
+A,thou,0.0,75,3,1215.0,THOU,exact,,grammar,,Other,Kinship,,0.0769114,,0.0416666666667,0.841666666667,,1.0
+A,you,0.1232876712328767,73,3,1213.0,YOU,close,"plural ""you"" (YOU covers either number)",grammar,,Other,Kinship,,0.06506,,0.0380952380952,0.789523809524,,1.0
+A,he,0.14666666666666667,75,2,2642.0,HE OR SHE,close,published concept HE OR SHE; rate and scores are for HE; rate from HE; borrowing/age from HE,grammar,,Other,Kinship,,0.196944,HE,0.0580945003873,0.919442292796,HE,1.0
+A,foot,0.48,75,5,1301.0,FOOT,exact,,vocabulary,,Person/Thing,The body,,0.0768081,,0.141416510319,0.861632270169,,0.0
+A,eye,0.12,75,3,1248.0,EYE,exact,,vocabulary,,Person/Thing,The body,,0.0611857,,0.096018735363,0.873536299766,,0.0
+A,mouth,0.19642857142857142,56,2,674.0,MOUTH,exact,,vocabulary,,Person/Thing,The body,,0.183248,,0.07962529274,0.889461358314,,0.0
+A,hair,0.30666666666666664,75,3,1040.0,HAIR,close,borrowing/age from HAIR (HEAD),vocabulary,,Person/Thing,The body,,0.223414,,0.056421830119,0.879975379565,HAIR (HEAD),0.0
+A,head,0.48,75,4,1256.0,HEAD,exact,,vocabulary,,Person/Thing,The body,,0.126058,,0.203531598513,0.853903345725,,0.0
+A,belly,0.12,75,2,1251.0,BELLY,exact,,vocabulary,,Person/Thing,The body,,0.312297,,0.156612529002,0.880742459397,,0.0
+A,back,0.3466666666666667,75,1,1291.0,BACK,exact,,vocabulary,,Person/Thing,The body,,0.279398,,0.0819209039548,0.857062146893,,0.0
+A,iron,0.16,75,2,621.0,IRON,exact,,vocabulary,,Person/Thing,Basic actions and technology,,,,0.272727272727,0.797607655502,,0.0
+A,silver,0.24,75,2,759.0,SILVER,exact,,vocabulary,,Person/Thing,Basic actions and technology,,,,0.508695652174,0.889565217391,,0.0
+A,cultivator,0.5636363636363636,55,5,979.0,FARMER,exact,,vocabulary,,Person/Thing,Agriculture and vegetation,,,,0.44347826087,0.773913043478,,0.0
+A,shepherd,0.7611940298507462,67,4,2544.0,SHEPHERD,exact,,vocabulary,,Person/Thing,Basic actions and technology,,,,,,,0.0
+A,moon,0.18181818181818182,55,2,1313.0,MOON,exact,,vocabulary,,Person/Thing,The physical world,,,,0.284198113208,0.893867924528,,0.0
+A,fire,0.32,75,2,221.0,FIRE,exact,,vocabulary,,Person/Thing,The physical world,,0.163592,,0.0354578882858,0.940903519524,,0.0
+A,ass,0.12,75,2,1862.0,DONKEY,exact,,vocabulary,,Person/Thing,Animals,,,,0.626582278481,0.827848101266,,0.0
+A,dog,0.25333333333333335,75,4,2009.0,DOG,exact,,vocabulary,,Person/Thing,Animals,,0.172762,,0.161616161616,0.879797979798,,0.0
+A,cat,0.17333333333333334,75,3,1208.0,CAT,exact,,vocabulary,,Person/Thing,Animals,,,,0.344186046512,0.802790697674,,0.0
+A,bird,0.19672131147540983,61,2,937.0,BIRD,exact,,vocabulary,,Person/Thing,Animals,,0.177633,,0.158181818182,0.804727272727,,0.0
+A,cock,0.0967741935483871,31,2,1511.0,ROOSTER,exact,,vocabulary,,Person/Thing,Animals,,,,0.298901098901,0.843296703297,,0.0
+A,father,0.25333333333333335,75,3,1217.0,FATHER,exact,,vocabulary,,Person/Thing,Kinship,,0.179341,,0.251601774273,0.855101034993,,0.0
+A,of a father,0.36,75,6,,,none,inflected phrase,grammar,,,,,,,,,,1.0
+A,to a father,0.5333333333333333,75,4,,,none,inflected phrase,grammar,,,,,,,,,,1.0
+A,from a father,0.7066666666666667,75,4,,,none,inflected phrase,grammar,,,,,,,,,,1.0
+A,mother,0.3466666666666667,75,4,1216.0,MOTHER,exact,,vocabulary,,Person/Thing,Kinship,,0.111635,,0.194662480377,0.873783359498,,0.0
+A,man,0.2727272727272727,33,3,683.0,PERSON,close,"published mapping gives PERSON; Grierson ""man"" is probably the male (MAN)",vocabulary,,Person/Thing,Kinship,,0.273445,,0.32299270073,0.929927007299,,0.0
+A,woman,0.6,45,6,962.0,WOMAN,exact,,vocabulary,,Person/Thing,Kinship,,0.241141,,0.157498824636,0.823695345557,,0.0
+A,wife,0.5892857142857143,56,11,1199.0,WIFE,exact,,vocabulary,,Person/Thing,Kinship,,0.352951,,0.183438155136,0.846610761705,,0.0
+A,child,0.8113207547169812,53,3,1304.0,CHILD (YOUNG HUMAN),close,rate from CHILD,vocabulary,,Person/Thing,Kinship,,0.351751,CHILD,0.154699738903,0.848563968668,,0.0
+A,son,0.34782608695652173,69,6,1620.0,SON,exact,,vocabulary,,Person/Thing,Kinship,,,,0.111888111888,0.878321678322,,0.0
+A,daughter,0.5857142857142857,70,4,1357.0,DAUGHTER,exact,,vocabulary,,Person/Thing,Kinship,,,,0.117391304348,0.864347826087,,0.0
+A,plural of -ā nouns,0.6933333333333334,75,3,,,none,ending,grammar,,,,,,,,,,1.0
+A,bull,0.5333333333333333,75,4,1008.0,BULL,exact,,vocabulary,,Person/Thing,Animals,,,,0.308917197452,0.850955414013,,0.0
+A,goat,0.18032786885245902,61,4,2475.0,MALE GOAT,exact,,vocabulary,,Person/Thing,Animals,,,,0.284682080925,0.854913294798,,0.0
+A,deer,0.3283582089552239,67,3,1936.0,DEER,exact,,vocabulary,,Person/Thing,Animals,,,,0.146706586826,0.873053892216,,0.0
+A,good,0.796875,64,7,1035.0,GOOD,close,"taken from phrases (good man, good woman), not a Grierson concept item",vocabulary,,Property,Emotions and values,,0.260401,,0.107212475634,0.869005847953,,0.0
+A,bad,0.9302325581395349,43,3,1292.0,BAD,close,"taken from phrases (bad boy, bad girl), not a Grierson concept item",vocabulary,,Property,Emotions and values,,0.430415,,0.0874558303887,0.804240282686,,0.0
+A,boy,0.6533333333333333,75,4,1366.0,BOY,close,"taken from the phrase ""bad boy"", not a Grierson concept item",vocabulary,,Person/Thing,Kinship,,,,0.169642857143,0.864285714286,,0.0
+A,up,0.33783783783783783,74,4,1591.0,UP,exact,,grammar,,Other,Spatial relations,,,,0.0,0.842592592593,,1.0
+A,down,0.44,75,4,1326.0,DOWN,exact,,grammar,,Other,Spatial relations,,,,0.0477748691099,0.84057591623,,1.0
+A,near,0.7037037037037037,54,4,1942.0,NEAR,exact,,grammar,,Property,Spatial relations,Concepticon has Property / Spatial relations,0.364327,,0.117283950617,0.803703703704,,1.0
+A,before,0.27692307692307694,65,3,1882.0,BEFORE,exact,,grammar,,Other,Time,,,,0.0951219512195,0.831707317073,,1.0
+A,behind,0.15714285714285714,70,3,1686.0,BEHIND,exact,,grammar,,Other,Spatial relations,,,,0.0245398773006,0.772392638037,,1.0
+A,who,0.30666666666666664,75,2,1235.0,WHO,exact,,grammar,,Other,Cognition,,0.00467,,0.0323741007194,0.847841726619,,1.0
+A,why,0.64,75,2,1270.0,WHY,exact,,grammar,,Other,Cognition,,,,0.0051724137931,0.776551724138,,1.0
+A,and,0.25,72,2,1577.0,AND,exact,,grammar,,Other,Cognition,,0.170797,,0.190959409594,0.864206642066,,1.0
+A,but,0.32608695652173914,46,2,3843.0,BUT,exact,,grammar,,Other,Miscellaneous function words,,,,,,,1.0
+A,go,0.12,75,2,695.0,GO,exact,,vocabulary,,Action/Process,Motion,,,,0.0370786516854,0.91595505618,,0.0
+A,eat,0.13333333333333333,75,2,1336.0,EAT,exact,,vocabulary,,Action/Process,Food and drink,,0.0990258,,0.0801886792453,0.898113207547,,0.0
+A,sit,0.29333333333333333,75,2,1416.0,SIT,exact,,vocabulary,,Action/Process,Spatial relations,,0.116222,,0.0886075949367,0.853164556962,,0.0
+A,star,0.1323529411764706,68,1,1430.0,STAR,exact,,vocabulary,,Person/Thing,The physical world,,0.0449683,,0.1703187251,0.885258964143,,0.0
+A,water,0.0,63,1,948.0,WATER,exact,,vocabulary,,Person/Thing,The physical world,,0.11256,,0.0911062906725,0.900650759219,,0.0
+A,house,0.2,75,1,1252.0,HOUSE,exact,,vocabulary,,Person/Thing,The house,,,,0.106694560669,0.867364016736,,0.0
+A,high,0.17333333333333334,75,1,1265.0,HIGH,exact,,vocabulary,,Property,Spatial relations,,,,0.124452782989,0.841776110069,,0.0
+A,far,0.38666666666666666,75,1,1406.0,FAR,exact,,vocabulary,adverb of place but not a postposition or deictic,Property,Spatial relations,,0.144701,,0.0559701492537,0.818407960199,,0.0
+A,come,0.16,75,4,1446.0,COME,exact,,vocabulary,,Action/Process,Motion,,0.157998,,0.0323275862069,0.880603448276,,0.0
+A,stand,0.6,75,4,1442.0,STAND,exact,,vocabulary,,Action/Process,Spatial relations,,0.189746,,0.0190920661858,0.836656767077,,0.0
+A,give,0.08,75,2,1447.0,GIVE,exact,,vocabulary,,Action/Process,Possession,,0.0736106,,0.0867768595041,0.885123966942,,0.0
+A,run,0.30666666666666664,75,3,1519.0,RUN,exact,,vocabulary,,Action/Process,Motion,,,,0.0241935483871,0.852016129032,,0.0
+A,is,0.6,75,3,,,none,"inflected copula ""he is""; no published mapping",grammar,,,,,,,,,,1.0
+A,was,0.76,75,4,,,none,"inflected copula ""he was""; no published mapping",grammar,,,,,,,,,,1.0
+A,present: he beats,0.16,75,2,,,none,inflected form,grammar,,,,,,,,,,1.0
+A,agent marker: he beat,0.9230769230769231,65,2,,,none,case marking,grammar,,,,,,,,,,1.0
+A,"past: he beat, he went",0.18666666666666668,75,2,,,none,inflected forms,grammar,,,,,,,,,,1.0
+A,future,0.5333333333333333,75,5,,,none,inflected forms,grammar,,,,,,,,,,1.0
+C,all,0.32,75,5,98.0,ALL,exact,,vocabulary,,Other,Quantity,Concepticon has Other / Quantity,0.185864,,0.186956521739,0.858260869565,,0.0
+C,ant,0.3541666666666667,48,5,587.0,ANT,exact,,vocabulary,,Person/Thing,Animals,,,,0.12,0.851,,0.0
+C,ashes,0.4266666666666667,75,8,646.0,ASH,exact,,vocabulary,,Person/Thing,The physical world,,0.22033,,0.147058823529,0.872941176471,,0.0
+C,banana,0.0,47,1,868.0,BANANA,exact,,vocabulary,,Person/Thing,Agriculture and vegetation,,,,0.621794871795,0.741025641026,,0.0
+C,bark,0.36,25,3,1204.0,BARK,exact,,vocabulary,,Person/Thing,Agriculture and vegetation,,0.266899,,0.160965794769,0.805633802817,,0.0
+C,big,0.25,64,3,1202.0,BIG,exact,,vocabulary,,Property,Spatial relations,,0.269116,,0.110869565217,0.88,,0.0
+C,bite,0.5714285714285714,63,7,1403.0,BITE,exact,,vocabulary,,Action/Process,The body,,0.344925,,0.0358361774744,0.901706484642,,0.0
+C,black,0.03125,64,2,163.0,BLACK,exact,,vocabulary,,Property,Sense perception,,0.144405,,0.0487804878049,0.867073170732,,0.0
+C,bone,0.0,75,1,1394.0,BONE,exact,,vocabulary,,Person/Thing,The body,,0.110854,,0.0823529411765,0.88,,0.0
+C,breast,0.2926829268292683,41,4,1402.0,BREAST,close,"answers include ""chest""; concept is the female breast",vocabulary,,Person/Thing,The body,,,,0.053317535545,0.890995260664,,0.0
+C,burn,0.1791044776119403,67,5,2102.0,BURN,close,"answers mix ""be on fire"" and ""set fire to""; borrowing score is for intransitive BURNING; borrowing/age from BURNING",vocabulary,,Action/Process,Basic actions and technology,,0.15978,,0.0493827160494,0.850617283951,BURNING,0.0
+C,cloth,0.5531914893617021,47,6,1616.0,CLOTH,exact,,vocabulary,,Person/Thing,Clothing and grooming,,,,0.355731225296,0.824901185771,,0.0
+C,cloud,0.3108108108108108,74,3,1489.0,CLOUD,exact,,vocabulary,,Person/Thing,The physical world,,0.190384,,0.164705882353,0.892941176471,,0.0
+C,cold,0.13333333333333333,75,4,1287.0,COLD,exact,,vocabulary,,Property,Sense perception,,0.192004,,0.0994897959184,0.870408163265,,0.0
+C,count,0.0625,32,1,1420.0,COUNT,exact,,vocabulary,,Action/Process,Quantity,,0.210452,,0.22972972973,0.835135135135,,0.0
+C,cut,0.46875,32,4,1432.0,CUT,exact,,vocabulary,,Action/Process,Basic actions and technology,,0.247422,,0.0811584977721,0.791597708466,,0.0
+C,day,0.171875,64,2,1225.0,DAY (NOT NIGHT),close,"elicited ""day"" may also mean the 24 hours",vocabulary,,Person/Thing,Time,,0.0773722,,0.190265486726,0.898230088496,,0.0
+C,door,0.4,30,4,1567.0,DOOR,exact,,vocabulary,,Person/Thing,The house,,,,0.226744186047,0.868604651163,,0.0
+C,drink,0.08,75,2,1401.0,DRINK,exact,,vocabulary,,Action/Process,Food and drink,,0.11108,,0.0956175298805,0.864940239044,,0.0
+C,dry,0.0,73,2,1398.0,DRY,close,"property; verb ""dry up"" may be mixed in",vocabulary,,Property,Sense perception,,0.122853,,0.0842696629213,0.844943820225,,0.0
+C,earth,0.34615384615384615,26,3,1228.0,EARTH (SOIL),exact,,vocabulary,,Person/Thing,The physical world,,0.214117,,0.0999346120314,0.880993897123,,0.0
+C,egg,0.09523809523809523,63,3,744.0,EGG,exact,,vocabulary,,Person/Thing,Food and drink,,0.152627,,0.0901287553648,0.899570815451,,0.0
+C,eggplant,0.19148936170212766,47,3,1146.0,AUBERGINE,exact,,vocabulary,,Person/Thing,Agriculture and vegetation,,,,,,,0.0
+C,face,0.3333333333333333,30,4,1560.0,FACE,exact,,vocabulary,,Person/Thing,The body,,,,0.268847795164,0.834637268848,,0.0
+C,fear,0.13793103448275862,29,3,1419.0,FEAR (BE AFRAID),close,"elicited word may be the noun ""fear""",vocabulary,,Action/Process,Emotions and values,,0.233993,,,,,0.0
+C,feather,0.11764705882352941,34,4,1201.0,FEATHER,exact,,vocabulary,,Person/Thing,The body,,0.164691,,0.109739368999,0.862368541381,,0.0
+C,few,0.3333333333333333,63,6,1242.0,FEW,exact,,vocabulary,,Other,Quantity,Concepticon has Other / Quantity,0.209557,,0.0880626223092,0.799217221135,,0.0
+C,fingernail,0.0,42,1,1258.0,FINGERNAIL,exact,,vocabulary,,Person/Thing,The body,,,,0.076,0.8528,,0.0
+C,firewood,0.3541666666666667,48,4,10.0,FIREWOOD,exact,,vocabulary,,Person/Thing,The physical world,,,,0.0491028128031,0.890155189137,,0.0
+C,fish,0.02666666666666667,75,1,227.0,FISH,exact,,vocabulary,,Person/Thing,Animals,,0.081256,,0.145161290323,0.85376344086,,0.0
+C,flower,0.0,62,1,239.0,FLOWER,exact,,vocabulary,,Person/Thing,Agriculture and vegetation,,0.123561,,0.251256281407,0.882412060302,,0.0
+C,forest,0.46153846153846156,39,3,420.0,FOREST,exact,,vocabulary,,Person/Thing,The physical world,,0.364941,,0.1646884273,0.863798219585,,0.0
+C,fruit,0.0,59,2,1507.0,FRUIT,exact,,vocabulary,,Person/Thing,Agriculture and vegetation,,0.264135,,0.254592651757,0.86054313099,,0.0
+C,full,0.05555555555555555,36,2,1429.0,FULL,exact,,vocabulary,,Property,Quantity,,,,0.106382978723,0.874468085106,,0.0
+C,grass,0.22580645161290322,31,2,606.0,GRASS,exact,,vocabulary,,Person/Thing,Agriculture and vegetation,,0.169647,,0.173719376392,0.86013363029,,0.0
+C,green,0.41379310344827586,29,5,1425.0,GREEN,exact,,vocabulary,,Property,Sense perception,,0.175505,,0.167682926829,0.779268292683,,0.0
+C,hear,0.23636363636363636,55,4,1408.0,HEAR,exact,,vocabulary,,Action/Process,Sense perception,,0.202906,,0.0469934310258,0.815058110157,,0.0
+C,here,0.6216216216216216,37,4,136.0,HERE,exact,,grammar,,Other,Miscellaneous function words,,0.285826,,0.0192926045016,0.816720257235,,1.0
+C,hold,0.4857142857142857,35,5,1448.0,HOLD,exact,,vocabulary,,Action/Process,Possession,,0.225,,0.100222717149,0.850779510022,,0.0
+C,horn,0.0,73,1,1393.0,HORN (ANATOMY),exact,,vocabulary,,Person/Thing,The body,,,,0.159782608696,0.87652173913,,0.0
+C,how,0.7027027027027027,37,4,1239.0,HOW,exact,,grammar,,Other,Cognition,,0.0909425,,0.0204280155642,0.803891050584,,1.0
+C,husband,1.0,26,7,1200.0,HUSBAND,exact,,vocabulary,,Person/Thing,Kinship,,0.271125,,0.199845480299,0.876693278393,,0.0
+C,in,0.45454545454545453,33,3,1460.0,IN,exact,,grammar,,Other,Spatial relations,,0.132633,,0.0520504731861,0.86309148265,,1.0
+C,kill,0.08333333333333333,48,2,1417.0,KILL,exact,,vocabulary,,Action/Process,The body,,0.231844,,0.0777777777778,0.857777777778,,0.0
+C,know,0.0,44,2,1410.0,KNOW (SOMETHING),close,rate from KNOW,vocabulary,,Action/Process,Cognition,,0.154281,KNOW,0.0666936135812,0.871059013743,,0.0
+C,laugh,0.1875,32,2,1355.0,LAUGH,exact,,vocabulary,,Action/Process,Emotions and values,,0.12791,,0.0581395348837,0.837209302326,,0.0
+C,leaf,0.14666666666666667,75,3,628.0,LEAF,exact,,vocabulary,,Person/Thing,Agriculture and vegetation,,0.226195,,0.103250478011,0.898470363289,,0.0
+C,left side,0.4482758620689655,58,5,244.0,LEFT,close,"concept is the property ""left"", not the noun ""left side""",vocabulary,,Property,Spatial relations,,0.291936,,0.15,0.814444444444,,0.0
+C,lie down,0.5294117647058824,34,5,215.0,LIE DOWN,exact,,vocabulary,,Action/Process,Spatial relations,,0.226318,,0.01875,0.855357142857,,0.0
+C,long,0.046875,64,2,1203.0,LONG,exact,,vocabulary,,Property,Spatial relations,,0.127153,,0.0439783491204,0.887686062246,,0.0
+C,many,0.6785714285714286,56,7,1198.0,MANY,exact,,vocabulary,,Other,Quantity,Concepticon has Other / Quantity,0.288312,,0.144230769231,0.805128205128,,0.0
+C,milk,0.0,48,3,635.0,MILK,exact,,vocabulary,,Person/Thing,Food and drink,,,,0.311797752809,0.846441947566,,0.0
+C,monkey,0.06382978723404255,47,3,1350.0,MONKEY,exact,,vocabulary,,Person/Thing,Animals,,,,0.333333333333,0.790740740741,,0.0
+C,mountain,0.20930232558139536,43,4,639.0,MOUNTAIN,close,borrowing/age from MOUNTAIN OR HILL,vocabulary,,Person/Thing,The physical world,,0.242354,,0.173913043478,0.892753623188,MOUNTAIN OR HILL,0.0
+C,name,0.0,75,1,1405.0,NAME,exact,,vocabulary,,Person/Thing,Speech and language,,0.042017,,0.0852272727273,0.881818181818,,0.0
+C,neck,0.7272727272727273,33,8,1333.0,NECK,exact,,vocabulary,,Person/Thing,The body,,0.209337,,0.105,0.8476,,0.0
+C,new,0.0,69,1,1231.0,NEW,exact,,vocabulary,,Property,Time,,0.0816636,,0.0804597701149,0.850574712644,,0.0
+C,night,0.0,64,1,1233.0,NIGHT,exact,,vocabulary,,Person/Thing,Time,,0.045387,,0.0689655172414,0.897701149425,,0.0
+C,old,0.24242424242424243,66,4,1229.0,OLD,exact,,vocabulary,,Property,Time,,0.151154,,0.103915662651,0.84186746988,,0.0
+C,play,0.08823529411764706,34,2,1413.0,PLAY,exact,,vocabulary,,Action/Process,Emotions and values,,0.196869,,0.0426829268293,0.826829268293,,0.0
+C,pull,0.22857142857142856,35,4,1455.0,PULL,exact,,vocabulary,,Action/Process,Basic actions and technology,,0.23025,,0.135859519409,0.852495378928,,0.0
+C,push,0.3235294117647059,34,2,1452.0,PUSH,exact,,vocabulary,,Action/Process,Motion,,0.462207,,0.172597864769,0.838078291815,,0.0
+C,rain,0.32653061224489793,49,4,658.0,RAIN (PRECIPITATION),close,rate from RAINING OR RAIN,vocabulary,,Person/Thing,The physical world,,0.119644,RAINING OR RAIN,0.0836776859504,0.905785123967,,0.0
+C,red,0.1643835616438356,73,3,156.0,RED,exact,,vocabulary,,Property,Sense perception,,0.199829,,0.0735294117647,0.848235294118,,0.0
+C,right side,0.5384615384615384,39,5,1019.0,RIGHT,close,"concept is the property ""right"" (not ""correct""), not the noun ""right side""",vocabulary,,Property,Spatial relations,,0.232149,,0.0362903225806,0.842338709677,,0.0
+C,roof,0.5833333333333334,48,5,769.0,ROOF,exact,,vocabulary,,Person/Thing,The house,,,,0.142574257426,0.793465346535,,0.0
+C,root,0.1780821917808219,73,3,670.0,ROOT,exact,,vocabulary,,Person/Thing,Agriculture and vegetation,,0.132058,,0.0558823529412,0.864705882353,,0.0
+C,rope,0.47761194029850745,67,5,1218.0,ROPE,exact,,vocabulary,,Person/Thing,Basic actions and technology,,0.371316,,0.151865008881,0.865541740675,,0.0
+C,rotten,0.4838709677419355,31,3,1728.0,ROTTEN,exact,,vocabulary,,Property,Agriculture and vegetation,,0.181007,,0.157442748092,0.831679389313,,0.0
+C,rub,0.6,30,4,1449.0,RUB,exact,,vocabulary,,Action/Process,Basic actions and technology,,0.231099,,0.167525773196,0.867010309278,,0.0
+C,salt,0.1346153846153846,52,2,1274.0,SALT,exact,,vocabulary,,Person/Thing,Food and drink,,0.109873,,0.151785714286,0.839285714286,,0.0
+C,sand,0.2857142857142857,70,5,671.0,SAND,exact,,vocabulary,,Person/Thing,The physical world,,0.26224,,0.0994475138122,0.876243093923,,0.0
+C,say,0.29333333333333333,75,5,1458.0,SAY,exact,,vocabulary,,Action/Process,Speech and language,,0.262213,,0.0277264325323,0.839926062847,,0.0
+C,short,0.3076923076923077,65,7,1645.0,SHORT,exact,,vocabulary,,Property,Spatial relations,,0.274735,,0.0989583333333,0.751041666667,,0.0
+C,skin,0.34,50,4,763.0,SKIN,exact,,vocabulary,,Person/Thing,The body,,0.196501,,0.110978520286,0.89785202864,,0.0
+C,sleep,0.34328358208955223,67,6,1585.0,SLEEP,exact,,vocabulary,,Action/Process,The body,,0.159814,,0.100190839695,0.854580152672,,0.0
+C,small,0.30666666666666664,75,7,1246.0,SMALL,exact,,vocabulary,,Property,Spatial relations,,0.220408,,0.0910470409712,0.854324734446,,0.0
+C,smell,0.2,35,4,2124.0,SMELL,close,"perceive/emit, verb/noun not separated",vocabulary,,Action/Process,Sense perception,,0.361635,,,,,0.0
+C,smoke,0.06666666666666667,75,2,778.0,SMOKE (EXHAUST),exact,,vocabulary,,Person/Thing,The physical world,,0.151871,,0.0840517241379,0.836637931034,,0.0
+C,snake,0.2702702702702703,37,3,730.0,SNAKE,exact,,vocabulary,,Person/Thing,Animals,,0.211902,,0.154228855721,0.850746268657,,0.0
+C,some,0.6470588235294118,34,2,1241.0,SOME,exact,,vocabulary,,Other,Quantity,Concepticon has Other / Quantity,0.286801,,0.0989010989011,0.765934065934,,0.0
+C,spider,0.10638297872340426,47,2,843.0,SPIDER,exact,,vocabulary,,Person/Thing,Animals,,,,0.252747252747,0.846153846154,,0.0
+C,spit,0.0,35,1,1440.0,SPIT,exact,,vocabulary,,Action/Process,The body,,0.147271,,0.0555555555556,0.844444444444,,0.0
+C,split,0.3333333333333333,30,3,1437.0,SPLIT,exact,,vocabulary,,Action/Process,Basic actions and technology,,0.311912,,0.138089758343,0.845492903721,,0.0
+C,stick,0.6756756756756757,37,7,1295.0,STICK,exact,,vocabulary,,Person/Thing,The physical world,,0.387127,,,,,0.0
+C,stone,0.4533333333333333,75,8,857.0,STONE,close,borrowing/age from STONE OR ROCK,vocabulary,,Person/Thing,The physical world,,0.177495,,0.105,0.894,STONE OR ROCK,0.0
+C,suck,0.09375,32,3,1421.0,SUCK,exact,,vocabulary,,Action/Process,Food and drink,,0.223639,,0.0596252129472,0.840545144804,,0.0
+C,swell,0.15625,32,4,1573.0,SWELL,exact,,vocabulary,,Action/Process,Basic actions and technology,,0.2814,,,,,0.0
+C,swim,0.5454545454545454,44,5,1439.0,SWIM,exact,,vocabulary,,Action/Process,Motion,,0.198864,,0.103346456693,0.833464566929,,0.0
+C,tail,0.3108108108108108,74,4,1220.0,TAIL,exact,,vocabulary,,Person/Thing,The body,,0.317786,,0.117021276596,0.871276595745,,0.0
+C,that,0.2318840579710145,69,3,78.0,THAT,exact,,grammar,,Other,Miscellaneous function words,,0.122188,,0.0281954887218,0.796052631579,,1.0
+C,thick,0.3333333333333333,33,7,1244.0,THICK,exact,,vocabulary,,Property,Spatial relations,,0.253794,,0.049504950495,0.863366336634,,0.0
+C,thin,0.16216216216216217,37,2,2308.0,THIN,exact,,vocabulary,,Property,Spatial relations,,0.262963,,,,,0.0
+C,throw,0.40625,32,1,1456.0,THROW,exact,,vocabulary,,Action/Process,Motion,,0.330094,,0.0402985074627,0.829253731343,,0.0
+C,tie,0.0,32,3,1917.0,TIE,exact,,vocabulary,,Action/Process,Basic actions and technology,,0.14509,,0.121037463977,0.874639769452,,0.0
+C,today,0.0,48,1,1283.0,TODAY,exact,,vocabulary,time word outside the listed deictics,Other,Time,Concepticon has Other / Time,,,0.0477528089888,0.844943820225,,0.0
+C,tree,0.49333333333333335,75,8,906.0,TREE,exact,,vocabulary,,Person/Thing,Agriculture and vegetation,,0.235251,,0.252136752137,0.789743589744,,0.0
+C,vomit,0.2857142857142857,35,5,1278.0,VOMIT,exact,,vocabulary,,Action/Process,The body,,0.271512,,0.221003134796,0.852664576803,,0.0
+C,walk,0.43283582089552236,67,7,1443.0,WALK,exact,,vocabulary,,Action/Process,Motion,,0.295121,,0.0882352941176,0.812903225806,,0.0
+C,warm,0.4166666666666667,48,3,1232.0,WARM,exact,,vocabulary,,Property,Sense perception,,0.129072,,0.0901287553648,0.830042918455,,0.0
+C,wash,0.0,28,2,1453.0,WASH,exact,,vocabulary,,Action/Process,Basic actions and technology,,0.16243,,0.0982142857143,0.842857142857,,0.0
+C,wet,0.4626865671641791,67,6,1726.0,WET,exact,,vocabulary,,Property,Sense perception,,0.267485,,0.0975,0.855,,0.0
+C,when,0.417910447761194,67,5,1238.0,WHEN,exact,,grammar,,Other,Cognition,,0.0390543,,0.0473684210526,0.815789473684,,1.0
+C,where,0.34328358208955223,67,4,1237.0,WHERE,exact,,grammar,,Other,Cognition,,0.0530863,,0.00263157894737,0.795789473684,,1.0
+C,white,0.52,50,10,1335.0,WHITE,exact,,vocabulary,,Property,Sense perception,,0.180977,,0.158653846154,0.853461538462,,0.0
+C,year,0.2727272727272727,44,2,1226.0,YEAR,exact,,vocabulary,,Person/Thing,Time,,0.156812,,0.186170212766,0.889787234043,,0.0
+C,yellow,0.25,44,3,1424.0,YELLOW,exact,,vocabulary,,Property,Sense perception,,0.176663,,0.154069767442,0.853488372093,,0.0
+C,yesterday,0.10638297872340426,47,2,1174.0,YESTERDAY,exact,,vocabulary,time word outside the listed deictics,Other,Time,Concepticon has Other / Time,,,0.0421686746988,0.871084337349,,0.0

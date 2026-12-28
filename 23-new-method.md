@@ -1,0 +1,237 @@
+# The new method for question 3, and its trial on invented histories
+
+*28 December 2026. No real test word was scored. Running the method on real words needs your go-ahead.*
+
+## In short
+**The question:** can today's word maps tell one migration from two?
+
+**The method:** invent many thousands of word histories with a known answer, half with one migration and half with two. A small neural network learns what tells them apart. Then we ask it about the real maps.
+
+**What the trial shows**
+- **It rarely sees a second migration that isn't there.** On ordinary one-migration histories it reaches 20 to 1 for two in 0.3% of cases (3 of 1,012).
+- **Its odds can be taken at their word.** Where it said over 20 to 1, two migrations were true in 98% of cases (range 96 to 99.5%).
+- **It often can't tell.** If a second migration marked half to two thirds of the words, it reaches 20 to 1 in 28% of cases.
+- **It can't tell an old split from a later burst of new words in the middle.** Both leave nearly the same line. **Even a 5% chance of such a burst weakens a reading worth 79 to 1 on average to 13 to 1.** So a strong result would show a line, and history has to say what made it.
+
+## The idea
+**Every word a language uses was either made there or copied from a neighbour.** So any word can be traced back in time, from copy to copy.
+
+**One or two migrations is a question about the start.**
+- *One migration:* at the start everyone has the same word, apart from local dialect differences.
+- *Two migrations:* for some share $\theta$ of the meanings, languages inside some region start with a different word from those outside. The same local differences are allowed.
+
+**A strong centre and dense population are in both stories.** Neither counts as a sign of two.
+
+## How the histories are invented
+In a unit of time language $i$ makes a new word at rate 1, and copies the word of language $j$ at rate
+
+$$C_{ij} = J_{ij}\, a_j, \qquad a_j = \left(\frac{\text{people}_j}{\text{typical}}\right)^{d} (1 + k\, c_j)$$
+
+| Symbol | Meaning |
+|---|---|
+| $J_{ij}$ | ease of crossing the border between $i$ and $j$; the same both ways, and small or zero if they don't touch |
+| $a_j$ | how much language $j$ is copied: grows with its population and with its nearness $c_j$ to a centre of power |
+| $d,\ k$ | strength of population and of centres |
+
+**Everything we don't know is varied at random,** in the same way for both stories:
+- **Borders:** how easy each is, how much that shifts between three eras, whether they are easier near a centre, hard walls, languages that are cut off
+- **Centres:** where they lie, in the middle or at the edges, and how strong they are
+- **Speed of change:** of words, of languages, of the edges, and how much slower the test words are than the border words
+- **The start:** small groups that already differed, and patchy maps
+- **Answers:** second words for the same thing, and one-off answers
+- **Loans from outside** that we failed to spot: usually under 10% of the words, never over 30%
+
+**Only histories that look like the real data are kept.** Their border words must agree with ours on 12 figures, such as how often neighbours share a word (67%) and far-apart languages do (41%), and how many different words a meaning has (7.8). For the histories used to judge the method, about 1 draw in 900 passes. They also have the same gaps as our data.
+
+**A wider check:** we compared 14 figures of the real border words with the invented ones. All 4 that were never matched on purpose lie where 90% of the invented ones do, and so do 9 of the 10 that were. The exception: real meanings differ from each other slightly more than invented ones. No test word was used for any of this.
+
+## How a map is judged
+**The network sees one number for each pair of languages:** how often they share a word, once for the 93 border meanings and once for the 59 test meanings ([note 22](22-word-sets-and-rates.md)). It also sees, for 160 possible lines, how much more alike languages are within the sides than across, beyond what distance explains. It never saw a real word map or a published grouping.
+
+**It learnt from 152,000 histories** and was judged on 2,027 others.
+
+**It answers with odds.** They hold for equal starting belief in both stories, and for shares $\theta$ spread evenly from 0.1 to 0.9.
+
+**Is this still our mathematical model?** Yes. The copying model makes every history. The network only replaces the last step, turning a map into odds.
+
+**Could our equation do the job alone?** The equation at the end of this note can also be fitted to a map directly. We tried both on 1,500 of the held-back histories, with the same bar for each: 5% of one-migration histories pass.
+
+| Second migration marked… | Found by the equation | Found by the network | Both together |
+|---|---|---|---|
+| 10–30% of the words | 5% | 16% | 16% |
+| 30–50% | 10% | 34% | 34% |
+| 50–70% | 16% | 56% | 56% |
+| 70–90% | 22% | 62% | 62% |
+
+- **The equation is right about ordinary copying, but knows nothing of loans, one-off answers or old dialects.** Whatever it can't explain looks to it like an old line. Taken literally, its odds pass 20 to 1 for two in 99.7% of *one*-migration histories.
+- **It adds nothing to the network.** So the network gives the result, and the equation explains how lines fade.
+
+## What to expect from the real run
+| If the truth is… | Over 20 to 1 for two | 3 to 20 for two | Can't tell | Over 3 to 1 for one |
+|---|---|---|---|---|
+| One migration | 0.3% | 1% | 76% | 22% |
+| Two, marking 10–30% of the words | 3% | 6% | 80% | 10% |
+| Two, marking 30–50% | 12% | 14% | 72% | 2% |
+| Two, marking 50–70% | 28% | 17% | 54% | 1% |
+| Two, marking 70–90% | 32% | 20% | 47% | 1% |
+
+- **The most likely outcome is "can't tell", whichever story is true.**
+- **Strong odds for *one* are almost impossible.** Only 1% of one-migration histories reach 20 to 1, because a weak second migration looks the same as none. So a "can't tell" is not evidence for one.
+- **Between 3 and 20 to 1 it is slightly too careful:** it said 85% on average, and 92% were two.
+- **More histories would still help a little.** Each doubling added about one point to how often it picks the right story: 66, 67, 68 and now 70%. The next doubling would take well over an hour of computing.
+
+## Stress test
+Each case breaks one assumption, usually more severely than anything in the training. There were 100 histories of each kind per case, and second migrations marked 30 to 70% of the words. With so few, 0% can really be up to 4%, 1% up to 5%, and 18% can be 11 to 27%. These histories had to match the real border words only loosely, because strange cases rarely match closely.
+
+| Case | One migration called two, at 20 to 1 | Two migrations found, at 20 to 1 |
+|---|---|---|
+| Nothing broken | 0% | 26% |
+| Test words change much faster | 1% | 18% |
+| Test words change much more slowly | 0% | 41% |
+| Very strong dialect differences at the start | 0% | 0% |
+| Very patchy maps at the start | 1% | 28% |
+| Edges that change much more slowly | 1% | 36% |
+| Edges that change faster | 0% | 13% |
+| Very hard wall round a region | 0% | 33% |
+| Very strong centre | 0% | 10% |
+| Four languages moved | 3% | 13% |
+| A line round the middle, as in Inner–Outer | 1% | 35% |
+| A line of an odd shape (also in the training) | 1% | 12% |
+| Most answers hold two words | 0% | 23% |
+| **Direct sea trade between all coastal languages** | **6%** | 28% |
+| **Unspotted loans in three quarters of the words** | **18%** | 41% |
+| **A later burst of new words over the middle** | **18%** | 45% |
+
+- **A strong centre, hard borders and old words kept at the edges fooled it in 0 or 1 of 100 cases.** These were the rivals we worried about most.
+- **Three things can fool it, and perhaps a fourth:** languages that moved (3 of 100). Loans can be ruled out from word origins. The others need history (below).
+- **A very strong centre hides second migrations.** It finds 10% of them instead of 26%, so "can't tell" would mean even less there.
+
+## An old split or a later burst?
+**We tested directly whether the maps can tell them apart.** An old line should have faded more in fast words than in slow ones, and a late burst should not. In these histories bursts were equally common in both stories, and each network learnt from 13,000.
+
+| Network | One migration and a burst: called two, at 20 to 1 | Two migrations, no burst: found, at 20 to 1 |
+|---|---|---|
+| Never shown bursts | 24% (early burst) to 48% (late or strong) | 18% |
+| Taught about them | 0 to 0.8% | **0%** |
+
+**Once a network expects such bursts, almost no map takes it to 20 to 1.** It does learn something: against late bursts it still ranks old splits higher. But it is never sure. An auditor's networks taught on 6,000 to 24,000 histories did the same.
+
+**So the odds depend on how likely a burst is, and only history can say that.** We use the network that was not taught about bursts, and always print this table beside its odds:
+
+| Chance of a burst over the middle | What "over 20 to 1 for two" is worth on average | What "3 to 20" is worth |
+|---|---|---|
+| None | 79 to 1 | 7 to 1 |
+| 1% | 39 to 1 | 7 to 1 |
+| **5%** | **13 to 1** | 5 to 1 |
+| 10% | 7 to 1 | 4 to 1 |
+| 25% | 3 to 1 | 3 to 1 |
+| 50% | 2 to 1 | 2 to 1 |
+
+"Burst" here means a wave of new words that covered 8 to 18 languages round the middle, or a region of another shape, and replaced 10 to 90% of the words. It comes from 5,000 histories, so the first row is uncertain (43 to 310). **The bar of 20 to 1 is met only if the chance of a burst is below about 3%.**
+
+## Where the line runs, and which words carry it
+**A second network says where the line runs.** It learnt from 70,000 two-migration histories, and gives for each pair of languages the chance that they were on different sides. Those chances are honest too.
+
+| Two-migration histories | Languages on the right side | A line drawn at random |
+|---|---|---|
+| All | 79% | 65% |
+| **Where the odds pass 20 to 1** | **93%** (at least 77% in nine cases out of ten) | 64% |
+| Where the odds stay under 3 to 1 | 75% | 65% |
+
+- **So a line is worth comparing with old kingdoms only if the odds are high.** Below that it is little better than a guess.
+- **Which words carry the line is much harder to say.** When 60% of the words carried it, 80% of our ten best guesses did. Knowing the true line hardly helps, because a single word map holds too little information. That is why the origins of *all* test words must be checked, not only those of a chosen few.
+
+## What hides a second migration
+24,000 histories were held back and split into the lowest and highest third of each setting. "Found" means past the bar that 5% of one-migration histories pass, for second migrations that marked over 30% of the words.
+
+| Setting | Found in the lowest third | Found in the highest third |
+|---|---|---|
+| **Local differences that already existed at the start** | **70%** | **30%** |
+| How unequal words are in speed of change | 40% | 71% |
+| Time passed, counted in word changes | 65% | 48% |
+| Speed of the test words | 65% | 48% |
+| Everything else: strength of the centre, borders, loans, slow edges, patchy start | 54–59% | 55–60% |
+
+- **Old dialect differences hide a line best,** because they fill the start with other lines.
+- **A few very slow words help a lot.** They keep an old line when the rest have lost it.
+- **A strong centre barely matters** within the range taught. A far stronger one does (see the stress test).
+
+## Rules for the real run, fixed in advance
+1. **Data.** The 93 border and 59 test meanings of note `22`, with the corrected groupings of note `21`. Two languages share a meaning if any of their words for it match.
+2. **Word origins first.** The origin of the words for all 59 test meanings is checked before the run, so nobody knows which words help which story. Late loans count as unknown.
+3. **Are we inside what was tested?** The 12 figures are worked out for the test words too, and compared with the 2,027 histories the method was judged on. If two or more fall outside the middle 99%, no odds are reported. Genuine histories fail this 3% of the time, equally for both stories.
+4. **One number.** The average of the ten frozen networks. Its range comes from leaving out a tenth of the test meanings at a time.
+5. **Even starting belief, and a bar of 20 to 1 both ways.** Over 20 supports, 3 to 20 leans, less than 3 can't tell. That gives five readings, from "supports one" to "supports two".
+6. **When to step down.** The reading moves one step towards "can't tell", whichever story it favours, if any of these holds:
+   - three or more of the ten leave-outs fall in a weaker reading
+   - two more sets of networks, taught afresh, don't both give the same reading
+   - leaving out some single language takes the odds below 3 to 1. For this, new networks are taught without that language's pairs
+
+   So a strong reading will be a little rarer than the table of expectations says.
+7. **What the readings may be called.** Both assume no later burst, no widespread sea trade, and unspotted loans in at most 30% of the words.
+   - *Supports two:* "there is a line that ordinary spread does not explain".
+   - *Supports one:* "ordinary spread is enough". A second migration that marked few words, or whose trace has faded, stays possible.
+8. **Reported beside it, without changing it.** Endings and grammar (18 meanings). Late loans scored as if they were test words, to show how much a real late wave looks like an old line here. The table for the chance of a burst.
+9. **No changes afterwards.** Anything tried later is reported beside this result, not instead of it.
+
+**The method is frozen.** File fingerprints (SHA-256, first 16 characters): odds `7b206450a14c55ac`, line `f66abd1c38a5f0fb`. The code is `history_frozen.py` and `history_where.py` in `studyC/code`. It rebuilds the method closely but not digit for digit, because the first batch of histories was drawn with an earlier setting for loans.
+
+## If a line is found: what history has to rule out
+**Evidence that owes nothing to our word maps has to say what could have made the line.** These rules are fixed before any real line is known.
+
+| Rival | How it is vetted | What would rule it out |
+|---|---|---|
+| Loans from outside (Persian, Arabic, English) | The origin of the words, for every test meaning | Both words are native, with regular sound changes |
+| Late burst of native words from the middle | Dated texts; known periods when one power, court or religious movement held the middle | The difference across the line is already found in texts older than the burst |
+| Trade along the coast | Records of ports and sea routes | The outer side holds inland languages too |
+| An old border that has since vanished | Early states, forests and other barriers | Nothing can, fully: early borders are mostly unrecorded |
+| Old words simply kept at the edges | Dictionaries | The outer languages share *new* forms too |
+
+1. **Freeze the line first.**
+2. **List the candidates in advance,** each with its area and dates from historical sources. The middle has been held by many empires, so one that seems to fit is easy to find.
+3. **What "fits" means.** Count the languages that the candidate's area and the line put on the same side. Do the same for 1,000 random lines of the same size, each time keeping the best score over the whole list of candidates. The real line's best candidate fits if it beats 95% of those. Testing candidates one by one would let some empire explain any line: with ten of them, 40% of the time.
+4. **A candidate that fits doesn't disprove an old line.** It raises the chance of a burst, and the table above says what that does to the odds.
+5. **If no candidate fits, the line is unexplained.** That is not proof of a migration. A burst nobody recorded can't be ruled out, just as a missing early word proves nothing.
+6. **Only finds count in old texts.** The strongest would be a difference in Ashoka's inscriptions (about 250 BCE) that follows the line. It would rule out every burst after that date, but not an earlier one.
+
+**What would earn the words "two migrations"?** All three of these:
+- the reading supports two after the chance of a burst is counted
+- a dated find puts the difference before the known bursts
+- evidence from outside language, as proposed in [note 19](19-other-evidence.md), points to two arrivals rather than one group that split within India
+
+With only the first two, the right words are "an old split".
+
+**Borrowing between neighbouring Indian languages is not a rival.** It is what the border couplings describe.
+
+**Gaps:** our set of state borders is blank before 500 BCE and misses many regional states. Trade routes are not collected yet.
+
+## The equation for sharing a word
+It helps to see how lines fade, and it was one of the methods tried. Let $A_{ij}$ be the chance that $i$ and $j$ have the same word, and $r_i = \sum_k C_{ik}$. Then
+
+$$\frac{dA_{ij}}{dt} = -(2 + r_i + r_j)\, A_{ij} + \sum_k C_{ik} A_{kj} + \sum_k C_{jk} A_{ik}, \qquad A_{ii} = 1$$
+
+A shared word is lost when either language changes its word, and gained when either copies from someone who shares it with the other. At the start
+
+$$A_{ij}(0) = \begin{cases} 1 & \text{one migration} \\ 1 - \theta & \text{two, if } i \text{ and } j \text{ are on different sides of the line} \end{cases}$$
+
+The equation is linear, so the two stories differ by a single term: $A^{\text{two}} = A^{\text{one}} - \theta B$, where $B$ is what is left of the old line today. Lines fade by themselves, sooner for fast words.
+
+## How the method got here
+Five rounds, each judged on histories it had not learnt from.
+
+| Round | What was wrong | What changed |
+|---|---|---|
+| 1. Trace every word with the equation | It missed most second migrations | A network was tried |
+| 2. First network | It called 73% of one-migration histories two when small groups already differed at the start | Many more conditions in the training |
+| 3. Network taught on varied histories | The invented histories did not look like our real border words: 7 of 14 figures were off | – |
+| 4. Every single word shown to the network | No gain | Dropped |
+| 5. New generator, matched on 12 figures | **An independent auditor found that late loans never separated anyone.** Results from before the fix were withdrawn | Fixed; everything here comes from the corrected version |
+
+After the fix, 13 checks that switch on one ingredient at a time all gave the answer known beforehand (`history_selftest.py`).
+
+## Limits
+- **"20 to 1" depends on what was invented.** Another mix of conditions would give somewhat different odds.
+- **One correction is left out because it is small.** Two migrations match the real border words slightly more easily than one: 1.06 times as often (range 0.97 to 1.16), or 1.13 times with looser matching. Leaving it out favours one very slightly.
+- **The overall level of agreement counts a little, and it depends on how fast we assume words change.** If all test words agreed 5 points less often, the odds for two would rise by 1.4 times. This hardly moves false alarms, but it matters for the other end: how many one-migration histories pass 3 to 1 for one ranges from 11 to 38%.
+- **Several broken assumptions at once** were not tested on the final version.
+- **The older design** ([PDF](20-dynamic-model.pdf)) described today's maps as an equilibrium with a fading push. This one replaces it.
