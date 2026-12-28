@@ -1,0 +1,12 @@
+histories,what,right,surprise,finds_two,finds_strong_two,two_over_20,strong_two_over_20,one_over_20,one_under_20th,two_under_20th,one_burst_over_20,settled,"one, burst 900 BCE: over 20","one, burst 330 BCE: over 20","one, burst 830 CE: over 20","one, burst today: over 20"
+"bursts possible, some before the ancient texts","as now: 59 test words, today",0.6301,0.6326,0.205,0.3028,0.0028,0.0069,0.0,0.0007,0.0,0.0,0.0018,0.0,0.0,0.0,0.0
+"bursts possible, some before the ancient texts",twice as many test words,0.6522,0.625,0.1966,0.2889,0.0049,0.0104,0.0,0.0,0.0,0.0,0.0025,0.0,0.0,0.0,0.0
+"bursts possible, some before the ancient texts",four times as many,0.6597,0.6173,0.2141,0.3131,0.0119,0.019,0.0,0.0015,0.0,0.0,0.0068,0.0,0.0,0.0,0.0
+"bursts possible, some before the ancient texts","slow and fast words apart, rough labels",0.6379,0.6279,0.2113,0.3201,0.0042,0.0087,0.0,0.0029,0.0,0.0,0.0036,0.0,0.0,0.0,0.0
+"bursts possible, some before the ancient texts","slow and fast words apart, speeds known",0.6519,0.6219,0.2393,0.3737,0.007,0.0138,0.0,0.011,0.0021,0.0,0.01,0.0,0.0,0.0,0.0
+"bursts possible, some before the ancient texts","medieval texts, 11 languages",0.6479,0.6184,0.2323,0.3391,0.0042,0.0087,0.0,0.0015,0.0,0.0,0.0029,0.0,0.0,0.0,0.0
+"bursts possible, some before the ancient texts","ancient texts, 6 places",0.6937,0.5805,0.2785,0.4325,0.0203,0.0433,0.0,0.0154,0.0007,0.0,0.0182,0.0,0.0,0.0,0.0
+"bursts possible, some before the ancient texts","ancient texts, only 3 places",0.6687,0.5998,0.2407,0.3685,0.0091,0.019,0.0,0.0088,0.0,0.0,0.0089,0.0,0.0,0.0,0.0
+"bursts possible, some before the ancient texts","ancient texts, 3 places, thin and partly copied",0.6619,0.6151,0.2484,0.3772,0.0119,0.0225,0.0,0.0044,0.0007,0.0,0.0086,0.0,0.0,0.0,0.0
+"bursts possible, some before the ancient texts",both kinds of text,0.6945,0.5777,0.2813,0.4343,0.0294,0.0588,0.0,0.022,0.0007,0.0,0.0261,0.0,0.0,0.0,0.0
+"bursts possible, some before the ancient texts","texts, twice the words, rough speeds",0.6966,0.5796,0.2862,0.4325,0.0259,0.0571,0.0007,0.0212,0.0007,0.0015,0.0243,0.0045,0.0,0.0,0.0

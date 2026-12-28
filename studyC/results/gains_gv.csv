@@ -1,0 +1,11 @@
+histories,what,right,surprise,finds_two,finds_strong_two,two_over_20,strong_two_over_20,one_over_20,one_under_20th,two_under_20th,one_burst_over_20,settled
+later bursts possible,"as now: 59 test words, today",0.6618,0.6205,0.1687,0.2403,0.0098,0.0172,0.0,0.0047,0.0009,0.0,0.0078
+later bursts possible,twice as many test words,0.6723,0.608,0.2087,0.2983,0.0169,0.0343,0.0,0.0085,0.0,0.0,0.0128
+later bursts possible,four times as many,0.6824,0.599,0.2114,0.3112,0.0249,0.0515,0.0009,0.0114,0.0,0.0019,0.0188
+later bursts possible,"slow and fast words apart, rough labels",0.6673,0.6186,0.1821,0.2682,0.0151,0.0279,0.0009,0.0076,0.0,0.0019,0.0119
+later bursts possible,"slow and fast words apart, speeds known",0.6783,0.611,0.1945,0.3112,0.0187,0.0365,0.0019,0.0038,0.0,0.0038,0.0124
+later bursts possible,"medieval texts, 11 languages",0.6641,0.612,0.1927,0.2704,0.0275,0.0515,0.0,0.0123,0.0009,0.0,0.0206
+later bursts possible,"ancient texts, 6 places",0.7351,0.515,0.4263,0.5751,0.2318,0.367,0.0047,0.0341,0.0018,0.0,0.1393
+later bursts possible,"ancient texts, only 3 places",0.7214,0.54,0.3934,0.5365,0.1616,0.2897,0.0038,0.0123,0.0009,0.0019,0.0917
+later bursts possible,both kinds of text,0.7383,0.5081,0.4405,0.6009,0.2433,0.3712,0.0028,0.0436,0.0053,0.0019,0.1508
+later bursts possible,"texts, twice the words, rough speeds",0.7479,0.5077,0.4476,0.5987,0.2433,0.367,0.0076,0.0653,0.0053,0.0113,0.1636

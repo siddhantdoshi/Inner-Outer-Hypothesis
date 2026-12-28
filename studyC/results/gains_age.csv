@@ -1,0 +1,10 @@
+what,old,not_old,finds_old,old_over_20,strong_old_over_20,not_old_over_20,later_burst_over_20,not_old_under_20th,old_under_20th
+"as now: 59 test words, today",1649,1146,0.203,0.005,0.012,0.0,0.0,0.0,0.0
+four times as many,1649,1146,0.221,0.016,0.026,0.002,0.005,0.014,0.0
+"slow and fast words apart, rough labels",1649,1146,0.199,0.005,0.011,0.0,0.0,0.001,0.0
+"medieval texts, 11 languages",1649,1146,0.218,0.006,0.013,0.0,0.0,0.001,0.0
+"ancient texts, 6 places",1649,1146,0.448,0.247,0.404,0.009,0.002,0.031,0.001
+"ancient texts, only 3 places",1649,1146,0.397,0.193,0.32,0.003,0.002,0.01,0.001
+"ancient texts, 3 places, thin and partly copied",1649,1146,0.344,0.115,0.202,0.002,0.005,0.002,0.001
+both kinds of text,1649,1146,0.494,0.284,0.446,0.006,0.002,0.04,0.002
+"texts, twice the words, rough speeds",1649,1146,0.496,0.261,0.417,0.007,0.002,0.038,0.001

@@ -156,6 +156,30 @@ Each case breaks one assumption, usually more severely than anything in the trai
 - **A few very slow words help a lot.** They keep an old line when the rest have lost it.
 - **A strong centre barely matters** within the range taught. A far stronger one does (see the stress test).
 
+## What would make the answer more conclusive?
+*Added 29 December 2026, after the method was frozen. Invented histories only (`history_gains.py`). Not yet checked by an independent auditor. The frozen method is unchanged.*
+
+**Ancient texts help far more than anything else we tried, but they answer a narrower question:** was the line already there by Ashoka's time?
+
+Smaller networks were taught on about 30,000 histories per column, so compare the rows with each other, not with the tables above. The first three columns show how often a history gets a clear answer on one or two migrations, over 20 to 1 either way. The last shows how often a strong old line, marking over half the words, is recognised as older than about 330 BCE at 20 to 1.
+
+| What the network sees | No burst | Bursts after 330 BCE | Some bursts before 330 BCE | **Old line recognised as old** |
+|---|---|---|---|---|
+| As now: today's words | 8% | 1% | 0% | 1% |
+| Four times as many test words | 13% | 2% | 1% | 3% |
+| Slow and fast words judged apart, rough rates | 9% | 1% | 0% | 1% |
+| Medieval texts (about 1400 CE), 11 languages | 10% | 2% | 0% | 1% |
+| Ancient texts, 3 places, thin and partly copied | – | – | 1% | **20%** |
+| Ancient texts, 3 places | 9% | 9% | 1% | **32%** |
+| Ancient texts, 6 places | 9% | 14% | 2% | **40%** |
+| Medieval and ancient texts | 13% | 15% | 3% | **45%** |
+
+- **False alarms stay low.** A line younger than 330 BCE, or none, is called old at 20 to 1 in under 1% of cases.
+- **"Thin" is what Ashoka's inscriptions alone offer:** about 10% of our 152 meanings at each of the best-covered sites, with 40% of the words assumed to be taken over from the eastern original. The other ancient rows assume 30%, which would need Pali and the Prakrits, with their home regions known.
+- **No text of 330 BCE can say who made an older line.** A second migration and a burst in Vedic times look alike. In the third column one history in eight has such an early burst, and clear answers nearly vanish.
+
+**So question 3 is best split in two.** *Was the line there by Ashoka's time?* Words can answer that. *Did a second migration make it?* That needs evidence from outside these maps ([note 19](19-other-evidence.md)).
+
 ## Rules for the real run, fixed in advance
 1. **Data.** The 93 border and 59 test meanings of note `22`, with the corrected groupings of note `21`. Two languages share a meaning if any of their words for it match.
 2. **Word origins first.** The origin of the words for all 59 test meanings is checked before the run, so nobody knows which words help which story. Late loans count as unknown.
