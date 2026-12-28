@@ -10,6 +10,10 @@ studyC/data/*
 studyC/data/jambu/*
 !studyC/data/jambu/graph_nodes.csv
 
+# --- Papers and data by others (copyright)
+references/texts/*
+!references/texts/.gitkeep
+
 # --- Voice recordings
 *.wav
 *.mp3
