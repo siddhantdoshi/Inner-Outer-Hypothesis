@@ -51,3 +51,6 @@ Genetic and archaeological sources are in note `19`; sources on borders in note 
 - Of Grierson's 168 items, 102 have a published identity. The 66 without one are all inflected phrases ("to a father", "he went") or derived forms ("daughters", "female deer"), so grammar largely separates from vocabulary by itself.
 - 86 of the 102 have a borrowing score.
 - Average replacement rate over the 200 meanings: 0.20 per 1,000 years, spread 0.10.
+- The key `Pagel-2018-200.tsv` links all 200 rates to meanings. 44 of Grierson's items have a rate; 26 of the 62 test forms and 59 of the 71 modern words do, matching by name (`studyC/code/label_coverage.py`).
+- **No word in either list is known to change fast** (above 0.5 per 1,000 years); only one of the 200 published rates is.
+- **Replacement and borrowing are nearly unrelated** (rank correlation 0.16 over 181 meanings), so they can be treated as two separate scales.
