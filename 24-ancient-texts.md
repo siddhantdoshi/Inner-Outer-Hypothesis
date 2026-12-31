@@ -38,6 +38,15 @@ The full reports, with links, are in [ancient_sources.md](studyC/results/ancient
 5. **A word matches a modern one only if both continue the same old word.** If modern languages differ only in which *form* of that word they continue (as with *bais-* and *baiṭh-*, "sit"), the text cannot decide and counts as unknown.
 6. **Whoever matches words sees the meaning, the ancient form and the names of the modern word groups, but not which languages use them.** A second reader repeats the work without seeing the first answers.
 7. **Copying and priestly style are part of the test, not wished away.** In the invented histories, a regional Ashokan version repeats the court's word with some unknown chance between 0 and 80%, and Vedic prose gives the word of one shared priestly norm, instead of the local one, with some unknown chance between 0 and 80%.
+8. **A text's grade counts.** In the invented histories, each text gets a share of words that aren't really local, drawn afresh from a range because a grade is not a percentage. *Added on 1 January 2027, before any result of the test was seen.*
+
+| Grade | Words from a neighbouring area | One-off words | Chance that the text really speaks for a nearby place |
+|---|---|---|---|
+| A | 5–15% | 2–5% | 0 |
+| B | 10–30% | 2–10% | 0 |
+| B/C | 15–45% | 5–15% | 1 in 3 |
+
+9. **A text dated only to a range** (such as the 1st to 5th century) gets one date from that range in each invented history.
 
 ## When the texts earn a place in the method
 The first test uses **generous** coverage. If the texts fail even then, collecting them is pointless. If they pass, the words are collected and the test is repeated with exactly the gaps the real texts have. The texts join the method only if, on histories the method has not seen:
