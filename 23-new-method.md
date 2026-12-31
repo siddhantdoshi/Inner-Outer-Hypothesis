@@ -209,6 +209,33 @@ Smaller networks were taught on about 30,000 histories per column, so compare th
 
 **The method is frozen.** File fingerprints (SHA-256, first 16 characters): odds `7b206450a14c55ac`, line `f66abd1c38a5f0fb`. The code is `history_frozen.py` and `history_where.py` in `studyC/code`. It rebuilds the method closely but not digit for digit, because the first batch of histories was drawn with an earlier setting for loans.
 
+## The second version, and how both are run
+**Why a second version?** You pointed out that the invented histories were too tidy. The second set has lines of any shape, kingdoms that come and go, and later bursts of new words at any date.
+
+**What we learnt about the frozen version**
+- **Kingdoms don't fool it.** It called one migration two at 20 to 1 in at most 0.5% of cases, even with real dated states or a strong, long-lived kingdom round the middle (`results/v2_stress.csv`; no bursts in this test).
+- **Odd shapes hide a migration.** Along the coast it found 0.5% of real ones, against 21% for the usual shapes.
+- **It can't tell a burst from a split.** With only a later burst it still says "two" at 20 to 1 in 8% of cases. With neither, 0.5%.
+
+**The second version asks separate questions of the same words.** Judged on 2,428 histories:
+
+| Question | Yes at 20 to 1, when true | Yes at 20 to 1, when false |
+|---|---|---|
+| A. Was there an old split? | 0% | 0% |
+| B. Was there a later burst? | 0% | 0% |
+| **C. Is there a line of either kind, beyond ordinary spread, centres and kingdoms?** | 4% (split only), 7% (burst only), 12% (both) | 0.2% |
+
+So A and B can't be settled from today's words, whatever the real data say. **C is the question words can sometimes answer,** and history then has to date the line.
+
+**Rules for the run, fixed on 1 January 2027 before any test word was scored**
+1. Both versions follow the nine rules above, with six networks in the second version instead of ten. The five readings become "supports yes" to "supports no" for each question.
+2. The frozen version's reading comes first. The second version is reported beside it and can't replace it.
+3. **A frozen "two" means "there is a line"**, never "two migrations" by itself.
+4. The main run leaves out loans and book-Sanskrit words where both readers agreed (note `24`), and mends four words that had been entered twice under one spelling. It is repeated with stricter removal, with no removal, and with no mending.
+5. Before the run, the whole procedure is rehearsed on invented histories with known answers (`real_run.py rehearse`).
+
+**Separate shares for each class of word** were planned but not built: the second class has only 18 endings and phrases, too few to judge on their own. They are scored beside the main result, as rule 8 says.
+
 ## If a line is found: what history has to rule out
 **Evidence that owes nothing to our word maps has to say what could have made the line.** These rules are fixed before any real line is known.
 

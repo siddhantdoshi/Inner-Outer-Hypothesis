@@ -8,6 +8,25 @@
 
 **Why later texts are worth having** (Siddhant's point): in our invented histories, an old difference in the test words is still 66% visible at 600 CE and 62% at 1000 CE, against 45% today. A line already there by then can't be the work of the Delhi Sultanate, the Mughals or modern Hindi.
 
+## Result: the texts can't settle the big question
+**They fail the pass marks by a wide margin,** even with generous coverage. So they are used only to date single words. Each version was judged on 2,428 invented histories that include later bursts of new words at any date.
+
+| Words given to the method | Clear and correct answers (needed: 10%) | Strong old lines shown to be older than Ashoka (needed: 20%) |
+|---|---|---|
+| Today's words only | 0.2% | 0% |
+| + Banaras | 0.2% | 0% |
+| + medieval texts | 0.3% | 0% |
+| + Ashoka, the north-west, the Deccan | 0.6% | 5% |
+| + Vedic prose | 0.9% | 13% |
+| **+ all texts** | **1.0%** | **14%** |
+| All texts complete and perfectly local (impossible) | 1.6% | 29% |
+
+- **Why so low?** An old split and a later burst leave much the same map. A text helps only with places it speaks for, and there are few.
+- **False alarms stayed at or below 0.1%,** so the method says "can't tell" and rarely gets it wrong.
+- *Table:* `studyC/results/texts_try.csv`.
+
+**A first use for single words:** the Banaras text has *bais-* "sit" five times. *Baiṭh-* didn't turn up, which proves nothing about its absence. Today Bhojpuri has both, and Awadhi and Magahi have *baiṭh-*. So *bais-* was at home in 12th-century Banaras, which fits an old, wider spread of *bais-* before the middle turned to *baiṭh-* (`21`).
+
 ## The witnesses
 The full reports, with links, are in [ancient_sources.md](studyC/results/ancient_sources.md) and [ancient_sources_later.md](studyC/results/ancient_sources_later.md). The letters below were a first impression, and the scores of rule 8 replace them. They come from a researcher who did not see our maps and was asked to use only evidence from outside: where a text was found, who is named in it, which rivers and places it mentions. A is local speech of a known place and date, B a regional standard, C home uncertain, D not usable. Where scholars argue for a home *because* a text resembles a modern language, that argument was not counted, since it would make our reasoning circular.
 

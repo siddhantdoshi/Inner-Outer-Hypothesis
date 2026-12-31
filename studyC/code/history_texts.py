@@ -29,7 +29,7 @@ def read(WW,R,K,perfect=False,worst=False):
         if k in ('Girnar','north-west'): said[k]=i # may repeat the court's words; filled in below
         e=base+draw(k,'T')[:,None]+draw(k,'M')[:,None]; u=R.random((n,152)); a=np.where(u<e/2,at(home*0+near[R.integers(4,size=(n,152))]),np.where(u<e,300+i,a)); A[:,:,i]=a # half of the plain errors give a neighbour's word, half a word found nowhere else
     for k,i in said.items(): c=(np.full(n,.8) if worst else R.uniform(0,.8,n))[:,None]*(.5 if k=='north-west' else 1); A[:,:,i]=np.where(R.random((n,152))<c,A[:,:,SN.index('court')],A[:,:,i])
-    return np.where(K[None],A,'usual')
+    return np.where(K[None],A,0)
 YEAR={'700 BCE':-700,'300 BCE':-300,'1 CE':1,'300 CE':300,'600 CE':600,'800 CE':800,'1100 CE':1100,'1300 CE':1300}; _Q={}
 def quality():
     if not _Q: import text_quality as X; _Q.update({r['witness']:r for r in X.table().to_dict('records')})
@@ -52,5 +52,5 @@ if __name__=='__main__':
     q=lambda y:(y[:,1]==1,(y[:,1]==1)|((y[:,4]>0)&(y[:,5]<12))); (ta,oa),(tb,ob)=q(y),q(yv); th=yv[:,2]; strong=ob&((th>.5)|((yv[:,4]>.5)&(yv[:,5]<12)))
     for nm,u in V0.items():
         a,b=(fa,fb) if u is None else (np.c_[fa,extra(WW,got[u[1]][0],u[0])],np.c_[fb,extra(Wv,got[u[1]][1],u[0])]); mu,sd=a.mean(0),a.std(0)+1e-6; a,b=((a-mu)/sd).astype(np.float32),((b-mu)/sd).astype(np.float32)
-        s=even(np.mean([G.teach(a,ta,b,i) for i in range(3)],'usual'),ta); g=even(np.mean([G.teach(a,oa,b,i) for i in range(3)],'usual'),oa); r=dict(texts=nm,right=((s>0)==tb).mean(),surprise=np.log1p(np.exp(np.where(tb,-s,s))).mean(),clear_and_right=((np.abs(s)>L)&((s>0)==tb)).mean(),clear_but_wrong=((np.abs(s)>L)&((s>0)!=tb)).mean(),one_called_two=(s[~tb]>L).mean(),one_settled=(s[~tb]<-L).mean(),two_settled=(s[tb]>L).mean(),strong_two_settled=(s[tb&(th>.5)]>L).mean(),old_line_found=(g[strong]>L).mean(),old_line_false=(g[~ob]>L).mean(),no_old_line_shown=(g[~ob]<-L).mean()); out.append(r); print({k:v if isinstance(v,str) else round(float(v),3) for k,v in r.items()},round(time.time()-t0),'s',flush=True)
+        s=even(np.mean([G.teach(a,ta,b,i) for i in range(3)],0),ta); g=even(np.mean([G.teach(a,oa,b,i) for i in range(3)],0),oa); r=dict(texts=nm,right=((s>0)==tb).mean(),surprise=np.log1p(np.exp(np.where(tb,-s,s))).mean(),clear_and_right=((np.abs(s)>L)&((s>0)==tb)).mean(),clear_but_wrong=((np.abs(s)>L)&((s>0)!=tb)).mean(),one_called_two=(s[~tb]>L).mean(),one_settled=(s[~tb]<-L).mean(),two_settled=(s[tb]>L).mean(),strong_two_settled=(s[tb&(th>.5)]>L).mean(),old_line_found=(g[strong]>L).mean(),old_line_false=(g[~ob]>L).mean(),no_old_line_shown=(g[~ob]<-L).mean()); out.append(r); print({k:v if isinstance(v,str) else round(float(v),3) for k,v in r.items()},round(time.time()-t0),'s',flush=True)
     pd.DataFrame(out).round(4).to_csv('results/texts_try.csv',index=False)
