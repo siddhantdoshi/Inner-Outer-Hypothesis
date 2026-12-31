@@ -43,6 +43,7 @@
 | Bring in ancient texts | Claude | You decided to add them (`24`) |
 | **Ashoka's inscriptions in UP and MP should speak for the middle** | You | Claude had said there were none there. They exist and some keep *r*, but they are one text sent from the court (`24`) |
 | **Texts from 500–1000 CE are useful too** | You | Claude had only searched before 500 CE. Led to a 12th-century witness for Banaras (`24`) |
+| **A text's quality should count, and be judged rigorously** | You | Led to two separate graders, six checkable questions and a measured baseline error (`24`) |
 | The imitation of priestly style used the true line, which flattered the texts | The auditor | Fixed before any result was reported |
 | Vedic prose of Haryana and the Doab as a witness for the middle | Claude, found by the source researcher | (`24`) |
 

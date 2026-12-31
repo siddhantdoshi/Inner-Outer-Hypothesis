@@ -9,7 +9,7 @@
 **Why later texts are worth having** (Siddhant's point): in our invented histories, an old difference in the test words is still 66% visible at 600 CE and 62% at 1000 CE, against 45% today. A line already there by then can't be the work of the Delhi Sultanate, the Mughals or modern Hindi.
 
 ## The witnesses
-The full reports, with links, are in [ancient_sources.md](studyC/results/ancient_sources.md) and [ancient_sources_later.md](studyC/results/ancient_sources_later.md). The grades come from a researcher who did not see our maps and was asked to use only evidence from outside: where a text was found, who is named in it, which rivers and places it mentions. A is local speech of a known place and date, B a regional standard, C home uncertain, D not usable. Where scholars argue for a home *because* a text resembles a modern language, that argument was not counted, since it would make our reasoning circular.
+The full reports, with links, are in [ancient_sources.md](studyC/results/ancient_sources.md) and [ancient_sources_later.md](studyC/results/ancient_sources_later.md). The letters below were a first impression, and the scores of rule 8 replace them. They come from a researcher who did not see our maps and was asked to use only evidence from outside: where a text was found, who is named in it, which rivers and places it mentions. A is local speech of a known place and date, B a regional standard, C home uncertain, D not usable. Where scholars argue for a home *because* a text resembles a modern language, that argument was not counted, since it would make our reasoning circular.
 
 | Witness | Speaks for | Date | Grade | Use |
 |---|---|---|---|---|
@@ -38,14 +38,7 @@ The full reports, with links, are in [ancient_sources.md](studyC/results/ancient
 5. **A word matches a modern one only if both continue the same old word.** If modern languages differ only in which *form* of that word they continue (as with *bais-* and *baiṭh-*, "sit"), the text cannot decide and counts as unknown.
 6. **Whoever matches words sees the meaning, the ancient form and the names of the modern word groups, but not which languages use them.** A second reader repeats the work without seeing the first answers.
 7. **Copying and priestly style are part of the test, not wished away.** In the invented histories, a regional Ashokan version repeats the court's word with some unknown chance between 0 and 80%, and Vedic prose gives the word of one shared priestly norm, instead of the local one, with some unknown chance between 0 and 80%.
-8. **A text's grade counts.** In the invented histories, each text gets a share of words that aren't really local, drawn afresh from a range because a grade is not a percentage. *Added on 1 January 2027, before any result of the test was seen.*
-
-| Grade | Words from a neighbouring area | One-off words | Chance that the text really speaks for a nearby place |
-|---|---|---|---|
-| A | 5–15% | 2–5% | 0 |
-| B | 10–30% | 2–10% | 0 |
-| B/C | 15–45% | 5–15% | 1 in 3 |
-
+8. **A text's quality counts, and is scored by checkable questions, not by one overall impression** (Siddhant's demand). Two graders separately score place, closeness to speech, copying history, originality, certainty of meanings and date. Fixed ranges turn the scores into errors in the invented histories, and the baseline error is measured from modern sources that describe the same language. Full rules: [text_grading_rules.md](studyC/results/text_grading_rules.md). *Fixed on 1 January 2027, before any text was scored this way or any test result was seen.*
 9. **A text dated only to a range** (such as the 1st to 5th century) gets one date from that range in each invented history.
 
 ## When the texts earn a place in the method
