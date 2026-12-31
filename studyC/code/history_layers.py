@@ -1,0 +1,27 @@
+"""The learning and judging histories of the second version (step 2 of the plan, fixed 31 December 2026): history_v2.py with lines of any shape, kingdoms in 30% of the histories and a later burst in half of them, independent of the story.
+Kept for every history: the words of the 93 border and 59 test meanings today, and what every language said in six past centuries, so any set of ancient sources can be imitated later.
+history_layers.py bank FIRST LAST   -> data/v2_FIRST.npz.  Seeds from 2,000,000 are for judging: their border words must match the real ones strictly (learning: up to 1.6 times further off).
+Each set of conditions gives up to four histories: one or two migrations, with or without a burst, so neither tells anything about the other. Each has its own share, burst and words, and is checked again against the real border words."""
+import sys,os,time; sys.path.insert(0,'code'); import numpy as np,multiprocessing as mp; import history_v2 as N,history_gains as G; from history_v2 import V,same,rates
+READS=(8,12,15,18,21,28); PK,PW=.3,.5 # start of these centuries: 700 BCE, 300 BCE, 1 CE, 300 CE, 600 CE, 1300 CE
+KEYS='seed two share late burst when dial spread L kings kind burst_area'.split(); KIND=['oval','middle','patches','grown','strip','coast']
+def pack(x,snap):
+    """word numbers made small, meaning by meaning, the same number meaning the same word at every date"""
+    n=len(x); A=np.concatenate([x.transpose(0,2,1).reshape(n,2,V)]+[snap[r][:,None] for r in READS],1); o=np.empty(A.shape,np.uint8)
+    for w in range(n): o[w]=np.unique(A[w],return_inverse=True)[1].reshape(A[w].shape)
+    return o # meanings x (word, second word, six past dates) x languages
+def world(seed):
+    R=np.random.default_rng([seed,123]); lim=N.TOL*(1. if seed>=2_000_000 else 1.6); M=G.masks(); nb,nt=len(M['b']),len(M['t']); r=N.find(R,int(R.random()<.5),lim,p_king=PK,p_wave=PW)
+    if r is None: return []
+    c=r[0]; o=[]
+    for two,pw in ((0,0),(0,1),(1,0),(1,1)):
+        for _ in range(25 if seed<2_000_000 else 100):
+            N.burst(R,c,pw); t=R.uniform(.1,.9)*two; x=N.run(R,c,nb,1.,t,READS); E,ok=N.fits(x[0],lim)
+            if ok: break
+        else: continue
+        y=N.run(R,c,nt,c['slow'],t,READS); w=c['wave']; o.append((np.r_[rates(E,M['b']),rates(same(y[0]),M['t'])],np.concatenate([pack(*x[:2]),pack(*y[:2])]),[seed,two,t,c['late'],w,c['when'] if w else -1,c['dial'],c['spread'],c['L'],len(c['kings']),KIND.index(c['kind']),c['warea'].sum() if w else 0],np.stack([c['z']&bool(two),c['warea'] if w else np.zeros(V,bool)])))
+    return o
+if __name__=='__main__':
+    a,b=int(sys.argv[2]),int(sys.argv[3]); t0=time.time()
+    with mp.Pool(int(os.environ.get('CORES','6'))) as p: r=[h for s in p.imap(world,range(a,b),chunksize=4) for h in s]
+    np.savez_compressed(f'data/v2_{a}.npz',X=np.array([h[0] for h in r],np.float32),W=np.array([h[1] for h in r]),y=np.array([h[2] for h in r],np.float32),Z=np.array([h[3] for h in r])); y=np.array([h[2] for h in r]); print(b-a,'conditions,',len(r),'histories, two',y[:,1].mean().round(3),', burst',(y[:,4]>0).mean().round(3),', burst by story',[(y[y[:,1]==i,4]>0).mean().round(3) for i in (0,1)],round(time.time()-t0),'s',flush=True)

@@ -1,0 +1,48 @@
+# 24. Ancient texts as witnesses: sources and rules
+
+**In one paragraph.** Today's words alone can rarely tell an old split from ordinary spread. Old texts could help, because they show what some places said long before today. This note lists which texts can speak for which place, and fixes how they may be used. It was written on 31 December 2026, **before any ancient word was collected for this purpose**.
+
+**Main finding so far: nobody recorded everyday speech in the middle (Mathura, Delhi, Kannauj) before about 500 CE.** The nearest thing is Vedic prose from Haryana and the Doab. Its places are fairly secure, but it is priests' language.
+
+## The witnesses
+The grades come from a researcher who did not see our maps and was asked to use only evidence from outside: where a text was found, who is named in it, which rivers and places it mentions. A is local speech of a known place and date, B a regional standard, C home uncertain, D not usable. Where scholars argue for a home *because* a text resembles a modern language, that argument was not counted, since it would make our reasoning circular.
+
+| Witness | Speaks for | Date | Grade | Use |
+|---|---|---|---|---|
+| Maitrayani prose | Haryana (Haryanvi) | about 900–500 BCE | B, priestly | yes |
+| Taittiriya and Jaiminiya prose | the Doab, old Panchala (Kannauji) | about 900–500 BCE | B, priestly | yes |
+| Shatapatha Brahmana | Kosala and Videha (Awadhi) | about 800–500 BCE | B, priestly | yes |
+| Ashoka at Shahbazgarhi and Mansehra, with Gandhari inscriptions and Niya | the north-west (Lahnda) | 3rd c. BCE–3rd c. CE | B | yes |
+| Ashoka at Girnar | Kathiawar (Gujarati) | 3rd c. BCE | B | yes |
+| Ashoka's court language: Dhauli, Jaugada, Kalsi, the pillars | Patna only (Magahi) | 3rd c. BCE | B, **one witness, not many** | yes |
+| Gathasaptasati | the Deccan (Marathi) | about 1st–5th c. CE | B/C | yes, and once without it |
+| Old Punjabi, Marathi, Gujarati, Marwari, Awadhi | their own areas | about 1200–1600 CE | B | yes |
+| Ashoka's Minor Rock Edicts in UP, MP and Rajasthan (Rupnath, Gujarra, Bairat, Ahraura) | nowhere certain: one text, sent out from the court | 3rd c. BCE | D | no |
+| Mathura inscriptions | Mathura | 150 BCE–3rd c. CE | B/C | no: a few kin words and numbers, mostly Sanskritised |
+| Pali, Ardhamagadhi, Jain Maharashtri, the Sauraseni of plays, Turner's plain "Prakrit" | home uncertain or a stage convention | | C/D | only for "this word existed by then" |
+
+**On the *r* kept at Rupnath and Gujarra:** it did not come from the court's original. But the same *r* appears in the far south, where Indo-Aryan was not the local speech, so it may be a scribe's habit. It stays unproven.
+
+## Rules for using them
+1. **Home comes from outside evidence only,** never from which modern languages a text resembles.
+2. **Copies of one text are one witness.**
+3. **Only finds count.** A word that is missing from a text is unknown, never "absent".
+4. **At most two words per meaning and witness:** the commonest, and a second only if it is at least a third as common. This is the rule used for modern languages.
+5. **A word matches a modern one only if both continue the same old word.** If modern languages differ only in which *form* of that word they continue (as with *bais-* and *baiṭh-*, "sit"), the text cannot decide and counts as unknown.
+6. **Whoever matches words sees the meaning, the ancient form and the names of the modern word groups, but not which languages use them.** A second reader repeats the work without seeing the first answers.
+7. **Copying and priestly style are part of the test, not wished away.** In the invented histories, a regional Ashokan version repeats the court's word with some unknown chance between 0 and 80%, and Vedic prose gives an older, inherited word with some unknown chance between 0 and 80%.
+
+## When the texts earn a place in the method
+The invented histories are given exactly the gaps the real texts have. The texts join the method only if, on histories the method has not seen:
+- the share of clear answers (at least 20 to 1 either way, and correct) is **at least 10%, and at least 1.5 times** the share without texts, **and**
+- fewer than 1% of histories with one migration are called two at 20 to 1.
+
+A separate question is whether they can show a line to be **older than Ashoka**. That needs at least 20% of strong old lines recognised at 20 to 1, with fewer than 1% false alarms.
+
+If they fail, the texts are used only to date single words, and we say so.
+
+## Learned Sanskrit and loans among the 59 test words
+Decided before any effect on the result was looked at, from a word-by-word check by someone who was not told what the words were for.
+- **A loan from Persian, Arabic, Portuguese or English counts as unknown,** as before.
+- **A word taken from book Sanskrit counts as unknown too** (*mukh* beside inherited *muh*, *varṣā* beside *baras*): it says nothing about what people there inherited. This applies only where that is the language's *only* form for the word group and the evidence is of high or medium confidence.
+- The real run is reported with these removals as the main result, and once without them.
