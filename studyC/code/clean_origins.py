@@ -12,28 +12,37 @@ def forms():
         except KeyError: continue
         o.setdefault(('C',m,v),{})[f]=g
     return o
-def changes():
-    t,_,D=S.sets(); F=forms(); o=pd.read_csv('results/word_origins.csv'); k=set(t[t.set=='test'].meaning); rows=[]
+def changes(wide=False):
+    """two readers: a form counts as borrowed if both say so; wide=True if either does"""
+    t,_,D=S.sets(); F=forms(); o=pd.read_csv('results/word_origins.csv'); rows=[]; two=pd.read_csv('results/word_origins_second_reader.csv'); no={(x.list,x.meaning,x.language,x.form.strip()) for x in two.itertuples() if x.second_reader not in OUT and not wide}
+    if wide: # second reader's own finds
+        for x in two[two.second_reader.isin(OUT)].itertuples():
+            f=F.get((x.list,x.meaning,x.language),{}); h=f.get(x.form.strip()); same=[a for a,b in f.items() if b==h]
+            if h is None: rows.append((x.list,x.meaning,x.language,'?',x.form,'form not found'))
+            elif h in D[x.list,x.meaning].get(x.language,()): rows.append((x.list,x.meaning,x.language,h,x.form,x.second_reader if len(same)==1 else 'kept: also '+', '.join(a for a in same if a!=x.form)[:60]))
     for x in o.itertuples():
         if x.origin in OUT and x.confidence in('high','medium'):
-            for v in [v for v in D[x.list,x.meaning] if x.word_group in D[x.list,x.meaning][v]]: rows.append((x.list,x.meaning,v,x.word_group,'whole group',x.origin))
+            for v in [v for v in D[x.list,x.meaning] if x.word_group in D[x.list,x.meaning][v] and not any((x.list,x.meaning,v,a) in no for a,h in F.get((x.list,x.meaning,v),{}).items() if h==x.word_group)]: rows.append((x.list,x.meaning,v,x.word_group,'whole group',x.origin))
         if isinstance(x.exceptions,str):
             for e in x.exceptions.split('; '):
                 g=re.match(r'([^:]+): (.*?) = (\w+)',e)
                 if not g or g[3] not in OUT: continue
-                v,fs=g[1],[f.strip() for f in g[2].split(',')]; f=F.get((x.list,x.meaning,v),{}); grp={f[a] for a in fs if a in f}
+                v,fs=g[1],[f.strip() for f in g[2].split(',')]; fs=[a for a in fs if (x.list,x.meaning,v,a) not in no]; f=F.get((x.list,x.meaning,v),{}); grp={f[a] for a in fs if a in f}
+                if not fs: continue
                 if not grp: rows.append((x.list,x.meaning,v,'?',g[2],'form not found')); continue
                 for h in grp:
                     same=[a for a,b in f.items() if b==h]; left=[a for a in same if a not in fs]
                     if h in D[x.list,x.meaning].get(v,()): rows.append((x.list,x.meaning,v,h,g[2],g[3]) if not left else (x.list,x.meaning,v,h,g[2],'kept: also '+', '.join(left[:3])))
     return t,D,pd.DataFrame(rows,columns='list meaning language group forms verdict'.split()).drop_duplicates(['list','meaning','language','group','verdict'])
-def clean():
-    t,D,c=changes(); D={k:{v:set(w) for v,w in d.items()} for k,d in D.items()}; c=c[c.verdict.isin(OUT)]; kept=changes.__dict__.get('x')
+def clean(wide=False):
+    t,D,c=changes(wide); D={k:{v:set(w) for v,w in d.items()} for k,d in D.items()}; c=c[c.verdict.isin(OUT)];
     for x in c.itertuples():
         d=D[x.list,x.meaning]
         if x.language in d: d[x.language].discard(x.group)
         if x.language in d and not d[x.language]: del d[x.language]
     return t,D,c
 if __name__=='__main__':
-    t,D,c=changes(); c.to_csv('results/origins_applied.csv',index=False); print(c.verdict.where(c.verdict.isin(OUT+('form not found',)),'kept').value_counts().to_dict()); print(c[c.verdict.isin(OUT)].groupby(['meaning','group','verdict']).language.apply(', '.join).to_string()); print(c[~c.verdict.isin(OUT)].to_string())
-    T,E,_=clean(); k=t[t.set=='test']; a=sum(len(D[l,m]) for l,m in zip(k.list,k.meaning)); b=sum(len(E[l,m]) for l,m in zip(k.list,k.meaning)); print('cells known before',a,'after',b)
+    o=[]
+    for w in (False,True):
+        t,D,c=changes(w); T,E,x=clean(w); k=t[t.set=='test']; n=lambda D:sum(len(D[l,m]) for l,m in zip(k.list,k.meaning)); print('either reader' if w else 'both readers',': cells known',n(D),'->',n(E),c.verdict.where(c.verdict.isin(OUT+('form not found',)),'kept').value_counts().to_dict()); print(x.groupby(['meaning','group']).language.apply(', '.join).to_string()); o.append(c.assign(rule='either' if w else 'both'))
+    pd.concat(o).to_csv('results/origins_applied.csv',index=False)

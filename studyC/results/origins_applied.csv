@@ -1,45 +1,102 @@
-list,meaning,language,group,forms,verdict
-A,foot,Kashmiri,pā́da,pād,learned_sanskrit
-A,foot,Odia,pā́da,pāda,learned_sanskrit
-A,mouth,Assamese,múkha,mukʰ,learned_sanskrit
-A,mouth,Bengali,múkha,"muk, mukʰ",learned_sanskrit
-A,mouth,Kumaoni,múkha,mukʰ,learned_sanskrit
-A,mouth,Maithili,múkha,mukʰ,kept: also muh
-A,mouth,Nepali,múkha,mukʰ,learned_sanskrit
-A,head,Kashmiri,alone: kala,whole group,outside_loan
-A,fire,Maithili,agní,agnĭ,kept: also āgĭ
-A,fire,Gujarati,alone: dēvătā,whole group,learned_sanskrit
-A,far,Kannauji,alone: pʰāsilē,whole group,outside_loan
-C,burn,Nepali,jválati,jvālā dānkīnū,"kept: also jalnū, jalāūnū"
-C,day,Awadhi,divasá,divəs,learned_sanskrit
-C,day,Bundeli,dína,dinmān,kept: also din
-C,day,Chhattisgarhi,dína,dīnmān,"kept: also din, dīn"
-C,feather,Maithili,?,picch,form not found
-C,green,Maithili,?,sabuj,form not found
-C,how,Gujarati,?,rīte,form not found
-C,in,Marathi,mádhya,madhye,learned_sanskrit
-C,name,Braj,alone sanskarno,whole group,learned_sanskrit
-C,new,Maithili,?,nab,form not found
-C,new,Bagheli,náva,neba,"kept: also nau, nevīn, neuɔ"
-C,rain,Braj,mēghá,meg,"kept: also meh, mehā"
-C,rain,Assamese,varṣá,brkhuṇ,learned_sanskrit
-C,rain,Awadhi,?,barkhā,form not found
-C,rain,Bundeli,varṣá,varsā,"kept: also baras, barsā, barsa"
-C,rain,Hindi-Urdu,varṣá,varsā,learned_sanskrit
-C,rain,Maithili,varṣá,"varsā, barkhā",kept: also bārasā
-C,rain,Odia,varṣá,"bɔrsa, barša",learned_sanskrit
-C,salt,Gujarati,alone ksar,whole group,learned_sanskrit
-C,stone,Sadri,pāṣāṇá,whole group,learned_sanskrit
-C,stone,Maithili,śilā́,sīlā,learned_sanskrit
-C,warm,Maithili,taptá,tappat,learned_sanskrit
-C,warm,Marwari,taptá,tapṭɔ,"kept: also tātɔ, tāttɔ"
-C,white,Assamese,dhavalá,dhwl,learned_sanskrit
-C,white,Maithili,?,dhaval,form not found
-C,year,Bagheli,varṣá,"vers, verś","kept: also bers, beres"
-C,year,Bhojpuri,varṣá,vārīsh,learned_sanskrit
-C,year,Dhundari,varṣá,"varś, vars","kept: also baras, baraś"
-C,year,Konkani,varṣá,varsa,learned_sanskrit
-C,year,Marathi,varṣá,varṣa,learned_sanskrit
-C,year,Marwari,varṣá,barś,"kept: also baraś, baras, vara"
-C,year,Nepali,varṣá,bɔrso,learned_sanskrit
-C,year,Odia,varṣá,bɔrsɔ,learned_sanskrit
+list,meaning,language,group,forms,verdict,rule
+A,foot,Kashmiri,pā́da,pād,learned_sanskrit,both
+A,foot,Odia,pā́da,pāda,learned_sanskrit,both
+A,mouth,Assamese,múkha,mukʰ,learned_sanskrit,both
+A,mouth,Bengali,múkha,"muk, mukʰ",learned_sanskrit,both
+A,mouth,Kumaoni,múkha,mukʰ,learned_sanskrit,both
+A,mouth,Maithili,múkha,mukʰ,kept: also muh,both
+A,mouth,Nepali,múkha,mukʰ,learned_sanskrit,both
+A,head,Kashmiri,alone: kala,whole group,outside_loan,both
+A,fire,Maithili,agní,agnĭ,kept: also āgĭ,both
+A,fire,Gujarati,alone: dēvătā,whole group,learned_sanskrit,both
+A,far,Kannauji,alone: pʰāsilē,whole group,outside_loan,both
+C,burn,Nepali,jválati,jvālā dānkīnū,"kept: also jalnū, jalāūnū",both
+C,day,Bundeli,dína,dinmān,kept: also din,both
+C,day,Chhattisgarhi,dína,dīnmān,"kept: also din, dīn",both
+C,feather,Maithili,?,picch,form not found,both
+C,green,Maithili,?,sabuj,form not found,both
+C,how,Gujarati,?,rīte,form not found,both
+C,in,Marathi,mádhya,madhye,learned_sanskrit,both
+C,name,Braj,alone sanskarno,whole group,learned_sanskrit,both
+C,rain,Braj,mēghá,meg,"kept: also meh, mehā",both
+C,rain,Assamese,varṣá,brkhuṇ,learned_sanskrit,both
+C,rain,Awadhi,?,barkhā,form not found,both
+C,rain,Bundeli,varṣá,varsā,"kept: also baras, barsā, barsa",both
+C,rain,Hindi-Urdu,varṣá,varsā,learned_sanskrit,both
+C,rain,Maithili,varṣá,"varsā, barkhā",kept: also bārasā,both
+C,rain,Odia,varṣá,"bɔrsa, barša",learned_sanskrit,both
+C,salt,Gujarati,alone ksar,whole group,learned_sanskrit,both
+C,stone,Maithili,śilā́,sīlā,learned_sanskrit,both
+C,white,Assamese,dhavalá,dhwl,learned_sanskrit,both
+C,white,Maithili,?,dhaval,form not found,both
+C,year,Bagheli,varṣá,"vers, verś","kept: also bers, beres",both
+C,year,Bhojpuri,varṣá,vārīsh,learned_sanskrit,both
+C,year,Dhundari,varṣá,"varś, vars","kept: also baras, baraś",both
+C,year,Marathi,varṣá,varṣa,learned_sanskrit,both
+C,year,Odia,varṣá,bɔrsɔ,learned_sanskrit,both
+C,name,Awadhi,nā́man,nām dēbāj,kept: also nam diha,either
+C,name,Awadhi,nā́man,nam diha,kept: also nām dēbāj,either
+C,name,Bagheli,nā́man,nam,"kept: also nav, nēv, nava, ṇam",either
+C,name,Bagheli,nā́man,ṇam,"kept: also nav, nēv, nam, nava",either
+C,name,Bhojpuri,nā́man,nām dā́,learned_sanskrit,either
+C,name,Braj,nā́man,nām,"kept: also nāmkārāno, nām denā",either
+C,name,Braj,nā́man,nām denā,"kept: also nāmkārāno, nām",either
+C,name,Bundeli,nā́man,nām,"kept: also nā̃v, nāv",either
+C,name,Chhattisgarhi,nā́man,nām,"kept: also nā̃v, nāv",either
+C,name,Hindi-Urdu,nā́man,nām,kept: also nām denā,either
+C,name,Hindi-Urdu,nā́man,nām denā,kept: also nām,either
+C,name,Magahi,nā́man,nām,learned_sanskrit,either
+C,name,Nepali,nā́man,nām,learned_sanskrit,either
+C,name,Assamese,nā́man,nam,learned_sanskrit,either
+C,name,Odia,nā́man,nam rɔkhiba,kept: also nam deba,either
+C,name,Odia,nā́man,nam deba,kept: also nam rɔkhiba,either
+C,name,Odia,?,nāma,form not found,either
+C,name,Braj,nā́man,nāmkārāno,"kept: also nām denā, nām",either
+A,eye,Bengali,cákṣus,cokkʰu,kept: also cōk,either
+C,root,Bengali,mū́la,mūl,learned_sanskrit,either
+C,day,Odia,dína,dinɔ,learned_sanskrit,either
+A,dog,Odia,kukkura,kukkura,learned_sanskrit,either
+A,foot,Kashmiri,pā́da,pād,learned_sanskrit,either
+A,foot,Odia,pā́da,pāda,learned_sanskrit,either
+A,mouth,Assamese,múkha,mukʰ,learned_sanskrit,either
+A,mouth,Bengali,múkha,"muk, mukʰ",learned_sanskrit,either
+A,mouth,Kumaoni,múkha,mukʰ,learned_sanskrit,either
+A,mouth,Maithili,múkha,mukʰ,kept: also muh,either
+A,mouth,Nepali,múkha,mukʰ,learned_sanskrit,either
+A,head,Kashmiri,alone: kala,whole group,outside_loan,either
+A,fire,Maithili,agní,agnĭ,kept: also āgĭ,either
+A,fire,Gujarati,alone: dēvătā,whole group,learned_sanskrit,either
+A,far,Kannauji,alone: pʰāsilē,whole group,outside_loan,either
+C,burn,Nepali,jválati,jvālā dānkīnū,"kept: also jalnū, jalāūnū",either
+C,day,Awadhi,divasá,divəs,learned_sanskrit,either
+C,day,Bundeli,dína,dinmān,kept: also din,either
+C,day,Chhattisgarhi,dína,dīnmān,"kept: also din, dīn",either
+C,feather,Maithili,?,picch,form not found,either
+C,green,Maithili,?,sabuj,form not found,either
+C,how,Gujarati,?,rīte,form not found,either
+C,in,Marathi,mádhya,madhye,learned_sanskrit,either
+C,name,Braj,alone sanskarno,whole group,learned_sanskrit,either
+C,new,Maithili,?,nab,form not found,either
+C,new,Bagheli,náva,neba,"kept: also nau, nevīn, neuɔ",either
+C,rain,Braj,mēghá,meg,"kept: also meh, mehā",either
+C,rain,Assamese,varṣá,brkhuṇ,learned_sanskrit,either
+C,rain,Awadhi,?,barkhā,form not found,either
+C,rain,Bundeli,varṣá,varsā,"kept: also baras, barsā, barsa",either
+C,rain,Hindi-Urdu,varṣá,varsā,learned_sanskrit,either
+C,rain,Maithili,varṣá,"varsā, barkhā",kept: also bārasā,either
+C,rain,Odia,varṣá,"bɔrsa, barša",learned_sanskrit,either
+C,salt,Gujarati,alone ksar,whole group,learned_sanskrit,either
+C,stone,Sadri,pāṣāṇá,whole group,learned_sanskrit,either
+C,stone,Maithili,śilā́,sīlā,learned_sanskrit,either
+C,warm,Maithili,taptá,tappat,learned_sanskrit,either
+C,warm,Marwari,taptá,tapṭɔ,"kept: also tātɔ, tāttɔ",either
+C,white,Assamese,dhavalá,dhwl,learned_sanskrit,either
+C,white,Maithili,?,dhaval,form not found,either
+C,year,Bagheli,varṣá,"vers, verś","kept: also bers, beres",either
+C,year,Bhojpuri,varṣá,vārīsh,learned_sanskrit,either
+C,year,Dhundari,varṣá,"varś, vars","kept: also baras, baraś",either
+C,year,Konkani,varṣá,varsa,learned_sanskrit,either
+C,year,Marathi,varṣá,varṣa,learned_sanskrit,either
+C,year,Marwari,varṣá,barś,"kept: also baraś, baras, vara",either
+C,year,Nepali,varṣá,bɔrso,learned_sanskrit,either
+C,year,Odia,varṣá,bɔrsɔ,learned_sanskrit,either

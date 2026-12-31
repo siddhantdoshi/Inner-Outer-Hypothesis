@@ -45,4 +45,4 @@ If they fail, the texts are used only to date single words, and we say so.
 Decided before any effect on the result was looked at, from a word-by-word check by someone who was not told what the words were for.
 - **A loan from Persian, Arabic, Portuguese or English counts as unknown,** as before.
 - **A word taken from book Sanskrit counts as unknown too** (*mukh* beside inherited *muh*, *varṣā* beside *baras*): it says nothing about what people there inherited. This applies only where that is the language's *only* form for the word group and the evidence is of high or medium confidence.
-- The real run is reported with these removals as the main result, and once without them.
+- **Two readers did this check, and disagreed on 61 forms, in both directions.** So a word is removed in the main result only if both call it borrowed. The run is repeated with everything removed that either of them doubts, and once with nothing removed.
