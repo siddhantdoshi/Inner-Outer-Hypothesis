@@ -1,0 +1,365 @@
+list,meaning,status,form,group,count,page_line,author_gloss,learned,verb_list,confidence,note,ocr_doubtful,reader
+A,bull,found,बलद balada,balivárda,4.0,"ed. 40; 47; 47; 49-1 [jainqq p.170, file line 2748]",बलीवर्द,no,yes,high,"Also sāṃḍa 'सांड नान्द' (ed. 34) once = ṣaṇḍá, under a third as frequent",no,1
+C,in,found,मांझ / मांझं māṃjha,mádhya,3.0,"ed. 10-17; 19-27; 19-30 [jainqq p.142, file line 2248]",मध्ये,no,no,medium,"'in, among' with genitive; plain 'in' is normally shown by a nasalised case ending, not a separate word",no,1
+C,left side,not found,,,,,,,,,,,1
+A,moon,not found,,,,,,,,,"joṇha (ज्योत्स्नया, ed. 37) is glossed 'moonlight' only",,1
+C,fingernail,found,नहें nahẽ (instr.),nakhá,1.0,"ed. 52-9 [jainqq p.175, file line 2846]",नखैः,no,yes,high,,no,1
+C,push,found,पेल pela,other: *prēlayati (prērayati),4.0,"ed. 6-22; 39-24 (twice); 46 [jainqq p.169, file line 2725]",प्रेरयति / पेलति,no,no,high,'seizing by the neck pushes'; Turner 9002; main text and verb list,no,1
+C,feather,found,पाखें pākhẽ,pakṣá,1.0,"ed. 36-8 [jainqq p.159, file line 2529]",चटिकापक्षेण,no,yes,low,sparrow's pakṣa: Sanskrit gloss covers both wing and feather; sentence does not separate them,no,1
+C,burn,found,जल jala (caus. जाल jāla),jválati,3.0,"ed. 48-22; 38-17 [jainqq p.171, file line 2794]",ज्वलति,no,yes,high,count includes causative,no,1
+C,burn,found,डाह ḍāha,dáhati,1.0,"ed. 15-23 [jainqq p.138, file line 2207]",दह्यते,no,no,medium,only occurrence in the main text; long vowel could also come from dāhayati or a passive stem of the same verb,no,1
+C,small,not found,,,,,,,,,"lahuḍā (19-31) is glossed कनिष्ठः 'youngest', halua (ed. 36) लघुक 'light'; neither shown as 'small'",,1
+C,leaf,found,पाता pātā,páttra,1.0,"ed. 41-19 [jainqq p.164, file line 2607]",पत्रम्,no,yes,high,,no,1
+C,leaf,found,पाना pānā,parṇá,1.0,"ed. 41 [jainqq p.164, file line 2607]",पात्रम् (for पत्रम्?),no,yes,low,gloss printed पात्रं; leaf-sense rests on the form and on the parallel 'पाता छेद',yes,1
+C,new,found,नव nava,náva,1.0,"ed. 43 [jainqq p.166, file line 2657]",नवम्,yes,yes,high,regular inherited outcome would have the same shape,no,1
+C,yellow,not found,,,,,,,,,,,1
+A,silver,not found,,,,,,,,,,,1
+C,spider,not found,,,,,,,,,,,1
+C,where,found,काहां kāhāṃ,*kahā̃,29.0,"ed. 22-1; 26-30; 28-3; passim [jainqq p.151, file line 2393]",कुत्र,no,no,high,also कांही 30-3 once in index,no,1
+C,stone,found,पाथर pāthara,prastara,1.0,"ed. 46 [jainqq p.169, file line 2724]",पाषाणम्,no,yes,high,,no,1
+A,thou,found,"तुं / तूं tuṃ, tūṃ",tvám,10.0,"ed. 16-6; 20-5; 21-11; 22-5; 31-16 [jainqq p.139, file line 2215]",त्वम्,no,no,high,"count includes emphatic tuhĩ and oblique tohi, toṃ",no,1
+A,hair,found,वाल vāla,vā́la,1.0,"ed. 44 [jainqq p.167, file line 2674]",वालान्,yes,yes,high,regular inherited outcome would have the same shape,no,1
+A,deer,not found,,,,,,,,,,,1
+C,know,found,जाणसि / जाणेसि jāṇa-,jānā́ti,2.0,"ed. 19-30; 12-6 [jainqq p.142, file line 2248]",जानासि; वित्तः,no,no,high,,no,1
+C,big,not found,,,,,,,,,only the verb vaḍāva (वर्धयति),,1
+A,water,found,पाणि pāṇi,pānī́ya,9.0,"ed. 21-30; 36; 43; 45; 49-31; 52-22 [jainqq p.172, file line 2808]","पानीयम्, उदकम्",no,no,high,,no,1
+C,long,found,दीर्घी dīrghī (fem.),dīrghá,1.0,"ed. 31-28 [jainqq p.154, file line 2456]",दीर्घ-,yes,no,medium,of a hair-tuft; Sanskrit loan in shape,no,1
+C,say,found,बोल bola,*bōll-,13.0,"ed. 7-3; 36; 37; 39; 50-6; 50-29 [jainqq p.130, file line 2108]","वदति, ब्रूते",no,no,high,kaha (कथयति) and bhaṇa (भणति) once each in the verb list,no,1
+C,bite,found,डसि ḍasi,other: dáśati,1.0,"ed. 47 [jainqq p.170, file line 2748]",दशति,no,yes,high,"snake bites; if 'alone dsa ghe-' continues daś- it would belong there, but the form alone does not show it. cāva 'chew' (carvati) twice",no,1
+C,how,found,कैसें / कैसे kaisẽ,kīdŕ̥śa,8.0,"ed. 23-17; 32-1; 32-2 [jainqq p.155, file line 2464]",कथम्; कीदृशेन,no,no,high,,no,1
+A,cultivator,found,हालि hāli,other: hāliká,1.0,"ed. 39-16 [jainqq p.162, file line 2581]",हालिकः,no,yes,medium,"ploughman working the field; kuḍumbi (कुटुम्बी, ed. 39) is glossed only 'householder'",no,1
+C,rain,found,वरिस varisa,varṣá,3.0,"ed. 5-26; 51-9; 52-22 [jainqq p.128, file line 2081]",वर्षति; वृष्टे,no,no,medium,"verb 'to rain'; also vārisaṃ (ed. 37) 'in the rainy season', not counted",no,1
+C,rain,found,वृष्टि vṛṣṭi,other: vr̥ṣṭí,1.0,"ed. 9-15 [jainqq p.132, file line 2134]",वृष्टिम्,yes,no,medium,exactly a third of the 3 verb forms; the noun 'rain',no,1
+A,we,found,अम्हे amhe,asmá,11.0,"ed. 14-27; 14-28; 16-8; 21-22 [jainqq p.139, file line 2215]",वयम्,no,no,high,,no,1
+A,near,found,पास pāsa,pārśvá,28.0,"ed. 21-9; 14-16; 26-29 passim [jainqq p.144, file line 2278]",अस्माकं पार्श्वे (or अस्मत्तः),no,no,medium,almost always an ablative marker 'from'; explicitly 'at the side of' once (21-9),no,1
+A,near,found,रांध rāṃdha,other: rándhra (uncertain),1.0,"ed. 21-10/11 [jainqq p.144, file line 2278]",संनिधौ,no,no,low,"with राउले पाहू; etymology not settled (Chatterji, ed. intro., leaves it open)",no,1
+C,drink,found,पिएं piẽ,píbati,2.0,"ed. 35; 36 [jainqq p.159, file line 2533]",पीते,no,yes,high,participle only,no,1
+C,forest,found,वनु vanu,vána,1.0,"ed. 16-20 [jainqq p.139, file line 2216]",वनम्,yes,no,high,regular inherited outcome could have the same shape,no,1
+C,stick,found,लउडें / लौडें laüḍa,other: lakuṭa (laguḍa),3.0,"ed. 16-22; 35-16; 38-29 [jainqq p.139, file line 2217]","दण्डेन, लकुटेन",no,no,medium,"single -k- lost, so not the geminate *lakkuṭa, which Turner lists under the same entry (10875)",no,1
+C,cut,found,लव lava,other: lunā́ti,2.0,"ed. 15-4; 13-22 [jainqq p.136, file line 2186]",लुनाति; लूयन्ते,no,no,medium,"cuts/reaps grain with a sickle; OCR लय at 15-4, index लव",no,1
+C,cut,found,छेद cheda,other: chēda,1.0,"ed. 41 [jainqq p.164, file line 2607]",छेदयति (द्वैधीकरणे),yes,yes,medium,'पाता छेद' beside it is glossed छिद्रयति 'pierces' and is not counted,no,1
+C,bone,found,हाड hāḍa,haḍḍa,1.0,"ed. 46-27 [jainqq p.169, file line 2734]",अस्थीनि,no,yes,high,,no,1
+A,ass,not found,,,,,,,,,,,1
+C,ant,not found,,,,,,,,,,,1
+C,flower,found,फूल phūla,phulla,2.0,"ed. 47; 49-19 [jainqq p.170, file line 2748]",पुष्पम्,no,yes,high,,no,1
+A,man,found,पुरुषु puruṣu,other: púruṣa,4.0,"ed. 15-20; 16-19; 23-15; 41 [jainqq p.146, file line 2305]",पुरुषः,yes,no,high,,no,1
+A,man,found,मणुसु maṇusu,mā́nuṣa,2.0,"ed. 15-19; 50-29 [jainqq p.138, file line 2207]",मानुषः,no,no,high,set against mehali 'woman' at 15-19,no,1
+C,breast,not found,,,,,,,,,cūṃcī (ed. 46) is defined by the author as स्तनमुख 'nipple',,1
+A,give,found,दे de,dádāti,12.0,"ed. 6-17; 11-24; 14-19; 16-25; 51-3 [jainqq p.137, file line 2196]",ददाति,no,no,high,,no,1
+C,short,not found,,,,,,,,,,,1
+C,eggplant,not found,,,,,,,,,,,1
+A,mouth,found,मुह / मुहं muha,múkha,7.0,"ed. 6-19; 39; 40; 44 [jainqq p.129, file line 2098]","मुखे, मुखम्",no,no,high,some examples may mean 'face',no,1
+C,tree,found,रूखु rūkhu,vr̥kṣá,5.0,"ed. 34; 38; 39; 46; 49-3 [jainqq p.172, file line 2804]",वृक्षः,no,yes,medium,Turner separates *rukṣa (10757) as a variant of vr̥kṣá; kept here since no such group is listed and the author glosses वृक्ष,no,1
+C,tree,found,विडवा / विडउ viḍavā,viṭapa,2.0,"ed. 44; 52-22 [jainqq p.175, file line 2847]",विटपः,no,yes,medium,uprooted / rolls over in rain: shrub or tree,no,1
+A,fire,found,आगि āgi,agní,2.0,"ed. 35; 46 [jainqq p.158, file line 2514]",अग्नौ,no,yes,high,second occurrence in the compound bhakhāgi,no,1
+C,throw,not found,,,,,,,,,,,1
+A,I,found,हउं / हौं haũ,ahám,7.0,"ed. 9-28; 9-29; 16-7; 19-31; 21-12; 22-5 [jainqq p.132, file line 2135]",अहम्,no,no,high,,no,1
+A,iron,not found,,,,,,,,,,,1
+A,goat,found,छेलि cheli,chāgala,1.0,"ed. 50-3 [jainqq p.173, file line 2816]",अजाम्,no,yes,medium,"feminine; Turner puts it under chagalá (4963), of which chāgala is a derivative",no,1
+C,root,not found,,,,,,,,,"only the verb umūla (उन्मूलति) 'uproots', ed. 46",,1
+C,spit,not found,,,,,,,,,,,1
+C,that,found,सो so,sá/tá-,20.0,"ed. 10-8; 16-3; 36; 38; 43 [jainqq p.139, file line 2215]","सः, सा, तत्",no,no,high,"same word as 'he'; count approximate, all cases",no,1
+A,head,found,मूंड / मुंडु mūṃḍa,mūrdhán,3.0,"ed. 45; 48; 52-9 [jainqq p.175, file line 2846]",मुण्डम्,no,yes,medium,"Turner puts NIA mū̃ḍ 'head' under mūrdhán (10247), but the author's gloss is muṇḍa (10191), and the two have merged; muṇḍẽ also in 31-28 'with shaven head'",no,1
+A,head,found,माथें māthẽ (loc.),másta,2.0,"ed. 50-2; 52-6 [jainqq p.173, file line 2816]",मस्तके,no,yes,high,,no,1
+A,mother,found,"मा / माहि mā, māhi",mātŕ̥,3.0,"ed. 38-17; 48; 50-13 [jainqq p.173, file line 2820]","माता, मातरम्",no,yes,high,,no,1
+C,swell,not found,,,,,,,,,,,1
+C,pull,found,काढ kāḍha,other: *kaḍḍhati,2.0,"ed. 33; 44 [jainqq p.156, file line 2486]",आकर्षन्; कड्डति,no,yes,high,"no trace of the prefix ava-, so not the listed *avakaḍḍhati, though from the same verb",no,1
+A,good,found,भल bhala,*bhalla,5.0,"ed. 41; 43; 48; 52 [jainqq p.166, file line 2657]","भद्रम्, भद्रः",no,yes,high,,no,1
+C,when,not found,,,,,,,,,"interrogative not found; relative jaba (यदा) 3 times, ed. 33, 38",,1
+A,bad,found,बुरुअ burua,*bura,4.0,"ed. 38-15; 43; 46; 47 [jainqq p.170, file line 2748]",विरूपः,no,yes,medium,author glosses virūpa and Chatterji derives it from virūpa; matched because it is the older shape of the word Turner heads *bura (9289),no,1
+C,black,not found,,,,,,,,,,,1
+C,mountain,found,पर्वत parvata,other: párvata,2.0,"ed. 9-29; 36 [jainqq p.159, file line 2529]",पर्वतम्,yes,no,high,,no,1
+C,milk,found,दूधु dūdhu,dugdhá,3.0,"ed. 5-14; 13-27; 50-28 [jainqq p.173, file line 2825]",दुग्धम्,no,no,high,,no,1
+A,woman,found,मेहलि mehali,mehar-,2.0,"ed. 15-20; 45-21 [jainqq p.138, file line 2207]",महेला,no,no,high,"from mahilā/mahēlā, Turner 9962, as mehar-; joi (3 times) is glossed युवती 'young woman' and not counted",no,1
+A,far,not found,,,,,,,,,,,1
+C,smoke,not found,,,,,,,,,,,1
+A,house,found,घर ghara,gr̥há,12.0,"ed. 22-2; 27-1; 28-8; 30-5; 39; 40; 50-27 [jainqq p.173, file line 2825]",गृहम्,no,no,high,,no,1
+C,dry,found,सूखें sūkhẽ (loc.),śúṣka,1.0,"ed. 37 [jainqq p.160, file line 2546]",शुष्के,no,yes,high,,no,1
+C,year,not found,,,,,,,,,,,1
+A,shepherd,not found,,,,,,,,,"only cowherd words: guāla (गोपाल) 3 times, ahira (आभीर) twice, both with cattle",,1
+A,star,not found,,,,,,,,,,,1
+C,cold,found,जाडें jāḍẽ (instr.),jāḍya,1.0,"ed. 52-21 [jainqq p.175, file line 2847]",जाड्येन,no,yes,medium,"noun 'cold'; text OCR has 'जा.', form taken from the index",yes,1
+C,hold,found,धर dhara,dhárati,9.0,"ed. 5-26; 6-21; 6-22; 46; 50-2; 50-18 [jainqq p.169, file line 2725]","धरति, धृत्वा",no,no,high,,no,1
+C,many,found,बहुत bahuta,bahutva,10.0,"ed. 10-14; 15-21; 15-28; 16-5; 43 [jainqq p.138, file line 2207]","बहवः, बहूनि",no,no,high,"bahu (9-26) once, = bahú",no,1
+C,monkey,found,मांकडि māṃkaḍi,markáṭa,1.0,"ed. 46 [jainqq p.169, file line 2727]",मर्कटी,no,yes,high,feminine,no,1
+C,name,not found,,,,,,,,,,,1
+C,white,found,सुकिलि sukili (fem.),alone sukilo,1.0,"ed. 16-22 [jainqq p.139, file line 2217]",शुक्लाम्,no,no,medium,older word śuklá; matched to 'alone sukilo' because that form too can only continue śuklá,no,1
+C,kill,found,मारि māri,mārayati,3.0,"ed. 11-18 (twice); 35 [jainqq p.134, file line 2158]",मारं मारम्; मार्यमाणः,no,no,high,,no,1
+C,kill,found,हण haṇa,other: hánti,1.0,"ed. 50-8 [jainqq p.173, file line 2819]",हन्ति,no,yes,medium,"no sentence; prefixed pahaṇa also occurs, partly 'strike'",no,1
+A,dog,found,कूकुरु kūkuru,kukkura,1.0,"ed. 50-18 [jainqq p.173, file line 2820]",श्वानम्,no,yes,high,,no,1
+C,lie down,found,सोअ soa,svápiti,3.0,"ed. 8-28; 21-2; 21-4 [jainqq p.144, file line 2278]","शेते, शय्यते",no,no,medium,"count = places glossed with śī-; the same word also means 'sleep'. olara (6-20, अवललति, 'on the bed') once, meaning not made clear by the gloss",no,1
+C,night,found,रातिं rātiṃ (loc.),rā́trī,1.0,"ed. 35-13 [jainqq p.158, file line 2513]",रात्रौ,no,yes,high,,no,1
+A,run,found,धाव dhāva,dhāvati,4.0,"ed. 7-19; 36; 49-18 [jainqq p.130, file line 2110]",धावति,no,no,high,count includes the causative,no,1
+A,eye,found,आंखि āṃkhi,ákṣi,4.0,"ed. 6-2; 6-5; 40-15; 45 [jainqq p.129, file line 2092]","अक्ष्णा, अक्षिणी",no,no,high,,no,1
+A,cock,not found,,,,,,,,,,,1
+C,skin,not found,,,,,,,,,,,1
+C,old,found,बूढ būḍha,vr̥ddhá,1.0,"ed. 34 [jainqq p.157, file line 2495]",वृद्धः,no,yes,high,of a person,no,1
+C,old,found,पुराण purāṇa,purāṇá,1.0,"ed. 37 [jainqq p.160, file line 2542]",पुराणः,yes,yes,high,of a thing (plaster); purāṇa at 12-17 is the title of texts and not counted,no,1
+C,warm,found,ऊन्ह ūnha,uṣṇá,1.0,"ed. 34 [jainqq p.157, file line 2500]",उष्णम्,no,yes,high,,no,1
+A,belly,found,पेट peṭa,*pēṭṭa,1.0,"ed. 34-12 [jainqq p.157, file line 2498]",(none; cited as a vernacular body-part word),no,yes,low,only cited in the commentary list 'चूतड-पेट-रीडादिवत्'; no gloss or sentence,no,1
+C,cloud,found,मेघु meghu,mēghá,3.0,"ed. 38; 40; 51-9 [jainqq p.161, file line 2558]",मेघः,yes,yes,high,,no,1
+C,cloud,found,मेहं mehaṃ,mēghá,1.0,"ed. 5-26 [jainqq p.128, file line 2081]",मेघः,no,no,high,inherited doublet of meghu; the only main-text example,no,1
+A,boy,found,चेलिका celikā,other: *cēlla,1.0,"ed. 34-24 [jainqq p.157, file line 2501]",चेलिकः (शिशु),no,yes,low,'the boy/child plays with a ball'; Turner 4911 *cēlla 'boy'; see also 'child',yes,1
+A,boy,found,बेटा beṭā,other: *bēṭṭa,1.0,"ed. 22-1 [jainqq p.145, file line 2288]",बेटकः,no,no,low,boy or son; the author contrasts kanyā 'girl',no,1
+C,ashes,found,छारें chārẽ (instr.),kṣāra,1.0,"ed. 48 [jainqq p.171, file line 2770]",क्षारेण,no,yes,medium,'smears with ash',no,1
+C,right side,not found,,,,,,,,,,,1
+C,suck,found,चूह cūha,cū́ṣati,1.0,"ed. 47 [jainqq p.170, file line 2746]",चूषति,no,yes,high,sucks a mango,no,1
+A,son,found,पूत pūta,putrá,6.0,"ed. 10-7; 10-8; 15-28; 36; 38 [jainqq p.138, file line 2207]","पुत्रः, पुत्राः",no,no,high,"learned putra also at 9-27 and 13-1; beṭā once (22-1), under a third",no,1
+C,today,not found,,,,,,,,,,,1
+A,stand,not found,,,,,,,,,"ācha (तिष्ठति) means 'stay, be'",,1
+C,grass,not found,,,,,,,,,"cārā (52-25), eaten by a sparrow; gloss lost where the text breaks off",,1
+C,some,found,किछु kichu,kiṁcid,2.0,"ed. 14-23; 15-5 [jainqq p.138, file line 2204]",किञ्चित्,no,no,high,kou 'someone' (कश्चित्) twice,no,1
+A,daughter,found,बेटी beṭī,*bēṭṭa,3.0,"ed. 15-29; 22-27; 51-6 [jainqq p.174, file line 2834]","बेट्टिका, कन्या",no,no,high,,no,1
+A,wife,found,भाज bhāja,other: bhāryā̀,1.0,"ed. 10-7 [jainqq p.133, file line 2143]",भार्या,no,no,medium,"OCR and index भाजया; Chatterji divides 'bhāja, jā ...', which fits the gloss 'सा भार्या यस्याः'",yes,1
+A,wife,found,वहु vahu,vadhū́,1.0,"ed. 34-6 [jainqq p.157, file line 2495]",वधूः,no,yes,low,"vadhū: bride, young wife or daughter-in-law",no,1
+C,roof,not found,,,,,,,,,,,1
+C,egg,not found,,,,,,,,,,,1
+C,horn,not found,,,,,,,,,,,1
+C,green,not found,,,,,,,,,,,1
+C,sand,not found,,,,,,,,,,,1
+A,he,found,सो so,sá/tá-,20.0,"ed. 10-8; 16-3; 36; 38; 43 [jainqq p.139, file line 2215]","सः, सा, तत्",no,no,high,"count approximate, all cases",no,1
+A,twenty,not found,,,,,,,,,,,1
+C,vomit,found,छर्द charda,other: chárdati,1.0,"ed. 40 [jainqq p.163, file line 2596]",छर्दयति (वमने),yes,yes,high,,no,1
+A,you,found,तुम्हे tumhe,tuṣmá,6.0,"ed. 14-27; 14-28; 16-6; 21-20 [jainqq p.139, file line 2215]","यूयम्, युवाम्",no,no,high,,no,1
+C,yesterday,not found,,,,,,,,,,,1
+C,sleep,found,सोअ soa,svápiti,10.0,"ed. 15-20; 21-2; 35; 36; 50-17; 52-10 [jainqq p.138, file line 2207]",स्वपिति,no,no,high,,no,1
+C,banana,not found,,,,,,,,,,,1
+A,bird,not found,,,,,,,,,"caḍaī (चटिका) twice, 'sparrow' only",,1
+A,father,found,पितर pitara (pl.),pitŕ̥,4.0,"ed. 21-20; 38; 42; 51-20 [jainqq p.144, file line 2279]",पितरः,yes,no,low,always plural and mostly the ancestors; at 21-20 a son addresses them,no,1
+C,play,found,खेल khela,*khēl-,5.0,"ed. 20-5; 34; 37; 52-17 [jainqq p.157, file line 2501]",खेलति,no,no,high,,no,1
+C,full,found,सपुन sapuna,pūrṇá,1.0,"ed. 9-27 [jainqq p.132, file line 2135]",संपूर्णः,no,no,medium,prefixed sampūrṇa; 'complete with wealth and sons',no,1
+A,eat,found,जेंव jeṃva,jēmati,21.0,"ed. 9-21; 11-7; 11-12; 15-19; 20-22; 21-7; 45; 46 [jainqq p.168, file line 2702]","भुङ्क्ते, जिम्वति",no,no,high,"khā (खादति) about 6 times (11-18, 20-21, 35, 37, 42, 52-5), just under a third",no,1
+C,rope,found,जेवडि jevaḍi,*jēvaḍī,3.0,"ed. 37; 42-17; 46 [jainqq p.160, file line 2546]",रज्जुः; युग्वर्ति,no,yes,high,,no,1
+C,neck,found,"गींम / गीवं gīṃma, gīva",other: grīvā́,2.0,"ed. 6-22; 46-9 [jainqq p.169, file line 2725]",ग्रीवायाम्,no,no,high,,no,1
+C,neck,found,गलें galẽ,gala,2.0,"ed. 6-23; 44 [jainqq p.129, file line 2098]",गले,no,no,high,'presses on the neck/throat',no,1
+A,child,found,बाल bāla,bāla,3.0,"ed. 33-29; 35; 40 [jainqq p.158, file line 2513]",बालः,yes,yes,high,regular inherited outcome would have the same shape,no,1
+A,child,found,चेलिका / चेलिआ celikā,other: *cēlla,3.0,"ed. 34-24; 47-9; 51-13 [jainqq p.174, file line 2834]",अपत्यानि; चेलिका,no,yes,high,"'nourishes the children', 'a pregnant woman bears a celiā'; whether 'alone: celărā' continues the same word cannot be shown from the form",no,1
+C,snake,found,सापु sāpu,sarpá,1.0,"ed. 47 [jainqq p.170, file line 2748]",सर्पः,no,yes,high,,no,1
+A,back,found,पीठि pīṭhi,pr̥ṣṭhá,2.0,"ed. 6-22; 44 [jainqq p.129, file line 2098]","पृष्ठे, पृष्ठम्",no,no,high,,no,1
+A,and,not found,,,,,,,,,only emphatic/additive -u (अपि) and ta 'then',,1
+A,cat,not found,,,,,,,,,,,1
+C,hear,found,सुण suṇa,śr̥ṇṓti,3.0,"ed. 6-28; 8-28; 51-29 [jainqq p.129, file line 2100]",शृणोति,no,no,high,,no,1
+C,red,not found,,,,,,,,,,,1
+A,high,not found,,,,,,,,,,,1
+C,day,found,देवस devasa,divasá,1.0,"ed. 9-26 [jainqq p.132, file line 2135]",दिवसान्,no,no,high,,no,1
+C,few,found,थोडेहिं thoḍehiṃ (instr.),stōká,1.0,"ed. 37-7 [jainqq p.160, file line 2541]",स्तोकेन,no,yes,medium,'with a little',no,1
+C,walk,found,चल cala,*calyati,4.0,"ed. 39; 49-1; 52-14 [jainqq p.175, file line 2847]","चलति, चलितः",no,yes,medium,"goes/walks to the village; the spelling does not separate cálati from *calyati, and only the latter is listed; some tokens misread as बल",no,1
+C,all,found,सव sava,sárva,14.0,"ed. 5-25; 9-30; 10-4; 19-25; 42; 47; 49-13; 51-11 [jainqq p.142, file line 2247]","सर्वः, सर्वाणि",no,no,high,,no,1
+C,swim,found,पवरिसि pavarisi,*praturati,1.0,"ed. 22-10 [jainqq p.145, file line 2289]",प्रतीर्णवान्,no,no,low,"crossed the river with the arms; text OCR 'पर(त)रिसि' (editor's emendation), index पवरिसि; pra-tarati is the other possible source",yes,1
+C,swim,found,तर tara,tarati,1.0,"ed. 47-8 [jainqq p.170, file line 2748]",तरति (प्लवन-तरणयोः),no,yes,medium,'crosses the river'; swimming not stated,no,1
+C,firewood,found,इंधण iṃdhaṇa,índhana,4.0,"ed. 9-26; 15-4; 15-10; 21-30 [jainqq p.138, file line 2204]","इन्धनेन, एधान्",no,no,high,"kāṭha as fuel once (13-21), under a third",no,1
+C,fruit,found,फल phala,phála,1.0,"ed. 48 [jainqq p.171, file line 2769]",फलम्,yes,yes,high,regular inherited outcome would have the same shape,no,1
+C,thick,not found,,,,,,,,,,,1
+C,fish,not found,,,,,,,,,"saharī (शफरी, ed. 45) is one kind of fish",,1
+A,go,found,जा jā,yā́ti,25.0,"ed. 5-24; 7-17; 12-2; 15-27; 20-22; 50-12 [jainqq p.135, file line 2167]","याति, गन्ता",no,no,high,"count approximate, includes spelling yā; past gā is from gata",no,1
+C,here,found,ईहां / इहां īhāṃ,*yahā̃,40.0,"ed. 14-28; 20-3; 21-17; 27-4 passim [jainqq p.150, file line 2378]","इह, अत्र",no,no,medium,"older word ihá, under which Turner (1605) puts yahā̃",no,1
+C,wet,found,ओद oda,*ōdra,3.0,"ed. 35; 36; 36 [jainqq p.159, file line 2529]","आर्द्रे, सार्द्रम्",no,yes,high,also spelt उद and (OCR) ओड; the o- points to *ōdra rather than ārdrá,no,1
+C,count,found,गण gaṇa,gaṇayati,1.0,"ed. 41 [jainqq p.164, file line 2607]",गणयति,no,yes,high,"spelling also agrees with Sanskrit, but this is the regular inherited outcome",no,1
+A,come,found,आव āva,āvai,6.0,"ed. 11-23; 14-15; 15-24; 14-29; 23-15; 39 [jainqq p.137, file line 2195]",आगच्छति,no,no,high,"count includes past ā, āe",no,1
+A,foot,found,"पाय / पाउ pāya, pāu",pā́da,3.0,"ed. 7-13; 40; 52-8 [jainqq p.175, file line 2846]","पादेन, पादः",no,no,high,,no,1
+A,foot,found,गोड goḍa,*gōḍḍa,2.0,"ed. 34-11; 50-18 [jainqq p.173, file line 2820]",चरणे,no,yes,high,the author calls goḍa a deśi word for the lower body,no,1
+C,tie,found,बांध bāṃdha,bándhati,1.0,"ed. 38 [jainqq p.161, file line 2567]","बाधयति, बध्नाति",no,yes,high,,no,1
+C,smell,found,सूंघ sūṃgha,śiṅkhati,3.0,"ed. 6-11; 9-1 [jainqq p.129, file line 2097]","सिंघति, जिघ्रति",no,no,high,,no,1
+A,sit,found,वैस / बैस baisa,upaviśati,4.0,"ed. 6-24; 15-2; 50-27; caus. 6-21, 50-25 [jainqq p.138, file line 2204]",उपविशति,no,no,high,"-s- shows the present stem, not upaviṣṭa",no,1
+C,rotten,found,सड saḍa,śáṭati,1.0,"ed. 43 [jainqq p.166, file line 2658]",शटति,no,yes,medium,"verb, of hemp; text OCR सह, but the next word is the causative साड = शाटयति",yes,1
+C,cloth,found,कापडु kāpaḍu,kárpaṭa,5.0,"ed. 36; 40; 43; 44; 52-12 [jainqq p.166, file line 2657]",कर्पटम्,no,yes,high,,no,1
+C,salt,found,लोण loṇa,lavaṇá,1.0,"ed. 46 [jainqq p.169, file line 2730]",लवण-,no,yes,high,,no,1
+C,thin,not found,,,,,,,,,,,1
+C,laugh,not found,,,,,,,,,,,1
+C,tail,not found,,,,,,,,,,,1
+A,who,found,को ko,ká-,75.0,"ed. 19-18; 21-2; 26-24; 27-9 passim [jainqq p.142, file line 2247]",कः,no,no,high,"count approximate; kavaṇa (कतमः, = kaḥ punar) about 5 times",no,1
+A,bull,found,बलद balada,balivárda,4.0,p163:2594; p170:2748; p170:2749; p172:2803,बलीवर्द,no,yes,medium,"yoked, nose-roped, branded (so possibly 'ox'); p172 OCR has बरुद. सांड sāṇḍa (p157:2495, 'bellows', gloss सांडो) is exactly 'bull' but occurs once = below a third; its older word would be sā́ṇḍa",no,2
+C,in,found,मांझ mā̃jha,mádhya,3.0,p142:2248 (twice); p133:2146 (OCR मारा),मध्ये,no,no,medium,"postposition with oblique, sense 'among/within'; plain 'in' is otherwise shown by the case ending",no,2
+C,left side,not found,,,,,,,,high,,,2
+A,moon,not found,,,,,,,,medium,"only जोन्ह 'moonlight' (p160:2540, OCR जोन्ड्रे, ज्योत्स्नया)",,2
+C,fingernail,found,नह naha,nakhá,1.0,p175:2846,नखैः,no,yes,high,"नहें, instrumental plural",no,2
+C,push,found,पेल pela,other: *prēlayati (prērayati),3.0,p129:2098; p162:2581; p169:2725,"प्रेलयति, पेलयति, पेलति",no,no,high,"'holding by the neck, pushes'; same spelling is also used of pressing mustard seed (p162)",no,2
+C,feather,found,पाख pākha,pakṣá,1.0,p159:2529,(चटिका)पक्षेण,no,yes,low,'cotton flies up in the wind by (from) the sparrow's pākha': wing and feather both possible,no,2
+C,burn,found,जल jala (causative जाल jāla),jválati,3.0,p171:2794 (both); p161:2564,ज्वलति; ज्वालयति,no,yes,high,"जाल twice, जल once",no,2
+C,burn,found,डाह ḍāha,other: dāhayati / dāha,1.0,p138:2207,दह्यते,no,no,medium,"long vowel points to dāha-/dāhayati, not directly to listed dáhati, though the root is the same",no,2
+C,small,not found,,,,,,,,medium,"लहुडा lahuḍā (p142:2248) is glossed कनिष्ठः 'youngest', हलुअ halua (p159:2528) लघुकं 'light': related senses only (both from laghú)",,2
+C,leaf,found,पात pāta,páttra,1.0,p164:2607,पत्रं,no,yes,high,पाता छेद,no,2
+C,leaf,found,पान pāna,parṇá,1.0,p164:2607,पात्रं (sic; perhaps for पत्रं),no,yes,low,"पाना छेद; gloss as printed means 'vessel'; only occurrence, may even be a misreading of पाता",yes,2
+C,new,found,नव nava,náva,1.0,p166:2657,नवं,yes,yes,high,the inherited form would look the same as the Sanskrit,no,2
+C,yellow,not found,,,,,,,,high,,,2
+A,silver,not found,,,,,,,,high,,,2
+C,spider,not found,,,,,,,,high,,,2
+C,where,found,काहां kāhā̃,*kahā̃,24.0,p145:2288; p146:2305; p150-154 often,कुत्र,no,no,high,,no,2
+C,stone,found,पाथर pāthara,prastara,1.0,p169:2724,पाषाणम्,no,yes,high,,no,2
+A,thou,found,तूं tū̃ (तुं),tvám,7.0,p139:2215; p143:2257; p144:2278; p145:2288; p154:2453,त्वं,no,no,high,"also emphatic तुहिं, तुहीं",no,2
+A,hair,found,वाल vāla,vā́la,1.0,p167:2674,वालान्,yes,yes,high,वाल मुंड; the inherited form would look the same as the Sanskrit,no,2
+A,deer,not found,,,,,,,,high,,,2
+C,know,found,जाण jāṇa-,jānā́ti,2.0,p142:2248; p135:2168 (OCR ला),जानासि; वित्तः,no,no,high,"जाणसि, जाणेसि",no,2
+C,big,not found,,,,,,,,medium,गरुअ garua (p168:2697) is 'heavy',,2
+A,water,found,पाणि pāṇi,pānī́ya,7.0,p144:2279; p159:2528; p159:2529; p166:2656; p168:2702; p172:2808; p175:2847,"पानीयम्, उदकम्",no,no,high,,no,2
+C,long,found,दीर्घी dīrghī,dīrghá,1.0,p154:2456,दीर्घ(चूडः),yes,no,high,"feminine, of a hair-tuft",no,2
+C,say,found,बोल bola,*bōll-,7.0,p130:2108; p159:2530; p162:2579; p173:2817; p173:2825,"वदति, ब्रूते, बोलति",no,no,high,"also भण bhaṇa (1, p168:2694), कह kaha (1, p164:2607, 'tells a story'), वच",no,2
+C,bite,found,डस ḍasa,other: dáśati,1.0,p170:2748,दशति,no,yes,medium,"of a snake; written डसि. Listed 'alone dsa ghe-' may be a noun from the same root, but a different formation",no,2
+C,how,found,कैसें kaisẽ,kīdŕ̥śa,9.0,p146:2305; p155:2464,कथं; कीदृशेन,no,no,high,also used as the adjective 'of what kind',no,2
+A,cultivator,found,हालि hāli,other: hāliká,1.0,p162:2581,हालिकः,no,yes,medium,"ploughman who manures the field. कुडुम्बि kuḍumbi (p162:2578) is glossed कुटुम्बी and roofs his house: householder, 'cultivator' not shown",no,2
+C,rain,found,वरिस varisa,varṣá,4.0,p128:2081; p174:2834; p175:2847; p160:2542 (वारिसं),"वर्षति, वर्षन्, वृष्टे; वर्षासु",no,no,medium,"three are the verb 'to rain' (várṣati), one the noun 'in the rains'. The noun 'rain' in one phrase is learned वृष्टि vṛṣṭi (p132:2134), below a third",no,2
+A,we,found,अम्हे amhe,asmá,9.0,p137:2197; p139:2215; p144:2279; p145:2288,वयम्,no,no,high,,no,2
+A,near,found,रांध rā̃dha,other: unknown,1.0,p144:2278,संनिधौ,no,no,medium,"राउलें पाहू रांध को आच्छिह; gloss is exactly 'in the presence, near', index agrees; Chatterji (p70) doubts the form and suggests सांध (saṁnidhi)",yes,2
+A,near,found,पास pāsa,pārśvá,1.0,p144:2278,अस्माकं पार्श्वे (वा),no,no,medium,"अम्हपास 'at our side' as alternative gloss; in the other c. 25 places it means 'from (a person)', glossed by the ablative",no,2
+C,drink,found,"पी pī- (पिएं, पीएं)",píbati,2.0,p158:2517; p159:2533,पीते,no,yes,high,only the participle in the locative,no,2
+C,forest,found,वन vana (वनु),vána,1.0,p139:2216,वनम्,yes,no,high,the inherited form would look nearly the same,no,2
+C,stick,found,लउड lauḍa (लौड; dim. लौडी),*lakkuṭa,3.0,p139:2217; p158:2514; p161:2568,दण्डेन; लगुडेन; लकुटिका,no,no,medium,"directly from lakuṭa with single -k-, the variant of *lakkuṭa in the same dictionary entry",no,2
+C,cut,found,छेद cheda,other: chēdayati,1.0,p164:2607,छेदयति (द्वैधीकरणे),yes,yes,low,"object पाना uncertain; लव/लय lava 'reap with a sickle' (लुनाति, p136:2186, p138:2204) is commoner but only of harvesting; older word lunā́ti",yes,2
+C,bone,found,हाड hāḍa,haḍḍa,1.0,p169:2734,अस्थीनि,no,yes,high,,no,2
+A,ass,not found,,,,,,,,high,,,2
+C,ant,not found,,,,,,,,high,,,2
+C,flower,found,फूल phūla,phulla,2.0,p170:2748; p172:2807,पुष्पं,no,yes,high,,no,2
+A,man,found,पुरुष puruṣa (पुरुषु),other: púruṣa,4.0,p138:2207; p139:2216; p146:2305; p164:2607,पुरुषः,yes,no,high,,no,2
+A,man,found,मणुस maṇusa (मणुसु),mā́nuṣa,2.0,p138:2207; p173:2825,मानुषः,no,no,high,perhaps with the short vowel of manuṣyà,no,2
+C,breast,not found,,,,,,,,medium,"चूंची cū̃cī (p169:2732) is defined by the author as स्तनमुखम् 'nipple'; थीणीं (p157:2495, स्थानिका) is unclear",,2
+A,give,found,दे de,dádāti,12.0,p129:2098; p134:2157; p134:2159; p137:2196; p139:2217; p174:2833,ददाति,no,no,high,,no,2
+C,short,not found,,,,,,,,high,,,2
+C,eggplant,not found,,,,,,,,high,,,2
+A,mouth,found,मुह muha,múkha,7.0,p129:2098; p162:2581; p163:2597; p167:2674-2675,मुख,no,no,high,often 'face'; 'mouth' in 'morsel stops in the mouth' (p167),no,2
+C,tree,found,रूख rūkha,other: *rukṣa,5.0,p157:2499; p161:2567; p162:2581; p169:2721; p172:2804,वृक्ष,no,yes,medium,the author equates it with vr̥kṣá; the dictionary sets up a separate *rukṣa 'tree' for r-initial forms,no,2
+C,tree,found,विडव viḍava (विडउ),viṭapa,2.0,p167:2672; p175:2847,विटप,no,yes,medium,'is uprooted'; 'comes up after rain': tree or bush,no,2
+A,fire,found,आगि āgi,agní,1.0,p158:2514,अग्नौ,no,yes,high,also in the compound भषागि (p169:2730),no,2
+C,throw,not found,,,,,,,,medium,"निखेव (p174:2834) 'deposits', फेड (p162:2583) 'clears away', उलाल (p167:2676) 'tosses up': related only",,2
+A,I,found,हउं haũ (हौं),ahám,7.0,p132:2135; p139:2215; p142:2248; p144:2278; p145:2288,अहम्,no,no,high,,no,2
+A,iron,not found,,,,,,,,high,,,2
+A,goat,found,छेलि cheli,chāgala,1.0,p173:2816,अजाम्,no,yes,medium,she-goat; dictionary puts chel- forms under chagalá,no,2
+C,root,not found,,,,,,,,high,,,2
+C,spit,not found,,,,,,,,high,,,2
+C,that,found,सो so (ते te),sá/tá-,2.0,p133:2143,"सा, सः",no,no,high,"before a noun: सो भाजया, सो पूतै; much commoner as a pronoun",no,2
+A,head,found,मूंड mū̃ḍa,other: muṇḍa,3.0,p168:2712; p171:2769; p175:2846,मुण्डं,no,yes,medium,"as object of scratching with nails, shaving, rubbing; at p154 the same word means 'shaven'",no,2
+A,head,found,माथ mātha (माथें),másta,2.0,p173:2816; p175:2846,मस्तके,no,yes,high,,no,2
+A,mother,found,मा mā,mātŕ̥,3.0,p161:2564; p171:2796; p173:2820,"माता, मातरम्",no,yes,high,,no,2
+C,swell,not found,,,,,,,,high,,,2
+C,pull,found,काढ kāḍha,other: *kaḍḍhati,3.0,p156:2486; p167:2677; p158:2512 (OCR काटें),आकर्षन्; कड्डति,no,yes,medium,no trace of the prefix of listed *avakaḍḍhati,no,2
+C,pull,found,ताण tāṇa,tānayati,1.0,p165:2637,तानयति,no,yes,low,'pulls a rope taut'; stretching rather than pulling,no,2
+A,good,found,भल bhala,*bhalla,5.0,p164:2607 (twice); p166:2657; p171:2774; p175:2846,भद्र,no,yes,high,,no,2
+C,when,not found,,,,,,,,medium,"only the relative जब jaba (यदा, p156:2480, p161:2561), no question word",,2
+A,bad,found,बुरुअ burua,*bura,4.0,p161:2563; p166:2660; p169:2722; p170:2748,विरूप; विरुद्धं,no,yes,medium,author (and Chatterji) derive it from virūpa; the dictionary sets up *bura,no,2
+C,black,not found,,,,,,,,high,,,2
+C,mountain,found,पर्वत parvata (पर्वतउ),other: párvata,2.0,p132:2135; p159:2529,पर्वतम्,yes,no,high,,no,2
+C,milk,found,दूध dūdha (दूधु),dugdhá,3.0,p128:2079; p136:2186; p173:2825,दुग्धं,no,no,high,,no,2
+A,woman,found,मेहलि mehali,mehar-,2.0,p138:2207; p168:2705,महेला,no,no,medium,"older word mahilā́/mahēlā, taken as that of the mehar- group. जोइ joi (3, p138:2207, p142:2247, p144:2279) is glossed युवती 'young woman', older yōṣít or yuvatí",no,2
+A,far,not found,,,,,,,,high,,,2
+C,smoke,not found,,,,,,,,high,,,2
+A,house,found,घर ghara (घरु),gr̥há,11.0,p145:2288; p150:2377; p151:2392; p153:2428; p162:2578; p163:2595; p173:2825,गृह,no,no,high,,no,2
+C,dry,found,सूख sūkha,śúṣka,1.0,p160:2546,शुष्के,no,yes,high,"also the verb सुखा (p159:2532, p174:2834)",no,2
+C,year,not found,,,,,,,,high,,,2
+A,shepherd,not found,,,,,,,,medium,"अहिर ahira (आभीरः, p161:2566, p169:2721) and गुआल guāla (गोपालः, p128:2079, p136, p173) are cattle herders",,2
+A,star,not found,,,,,,,,high,,,2
+C,cold,found,जाड jāḍa (जाडें),jāḍya,1.0,p175:2847,जाड्येन,no,yes,medium,"noun 'cold'; OCR of the text broken, index has जाडे - जाड्येन",yes,2
+C,hold,found,धर dhara,dhárati,8.0,p129:2098; p167:2677; p169:2725; p171:2775; p173:2816; p173:2820,"धरति, धृत्वा",no,no,high,the inherited form,no,2
+C,many,found,बहुतु bahutu,bahutva,10.0,p133:2145; p138:2207; p139:2215; p164:2607; p166:2659,"बहवः, बहूनि",no,no,high,"बहु bahu once (p132:2135), below a third",no,2
+C,monkey,found,मांकडि mā̃kaḍi,markáṭa,1.0,p169:2727,मर्कटी,no,yes,high,"female; 'jumps', so not the spider",no,2
+C,name,not found,,,,,,,,high,,,2
+C,white,found,सुकिल sukila (सुकिलि),alone sukilo,1.0,p139:2217,शुक्लां,no,no,medium,older word śuklá; taken as the same word as the listed lone form; semi-learned,no,2
+C,kill,found,मार māra,mārayati,2.0,p134:2158; p158:2512,मारं मारं; मार्यमाणः,no,no,high,,no,2
+C,kill,found,हण haṇa,other: hánati (hánti),1.0,p173:2819,हन्ति,no,yes,high,,no,2
+A,dog,found,कूकुर kūkura (कूकुरु),kukkura,1.0,p173:2820,श्वानं,no,yes,high,,no,2
+C,lie down,found,सोअ soa,svápiti,5.0,p131:2124; p144:2278; p175:2846,शेते; शय्यते; शयानः,no,no,low,"the gloss शेते allows 'lie', but the usual sense is 'sleep'",no,2
+C,night,found,राति rāti,rā́trī,1.0,p158:2513,रात्रौ,no,yes,high,,no,2
+A,run,found,धाव dhāva,dhāvati,4.0,p130:2110; p159:2533; p172:2807 (twice),धावति,no,no,high,includes causative धवाव; पला (p134:2158) is 'flee',no,2
+A,eye,found,आंखि ā̃khi,ákṣi,4.0,p129:2092 (twice); p163:2595; p168:2693,अक्षि,no,no,high,,no,2
+A,cock,not found,,,,,,,,high,,,2
+C,skin,not found,,,,,,,,high,,,2
+C,old,found,बूढ būḍha,vr̥ddhá,1.0,p157:2495,वृद्धः,no,yes,high,of a person,no,2
+C,old,found,पुराण purāṇa,purāṇá,1.0,p160:2542,पुराणः,yes,yes,high,of plaster; the noun at p135:2171 is the book,no,2
+C,warm,found,ऊन्ह ūnha,uṣṇá,1.0,p157:2500,उष्णं,no,yes,high,,no,2
+A,belly,found,पेट peṭa,*pēṭṭa,1.0,p157:2498,none (named as a local word beside चूतड 'buttock' and गोड 'leg'),no,yes,medium,"meaning rests on the list of body words, not on a gloss",no,2
+C,cloud,found,मेघु meghu,mēghá,3.0,p161:2558; p163:2595; p174:2834,मेघः,yes,yes,high,,no,2
+C,cloud,found,मेह meha,mēghá,1.0,p128:2081,मेघः,no,no,high,मेहं वरिस; inherited form of the same word,no,2
+A,boy,found,चेलिक celika (चेलिका),other: *cēlla,1.0,p157:2501,चेलिकः,no,yes,medium,"plays with a ball; masculine singular, the author only Sanskritises the word; Chatterji translates 'the boy'",no,2
+C,ashes,found,छार chāra,kṣāra,1.0,p171:2770,क्षारेण,no,yes,medium,'smears with chāra',no,2
+C,right side,not found,,,,,,,,medium,दक्षिणा is the priest's fee,,2
+C,suck,found,चूह cūha,cū́ṣati,1.0,p170:2746,चूषति,no,yes,high,of a mango,no,2
+A,son,found,पूत pūta (पूतु),putrá,8.0,p133:2143; p138:2207; p158:2511; p159:2531; p161:2561; p161:2564; p162:2581,पुत्रः,no,no,high,learned पुत्र 2 and बेटा beṭā 1 (p145:2288) are below a third,no,2
+C,today,not found,,,,,,,,high,,,2
+A,stand,not found,,,,,,,,medium,"आछ ācha is glossed तिष्ठति once (p131:2124) but means 'stay, be'",,2
+C,grass,not found,,,,,,,,medium,"चारा cārā (p175:2849) is bird feed, gloss lost",,2
+C,some,found,किछु kichu,kiṁcid,2.0,p120:1953; p137-138:2197-2204,किश्चित्,no,no,medium,only in जो किछु 'whatever',no,2
+C,some,found,केतौ (एक) ketau eka,other: kíyant (*kiyatta),1.0,p133:2146,कियन्त एके,no,no,medium,"'some, several' persons",no,2
+A,daughter,found,बेटी beṭī,*bēṭṭa,3.0,p138:2207; p145:2294; p174:2834,बेट्टिका; कन्या,no,no,high,,no,2
+A,wife,found,भाजया bhājayā,other: bhāryā̀,1.0,p133:2143,भार्या,no,no,medium,index repeats the form; surrounding words badly read,yes,2
+A,wife,found,वहु vahu,vadhū́,1.0,p157:2495,वधूः,no,yes,low,bride or daughter-in-law is equally possible,no,2
+C,roof,not found,,,,,,,,high,,,2
+C,egg,not found,,,,,,,,high,,,2
+C,horn,not found,,,,,,,,high,,,2
+C,green,not found,,,,,,,,high,,,2
+C,sand,not found,,,,,,,,high,,,2
+A,he,found,सो so (सौ),sá/tá-,9.0,p137:2197; p139:2215; p159:2530; p161:2563; p166:2656,सः,no,no,high,,no,2
+A,twenty,not found,,,,,,,,high,,,2
+C,vomit,found,छर्द charda,other: chardáyati,1.0,p163:2596,छर्दयति (वमने),yes,yes,high,"उगिल ugila (p168:2714, p174:2838) is 'disgorge'; उबक (p158:2513) is not glossed as vomiting",no,2
+A,you,found,तुम्हे tumhe,tuṣmá,5.0,p137:2197; p139:2215; p144:2279,यूयम्,no,no,high,,no,2
+C,yesterday,not found,,,,,,,,high,,,2
+C,sleep,found,सोअ soa,svápiti,10.0,p131:2124; p138:2207; p144:2278; p158:2516; p159:2530; p173:2820; p175:2846,स्वपिति,no,no,high,,no,2
+C,banana,not found,,,,,,,,high,,,2
+A,bird,not found,,,,,,,,medium,"चडई caḍaī (चटिका, p159:2529, p175:2849) is the sparrow only",,2
+A,father,not found,,,,,,,,medium,"पितर pitara (p144:2279, p161:2561, p165:2631) is only 'ancestors'",,2
+C,play,found,खेल khela,*khēl-,5.0,p143:2257; p157:2501; p160:2545; p175:2847,"खेलति, क्रीड्यते",no,no,high,कीड kīḍa once (p157:2499),no,2
+C,full,found,सपुन sapuna,other: saṁpūrṇa,1.0,p132:2135,संपूर्णः,no,no,low,'filled/complete with wealth and sons'; same base as pūrṇá but prefixed,no,2
+A,eat,found,जेंव jẽva (जेम),jēmati,20.0,p132:2133; p134:2156-2159; p135:2167; p138:2207; p143:2268-2269; p168:2702,"जिम्वति, भुङ्क्ते",no,no,high,"खा khā (khā́dati) has about 6 (p134:2158, p143:2268, p158:2517, p160:2547, p165:2645, p175:2846), just below a third",no,2
+C,rope,found,जेवडि jevaḍi,*jēvaḍī,3.0,p160:2546; p165:2637; p169:2724,रज्जुः,no,yes,high,also glossed युग्वर्ति,no,2
+C,neck,found,गीव gīva (गींम),other: grīvā́,2.0,p129:2098; p169:2725,ग्रीवायां,no,no,high,,no,2
+C,neck,found,गल gala (गलें),gala,2.0,p129:2098; p167:2678,गले,no,no,medium,'presses on the neck/throat',no,2
+A,child,found,बाल bāla,bāla,3.0,p156:2486; p158:2513; p163:2597,बालः,yes,yes,high,the inherited form would look the same,no,2
+A,child,found,चेलिका celikā (चेलिआ),alone: celărā,2.0,p170:2748; p174:2834,अपत्यानि; चेलिकाम्,no,yes,medium,older word *cēlla with another suffix; the match to the listed lone form is by shape and sense only,no,2
+C,snake,found,सापु sāpu,sarpá,1.0,p170:2748,सर्पः,no,yes,high,,no,2
+A,back,found,पीठि pīṭhi,pr̥ṣṭhá,2.0,p129:2098; p167:2678,पृष्ठे,no,no,high,,no,2
+A,and,not found,,,,,,,,medium,अवर avara (p171:2768) is अपरम् 'another',,2
+A,cat,not found,,,,,,,,high,,,2
+C,hear,found,सुण suṇa,śr̥ṇṓti,3.0,p129:2100; p131:2124; p174:2838,शृणोति,no,no,high,,no,2
+C,red,not found,,,,,,,,high,,,2
+A,high,not found,,,,,,,,high,,,2
+C,day,found,देवस devasa,divasá,1.0,p132:2135,दिवसान्,no,no,high,,no,2
+C,few,found,थोड thoḍa (थोडेहिं),stōká,1.0,p160:2541,स्तोकेन,no,yes,high,'with a little'; stōká with suffix -ḍa,no,2
+C,walk,found,चल cala,other: cálati,4.0,"p162:2583; p172:2803 (twice, OCR बल); p175:2847",चलति,no,yes,low,"'goes to the village': go or walk; single -l- fits cálati, not listed *calyati. On foot is said पायं जा (p130:2110)",yes,2
+C,all,found,सव sava,sárva,14.0,p128:2081; p132:2135; p133:2142; p142:2247; p174:2834,सर्व,no,no,high,,no,2
+C,swim,found,तर tara,tarati,2.0,p145:2289 (OCR परिसि); p170:2748,प्रतीर्णवान्; तरति (प्लवने),no,no,medium,"crossing a river 'with the arms', so by swimming",no,2
+C,firewood,found,इंधण ĩdhaṇa,índhana,4.0,p132:2134; p138:2204 (twice); p144:2279,"इन्धन, एधान्",no,no,high,,no,2
+C,fruit,found,फल phala,phála,1.0,p171:2769,फलं,yes,yes,high,the inherited form would look the same,no,2
+C,thick,not found,,,,,,,,high,,,2
+C,fish,not found,,,,,,,,medium,"सहरी saharī (शफरी, p168:2714) is one kind of fish",,2
+A,go,found,जा jā (या),yā́ti,19.0,p128:2081; p130:2110; p131:2124; p134:2158-2159; p139:2215; p173:2820,"याति, गच्छति",no,no,high,,no,2
+C,here,found,ईहां īhā̃ (इहां),*yahā̃,42.0,p137:2197; p143:2257; p145:2288; p150-154 often,"अत्र, इह",no,no,medium,dictionary derives both this and yahā̃ from ihá,no,2
+C,wet,found,"ओद oda (ओंद, उद)",*ōdra,3.0,p158:2513; p159:2529; p159:2532,आर्द्र,no,yes,medium,"o- points to *ōdra, not ārdrá; OCR gives ओड, ओंद, उद",yes,2
+C,count,found,गण gaṇa,gaṇayati,1.0,p164:2607,गणयति,yes,yes,high,the inherited form would look the same,no,2
+A,come,found,आव āva,āvai,3.0,p134:2159; p137:2195; p138:2207,आगच्छति,no,no,high,"past आ/आए 'came' 5 more (p137, p146, p157, p162)",no,2
+A,foot,found,"पाअ pāa (पा, पाउ, पायं)",pā́da,3.0,p130:2110; p163:2595; p175:2846,पाद,no,no,high,,no,2
+A,foot,found,गोड goḍa,*gōḍḍa,2.0,p157:2498; p173:2820,"चरणे; गोदण्ड, 'lower body'",no,yes,medium,author calls it a local word; 'leg' also possible,no,2
+C,tie,found,बांध bā̃dha,bándhati,1.0,p161:2567,बध्नाति,no,yes,high,,no,2
+C,smell,found,सूंघ sū̃gha,śiṅkhati,3.0,p129:2097 (twice); p132:2132,"सिंघति, जिघ्रति",no,no,high,to smell something; ū suggests the variant *śr̥ṅkhati,no,2
+A,sit,found,"बइस baisa (वइस, बैस)",upaviśati,5.0,p129:2098 (twice); p138:2204; p173:2823; p173:2825,उपविशति,no,no,high,includes causative बइसार,no,2
+C,rotten,found,सड saḍa (caus. साड),śáṭati,2.0,p166:2658,शटति,no,yes,medium,"verb 'rots' (hemp), no adjective found; first form printed सह",yes,2
+C,cloth,found,कापड kāpaḍa,kárpaṭa,5.0,p159:2529; p163:2595; p166:2657; p167:2673; p175:2846,कर्पटं,no,yes,high,,no,2
+C,salt,found,लोण loṇa,lavaṇá,1.0,p169:2730,लवण,no,yes,high,,no,2
+C,thin,not found,,,,,,,,high,,,2
+C,laugh,not found,,,,,,,,high,,,2
+C,tail,not found,,,,,,,,high,,,2
+A,who,found,को ko,ká-,60.0,p142:2247; p144:2278; p149-154 often,कः,no,no,high,"कवण kavaṇa 5 (p142:2248, p144:2279), below a third",no,2
+C,burn,found,जल jala (causative जाल jāla),jválati,3.0,p171:2794 (both); p161:2564,ज्वलति; ज्वालयति,no,yes,high,"जल once; जाल (from jvālayati) twice, one of them figurative (the heart)",no,3
+C,burn,found,डाह ḍāha,other: dāhayati,1.0,p138:2207,दह्यते,no,no,medium,"long vowel: Turner 6324 dāhayati (or 6321 dāha), entered apart from listed dáhati 6245; a different formation of the same root",no,3
+C,rain,found,वरिस varisa,other: várṣati,3.0,p128:2081; p174:2834; p175:2847,वर्षति; वर्षन्; वृष्टे,no,no,medium,"all three are the verb: Turner 11394 várṣati, entered apart from the noun varṣá 11392 (same root). Both readers wrote varṣá; if verb and noun are to count as one, use varṣá. The noun वारिसं (p160:2542, वर्षासु) does continue varṣá but means the rainy season, so is not counted",no,3
+C,rain,found,वृष्टि vṛṣṭi,other: vr̥ṣṭí,1.0,p132:2134,वृष्टिम्,yes,no,high,"the only noun for rain itself; exactly a third of the verb count, so it qualifies; plain Sanskrit",no,3
+A,near,found,पास pāsa,pārśvá,1.0,p144:2278,अस्माकं पार्श्वे वा,no,no,medium,"only here glossed ""at our side"", and as the alternative to the ablative; the other c. 25 uses mean ""from"" and do not count",no,3
+A,near,found,रांध rāṃdha,other: unknown,1.0,p144:2278; index 21-11,संनिधौ,no,no,medium,"gloss is clear, origin is not; Chatterji doubts the reading and suggests sāṃdha. No support for rándhra ""cleft""",yes,3
+C,stick,found,लउड / लौड lauḍa (dim. लौडी),other: lakuṭa,3.0,p139:2217; p158:2514; p161:2568-2569,दण्डेन; लगुडेन; लकुडिकायाम्,no,no,high,"Turner 10875 lakuṭa/laguḍa with single consonant lost; listed *lakkuṭa is subform 2 of that entry with a geminate, which would leave -k-. Related variant, not the same form",no,3
+C,cut,found,लव lava,other: lunā́ti,2.0,"p136:2186; p138:2204 (OCR लय, index लव)",लूयन्ते; लुनाति,no,no,medium,"cutting with a sickle; rice is the object once, no object the other time",no,3
+C,cut,found,छेद cheda,other: chēdayati,1.0,p164:2607,छेदयति (द्वैधीकरणे),yes,yes,medium,"a verb, so chēdayati (Turner 5067) rather than the noun chēda; kept -d- shows Sanskrit shape. The object word is uncertain, the verb is not. पाता छेद beside it means ""pierce"" and is not counted",no,3
+C,tree,found,रूख rūkha (रूखु),other: *rukṣa,5.0,p157:2499; p161:2567; p162:2581; p169:2721; p172:2804,वृक्षः,no,yes,medium,"Turner puts all r- forms under *rukṣa 10757, a variant of but separate from vr̥kṣá 12067. If the two are merged, use vr̥kṣá",no,3
+C,tree,found,"विडव viḍava (विडउ, विडवा)",viṭapa,2.0,p167:2672; p175:2847,विटपः,no,yes,low,"it is uprooted, so a whole plant, but bush or tree is not settled",no,3
+A,head,found,मूंड mūṃḍa (मुंडु),mūrdhán,3.0,p168:2712; p171:2769; p175:2846,मुण्डम्,no,yes,medium,"sense is ""head""; Turner 10247 files the forms muṁḍa/mū̃ḍ ""head"" under mūrdhán, and keeps muṇḍa 10191 for ""shaven, blunt"". The author's gloss muṇḍa is only the Sanskritised word. The two words have influenced each other",no,3
+A,head,found,माथ mātha (माथें),másta,2.0,p173:2816; p175:2846,मस्तके,no,yes,high,,no,3
+C,pull,found,काढ kāḍha,other: *kaḍḍhati,3.0,p156:2486; p167:2677; p158:2512 (OCR काटें),आकर्षन्; कड्डति; आकृष्टे,no,yes,high,"Turner 2660; no trace of the prefix of listed *avakaḍḍhati (726a), a different formation",no,3
+C,pull,unclear,ताण tāṇa,tānayati,1.0,p165:2637,"तानयति, तनति",no,yes,low,"said of a rope: ""stretches, draws taut""; the gloss does not show ""pull"". The group is right if the meaning is accepted",no,3
+C,kill,found,मार māra,mārayati,3.0,p134:2158 (twice in one phrase); p158:2512,मारं मारम्; मार्यमाणः,no,no,high,,no,3
+C,kill,unclear,हण haṇa,other: hánati,1.0,p173:2819,हन्ति,no,yes,low,"no sentence, and hanti is ""strikes"" or ""kills""; hánati and hánti are one Turner entry (13963)",no,3
+A,boy,found,चेलिका celikā,other: *cēlla,1.0,p157:2501,चेलिकः,no,yes,medium,"plays with a ball; masculine in the gloss; Turner 4911 ""boy""",no,3
+A,boy,found,बेटा beṭā,other: *bēṭṭa,1.0,p145:2288,बेटकः,no,no,medium,"boy or son; the author contrasts kanyā ""girl"", and ""son"" is elsewhere पूत",no,3
+C,some,found,किछु kichu,kiṁcid,2.0,"p137:2197; p138:2204 (also the verse, p120:1953)",किञ्चित्,no,no,medium,"only in जो किछु ""whatever"", one phrase repeated",no,3
+C,some,found,केतौ (एक) ketau eka,other: *kiyatta,1.0,p133:2146,कियन्त एके,no,no,medium,"""some, several"" poets; Turner 3167 *kiyatta, extension of kíyant 3169",no,3
+C,vomit,found,छर्द charda,other: chárdati,1.0,p163:2596,छर्दयति (वमने),yes,yes,high,"chárdati and chardáyati are one Turner entry (4998), so the readers agree",no,3
+A,father,unclear,पितर pitara (plural),pitŕ̥,4.0,p144:2279; p161:2561; p165:2631; p174:2835,पितरः; पितॄन्,yes,no,low,"always plural; three times the ancestors who receive rites. At 2279 a son addresses them, but asks who will save them, so ""ancestors"" fits there too. The group is right if the meaning is accepted",no,3
+C,full,found,सपुन sapuna,other: saṁpūrṇa,1.0,p132:2135,संपूर्णः,no,no,high,"Turner 12945, separate from pūrṇá 8339: prefixed, a different formation",no,3
+A,child,found,बाल bāla,bāla,3.0,p156:2486; p158:2513; p163:2597,बालः,yes,yes,high,"plain Sanskrit in shape, but an inherited form would look the same",no,3
+A,child,found,चेलिका / चेलिआ celikā,other: *cēlla,3.0,p170:2748; p174:2834; p157:2501,अपत्यानि; चेलिकाम्; चेलिकः,no,yes,medium,"अपत्यानि shows ""children"". Listed ""alone: celărā"" has another suffix and no recorded origin, so sameness would rest on resemblance only",no,3
+C,walk,found,चल cala,other: cálati,3.0,p162:2583; p172:2803 (OCR बल); p175:2847,चलति; चलितः,no,yes,medium,"""goes to the village""; the author names calati among actions of the foot (p130:2110). Turner 4715 cálati; *calyati 4721 has -ll- and would give cāla here. Causative चलाव not counted",no,3
+C,swim,unclear,पवरिसि pavarisi or पतरिसि patarisi,other: prátarati or *praturati (depends on the reading),1.0,p145:2289; index 22-10,प्रतीर्णवान्,no,no,low,"crossing a river with the arms, so the meaning is secure. The text prints पर(त)रिसि and Chatterji reads patarisi (prátarati 8536); the index has पवरिसि (could be listed *praturati 8628). तर tara (p170:2748) is only ""crosses the river"" and is not accepted",yes,3
