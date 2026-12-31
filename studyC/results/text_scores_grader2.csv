@@ -1,0 +1,157 @@
+text,place,question,score,lowest,highest,evidence,where_checked
+1 Maitrayani Samhita prose,Haryana,P,1,1,1,Placed by rivers/peoples of Kuru land and by school tradition; no object or author from the spot,"Witzel p.5, fn.46; anc/dl/uw_dialectology/t.txt §2 (C. Smith)"
+1 Maitrayani Samhita prose,Haryana,S,1,1,2,"Ritual exegesis in a hieratic priestly language; nothing says it records everyday talk. Prose is nearer speech than mantra (memory, so not counted)",Smith §2; Witzel p.15 fn.94 on artificial archaic forms
+1 Maitrayani Samhita prose,Haryana,T,2,1,2,"No old object; late manuscripts. Accented oral recitation treated as very faithful. Sceptic: this is a claim about recitation, not a dated copy; Maitrayani recitation nearly extinct",Witzel title page; publisher blurb via web search
+1 Maitrayani Samhita prose,Haryana,O,2,2,3,"Composed within the school, not translated; heavy ritual formula and Brahmana material shared with Katha","Witzel p.5, fn.46"
+1 Maitrayani Samhita prose,Haryana,M,2,2,3,Agreed from context; parallel Yajurveda recensions help,Katha/Taittiriya parallels: from memory
+1 Maitrayani Samhita prose,Haryana,D,1,0,1,"years -1000 to -600. Relative chronology only (iron c.1200 BCE, before the Buddha); no fixed date",Witzel pp.3-4
+2 Taittiriya prose,Doab/Panchala,P,1,1,1,Placed by peoples named and school tradition; living school is in South India,"Witzel p.5, p.25 fn.25; anc/dl/uw_dialectology/t.txt §2 (C. Smith)"
+2 Taittiriya prose,Doab/Panchala,S,1,1,2,Religious prose in hieratic language,Smith §2; Witzel p.15
+2 Taittiriya prose,Doab/Panchala,T,2,1,2,Oral recitation with padapatha; no old object,Witzel title page
+2 Taittiriya prose,Doab/Panchala,O,2,1,2,"Own prose but clearly dependent on western (Kuru) Katha/Maitrayani tradition, so part is adaptation",Witzel p.8 fn.46
+2 Taittiriya prose,Doab/Panchala,M,2,2,3,Agreed by scholars; parallel recensions and Brahmana glosses,from memory
+2 Taittiriya prose,Doab/Panchala,D,1,0,1,years -900 to -500. Relative chronology only; Aranyaka later than Samhita,Witzel pp.3-4; limits from memory
+3 Jaiminiya Brahmana,"best home: southern Panchala, south of the Yamuna",P,1,0,1,"Smith locates it in Panchala; Witzel puts the Jaiminiya school south of the Yamuna (M.P.). Two placements, so 0 (disputed) is possible",Witzel p.8 fn.46; anc/dl/uw_dialectology/t.txt §2 (C. Smith)
+3 Jaiminiya Brahmana,"best home: southern Panchala, south of the Yamuna",S,1,1,2,Sacred explanatory prose; story passages lively but no statement of everyday speech,Smith §2; lively narrative from memory
+3 Jaiminiya Brahmana,"best home: southern Panchala, south of the Yamuna",T,1,0,2,Manuscripts few and badly corrupt; editions restore text. Sceptic: much is conjecture,web search: cambridge.org Notes on the Jaiminiya Brahmana; journal.fi/store/article/view/49825
+3 Jaiminiya Brahmana,"best home: southern Panchala, south of the Yamuna",O,2,1,2,Elaborated from the lost Satyayana Brahmana and depends on earlier Panchala schools,"Witzel p.5 fn.20, p.8 fn.46"
+3 Jaiminiya Brahmana,"best home: southern Panchala, south of the Yamuna",M,2,1,2,Agreed from context where the text is sound; corrupt passages guessed,corruption: web search; rest from memory
+3 Jaiminiya Brahmana,"best home: southern Panchala, south of the Yamuna",D,1,0,1,years -900 to -500. Relative chronology only,Witzel pp.3-5
+4 Shatapatha Brahmana,"books 1-5, 11-14: Kosala-Videha; books 6-10: north-west (differs by book)",P,1,0,1,Placed by names mentioned and school. Books 6-9(10) cite Sandilya and point north-west; the rest point to Ganges-Jumna; so one home for the whole is disputed,Eggeling SBE 12 intro: anc/dl/g2_eggeling/p1.txt ~l.1450-1495; anc/dl/uw_dialectology/t.txt §2 (C. Smith)
+4 Shatapatha Brahmana,"books 1-5, 11-14: Kosala-Videha; books 6-10: north-west (differs by book)",S,1,1,2,Ritual commentary prose in a hieratic idiom,Smith §2
+4 Shatapatha Brahmana,"books 1-5, 11-14: Kosala-Videha; books 6-10: north-west (differs by book)",T,2,1,2,Accented text handed down by recitation and late manuscripts,Witzel title page; Eggeling intro
+4 Shatapatha Brahmana,"books 1-5, 11-14: Kosala-Videha; books 6-10: north-west (differs by book)",O,2,1,2,"Commentary on the Vajasaneyi formulas; layers, some drawing on western tradition",Eggeling intro: anc/dl/g2_eggeling/p1.txt ~l.1450-1495
+4 Shatapatha Brahmana,"books 1-5, 11-14: Kosala-Videha; books 6-10: north-west (differs by book)",M,2,2,3,Agreed by scholars; long commentary tradition is much later,from memory
+4 Shatapatha Brahmana,"books 1-5, 11-14: Kosala-Videha; books 6-10: north-west (differs by book)",D,1,0,1,years -800 to -400. Books 10-14 later than 1-9; no fixed date,Eggeling intro; limits from memory
+5 Ashoka Shahbazgarhi,Peshawar,P,3,2,3,On the rock there; NW features agree with later local Gandhari (separate evidence speakers local). Scribe himself unknown,Salomon l.5971-6035: anc/dl/g2_salomon/s.txt
+5 Ashoka Shahbazgarhi,Peshawar,S,2,1,2,"Royal proclamation in prose, put into the local dialect; Magadhisms; inscriptions are not exact vernacular",Salomon l.6035-6055; Hultzsch l.6630
+5 Ashoka Shahbazgarhi,Peshawar,T,3,3,3,Original rock survives,Hultzsch introduction: anc/dl/hultzsch/t.txt
+5 Ashoka Shahbazgarhi,Peshawar,O,1,1,1,Translation from a Magadha original,"Hultzsch l.3916-3920, 6462-6466: anc/dl/hultzsch/t.txt"
+5 Ashoka Shahbazgarhi,Peshawar,M,3,2,3,Parallel versions in other dialects give the meaning,Hultzsch edition: anc/dl/hultzsch/t.txt
+5 Ashoka Shahbazgarhi,Peshawar,D,3,3,3,years -258 to -250. Regnal years tied to Greek kings named in RE XIII,Hultzsch introduction; absolute years from memory
+6 Ashoka Mansehra,Hazara,P,3,2,3,On the rock there; dialect matches NW speech,Salomon l.5971-6035: anc/dl/g2_salomon/s.txt
+6 Ashoka Mansehra,Hazara,S,2,1,2,"As Shahbazgarhi but with more eastern forms, so weaker",Hultzsch l.7534: anc/dl/hultzsch/t.txt
+6 Ashoka Mansehra,Hazara,T,3,3,3,Original rock survives (damaged),Hultzsch: anc/dl/hultzsch/t.txt
+6 Ashoka Mansehra,Hazara,O,1,0,1,"Translation; nearly identical with Shahbazgarhi, so possibly a copy of the same NW draft",Hultzsch l.7534: anc/dl/hultzsch/t.txt
+6 Ashoka Mansehra,Hazara,M,3,2,3,Parallel versions give the meaning,Hultzsch edition: anc/dl/hultzsch/t.txt
+6 Ashoka Mansehra,Hazara,D,3,3,3,years -258 to -250. As Shahbazgarhi,Hultzsch introduction; years from memory
+7 Gandhari inscriptions and documents,Peshawar/Taxila,P,3,2,3,Found in the area (also Afghanistan to Mathura); local Buddhist donors; some donors foreign,Salomon l.6150-6340: anc/dl/g2_salomon/s.txt
+7 Gandhari inscriptions and documents,Peshawar/Taxila,S,2,1,2,"Ordinary dedications and records, casual spelling; but Gandhari was also a wide-used written standard",Salomon l.6150-6340
+7 Gandhari inscriptions and documents,Peshawar/Taxila,T,3,3,3,Original objects survive,Salomon l.6150-6340
+7 Gandhari inscriptions and documents,Peshawar/Taxila,O,2,2,2,Composed on the spot in set donation formulas,Salomon l.6150-6340; formulas partly from memory
+7 Gandhari inscriptions and documents,Peshawar/Taxila,M,2,2,3,Agreed from context and parallels; few everyday words,Salomon; from memory
+7 Gandhari inscriptions and documents,Peshawar/Taxila,D,1,1,2,years -150 to 350. Corpus spans 500 years; some items dated by eras,Salomon l.6150-6340
+8 Gandhari Dharmapada,Peshawar/Taxila,P,1,0,1,"Manuscript found near Khotan, about 1500 km away; tied to Gandhara only by language, script and Buddhist tradition. 0 is defensible",web search: stefanbaums.com/publications/baums_2014_3.pdf; Brough not read
+8 Gandhari Dharmapada,Peshawar/Taxila,S,1,1,1,Religious verse,genre; web search on Brough edition
+8 Gandhari Dharmapada,Peshawar/Taxila,T,2,1,3,"Manuscript 1st-2nd c. CE is itself old; it survives, but the verses had a long earlier life","web search: Baums table, Brough edition notice"
+8 Gandhari Dharmapada,Peshawar/Taxila,O,1,1,1,Version of verses shared with Pali Dhammapada and Udanavarga: adapted from another dialect,from memory (Brough)
+8 Gandhari Dharmapada,Peshawar/Taxila,M,3,2,3,Parallel Pali and Sanskrit verses give meanings,Salomon; parallels also from memory
+8 Gandhari Dharmapada,Peshawar/Taxila,D,2,1,2,years 0 to 200. Manuscript date by script; redaction may be older,web search: Baums table
+9 Niya documents,north-west of the subcontinent,P,0,0,1,"Written in Shan-shan, Central Asia; NW origin of the language rests on likeness to NW inscriptions and to modern Dardic languages; writers not from the NW. Sceptic wins: not local speech of the NW",Burrow intro: anc/dl/burrow/t.txt l.95-165
+9 Niya documents,north-west of the subcontinent,S,1,0,2,"Real letters and contracts, but in a stereotyped official language among speakers of another tongue, with local sound influence",Burrow intro l.140-160; Salomon l.6150-6340
+9 Niya documents,north-west of the subcontinent,T,3,3,3,Original tablets survive,Burrow intro: anc/dl/burrow/t.txt l.95-165
+9 Niya documents,north-west of the subcontinent,O,2,2,2,Original documents with set formulas,Burrow intro; formulas partly from memory
+9 Niya documents,north-west of the subcontinent,M,2,1,2,Many from context; many words still uncertain or unknown,"Burrow glossary (many ""meaning uncertain""), l.4072-4367"
+9 Niya documents,north-west of the subcontinent,D,2,2,3,"years 235 to 325. 88 regnal years, anchored by a Chinese document of 269",Burrow intro l.100-110; 235-325 via web search
+10 Ashoka Girnar,Kathiawar,P,2,2,3,On the rock there; scribe unknown. Distinct western dialect (with Sopara) suggests local adaptation,Salomon l.5940-5970: anc/dl/g2_salomon/s.txt
+10 Ashoka Girnar,Kathiawar,S,2,1,2,Prose proclamation in a western dialect with eastern forms left in; may be a regional written standard (Ujjain) rather than Kathiawar talk,Hultzsch l.4340-4346; Salomon l.6035-6055; Ujjain point from memory
+10 Ashoka Girnar,Kathiawar,T,3,3,3,Original rock survives,Hultzsch: anc/dl/hultzsch/t.txt
+10 Ashoka Girnar,Kathiawar,O,1,1,1,Translation from Magadha original,"Hultzsch l.3916-3920, 4340-4346"
+10 Ashoka Girnar,Kathiawar,M,3,3,3,Parallel versions give the meaning,Hultzsch edition
+10 Ashoka Girnar,Kathiawar,D,3,3,3,years -257 to -255. Regnal years,Hultzsch introduction; years from memory
+11 Ashoka court language,Patna,P,2,1,2,No version from Patna itself in this set; identified as the capital's language from edicts found far off; writers' origin not shown,Salomon l.5870-5890; Hultzsch l.3833
+11 Ashoka court language,Patna,S,1,1,2,"Court or chancery standard; lacks the Magadhi s-sound, so not plain Patna speech",Salomon l.5870-5890
+11 Ashoka court language,Patna,T,3,3,3,Original stones and pillars survive,Hultzsch: anc/dl/hultzsch/t.txt
+11 Ashoka court language,Patna,O,3,2,3,"Drafted in this language at court, in set royal formulas",Salomon l.5870-5890
+11 Ashoka court language,Patna,M,3,3,3,Parallel versions give the meaning,Hultzsch edition
+11 Ashoka court language,Patna,D,3,3,3,years -260 to -232. One reign,Hultzsch introduction; years from memory
+12 Gathasaptasati older core,Deccan/Maharashtra,P,1,1,1,"Placed by Godavari, Vindhya, Narmada and the Hala tradition; poets mostly unknown",Tieken: anc/dl/g2_tieken/p160-165.html (jainqq Halas_Sattasai); anc/dl/uw_dialectology/t.txt §2 (C. Smith)
+12 Gathasaptasati older core,Deccan/Maharashtra,S,1,0,1,"Verse in a literary Prakrit, sounds artificially softened; urban poets picturing village life: an imitation is arguable",Tieken p.163-165; Pischel l.1414-1430
+12 Gathasaptasati older core,Deccan/Maharashtra,T,1,0,1,Only later copies; recensions differ widely (450 of 964 verses shared). Core selection limits reworking,Smith; anc/dl/pischel/t.txt l.1520-1545
+12 Gathasaptasati older core,Deccan/Maharashtra,O,2,2,3,Composed in genre conventions,Tieken p.163-165
+12 Gathasaptasati older core,Deccan/Maharashtra,M,2,2,3,Scholars' meanings; commentaries are 13th-16th c.,web search summary of Khoroche-Tieken
+12 Gathasaptasati older core,Deccan/Maharashtra,D,1,1,2,years 100 to 600. Weber: 3rd-7th c.; earliest outside reference c.640,Pischel l.1520-1545; web search
+13 Uktivyakti phrases,Banaras,P,3,2,3,"Names Banaras and Ganges; copper plates of Govindacandra grant villages to Pandit Damodara Sarman (same person by name); manuscript itself found at Patan, Gujarat","Uktivyakti l.501, 1750-1771: anc/dl/uktivyakti/jainqq_pages.txt"
+13 Uktivyakti phrases,Banaras,S,3,2,3,"Author's own gloss: the speech common people use, differing by region. Sceptic: phrases are made to mirror Sanskrit","Uktivyakti l.442, 2052, 2079"
+13 Uktivyakti phrases,Banaras,T,2,1,2,"One manuscript c.1275-1300, from an earlier copy; copyist emended and sometimes misunderstood","Chatterji §1, l.490-492"
+13 Uktivyakti phrases,Banaras,O,3,2,3,"Composed by the author as teaching sentences, on set patterns",Uktivyakti l.457-500
+13 Uktivyakti phrases,Banaras,M,3,2,3,Author gives Sanskrit equivalents,Uktivyakti text: anc/dl/uktivyakti/jainqq_pages.txt
+13 Uktivyakti phrases,Banaras,D,3,2,3,years 1114 to 1155. Reign of Govindacandra (lowest: up to 1300 if copy altered),Chatterji l.490; copper plates l.1750-1771
+14 Uktivyakti verb list,Banaras,P,3,1,3,"Editor: announced by the author at karika 9, so his own. Chatterji: may be a later hand (then place only by tradition)",Jinavijaya l.457; Chatterji l.490-492
+14 Uktivyakti verb list,Banaras,S,2,1,3,"Vernacular verbs with examples; many Sanskrit loans; ordered after the Sanskrit root list, so partly bookish","Uktivyakti §44-46, l.772-784"
+14 Uktivyakti verb list,Banaras,T,2,1,2,Same single late manuscript,Chatterji l.490-492
+14 Uktivyakti verb list,Banaras,O,2,1,3,Compiled locally following the dhatupatha order,Jinavijaya l.457
+14 Uktivyakti verb list,Banaras,M,3,2,3,Sanskrit equivalents and examples given,Uktivyakti appendix pp.33-52
+14 Uktivyakti verb list,Banaras,D,3,2,3,"years 1114 to 1155. If a later hand, up to c.1290 (then within 200)",Chatterji l.490-492
+15 Old Punjabi (OP: Shackle glossary),Punjab,P,3,2,3,Guru Nanak born and died in Punjab; compiled at Amritsar. He travelled widely and used a pan-regional idiom,https://en.wikipedia.org/wiki/Guru_Nanak ; https://en.wikipedia.org/wiki/Guru_Granth_Sahib
+15 Old Punjabi (OP: Shackle glossary),Punjab,S,1,0,1,"Devotional verse, the sacred language of the Sikhs, mixing Punjabi, Hindi, Sanskrit and Persian; Shackle: not Old Punjabi. Database gives many synonyms per meaning",https://en.wikipedia.org/wiki/Sant_Bhasha ; jambu.db query (forms)
+15 Old Punjabi (OP: Shackle glossary),Punjab,T,2,2,3,"Adi Granth 1604, earlier manuscript c.1599; about 65 years after Nanak; faithfully copied",https://en.wikipedia.org/wiki/Guru_Granth_Sahib
+15 Old Punjabi (OP: Shackle glossary),Punjab,O,3,2,3,"Original hymns, devotional conventions",https://en.wikipedia.org/wiki/Guru_Granth_Sahib ; partly from memory
+15 Old Punjabi (OP: Shackle glossary),Punjab,M,2,2,3,"Glossary meanings from context and tradition; no contemporary gloss. 3682 forms unlinked and most rows are shackle-auto (page extraction, unverified)",jambu.db query (forms); web catalogue search on Shackle
+15 Old Punjabi (OP: Shackle glossary),Punjab,D,3,2,3,years 1500 to 1539. Nanak's lifetime; glossary takes in later Gurus' additions (lowest: to 1604),https://en.wikipedia.org/wiki/Guru_Nanak ; web search on Shackle glossary
+16 Old Marathi (OM: Tulpule-Feldhaus),Maharashtra,P,3,2,3,Inscriptions found there; main works written at Nevase and Ritpur; a few inscriptions outside,Front matter: anc/dl/g2_tulpule/fm.txt (https://dsal.uchicago.edu/dictionaries/tulpule/frontmatter/frontmatter.html)
+16 Old Marathi (OM: Tulpule-Feldhaus),Maharashtra,S,2,1,3,"Mix: prose lives said to sample spoken Marathi, formulaic inscriptions, but poetry outweighs prose",Front matter: anc/dl/g2_tulpule/fm.txt (https://dsal.uchicago.edu/dictionaries/tulpule/frontmatter/frontmatter.html)
+16 Old Marathi (OM: Tulpule-Feldhaus),Maharashtra,T,1,0,2,"Inscriptions original; literature in paper copies, no critical editions, Jnanesvari interpolated (Eknath 1584), verse collections unreliable",Front matter: anc/dl/g2_tulpule/fm.txt (https://dsal.uchicago.edu/dictionaries/tulpule/frontmatter/frontmatter.html)
+16 Old Marathi (OM: Tulpule-Feldhaus),Maharashtra,O,3,2,3,"Mostly composed in Marathi there; Jnanesvari expounds a Sanskrit text, Pancopakhyana adapted",Front matter: anc/dl/g2_tulpule/fm.txt (https://dsal.uchicago.edu/dictionaries/tulpule/frontmatter/frontmatter.html)
+16 Old Marathi (OM: Tulpule-Feldhaus),Maharashtra,M,2,2,3,Scholars' meanings with later old glossaries,Front matter: anc/dl/g2_tulpule/fm.txt (https://dsal.uchicago.edu/dictionaries/tulpule/frontmatter/frontmatter.html)
+16 Old Marathi (OM: Tulpule-Feldhaus),Maharashtra,D,1,1,2,years 1000 to 1418. Stated scope to 1350 plus a few later works; most from the last 75 years of it,Front matter (Dates of Source Material): anc/dl/g2_tulpule/fm.txt (https://dsal.uchicago.edu/dictionaries/tulpule/frontmatter/frontmatter.html)
+17 Old Gujarati (OG: Turner),Gujarat,P,2,1,2,Turner names Dave (manuscript written at Cambay) and Balasiksa word list; most forms cite nothing. Old Gujarati and west Rajasthani not separable by place,"Turner abbreviations: anc/dl/g2_cdial/abbreviations.txt, abbreviations2.txt; web search on Dave thesis (summary only)"
+17 Old Gujarati (OG: Turner),Gujarat,S,2,1,2,Dave source is plain vernacular prose commentary for lay readers; other Turner sources include verse; mostly unidentified,web search summary; balavabodha character from memory
+17 Old Gujarati (OG: Turner),Gujarat,T,1,1,2,16th-century V.S. manuscript; composition date of its sources not shown; other texts unidentified,"web search on Dave; anc/dl/g2_cdial/abbreviations.txt, abbreviations2.txt"
+17 Old Gujarati (OG: Turner),Gujarat,O,2,1,2,Commentary on a Prakrit book (Upadesamala): partly translation,web search on Dave
+17 Old Gujarati (OG: Turner),Gujarat,M,2,2,3,Scholars' meanings; commentary with original,Turner; from memory
+17 Old Gujarati (OG: Turner),Gujarat,D,1,0,2,years 1200 to 1600. No per-word date; sources span centuries,Turner abbreviations; Balasiksa date from memory
+18 Old Marwari (OMarw: Turner),western Rajasthan,P,1,0,2,Source texts not stated (only 2 of 714 cite the Visaladevarasa); the label itself is a linguistic classification,"jambu.db query (forms); anc/dl/g2_cdial/abbreviations.txt, abbreviations2.txt"
+18 Old Marwari (OMarw: Turner),western Rajasthan,S,1,1,2,Apparently verse/ballad; no evidence of prose or speech record,jambu.db query (forms); inference from Visaladeva citation; rest from memory
+18 Old Marwari (OMarw: Turner),western Rajasthan,T,1,0,1,Late manuscripts; the Visaladevarasa needed a restoration from differing copies; ballads orally reworked,Smith 1976 title (Turner abbreviations); ballad history from memory
+18 Old Marwari (OMarw: Turner),western Rajasthan,O,2,1,3,Vernacular compositions with ballad formulas,from memory
+18 Old Marwari (OMarw: Turner),western Rajasthan,M,2,1,2,Scholars' meanings from context,Turner; from memory
+18 Old Marwari (OMarw: Turner),western Rajasthan,D,1,0,1,"years 1300 to 1700. Composition dates disputed, no per-word date",from memory; web search found no firm date
+19 Old Awadhi (OAw: Turner),Awadh,P,2,1,3,Turner cites Saksena and a Padumavati vocabulary; Jayasi tied to Jayas in Awadh. Most forms cite no text,"anc/dl/g2_cdial/abbreviations.txt, abbreviations2.txt; https://en.wikipedia.org/wiki/Malik_Muhammad_Jayasi"
+19 Old Awadhi (OAw: Turner),Awadh,S,1,1,1,"Narrative verse (Sufi romance, Ramayana retelling)",Jayasi page; genre
+19 Old Awadhi (OAw: Turner),Awadh,T,1,0,2,Later manuscripts; little Hindi manuscript material before 1600; no autograph shown,web search (ora.ox.ac.uk note); interpolation from memory
+19 Old Awadhi (OAw: Turner),Awadh,O,2,1,3,Original composition in genre formulas; Ramcharitmanas retells a Sanskrit story,from memory
+19 Old Awadhi (OAw: Turner),Awadh,M,2,2,3,Scholars' meanings from context,Turner; from memory
+19 Old Awadhi (OAw: Turner),Awadh,D,2,1,2,"years 1500 to 1600. Jayasi 1540, Tulsidas 1570s; lowest if earlier texts are in Saksena","Wikipedia Jayasi, Ramcharitmanas (web)"
+20 Pali,no agreed home (tested as used: CDIAL Pali),P,0,0,1,"Home disputed: Avanti, Surasena, Kalinga or a trade koine; resemblance to Girnar is the chief clue",anc/dl/uw_dialectology/t.txt Pali section (C. Smith)
+20 Pali,no agreed home (tested as used: CDIAL Pali),S,1,1,1,Standard language of a religion,"Smith, Pali section"
+20 Pali,no agreed home (tested as used: CDIAL Pali),T,0,0,1,"Oral then written (1st c. BCE, Sri Lanka); surviving copies late; layered and added to",from memory; Smith on eastern traces
+20 Pali,no agreed home (tested as used: CDIAL Pali),O,1,1,2,Translated or adapted from an eastern form,"Smith, Pali section"
+20 Pali,no agreed home (tested as used: CDIAL Pali),M,2,2,3,Meanings well agreed; commentaries centuries later,from memory
+20 Pali,no agreed home (tested as used: CDIAL Pali),D,0,0,1,years -450 to 1200. CDIAL Pali runs from canon to commentaries and late lexica,from memory; jambu.db query (forms)
+21 Ardhamagadhi canon,disputed (eastern origin claimed),P,0,0,1,"Regional home disputed; not the eastern Ashokan dialect; canon redacted in the west (Valabhi, Mathura)",Smith (Ardhamagadhi); anc/dl/pischel/t.txt l.2598-2606
+21 Ardhamagadhi canon,disputed (eastern origin claimed),S,1,1,1,Standard language of a religion,Smith; Pischel §16-19
+21 Ardhamagadhi canon,disputed (eastern origin claimed),T,0,0,1,Reworked over centuries; western colouring at redaction,Pischel l.2598-2606
+21 Ardhamagadhi canon,disputed (eastern origin claimed),O,2,1,2,Own tradition in heavy stock formulas,from memory
+21 Ardhamagadhi canon,disputed (eastern origin claimed),M,2,2,3,Scholars' meanings; later commentaries,from memory
+21 Ardhamagadhi canon,disputed (eastern origin claimed),D,0,0,1,years -350 to 500,Pischel l.2598-2606; early limit from memory
+22 Sauraseni of plays,Mathura,P,1,0,1,Named after Surasena; placement is tradition and name only,"Pischel §22, l.3104-3300"
+22 Sauraseni of plays,Mathura,S,0,0,1,Stage convention assigned by role,Smith §3.3; Pischel §22
+22 Sauraseni of plays,Mathura,T,1,0,1,"Later copies, corrupt and normalised by editors",Pischel §22
+22 Sauraseni of plays,Mathura,O,2,1,3,"Written by playwrights to stage rules, partly on a Sanskrit base",Pischel §22 (Vararuci); Smith §3.3
+22 Sauraseni of plays,Mathura,M,2,2,3,"Sanskrit renderings accompany the text, date often later",from memory
+22 Sauraseni of plays,Mathura,D,0,0,1,years 100 to 1000. Asvaghosa to late drama,from memory; Keith not re-read for dates
+23 Mathura inscriptions,Mathura,P,3,2,3,Found at Mathura; donors call themselves of Mathura,Luders index l.17752: anc/dl/luders_mathura/t.txt; Salomon l.6410-6690
+23 Mathura inscriptions,Mathura,S,1,0,2,Sanskritised religious-epigraphic hybrid; underlying vernacular cannot be specified,Salomon l.6410-6690
+23 Mathura inscriptions,Mathura,T,3,3,3,Original stones survive,Salomon l.6410-6690
+23 Mathura inscriptions,Mathura,O,2,2,2,"Local, set donation formulas",Salomon l.6410-6690
+23 Mathura inscriptions,Mathura,M,2,2,3,Agreed from formulas; few everyday words,Salomon; Luders
+23 Mathura inscriptions,Mathura,D,1,1,2,years -100 to 400. Several centuries; Kushana items dated; earlier items would widen it,Salomon l.6410-6690; early limit from memory
+24 Ashoka Minor Rock Edicts,"Rupnath, Gujarra, Panguraria, Bairat, Ahraura",P,2,1,2,On the rocks there; writers unknown and the message came from court,"Hultzsch: anc/dl/hultzsch/t.txt; Gujarra, Panguraria, Ahraura not in Hultzsch (from memory)"
+24 Ashoka Minor Rock Edicts,"Rupnath, Gujarra, Panguraria, Bairat, Ahraura",S,0,0,1,"Language of another region (close to the court dialect); only traces such as r kept at Rupnath. Ahraura, in the east, is nearest","Hultzsch l.9838, 9924; Salomon l.5870-5890"
+24 Ashoka Minor Rock Edicts,"Rupnath, Gujarra, Panguraria, Bairat, Ahraura",T,3,3,3,Original rocks survive,Hultzsch
+24 Ashoka Minor Rock Edicts,"Rupnath, Gujarra, Panguraria, Bairat, Ahraura",O,0,0,1,Copies of a message drafted elsewhere: not separate witnesses of these places,Salomon l.5870-5890; Hultzsch l.9838
+24 Ashoka Minor Rock Edicts,"Rupnath, Gujarra, Panguraria, Bairat, Ahraura",M,3,3,3,Parallel copies give the meaning,Hultzsch
+24 Ashoka Minor Rock Edicts,"Rupnath, Gujarra, Panguraria, Bairat, Ahraura",D,3,3,3,years -260 to -250,Hultzsch introduction; years from memory
+25 Kuvalayamala merchants list,the regions listed (author at Jalor),P,1,1,2,Regions known from the peoples named; author is not from them,"Kuvalayamala l.7273-7313, 9878: anc/dl/kuvalayamala2/t.txt"
+25 Kuvalayamala merchants list,the regions listed (author at Jalor),S,0,0,1,"An author's imitation of traders, with stereotypes; a word or two each, readings indefinite",Kuvalayamala l.7255-7313: anc/dl/kuvalayamala2/t.txt
+25 Kuvalayamala merchants list,the regions listed (author at Jalor),T,1,0,1,"Two manuscripts, 1083 and 15th c.; copyists took some liberty","Kuvalayamala l.2229, 2378, 2607-2609, 7255-7265"
+25 Kuvalayamala merchants list,the regions listed (author at Jalor),O,3,2,3,Composed by the author,Kuvalayamala l.7273-7313
+25 Kuvalayamala merchants list,the regions listed (author at Jalor),M,1,0,1,No gloss by author; editor explains from modern and later languages,Kuvalayamala notes l.25800-25900
+25 Kuvalayamala merchants list,the regions listed (author at Jalor),D,3,3,3,years 778 to 779. Dated by the author,Kuvalayamala introduction; web search
+26 Raulavela,Dhar (Malwa) stone; six regional portraits,P,1,0,2,"Stone came from Dhar (only fact of discovery); names Takka, Gauda, Malava, Golla; other section labels are by likeness to modern languages; poet's origin unknown","Bhayani pp.[iii],[v]-[vi]: anc/dl/raulavela/bhayani1996.pdf"
+26 Raulavela,Dhar (Malwa) stone; six regional portraits,S,0,0,1,One literary poem that scatters some dialect features over each section: an imitation,Bhayani p.[vi] and p.[xxv]: anc/dl/raulavela/bhayani1996.pdf
+26 Raulavela,Dhar (Malwa) stone; six regional portraits,T,3,3,3,"Original stone survives, damaged and partly obscure",Bhayani p.[iii]-[iv]
+26 Raulavela,Dhar (Malwa) stone; six regional portraits,O,2,2,3,Composed for this stone in the head-to-toe genre,Bhayani pp.[xxxi]-[xxxiv]
+26 Raulavela,Dhar (Malwa) stone; six regional portraits,M,1,1,2,Meanings argued from later languages; earlier interpretations rejected by Bhayani,Bhayani p.[xxiv]-[xxv]
+26 Raulavela,Dhar (Malwa) stone; six regional portraits,D,2,1,2,years 1050 to 1250. Script dating; 11th to early 13th c.,Bhayani title/p.[iv]; https://en.wikipedia.org/wiki/R%C4%81%C3%BCla_vela_of_Ro%E1%B8%8Da

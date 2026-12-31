@@ -5,7 +5,7 @@ R={'S':{3:(0,.1),2:(.05,.25),1:(.1,.6)},'P':{3:(0,0),2:(0,.15),1:(.1,.4)},'T':{3
 W={'Maitrayani':[1],'Taittiriya':[2,3],'Shatapatha':[4],'north-west':[5,6,7,9],'Girnar':[10],'court':[11],'Gathasaptasati':[12],'Banaras':[13],'Banaras, verb list':[14],'Old Punjabi':[15],'Old Marathi':[16],'Old Gujarati':[17],'Old Marwari':[18],'Old Awadhi':[19]}
 def scores(): return pd.concat([pd.read_csv(f'results/text_scores_grader{i}.csv').assign(grader=i) for i in (1,2)],ignore_index=True)
 def table(d=None):
-    d=scores() if d is None else d; d['no']=d.text.astype(str).str.extract(r'(\d+)')[0].astype(int); d['q']=d.question.str.strip().str[0]; o=[]
+    d=scores() if d is None else d; d['no']=d.groupby('grader').text.transform(lambda x:pd.factorize(x)[0]+1); d['q']=d.question.str.strip().str[0]; o=[]
     for w,ts in W.items():
         best=None
         for t in ts: # several texts for one place: the one with the fewest expected errors sets the ranges, and the others only add words
@@ -20,4 +20,4 @@ def table(d=None):
         o.append(best or last)
     return pd.DataFrame(o)
 if __name__=='__main__':
-    t=table(); t.round(3).to_csv('results/text_quality.csv',index=False); print(t[['witness','text','out','S','P','T','M','O','from','to']].to_string(index=False)); d=scores(); p=d.pivot_table(index=['no','q'],columns='grader',values='score') if 'no' in d else None
+    t=table(); t.round(3).to_csv('results/text_quality.csv',index=False); assert (t.text.notna()).all(); print(t[['witness','text','out','S','P','T','M','O','from','to']].to_string(index=False)); d=scores(); table(d); p=d.pivot_table(index=['no','q'],columns='grader',values='score'); n=d.groupby(['no','grader']).text.first().unstack(); print(n.to_string()); print('same score',(p[1]==p[2]).mean().round(2),', within one',((p[1]-p[2]).abs()<=1).mean().round(2))

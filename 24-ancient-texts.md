@@ -30,6 +30,27 @@ The full reports, with links, are in [ancient_sources.md](studyC/results/ancient
 
 **On the *r* kept at Rupnath and Gujarra:** it did not come from the court's original. But the same *r* appears in the far south, where Indo-Aryan was not the local speech, so it may be a scribe's habit. It stays unproven.
 
+## The scores
+Two graders scored 26 texts on the six questions. They gave the same score 79% of the time, and were within one point 99% of the time. Scores run from 0 to 3; "1, 2" means they differed. Details: [first grader](studyC/results/text_scores_grader1.csv), [second grader](studyC/results/text_scores_grader2.csv).
+
+| Text | Place | Speech | Copying | Own words | Meaning | Date |
+|---|---|---|---|---|---|---|
+| **Banaras, everyday phrases** | 3 | 3 | 2 | 3 | 3 | 1114–1155 |
+| Banaras, verb list | 2, 3 | 2 | 2 | 2 | 3 | 1114–1300 |
+| Gandhari inscriptions (north-west) | 3 | 2 | 3 | 2 | 2 | 200 BCE–350 CE |
+| Ashoka at Girnar | 2 | 2 | 3 | 1 | 2, 3 | 260–250 BCE |
+| Ashoka's court language | 2 | 1 | 3 | 3 | 2, 3 | 260–232 BCE |
+| Old Punjabi (Guru Nanak's hymns) | 2, 3 | 1 | 2 | 3 | 2 | 1500–1675 |
+| Old Awadhi | 2 | 1 | 1, 2 | 2, 3 | 2 | 1500–1650 |
+| Old Gujarati | 1, 2 | 1, 2 | 1 | 2 | 2 | 1200–1600 |
+| Old Marwari | 1 | 1 | 0, 1 | 2, 3 | 2 | 1300–1700 |
+| Vedic prose (three schools) | 1 | 1 | 0–2 | 2 | 2 | 1100–300 BCE |
+| Gathasaptasati | 1 | 1 | 1 | 2, 3 | 2 | 1–640 CE |
+
+**Left out**
+- *By the rules:* Pali, Ardhamagadhi, stage Sauraseni, the Minor Rock Edicts, *Kuvalayamala*, *Raulavela*, and Niya, whose home one grader found not established.
+- *Old Marathi,* although it scores well. Its dictionary generally leaves out words that are unchanged in modern Marathi, so it would show differences that weren't there. The second grader noticed this; it was decided before any test result.
+
 ## Rules for using them
 1. **Home comes from outside evidence only,** never from which modern languages a text resembles.
 2. **Copies of one text are one witness.**

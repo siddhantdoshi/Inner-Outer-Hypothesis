@@ -2,10 +2,10 @@ meaning,set,north-west,Girnar,court,Old Punjabi,Old Marathi,Old Gujarati,Old Mar
 twenty,borders,False,False,False,False,False,False,False,False
 I,test,True,True,True,True,True,True,True,True
 my,second test,False,False,False,True,True,False,False,False
-we,test,True,False,False,True,True,False,True,False
+we,test,False,False,False,True,True,False,True,False
 our,second test,False,False,False,True,True,False,False,False
-thou,test,True,False,False,True,False,False,True,True
-you,test,True,False,False,True,False,False,True,True
+thou,test,False,False,False,True,False,False,True,True
+you,test,False,False,False,True,False,False,True,True
 he,borders,True,True,True,True,True,True,True,True
 foot,test,True,False,False,True,True,True,True,True
 eye,test,True,False,False,True,True,True,True,True
@@ -13,7 +13,7 @@ mouth,test,True,False,False,True,True,True,False,False
 hair,borders,True,False,False,True,True,True,False,False
 head,test,True,False,False,True,True,True,True,True
 belly,borders,True,False,False,True,False,False,True,False
-back,borders,True,False,False,True,True,False,True,True
+back,borders,False,False,False,True,True,False,True,True
 iron,borders,False,False,False,True,True,False,False,False
 silver,borders,True,False,False,True,True,True,False,True
 cultivator,borders,False,False,False,True,True,True,False,False
@@ -21,10 +21,10 @@ shepherd,borders,False,False,False,False,False,False,False,False
 moon,borders,True,False,False,True,True,True,True,True
 fire,test,False,False,False,True,True,True,True,True
 ass,borders,True,False,False,True,True,True,False,False
-dog,test,True,False,False,True,False,True,False,False
+dog,test,False,False,False,True,False,True,False,False
 cat,borders,True,False,False,True,False,False,False,True
 bird,test,True,False,False,True,True,True,False,True
-cock,borders,True,False,False,False,False,False,False,False
+cock,borders,False,False,False,False,False,False,False,False
 father,test,True,False,False,True,False,True,False,False
 of a father,second test,False,False,False,False,False,False,False,False
 to a father,second test,False,False,False,False,False,False,False,False
@@ -38,7 +38,7 @@ son,borders,True,True,True,True,True,False,False,False
 daughter,borders,True,False,False,True,True,True,True,True
 plural of -ā nouns,second test,False,False,False,False,False,False,False,False
 bull,borders,True,False,True,False,False,False,False,True
-goat,borders,True,False,False,True,True,True,False,True
+goat,borders,False,False,False,True,True,True,False,True
 deer,borders,True,True,True,True,True,True,False,False
 good,borders,True,False,False,True,True,False,True,True
 bad,borders,True,False,False,True,True,True,True,False
@@ -63,7 +63,7 @@ far,test,False,False,False,True,True,False,False,False
 come,test,True,False,False,True,True,True,True,True
 stand,borders,True,True,True,True,True,True,True,True
 give,test,True,True,True,True,True,True,True,True
-run,borders,True,False,False,True,False,True,True,True
+run,borders,False,False,False,True,False,True,True,True
 is,second test,True,True,True,True,False,True,True,True
 was,second test,False,False,False,True,False,False,False,False
 present: he beats,second test,False,False,False,False,False,False,False,False
@@ -75,7 +75,7 @@ ant,borders,False,False,False,False,True,False,False,False
 ashes,borders,False,False,False,True,True,False,True,True
 banana,borders,False,False,False,False,False,True,False,False
 big,borders,True,False,True,True,True,True,True,True
-bite,borders,True,False,False,True,True,False,False,True
+bite,borders,False,False,False,True,True,False,False,True
 black,test,True,False,False,True,True,False,False,True
 bone,test,True,False,False,True,True,False,True,False
 breast,borders,False,False,False,True,True,False,False,False
@@ -86,7 +86,7 @@ cold,borders,True,False,False,True,True,True,False,True
 count,borders,True,True,True,True,True,False,True,False
 cut,borders,True,False,False,True,True,False,False,True
 day,test,True,False,True,True,True,True,True,False
-drink,test,True,False,False,True,True,True,True,True
+drink,test,False,False,False,True,True,True,True,True
 dry,test,True,False,False,True,True,False,False,False
 egg,test,False,False,False,False,False,False,False,False
 eggplant,borders,False,False,False,False,False,False,False,False
@@ -103,7 +103,7 @@ grass,test,False,False,False,True,True,True,False,True
 green,test,False,False,False,True,True,False,True,True
 hear,borders,True,True,True,True,False,True,False,False
 here,borders,True,True,True,True,False,False,False,False
-hold,borders,True,False,False,True,True,False,False,True
+hold,borders,False,False,False,True,True,False,False,True
 horn,borders,False,False,False,True,False,False,True,False
 how,test,True,False,False,True,True,False,True,False
 in,test,True,True,True,True,True,True,True,True
@@ -127,17 +127,17 @@ play,borders,True,False,False,True,True,False,True,True
 pull,borders,False,False,False,True,True,False,True,True
 push,borders,False,False,False,True,True,False,True,True
 rain,test,True,False,False,True,True,False,True,True
-red,borders,True,False,False,True,True,False,False,True
+red,borders,False,False,False,True,True,False,False,True
 right side,borders,False,False,False,False,True,False,False,False
 roof,borders,False,False,False,True,True,False,False,True
-root,test,True,False,True,True,True,False,True,True
+root,test,False,False,True,True,True,False,True,True
 rope,borders,True,False,False,True,True,False,False,True
 rotten,test,False,False,False,False,False,False,False,False
 salt,test,True,False,False,True,True,False,False,True
-sand,borders,True,False,False,True,True,False,True,False
+sand,borders,False,False,False,True,True,False,True,False
 say,borders,True,False,False,True,True,False,False,True
 short,borders,True,False,False,False,True,False,False,False
-skin,borders,True,False,False,True,True,False,False,False
+skin,borders,False,False,False,True,True,False,False,False
 sleep,test,False,False,False,True,True,True,True,True
 small,borders,True,False,False,True,True,True,True,True
 smell,borders,True,False,False,False,True,False,False,False
@@ -155,9 +155,9 @@ tail,borders,False,False,False,True,True,False,False,False
 that,test,True,False,True,True,True,False,True,True
 thick,borders,False,False,False,True,True,True,False,False
 thin,borders,False,False,False,True,True,False,True,True
-throw,borders,True,False,False,True,True,True,True,True
+throw,borders,False,False,False,True,True,True,True,True
 tie,test,False,False,False,True,True,False,True,False
-today,borders,True,False,True,True,False,False,True,False
+today,borders,False,False,True,True,False,False,True,False
 tree,borders,True,True,True,True,True,True,False,True
 vomit,borders,True,False,False,False,True,False,True,False
 walk,borders,True,False,False,True,True,True,True,False

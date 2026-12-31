@@ -34,7 +34,7 @@ def score(S,Q):
     return np.mean(o,0),1/(1+np.exp(-np.mean(zs,0)))
 def inputs(X,WW,use,R):
     a=W.feats(X)
-    if use: u,p=T.V0[use]; a=np.c_[a,T.extra(WW,T.read(WW,R,T.cover(bool(p)),bool(p)),u)]
+    if use: u,p=T.V0[use]; a=np.c_[a,T.extra(WW,T.read(WW,R,T.cover(phrases=p=='phrases'),worst=p=='worst'),u)]
     return a
 def spread(hit,sd,n=1000):
     """share of histories and its 95% range, drawing whole sets of conditions"""
