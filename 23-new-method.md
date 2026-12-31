@@ -176,7 +176,7 @@ Smaller networks were taught on about 30,000 histories per column, so compare th
 
 - **False alarms stay low.** A line younger than 330 BCE, or none, is called old at 20 to 1 in under 1% of cases.
 - **"Thin" is what Ashoka's inscriptions alone offer:** about 10% of our 152 meanings at each of the best-covered sites, with 40% of the words assumed to be taken over from the eastern original. The other ancient rows assume 30%, which would need Pali and the Prakrits, with their home regions known.
-- **Ashoka has no local witness for the middle.** His inscriptions there use the eastern court language, so only the north-west, the west and the east speak for themselves ([Ashokan Prakrit](https://en.wikipedia.org/wiki/Ashokan_Prakrit)). That matters a great deal:
+- **Ashoka has no secure local witness for the middle.** There are many inscriptions there, but they are usually classed with the eastern court language ([Ashokan Prakrit](https://en.wikipedia.org/wiki/Ashokan_Prakrit)). Some may be mixed: Rupnath, Gujarra and Panguraria in Madhya Pradesh, and Bairat in Rajasthan, mostly keep *r* where the court language has *l*. So do Sahasram in Bihar and the southern sites, so this need not be local speech. If the middle has no witness, that matters a great deal:
 
 | Strong old line recognised as old | North-west, west and east not all on one side (455 histories) | All three on one side, Braj on the other (90) |
 |---|---|---|
