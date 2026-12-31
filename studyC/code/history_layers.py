@@ -1,21 +1,21 @@
 """The learning and judging histories of the second version (step 2 of the plan, fixed 31 December 2026): history_v2.py with lines of any shape, kingdoms in 30% of the histories and a later burst in half of them, independent of the story.
-Kept for every history: the words of the 93 border and 59 test meanings today, and what every language said in six past centuries, so any set of ancient sources can be imitated later.
+Kept for every history: the words of the 93 border and 59 test meanings today, and what every language said in eight past centuries, so any set of ancient sources can be imitated later.
 history_layers.py bank FIRST LAST   -> data/v2_FIRST.npz.  Seeds from 2,000,000 are for judging: their border words must match the real ones strictly (learning: up to 1.6 times further off).
-Each set of conditions gives up to four histories: one or two migrations, with or without a burst, so neither tells anything about the other. Each has its own share, burst and words, and is checked again against the real border words."""
+Each set of conditions gives up to four histories: one or two migrations, with or without a burst. Conditions where one of the four never fits the border words give fewer; only complete sets of four are used later (load() in history_texts.py), so that nothing but the old split and the burst differs between the stories. Each has its own share, burst and words, and is checked again against the real border words."""
 import sys,os,time; sys.path.insert(0,'code'); import numpy as np,multiprocessing as mp; import history_v2 as N,history_gains as G; from history_v2 import V,same,rates
-READS=(8,12,15,18,21,28); PK,PW=.3,.5 # start of these centuries: 700 BCE, 300 BCE, 1 CE, 300 CE, 600 CE, 1300 CE
+READS=(8,12,15,18,21,23,26,28); PK,PW=.3,.5 # start of these centuries: 700 BCE, 300 BCE, 1 CE, 300 CE, 600 CE, 800 CE, 1100 CE, 1300 CE
 KEYS='seed two share late burst when dial spread L kings kind burst_area'.split(); KIND=['oval','middle','patches','grown','strip','coast']
 def pack(x,snap):
     """word numbers made small, meaning by meaning, the same number meaning the same word at every date"""
     n=len(x); A=np.concatenate([x.transpose(0,2,1).reshape(n,2,V)]+[snap[r][:,None] for r in READS],1); o=np.empty(A.shape,np.uint8)
     for w in range(n): o[w]=np.unique(A[w],return_inverse=True)[1].reshape(A[w].shape)
-    return o # meanings x (word, second word, six past dates) x languages
+    return o # meanings x (word, second word, eight past dates) x languages
 def world(seed):
     R=np.random.default_rng([seed,123]); lim=N.TOL*(1. if seed>=2_000_000 else 1.6); M=G.masks(); nb,nt=len(M['b']),len(M['t']); r=N.find(R,int(R.random()<.5),lim,p_king=PK,p_wave=PW)
     if r is None: return []
     c=r[0]; o=[]
     for two,pw in ((0,0),(0,1),(1,0),(1,1)):
-        for _ in range(25 if seed<2_000_000 else 100):
+        for _ in range(60 if seed<2_000_000 else 150):
             N.burst(R,c,pw); t=R.uniform(.1,.9)*two; x=N.run(R,c,nb,1.,t,READS); E,ok=N.fits(x[0],lim)
             if ok: break
         else: continue

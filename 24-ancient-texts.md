@@ -2,10 +2,14 @@
 
 **In one paragraph.** Today's words alone can rarely tell an old split from ordinary spread. Old texts could help, because they show what some places said long before today. This note lists which texts can speak for which place, and fixes how they may be used. It was written on 31 December 2026, **before any ancient word was collected for this purpose**.
 
-**Main finding so far: nobody recorded everyday speech in the middle (Mathura, Delhi, Kannauj) before about 500 CE.** The nearest thing is Vedic prose from Haryana and the Doab. Its places are fairly secure, but it is priests' language.
+**Main findings so far**
+- **Nobody recorded everyday speech around Mathura, Delhi and Kannauj before about 500 CE,** and up to 1300 CE there are only scraps. The nearest thing is Vedic prose from Haryana and the Doab. Its places are fairly secure, but it is priests' language.
+- **Banaras has an excellent witness from the 12th century:** Damodara's *Uktivyaktiprakarana*, which teaches Sanskrit through the everyday speech of the town.
+
+**Why later texts are worth having** (Siddhant's point): in our invented histories, an old difference in the test words is still 66% visible at 600 CE and 62% at 1000 CE, against 45% today. A line already there by then can't be the work of the Delhi Sultanate, the Mughals or modern Hindi.
 
 ## The witnesses
-The grades come from a researcher who did not see our maps and was asked to use only evidence from outside: where a text was found, who is named in it, which rivers and places it mentions. A is local speech of a known place and date, B a regional standard, C home uncertain, D not usable. Where scholars argue for a home *because* a text resembles a modern language, that argument was not counted, since it would make our reasoning circular.
+The full reports, with links, are in [ancient_sources.md](studyC/results/ancient_sources.md) and [ancient_sources_later.md](studyC/results/ancient_sources_later.md). The grades come from a researcher who did not see our maps and was asked to use only evidence from outside: where a text was found, who is named in it, which rivers and places it mentions. A is local speech of a known place and date, B a regional standard, C home uncertain, D not usable. Where scholars argue for a home *because* a text resembles a modern language, that argument was not counted, since it would make our reasoning circular.
 
 | Witness | Speaks for | Date | Grade | Use |
 |---|---|---|---|---|
@@ -16,9 +20,12 @@ The grades come from a researcher who did not see our maps and was asked to use 
 | Ashoka at Girnar | Kathiawar (Gujarati) | 3rd c. BCE | B | yes |
 | Ashoka's court language: Dhauli, Jaugada, Kalsi, the pillars | Patna only (Magahi) | 3rd c. BCE | B, **one witness, not many** | yes |
 | Gathasaptasati | the Deccan (Marathi) | about 1st–5th c. CE | B/C | yes, and once without it |
+| *Uktivyaktiprakarana* | Banaras (Bhojpuri area) | about 1114–1155 | **A**, one manuscript | yes |
 | Old Punjabi, Marathi, Gujarati, Marwari, Awadhi | their own areas | about 1200–1600 CE | B | yes |
 | Ashoka's Minor Rock Edicts in UP, MP and Rajasthan (Rupnath, Gujarra, Bairat, Ahraura) | nowhere certain: one text, sent out from the court | 3rd c. BCE | D | no |
 | Mathura inscriptions | Mathura | 150 BCE–3rd c. CE | B/C | no: a few kin words and numbers, mostly Sanskritised |
+| *Kuvalayamala* (779, words quoted from 16 countries), *Raulavela* (Dhar, 11th–12th c.) | each region they imitate | | C: about 25 words, and poets' imitations; some regions were identified from modern languages | no, only for single words |
+| Romani and Domari | | left India about 500–1000 CE, or unknown | C: their Indian home is argued from modern languages | no |
 | Pali, Ardhamagadhi, Jain Maharashtri, the Sauraseni of plays, Turner's plain "Prakrit" | home uncertain or a stage convention | | C/D | only for "this word existed by then" |
 
 **On the *r* kept at Rupnath and Gujarra:** it did not come from the court's original. But the same *r* appears in the far south, where Indo-Aryan was not the local speech, so it may be a scribe's habit. It stays unproven.
@@ -30,10 +37,10 @@ The grades come from a researcher who did not see our maps and was asked to use 
 4. **At most two words per meaning and witness:** the commonest, and a second only if it is at least a third as common. This is the rule used for modern languages.
 5. **A word matches a modern one only if both continue the same old word.** If modern languages differ only in which *form* of that word they continue (as with *bais-* and *baiṭh-*, "sit"), the text cannot decide and counts as unknown.
 6. **Whoever matches words sees the meaning, the ancient form and the names of the modern word groups, but not which languages use them.** A second reader repeats the work without seeing the first answers.
-7. **Copying and priestly style are part of the test, not wished away.** In the invented histories, a regional Ashokan version repeats the court's word with some unknown chance between 0 and 80%, and Vedic prose gives an older, inherited word with some unknown chance between 0 and 80%.
+7. **Copying and priestly style are part of the test, not wished away.** In the invented histories, a regional Ashokan version repeats the court's word with some unknown chance between 0 and 80%, and Vedic prose gives the word of one shared priestly norm, instead of the local one, with some unknown chance between 0 and 80%.
 
 ## When the texts earn a place in the method
-The invented histories are given exactly the gaps the real texts have. The texts join the method only if, on histories the method has not seen:
+The first test uses **generous** coverage. If the texts fail even then, collecting them is pointless. If they pass, the words are collected and the test is repeated with exactly the gaps the real texts have. The texts join the method only if, on histories the method has not seen:
 - the share of clear answers (at least 20 to 1 either way, and correct) is **at least 10%, and at least 1.5 times** the share without texts, **and**
 - fewer than 1% of histories with one migration are called two at 20 to 1.
 

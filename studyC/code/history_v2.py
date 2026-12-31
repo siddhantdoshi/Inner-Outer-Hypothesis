@@ -21,7 +21,7 @@ def grow(R,size,strip=False,seed=None):
 def line(R,c):
     u=R.random()
     if c.get('shape'): kind=c['shape']
-    else: kind='oval' if u<.35 else 'middle' if u<.45 else 'patches' if u<.55 else 'grown' if u<.8 else 'strip'
+    else: kind='oval' if u<.3 else 'middle' if u<.6 else 'patches' if u<.7 else 'grown' if u<.85 else 'strip'
     if kind=='oval': return H.Z[R.integers(len(H.Z))],kind
     if kind=='middle': return np.isin(np.arange(V),np.argsort(D2[R.choice(H.CM)])[:R.integers(8,19)]),kind
     if kind=='patches':
@@ -66,7 +66,7 @@ def burst(R,c,p_wave):
     if p_wave and R.random()<p_wave:
         c['wave'],c['when'],c['wsd']=R.uniform(.1,.9),int(R.integers(2,SL)),R.uniform(0,.4) if R.random()<.4 else 0.
         if ks and R.random()<.3: k=ks[R.integers(len(ks))]; c['when'],w=int(np.clip(k['start']+R.integers(k['long']),2,SL-1)),k['z']
-        else: w=np.isin(np.arange(V),np.argsort(D2[R.choice(H.CM)])[:R.integers(8,19)]) if R.random()<.5 else line(R,{})[0]
+        else: w=line(R,{})[0] # same mix of shapes as the old line, so that no shape speaks for either
         ci=XY[w].mean(0); d=np.sqrt(((XY-ci)**2).sum(1)); c['warea']=w; c['wd']=np.where(w,d/max(d[w].max(),1),1+d/max(d[w].max(),1)) # how readily a language joins when the area varies from word to word
     return c
 @njit(cache=True)
