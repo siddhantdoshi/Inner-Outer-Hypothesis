@@ -1,0 +1,11 @@
+one,other,where,kind,mean,size
+survey,kogan,near neighbour,border (fast),0.637,270
+survey,kogan,near neighbour,test (slow),0.753,231
+survey,kogancheck,near neighbour,border (fast),0.653,694
+survey,kogancheck,near neighbour,test (slow),0.828,599
+survey,kogancheck,same place,border (fast),0.776,223
+survey,kogancheck,same place,test (slow),0.906,181
+survey,"survey, another village",same place,border (fast),0.784,616
+survey,"survey, another village",same place,test (slow),0.903,330
+survey,wikt,near neighbour,border (fast),0.588,131
+survey,wikt,near neighbour,test (slow),0.62,79
