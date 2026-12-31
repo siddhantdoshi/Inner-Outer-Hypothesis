@@ -4,25 +4,35 @@ Best case on purpose: coverage is a generous count from glosses (ancient_cover.p
 import sys,os,glob,time; sys.path.insert(0,'code'); import numpy as np,pandas as pd,history_gains as G,history_words as W; from history_real import V,NM,NEAR,D2
 DATE={'700 BCE':2,'300 BCE':3,'1 CE':4,'300 CE':5,'600 CE':6,'800 CE':7,'1100 CE':8,'1300 CE':9}; COV=pd.read_pickle('data/ancient_cover.pkl'); CW=['north-west','Girnar','court','Old Punjabi','Old Marathi','Old Gujarati','Old Marwari','Old Awadhi']
 S={'Maitrayani':('700 BCE','Haryanvi',.8),'Taittiriya':('700 BCE','Kannauji',.8),'Shatapatha':('700 BCE','Awadhi',.8),'north-west':('1 CE','Lahnda',None),'Girnar':('300 BCE','Gujarati',None),'court':('300 BCE','Magahi',None),'Gathasaptasati':('300 CE','Marathi',.4),**{k:('1300 CE',k[4:],None) for k in CW[3:]},'Banaras':('1100 CE','Bhojpuri',.8)}
-SPAN={'north-west':('300 BCE','1 CE','300 CE'),'Gathasaptasati':('1 CE','300 CE','600 CE'),**{k:('1100 CE','1300 CE') for k in CW[3:]}} # texts whose date is a range: one date is drawn for each history
-GRADE={'Banaras':'A','Gathasaptasati':'B/C'}; NOISE={'A':((.05,.15),(.02,.05),0.),'B':((.1,.3),(.02,.1),0.),'B/C':((.15,.45),(.05,.15),1/3)} # by the grades of note 24 (B unless named): share of neighbours' words, share of one-offs, chance that the text really speaks for a nearby place. Ranges, because a grade is not a percentage
 SN=list(S); J=np.array([NM.index(S[k][1]) for k in SN]); VED,ASH,MED=[0,1,2],[3,4,5,6],list(range(7,12)); BAN=[12]; NBR=np.argsort(D2,1)[:,1:5]
 ALL=list(range(13))
 V0={'words of today only':None,'+ medieval':(MED,0),'+ Banaras, 12th century':(BAN,0),'+ medieval and Banaras':(MED+BAN,0),'+ Ashoka, north-west, Deccan':(ASH,0),'+ Vedic prose':(VED,0),'+ Vedic, Ashoka, Deccan':(VED+ASH,0),'+ all texts':(ALL,0),'+ all, without Deccan':([i for i in ALL if i!=6],0),'ceiling: all texts complete and purely local':(ALL,1)}
-def cover(full=False,seed=0):
-    R=np.random.default_rng(seed); K=np.zeros((152,len(SN)),bool)
-    for i,k in enumerate(SN): K[:,i]=np.r_[COV['b'][:,CW.index(k)],COV['t'][:,CW.index(k)]] if S[k][2] is None else R.random(152)<S[k][2]
+def cover(full=False,phrases=False,seed=0):
+    """which meanings each witness covers. Banaras: the real list (banaras_words.csv); phrases=True leaves out words found only in its verb list"""
+    R=np.random.default_rng(seed); K=np.zeros((152,len(SN)),bool); t=pd.read_csv('results/word_sets.csv'); b=pd.read_csv('results/banaras_words.csv'); b=b[(b.status=='found')&(b.learned=='no')]; b=b[b.verb_list_only=='no'] if phrases else b; b=set(zip(b.list,b.meaning)); key=[k for s in ('borders','test') for k in zip(t[t.set==s].list,t[t.set==s].meaning)]
+    for i,k in enumerate(SN): K[:,i]=[x in b for x in key] if k=='Banaras' else np.r_[COV['b'][:,CW.index(k)],COV['t'][:,CW.index(k)]] if S[k][2] is None else R.random(152)<S[k][2]
     return K|full
-def read(WW,R,K,perfect=False):
-    """what the texts say: histories x meanings x witnesses, 0 = unknown"""
-    n=len(WW); when=np.stack([R.choice([DATE[d] for d in SPAN.get(k,(S[k][0],))],n) for k in SN],1); ix=np.arange(n)[:,None],np.arange(152)[None]; G_=[NOISE[GRADE.get(k,'B')] for k in SN]; home=np.stack([np.where((not perfect)&(R.random(n)<g[2]),NBR[j][R.integers(4,size=n)],j) for g,j in zip(G_,J)],1); A=np.stack([WW[ix[0],ix[1],when[:,[i]],home[:,[i]]] for i in range(len(J))],2).astype(np.int16)+1
-    if not perfect:
-        src=np.array([NM.index(x) for x in ('Haryanvi','Kannauji','Hindi-Urdu','Punjabi')])[R.integers(4,size=n)]; norm=WW[np.arange(n),:,2,src].astype(np.int16)+1 # priestly style: one shared norm, from one place unknown to us, stands in for the local word with an unknown chance. The true line is never consulted
-        for i in VED: h=R.uniform(0,.8,n)[:,None]; A[:,:,i]=np.where(R.random((n,152))<h,norm,A[:,:,i])
-        for i,f in ((3,.5),(4,1.)): c=R.uniform(0,.8,n)[:,None]*f; A[:,:,i]=np.where(R.random((n,152))<c,A[:,:,5],A[:,:,i]) # Ashoka's versions partly repeat the court's words; about half of the north-western words come from other documents
-    for i,g in enumerate(G_): # a text may use a neighbour's word or a one-off
-        a,b=(R.uniform(*r,n)[:,None] for r in g[:2]) if not perfect else (.05,.02); q=NBR[home[:,i][:,None],R.integers(4,size=(n,152))]; nb=WW[ix[0],ix[1],when[:,[i]],q].astype(np.int16)+1; u=R.random((n,152)); A[:,:,i]=np.where(u<a,nb,np.where(u<a+b,300+i,A[:,:,i]))
+def read(WW,R,K,perfect=False,worst=False):
+    """what the texts say: histories x meanings x witnesses, 0 = unknown. Errors follow the graders' scores (text_quality.py); worst=True puts every range at its bad end"""
+    n=len(WW); Qt=quality(); ix=np.arange(n)[:,None],np.arange(152)[None]; far=np.argsort(D2,1)[:,1:9]; A=np.zeros((n,152,len(SN)),np.int16); draw=lambda k,q:np.full(n,Qt[k][q+'_hi']) if worst else R.uniform(Qt[k][q+'_lo'],Qt[k][q+'_hi'],n)
+    base=np.r_[np.full(93,.12),np.full(59,.05)][None]; norm=None; said={}
+    for i,k in enumerate(SN):
+        ys=[v for d,v in DATE.items() if Qt[k]['from']-50<=YEAR[d]<=Qt[k]['to']+50] or [min(DATE.values(),key=lambda v:abs(YEAR[{b:a for a,b in DATE.items()}[v]]-(Qt[k]['from']+Qt[k]['to'])/2))]; w=R.choice(ys,n)[:,None]; at=lambda j:WW[ix[0],ix[1],w,j].astype(np.int16)+1; near=far[J[i]]
+        if perfect: A[:,:,i]=at(np.full((n,1),J[i])); continue
+        home=np.where(R.random(n)<draw(k,'P'),near[R.integers(4,size=n)],J[i])[:,None]; a=at(home) # it may really speak for a nearby place
+        if i in VED: # the priestly norm: one place, the same for all three Vedic texts, unknown to us
+            if norm is None: norm=np.array([NM.index(x) for x in ('Haryanvi','Kannauji','Hindi-Urdu','Punjabi')])[R.integers(4,size=n)][:,None]
+            other=at(norm)
+        else: other=at(near[R.integers(8,size=n)][:,None]) # a wider standard language: one other area for the whole text
+        a=np.where(R.random((n,152))<draw(k,'S')[:,None],other,a)
+        if k in ('Girnar','north-west') and Qt[k]['O_hi']>0: said[k]=i # may repeat the court's words; filled in below
+        e=base+draw(k,'T')[:,None]+draw(k,'M')[:,None]; u=R.random((n,152)); a=np.where(u<e/2,at(home*0+near[R.integers(4,size=(n,152))]),np.where(u<e,300+i,a)); A[:,:,i]=a # half of the plain errors give a neighbour's word, half a word found nowhere else
+    for k,i in said.items(): c=(np.full(n,.8) if worst else R.uniform(0,.8,n))[:,None]*(.5 if k=='north-west' else 1); A[:,:,i]=np.where(R.random((n,152))<c,A[:,:,SN.index('court')],A[:,:,i])
     return np.where(K[None],A,0)
+YEAR={'700 BCE':-700,'300 BCE':-300,'1 CE':1,'300 CE':300,'600 CE':600,'800 CE':800,'1100 CE':1100,'1300 CE':1300}; _Q={}
+def quality():
+    if not _Q: import text_quality as X; _Q.update({r['witness']:r for r in X.table().to_dict('records')})
+    return _Q
 def extra(WW,A,use):
     """agreement of each witness with each language today, and of the witnesses with each other, border and test meanings apart"""
     a=A[:,:,use]; o=[]
