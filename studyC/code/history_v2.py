@@ -59,7 +59,10 @@ def config(R,force=None,p_king=0.,p_wave=0.):
     for k in ks:
         i=k['z']; m=np.where(i[:,None]&i[None],k['boost'],np.where(i[:,None]!=i[None],k['wall'],1.)); m[np.ix_(i,[k['cap']])]*=1+k['pull']; C[k['start']:k['start']+k['long']]*=m[None]
     if 'real' in f: S,K=states(); b,w=f['real']; C=C*np.exp(np.log(b)*S+np.log(w)*(K-S).clip(0))
-    C[:,np.arange(V),np.arange(V)]=0; r=C.sum(2); tot=(1+r)*c['v'][None]; c['go']=(np.cumsum(tot,1)/tot.sum(1)[:,None],np.cumsum(C/np.maximum(r,1e-12)[:,:,None],2),1/(1+r),tot.sum(1)); c['wave']=0.
+    C[:,np.arange(V),np.arange(V)]=0; r=C.sum(2); tot=(1+r)*c['v'][None]; c['go']=(np.cumsum(tot,1)/tot.sum(1)[:,None],np.cumsum(C/np.maximum(r,1e-12)[:,:,None],2),1/(1+r),tot.sum(1)); return burst(R,c,p_wave)
+def burst(R,c,p_wave):
+    """a later burst of new words: when, over which area, in which share of the meanings"""
+    ks=c['kings']; c['wave']=0.
     if p_wave and R.random()<p_wave:
         c['wave'],c['when'],c['wsd']=R.uniform(.1,.9),int(R.integers(2,SL)),R.uniform(0,.4) if R.random()<.4 else 0.
         if ks and R.random()<.3: k=ks[R.integers(len(ks))]; c['when'],w=int(np.clip(k['start']+R.integers(k['long']),2,SL-1)),k['z']

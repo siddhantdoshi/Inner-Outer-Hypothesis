@@ -71,6 +71,7 @@ None of these is proof. They are what the evidence so far supports.
 | [21](21-outer-similarities.md) | **Questions 1 and 2: catalogue of what the outer languages share.** With a [map for every form](studyC/results/outer_lookup.html) |
 | [22](22-word-sets-and-rates.md) | Which meanings teach the borders and which test question 3, and how fast words change |
 | [23](23-new-method.md) | **New method for question 3: how it works, its trial, and the rules for the real run** |
+| [24](24-ancient-texts.md) | Ancient texts: which can speak for which place, and the rules for using them |
 | [references](references/README.md) | Literature, what each source is for, and how far it was read |
 | [studyC/code](studyC/code) | All scripts |
 | [studyC/results](studyC/results) | Tables, maps and simulation output |

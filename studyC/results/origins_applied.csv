@@ -1,0 +1,45 @@
+list,meaning,language,group,forms,verdict
+A,foot,Kashmiri,pā́da,pād,learned_sanskrit
+A,foot,Odia,pā́da,pāda,learned_sanskrit
+A,mouth,Assamese,múkha,mukʰ,learned_sanskrit
+A,mouth,Bengali,múkha,"muk, mukʰ",learned_sanskrit
+A,mouth,Kumaoni,múkha,mukʰ,learned_sanskrit
+A,mouth,Maithili,múkha,mukʰ,kept: also muh
+A,mouth,Nepali,múkha,mukʰ,learned_sanskrit
+A,head,Kashmiri,alone: kala,whole group,outside_loan
+A,fire,Maithili,agní,agnĭ,kept: also āgĭ
+A,fire,Gujarati,alone: dēvătā,whole group,learned_sanskrit
+A,far,Kannauji,alone: pʰāsilē,whole group,outside_loan
+C,burn,Nepali,jválati,jvālā dānkīnū,"kept: also jalnū, jalāūnū"
+C,day,Awadhi,divasá,divəs,learned_sanskrit
+C,day,Bundeli,dína,dinmān,kept: also din
+C,day,Chhattisgarhi,dína,dīnmān,"kept: also din, dīn"
+C,feather,Maithili,?,picch,form not found
+C,green,Maithili,?,sabuj,form not found
+C,how,Gujarati,?,rīte,form not found
+C,in,Marathi,mádhya,madhye,learned_sanskrit
+C,name,Braj,alone sanskarno,whole group,learned_sanskrit
+C,new,Maithili,?,nab,form not found
+C,new,Bagheli,náva,neba,"kept: also nau, nevīn, neuɔ"
+C,rain,Braj,mēghá,meg,"kept: also meh, mehā"
+C,rain,Assamese,varṣá,brkhuṇ,learned_sanskrit
+C,rain,Awadhi,?,barkhā,form not found
+C,rain,Bundeli,varṣá,varsā,"kept: also baras, barsā, barsa"
+C,rain,Hindi-Urdu,varṣá,varsā,learned_sanskrit
+C,rain,Maithili,varṣá,"varsā, barkhā",kept: also bārasā
+C,rain,Odia,varṣá,"bɔrsa, barša",learned_sanskrit
+C,salt,Gujarati,alone ksar,whole group,learned_sanskrit
+C,stone,Sadri,pāṣāṇá,whole group,learned_sanskrit
+C,stone,Maithili,śilā́,sīlā,learned_sanskrit
+C,warm,Maithili,taptá,tappat,learned_sanskrit
+C,warm,Marwari,taptá,tapṭɔ,"kept: also tātɔ, tāttɔ"
+C,white,Assamese,dhavalá,dhwl,learned_sanskrit
+C,white,Maithili,?,dhaval,form not found
+C,year,Bagheli,varṣá,"vers, verś","kept: also bers, beres"
+C,year,Bhojpuri,varṣá,vārīsh,learned_sanskrit
+C,year,Dhundari,varṣá,"varś, vars","kept: also baras, baraś"
+C,year,Konkani,varṣá,varsa,learned_sanskrit
+C,year,Marathi,varṣá,varṣa,learned_sanskrit
+C,year,Marwari,varṣá,barś,"kept: also baraś, baras, vara"
+C,year,Nepali,varṣá,bɔrso,learned_sanskrit
+C,year,Odia,varṣá,bɔrsɔ,learned_sanskrit
