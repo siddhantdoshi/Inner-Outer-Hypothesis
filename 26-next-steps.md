@@ -1,0 +1,59 @@
+# Better evidence for question 3: plan and rules
+
+*1 January 2027. The plan and the rules for step 1 were written and published before any of its results were seen.*
+
+## In short
+**Today's words can't tell one migration from two** ([note 25](25-result.md)). More words of the same kind would hardly help: in simulations, going from 152 to 632 raised clear answers only from 17% to 24%. So we look for better *kinds* of evidence.
+
+| Step | What | When we stop |
+|---|---|---|
+| **1** | Three cheap checks: grammar, archaeology, genetics | see below |
+| **2** | Decide which of them to use | neither grammar nor an outside line passes |
+| **3** | Collect the grammar items, if grammar passes | |
+| **4** | Rehearse on invented histories, with the real number and speed of items | fewer than a third of real old splits get a clear, correct answer, or false alarms reach 1% |
+| **5** | Audit, freeze, run once | |
+
+A final run is reported beside the published result, never instead of it. It would be a later look at partly the same evidence.
+
+## Step 1A. Does grammar keep old splits as well as words do?
+**Why ask.** Endings are often said to be the most lasting part of a language. If so, they should show an old split better than words. If an old split marks endings only half as often as words, adding them makes our test worse.
+
+**Data.** Grierson's list of 1928 asks the same 168 items in Dravidian, Iranian and Munda languages. Their main branches are known.
+
+**Rules**
+- **G1. Branches, fixed now.** Kolami is left out of the second Dravidian split, and Ormuri out of the Iranian one, because their place is disputed.
+
+| Family | One side | Other side |
+|---|---|---|
+| Dravidian | Kurukh, Malto, Brahui | all others |
+| Dravidian without the north | Telugu, Gondi, Kui | Tamil, Irula, Malayalam, Kannada, Badaga, Kodagu, Kota, Toda, Tulu |
+| Iranian | Persian, Balochi | Pashto, Ishkashimi, Munji, Sarikoli, Shughni, Wakhi, Yidgha |
+| Munda | Santali, Mundari, Korku | Kharia, Juang, Sora, Gutob (Grierson's "Gadaba") |
+
+- **G2. Every slot is used.** The grammar slots are listed in `studyC/code/grammar_slots.py`, not picked for being famous. Words are all the other items.
+- **G3. Two readers sort the forms independently.** They don't know the purpose, the branches or which language is which: the languages are relabelled at random for every item. Loans from outside the family count as unknown.
+- **G4. Measure.** For each item: how much more often two languages of the *same* branch agree than two of *different* branches. The score **R** is the average for grammar divided by the average for slow words, the kind our test relies on. All words are reported as well. The four splits count equally, and the 90% range comes from redrawing items.
+- **G5. Verdict.** Grammar **fails** if R is below 0.6, or if the whole range is below 1. Otherwise it passes to step 3, and step 4 uses the measured speed and the measured share of items that a split marks.
+- **Known weakness:** some of these branches were first recognised partly from grammar. That favours grammar, so a fail is more trustworthy than a pass.
+
+## Step 1B. What does archaeology show?
+**Two uses:** as evidence in its own right, and as the source of a line that owes nothing to our words.
+
+- **A1. Every culture counts.** All those listed in note [19](19-other-evidence.md) are recorded, plus any the researchers add, whether or not they suit either story.
+- **A2. Two researchers work separately,** without access to our word maps, results or languages. Each says, for 31 *places*, whether a culture was present, absent or unexplored, with a source.
+- **A3. A culture can give a line only if** (a) it began between 2000 and 800 BCE; (b) a published, independent argument ties it to newcomers, not just to a pottery style; (c) both researchers agree on at least 27 of the 31 places; and (d) at least 4 places lie on each side.
+- **A4. At most three lines are kept,** ranked by the strength of (b) before any word is compared with them. Lines drawn by linguists are not used, because they came from language.
+- **A5. As evidence in its own right,** each finding is marked as favouring one arrival, two, or neither, with its strength and the best counter-argument. No odds are made up for it.
+
+## Step 1C. What does genetics show?
+- **N1. Published tables of groups only,** no individual genomes.
+- **N2. Three questions, from note 19.** Does ancestry from the steppe fall off smoothly from the north-west, or jump? Did mixture happen in one pulse or two? Do the male lines (R1a) have different branches in different regions?
+- **N3. Like with like.** Social groups differ more than regions do, so groups are compared within the same broad social position. If there are too few to do that, the result is "can't tell".
+- **N4. Jump or slope.** Any jump is compared with the best jump found in 1,000 shuffled maps, since some jump always looks best. It counts at 1 in 20.
+- **N5. A genetic line** may be used in step 4 only if it passes N4 and was drawn without our word maps.
+- **N6. Power first.** If planted jumps of a realistic size are usually missed, "no jump" counts for nothing.
+
+## For all three
+- **Both directions get the same checks.** "Nothing found" is not evidence for one migration unless the check could have found two.
+- **Everything tried is reported,** including what matches nothing.
+- **The stopping mark of one third** is Claude's suggestion, and Siddhant's to change.
