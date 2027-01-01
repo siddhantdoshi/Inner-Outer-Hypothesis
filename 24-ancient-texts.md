@@ -60,6 +60,20 @@ The harder the search, the more often it finds a line that isn't there. The winn
 
 Slow words point to the line a little better than fast ones, but 59 meanings are too few to place it. The frozen classifier does far better by never committing to one line. *Table:* `studyC/results/line_from_slow.csv`.
 
+**And finding the line from ancient texts, with stronger evidence counting for more?** Your idea again, tested on about 10,000 histories without later bursts. The bar is the same: 1% of histories without a line pass it.
+
+| Evidence | Best line: real lines found | Languages misplaced (of 31) | A network that weighs all the evidence and picks no line |
+|---|---|---|---|
+| Today's words | 9% | 9 | 19% |
+| Ancient texts alone | 8% | 9 | 17% |
+| **Texts and today together** | 9% | 9 | **22%** |
+| Perfect, complete texts and today | 12% | 8 | 30% |
+| All 31 languages recorded in 300 BCE (impossible) | 20% | 7 | 42% (with today's words) |
+
+- **The idea is sound.** About ten patchy texts carry nearly as much as all 31 languages do today, and weighing both together beats either.
+- **The gain is small because the texts speak for so few places.** They can't say on which side most languages lay.
+- *Table:* `studyC/results/line_from_texts.csv`.
+
 **A first use for single words:** the Banaras text has *bais-* "sit" five times. *Baiṭh-* didn't turn up, which proves nothing about its absence. Today Bhojpuri has both, and Awadhi and Magahi have *baiṭh-*. So *bais-* was at home in 12th-century Banaras, which fits an old, wider spread of *bais-* before the middle turned to *baiṭh-* (`21`).
 
 ## The witnesses

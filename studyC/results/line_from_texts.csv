@@ -1,0 +1,26 @@
+how,real_lines_found_at_1_percent_false,telling_apart,misplaced,within_4
+words of today: best line,0.088,0.686,9.0,0.238
+words of today: average over lines,0.089,0.688,,
+words of today: true line told,0.372,0.838,,
+ancient texts alone: best line,0.081,0.666,9.0,0.222
+ancient texts alone: average over lines,0.081,0.667,,
+"ancient texts alone: best line, then judged on slow words of today",0.093,0.623,9.0,0.222
+ancient texts alone: true line told,0.309,0.801,,
+"texts and today, weighed together: best line",0.091,0.678,9.0,0.254
+"texts and today, weighed together: average over lines",0.091,0.678,,
+"texts and today, weighed together: true line told",0.36,0.825,,
+"perfect, complete texts alone: best line",0.114,0.688,8.0,0.29
+"perfect, complete texts alone: average over lines",0.114,0.689,,
+"perfect, complete texts alone: best line, then judged on slow words of today",0.09,0.645,8.0,0.29
+"perfect, complete texts alone: true line told",0.415,0.849,,
+perfect texts and today: best line,0.118,0.693,8.0,0.286
+perfect texts and today: average over lines,0.118,0.693,,
+perfect texts and today: true line told,0.405,0.85,,
+all 31 languages recorded in 300 BCE (impossible): best line,0.196,0.746,7.0,0.373
+all 31 languages recorded in 300 BCE (impossible): average over lines,0.196,0.746,,
+all 31 languages recorded in 300 BCE (impossible): true line told,0.528,0.897,,
+"words of today: network, no line chosen",0.194,0.777,,
+"ancient texts alone: network, no line chosen",0.167,0.771,,
+"texts and today: network, no line chosen",0.222,0.804,,
+"perfect texts and today: network, no line chosen",0.303,0.84,,
+"all 31 languages recorded in 300 BCE, and today: network, no line chosen",0.416,0.878,,
