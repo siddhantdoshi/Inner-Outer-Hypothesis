@@ -1,0 +1,19 @@
+words,line,tells_apart,clear_yes_when_true,clear_no_when_true,false_yes,false_no,found_if_1_percent_false
+the published method as it is,none,0.731,0.1233,0.0033,0.0,0.0,0.1983
+only the shape of the proposed line (must be near 0.5),true,0.5,0.0,0.0,0.0,0.0,0.0083
+today,none,0.751,0.1533,0.0017,0.0,0.0,0.2233
+"today + 32 grammar, measured",none,0.7562,0.1483,0.0083,0.0033,0.0,0.195
+"today + 32 grammar, kind",none,0.8177,0.2367,0.0217,0.005,0.0017,0.265
+"today + 32 grammar, hoped",none,0.8313,0.2583,0.05,0.0,0.0033,0.3583
+today,0 of 31 wrong,0.7854,0.1933,0.0317,0.0033,0.005,0.2767
+"today + 32 grammar, measured",0 of 31 wrong,0.7819,0.175,0.0167,0.0017,0.0033,0.25
+"today + 32 grammar, kind",0 of 31 wrong,0.8419,0.2717,0.06,0.0017,0.0033,0.3833
+"today + 32 grammar, hoped",0 of 31 wrong,0.8754,0.3333,0.1067,0.0033,0.005,0.395
+today,4 of 31 wrong,0.778,0.185,0.0183,0.005,0.0033,0.22
+"today + 32 grammar, measured",4 of 31 wrong,0.7814,0.1733,0.0167,0.0,0.0017,0.2183
+"today + 32 grammar, kind",4 of 31 wrong,0.8393,0.2767,0.0583,0.005,0.005,0.3717
+"today + 32 grammar, hoped",4 of 31 wrong,0.8669,0.3183,0.0733,0.0017,0.0017,0.39
+today,"11 of 31 unknown, 2 wrong",0.7708,0.1717,0.025,0.0,0.0017,0.2383
+"today + 32 grammar, measured","11 of 31 unknown, 2 wrong",0.7756,0.1617,0.0233,0.0,0.0033,0.2133
+"today + 32 grammar, kind","11 of 31 unknown, 2 wrong",0.8344,0.2683,0.0617,0.0033,0.005,0.355
+"today + 32 grammar, hoped","11 of 31 unknown, 2 wrong",0.8643,0.3083,0.0733,0.005,0.005,0.3933
