@@ -47,6 +47,19 @@ So testing one line proposed by someone else, such as a published one, is a diff
 
 The harder the search, the more often it finds a line that isn't there. The winning line is also hardly better than a random one: it typically misplaces 10 or 11 of the 31 languages, against 12. So the line has to come from somewhere other than the words being tested.
 
+**And finding the line from the slow words alone?** Also your idea, tested on today's words in about 10,000 other histories. The bar for "found" was set so that 1% of histories without a line pass it:
+
+| Line chosen from | Scored on | Real lines found | Languages misplaced (of 31) |
+|---|---|---|---|
+| Slow words | the same words | 10% | 9 |
+| Fast border words | slow words | 9% | 10 |
+| Half the slow words | the other half | 9% | 10 |
+| Told the true line | slow words | 40% | 0 |
+| None chosen: the frozen classifier | all words | 25% | – |
+| A random line | slow words | 1% | 12 |
+
+Slow words point to the line a little better than fast ones, but 59 meanings are too few to place it. The frozen classifier does far better by never committing to one line. *Table:* `studyC/results/line_from_slow.csv`.
+
 **A first use for single words:** the Banaras text has *bais-* "sit" five times. *Baiṭh-* didn't turn up, which proves nothing about its absence. Today Bhojpuri has both, and Awadhi and Magahi have *baiṭh-*. So *bais-* was at home in 12th-century Banaras, which fits an old, wider spread of *bais-* before the middle turned to *baiṭh-* (`21`).
 
 ## The witnesses

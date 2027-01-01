@@ -47,6 +47,7 @@
 | The imitation of priestly style used the true line, which flattered the texts | The auditor | Fixed before any result was reported |
 | The second version was taught and judged only on settings that suited all stories, which flattered it | The auditor | Rebuilt before any real word was scored (`23`) |
 | Try many lines and keep the one that gives the clearest answer | You | Tested: it mostly rewards luck (`24`) |
+| Look for the line using only the slow-changing words | You | Tested: slightly better than fast words, still too few to place it (`24`) |
 | Texts could settle the question for a line fixed beforehand, even though they can't find one | The auditor | Not done yet (`24`) |
 | Vedic prose of Haryana and the Doab as a witness for the middle | Claude, found by the source researcher | (`24`) |
 

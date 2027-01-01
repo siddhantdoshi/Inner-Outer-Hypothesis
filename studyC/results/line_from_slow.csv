@@ -1,0 +1,9 @@
+how,real_lines_found_at_1_percent_false,telling_apart,misplaced,within_4
+chance: a random line,0.009,0.502,12.0,0.014
+"true line told, scored on slow words",0.399,0.79,,
+"line from border words, scored on slow words",0.086,0.63,10.0,0.177
+"line from slow words, scored on the same words",0.103,0.699,9.0,0.235
+"line from half the slow words, scored on the other half",0.085,0.616,10.0,0.194
+"both halves in turn, added",0.086,0.636,10.0,0.18
+"border and slow words together, scored on the same words",0.098,0.696,9.0,0.259
+"frozen classifier, which is never shown a line",0.254,0.791,,
