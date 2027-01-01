@@ -3,7 +3,7 @@ real_run.py prep           teaches the extra networks the rules ask for (two fre
 real_run.py rehearse N     the whole procedure on N invented histories, whose answers are known  -> results/real_rehearsal.csv
 real_run.py real           once: refuses if results/real_run.json exists"""
 import sys,os,json,time,hashlib; sys.path.insert(0,'code'); MODE=sys.argv[1]; ARG=sys.argv[2:]; import numpy as np,pandas as pd,torch; import history_real as Q,history_frozen as F,history_words as W,history_two as N,history_texts as T,history_gains as G; from history_real import iu,NM,V
-L20,L3=np.log(20),np.log(3); PRINT={'data/frozen_net.pt':'7b206450a14c55ac','data/frozen_line.pt':'f66abd1c38a5f0fb','data/two_net_today.pt':'69c1c21f61a1467c'}; TWO='data/two_net_today.pt'
+L20,L3=np.log(20),np.log(3); PRINT={'data/frozen_net.pt':'7b206450a14c55ac','data/frozen_line.pt':'f66abd1c38a5f0fb','data/two_net_today.pt':'69c1c21f61a1467c','data/real_prep_frozen.pt':'ed87268c5a8d3478','data/real_prep_two.pt':'9175cc5e1708bb42'}; TWO='data/two_net_today.pt'
 READ=['supports no','leans no',"can't tell",'leans yes','supports yes']; step=lambda s:0 if s<-L20 else 1 if s<-L3 else 2 if s<=L3 else 3 if s<=L20 else 4
 def rates(E,K): return ((E&K).sum(0)/np.maximum(K.sum(0),1)).astype(np.float32)
 def without(X,v): """blind to one language: its pairs become a constant"""; X=X.copy(); p=(iu[0]==v)|(iu[1]==v); X[:,np.r_[p,p]]=.5; return X
@@ -62,19 +62,20 @@ def words(kind='main'):
 def table(t,D,which):
     b=t[t.set==which]; A=[[D[l,m].get(v) or None for v in NM] for l,m in zip(b.list,b.meaning)]; E=np.array([[bool(a[i] and a[j] and a[i]&a[j]) for i,j in zip(*iu)] for a in A]); K=np.array([[bool(a[i] and a[j]) for i,j in zip(*iu)] for a in A]); u=[[w for x in a if x for w in x] for a in A]; return E,K,(np.mean([len(set(a)) for a in u]),np.mean([sum(a.count(w)==1 for w in set(a)) for a in u]))
 def loans():
-    d=pd.read_csv('results/late_words.csv'); S=d[NM].values; K=(S[:,iu[0]]>=0)&(S[:,iu[1]]>=0); return (S[:,iu[0]]==S[:,iu[1]])&K,K
+    d=pd.read_csv('results/late_words.csv'); S=d[NM].values==1; return S[:,iu[0]]&S[:,iu[1]],S[:,iu[0]]|S[:,iu[1]] # two languages agree if both have the loan, differ if only one has; if neither has, their words are unknown
 def real():
     assert not os.path.exists('results/real_run.json'),'already run; rule 9'; P=parts(); Ha,Hb=judged(); out=dict(rule3={},verdicts=[],beside={})
     for kind in ('main','either','uncleaned','raw'):
         t,D,log=words(kind); Eb,Kb,nb=table(t,D,'borders'); Et,Kt,nt=table(t,D,'test'); f=figs(Et,Kt,nt)
         out['rule3'][kind]=dict(figures={w:float(x) for w,x in zip(Q.WHAT,f)},outside_frozen=outside(f,Ha),outside_second=outside(f,Hb))
         if kind=='main': out['mended']=log
-        for w in P: out['verdicts']+=[dict(words=kind,**r) for r in verdict(w,P[w],Eb,Kb,Et,Kt)]
-        if kind=='main':
+        stop={'frozen':len(out['rule3'][kind]['outside_frozen'])>=2,'second':len(out['rule3'][kind]['outside_second'])>=2}
+        for w in P: out['verdicts']+=[dict(words=kind,version=w,question='all',reading='no odds reported: outside what was tested (rule 3)')] if stop[w] else [dict(words=kind,**r) for r in verdict(w,P[w],Eb,Kb,Et,Kt)]
+        if kind=='main' and not any(stop.values()):
             Ee,Ke,_=table(t,D,'second test'); El,Kl=loans()
             for nm,(e,k) in dict(endings=(Ee,Ke),late_loans=(El,Kl)).items(): x=np.r_[rates(Eb,Kb),rates(e,k)][None]; out['beside'][nm]=dict(meanings=len(e),frozen=float(np.exp(F.score(P['frozen']['main'],x)[0])),second=[float(q) for q in np.exp(scorer('second',P['second']['main'])(x)[0])])
             x=np.r_[rates(Eb,Kb),rates(Et,Kt)][None]; import history_where as HW; out['line']=dict(frozen_apart=HW.sides(torch.load('data/frozen_line.pt',weights_only=False),x)[0].tolist(),second_side=dict(zip(NM,N.score(P['second']['main'],W.feats(x))[1][0].round(3).tolist())))
-    json.dump(out,open('results/real_run.json','w'),indent=1,ensure_ascii=False); v=pd.DataFrame(out['verdicts']); v.to_csv('results/real_run.csv',index=False); print(json.dumps({k:{a:(b['outside_frozen'],b['outside_second']) for a,b in out['rule3'].items()} for k in ['rule3']},ensure_ascii=False)); print(v.to_string()); print(json.dumps(out['beside'],indent=1))
+    json.dump(out,open('results/real_run.tmp','w'),indent=1,ensure_ascii=False); os.replace('results/real_run.tmp','results/real_run.json'); v=pd.DataFrame(out['verdicts']); v.to_csv('results/real_run.csv',index=False); print(json.dumps({k:{a:(b['outside_frozen'],b['outside_second']) for a,b in out['rule3'].items()} for k in ['rule3']},ensure_ascii=False)); print(v.to_string()); print(json.dumps(out['beside'],indent=1))
 def rehearse(n):
     P=parts(); Ha,Hb=judged(); X,WW,y=W.load(2_000_000,3_000_000,kind='w5'); q=y[:,15]<=.3; X,WW,y=X[q],WW[q],y[q]; Xv,Wv,yv,_=N.bank(2_000_000,3_000_000); R=np.random.default_rng(3); o=[]; Mb,Mt=G.masks()['b'],G.masks()['t']
     for w,H in (('frozen',Ha),('second',Hb)): z=np.array([len(outside(f,H)) for f in H]); print(w,': histories with two or more figures outside',(z>=2).mean().round(3))

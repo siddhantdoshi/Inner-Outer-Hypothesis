@@ -16,8 +16,10 @@ def changes(wide=False):
     """two readers: a form counts as borrowed if both say so; wide=True if either does"""
     t,_,D=S.sets(); F=forms(); o=pd.read_csv('results/word_origins.csv'); rows=[]; two=pd.read_csv('results/word_origins_second_reader.csv'); no={(x.list,x.meaning,x.language,x.form.strip()) for x in two.itertuples() if x.second_reader not in OUT and not wide}
     if wide: # second reader's own finds
-        for x in two[two.second_reader.isin(OUT)].itertuples():
-            f=F.get((x.list,x.meaning,x.language),{}); h=f.get(x.form.strip()); same=[a for a,b in f.items() if b==h]
+        q=two[two.second_reader.isin(OUT)]; flagged={}
+        for x in q.itertuples(): flagged.setdefault((x.list,x.meaning,x.language),set()).add(x.form.strip())
+        for x in q.itertuples():
+            f=F.get((x.list,x.meaning,x.language),{}); h=f.get(x.form.strip()); same=[x.form]+[a for a,b in f.items() if b==h and a not in flagged[x.list,x.meaning,x.language]] # all flagged spellings of a cell are judged together
             if h is None: rows.append((x.list,x.meaning,x.language,'?',x.form,'form not found'))
             elif h in D[x.list,x.meaning].get(x.language,()): rows.append((x.list,x.meaning,x.language,h,x.form,x.second_reader if len(same)==1 else 'kept: also '+', '.join(a for a in same if a!=x.form)[:60]))
     for x in o.itertuples():

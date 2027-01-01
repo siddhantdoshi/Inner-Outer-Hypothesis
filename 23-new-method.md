@@ -242,6 +242,18 @@ Judged on 1,200 new histories, 300 of each kind, "yes" at 20 to 1:
 4. The main run leaves out loans and book-Sanskrit words where both readers agreed (note `24`), and mends four words that had been entered twice under one spelling. It is repeated with stricter removal, with no removal, and with no mending.
 5. Before the run, the whole procedure is rehearsed on invented histories with known answers (`real_run.py rehearse`).
 
+**Rehearsal on 200 invented histories,** with all the checks in place (`studyC/results/real_rehearsal.csv`):
+
+| | No line of any kind (75 histories) | A line, old or from a burst (125) |
+|---|---|---|
+| Frozen: supports or leans "line" | 0 | 25 |
+| Frozen: can't tell | 65 | 99 |
+| Frozen: leans "no line" | 10 | 1 |
+
+So "can't tell" was the usual ending, whatever had happened. The second version's question C gave 1 wrong lean in 22 histories without a line, and 24 right answers in 78 with one.
+
+**A second auditor checked the run script** before the run and found nothing that favours either answer. Fixed on its advice: odds are now withheld when rule 3 fails; and for the late loans in rule 8, two languages agree only if both have the loan, and count as unknown if neither has.
+
 **Separate shares for each class of word** were planned but not built: the second class has only 18 endings and phrases, too few to judge on their own. They are scored beside the main result, as rule 8 says.
 
 ## If a line is found: what history has to rule out
