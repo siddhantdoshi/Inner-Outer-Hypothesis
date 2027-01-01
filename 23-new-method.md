@@ -284,6 +284,8 @@ So "can't tell" was the usual ending, whatever had happened. The second version'
 
 So the overall figures favour neither story, and almost nothing is lost. Leaving out "spread between borders", which a line might raise, changes nothing (0.97). This will be reported beside the odds (`studyC/results/slow_evidence.csv`).
 
+**A faster way to make the histories,** used for the judging set. Instead of playing out every word change, it starts from today's words and traces back only the changes they descend from. Your fork wrote it. It was compared with the old way on 260 settings and 1.5 million words, half of them stress cases: languages shared a word equally often, to within 0.0003 (`history_back.py`, `history_back_check.py`).
+
 ## If a line is found: what history has to rule out
 **Evidence that owes nothing to our word maps has to say what could have made the line.** These rules are fixed before any real line is known.
 

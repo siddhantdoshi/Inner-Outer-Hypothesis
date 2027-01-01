@@ -1,6 +1,7 @@
 """Slow words with a rate of their own for brand-new words (1 January 2027, after rule 3 stopped the real run: the real slow words are more alike everywhere than the invented ones were).
 Ten overall figures of the real slow words are used, the same for both stories. The two that compare middle and edge, or single out a language, are left out and were not looked at.   slow_words.py try N   |  bank FIRST LAST -> data/v4_FIRST.npz  |  stress FIRST N -> data/v4s_FIRST.npz (N per case)"""
 import sys,os,json,time; sys.path.insert(0,'code'); import numpy as np,pandas as pd,history_real as Q,history_v2 as N,history_gains as G; from history_real import V,iu
+import history_back as _B; N.run=_B.run; N.pace=lambda c,a:None # the same process traced backwards from today: faster, same results (history_back_check.py). In use from the strict judging histories on
 USE=np.array([not any(k in w for k in('central','least')) for w in Q.WHAT]); _T=None
 def target():
     global _T
