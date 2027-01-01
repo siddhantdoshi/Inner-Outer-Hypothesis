@@ -101,6 +101,26 @@ A final run is reported beside the published result, never instead of it. It wou
 - **N5. A genetic line** may be used in step 4 only if it passes N4 and was drawn without our word maps.
 - **N6. Power first.** If planted jumps of a realistic size are usually missed, "no jump" counts for nothing.
 
+### Result of 1C: can't tell, and no line we trust
+**No study we found tests one arrival against two, and the published figures fit both.**
+
+| Finding | Leans towards | Why it isn't decisive |
+|---|---|---|
+| Most groups fit a mixture with one steppe source | one | Two arrivals of similar people would fit as well |
+| Later steppe peoples are ruled out as main sources | one | That doesn't rule out two arrivals between 2000 and 800 BCE |
+| A single pulse of mixing is rejected in 8 of 11 groups | two or more | The test can't separate two pulses from gradual mixing, and covers more than steppe ancestry |
+| At least three R1a founder lines | two or more | They probably came from one pool of people, and could have come together |
+| No ancient genomes from the plains, 2000–800 BCE | – | These are what could decide it |
+
+**Is there a jump in steppe ancestry?** We tested 73 Indo-Aryan-speaking groups from one study, compared within the same broad social class.
+
+- **By the letter of rule N4, yes.** Groups within about 450 km of Himachal have 8 points *less* steppe ancestry than a smooth fall from the north-west predicts. Only 1.2% of shuffled maps did as well.
+- **We don't trust it.** It rests on two groups from Pakistan, the Kalash and the Pathan. Without them, chance does as well at least 10% of the time, whichever smooth curve is used. With them it passes under four simple curves and fails under the two most flexible ones (15% and 81%).
+- **So no line is taken from it.** This is a judgement made after seeing the result, and the independent auditor was asked to rule on it.
+- **The opposite can't be claimed either.** The test finds a real jump of 5 points less than half the time, so it doesn't show a smooth slope.
+- **Caste and region are tangled:** 9 of Gujarat's 13 groups are tribal, and Uttar Pradesh has none. Bengal, Odisha and Assam have no figures in the main table.
+- *Files:* `studyC/results/genetics_report.md`, `genetics_jump.csv`, `genetics_jump_checks.csv`. The tables copied from the papers stay local; the report lists their sources.
+
 ## For all three
 - **Both directions get the same checks.** "Nothing found" is not evidence for one migration unless the check could have found two.
 - **Everything tried is reported,** including what matches nothing.

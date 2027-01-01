@@ -1,0 +1,6 @@
+test,groups,best_line,jump,chance,spread,found_if_jump_3,found_if_jump_5,found_if_jump_8,found_if_jump_15,found_if_jump_30,found_if_jump_45
+"steppe share, all groups",73,450 km round 32 N 77 E,-7.9,0.012,3.84,0.1,0.44,0.9,,,
+"steppe share, without tribal groups",58,450 km round 32 N 77 E,-8.1,0.02,4.26,0.17,0.46,0.89,,,
+"steppe share, groups of 4 people or more",53,straight cut at 165 degrees,-8.41,0.021,3.89,0.12,0.28,0.8,,,
+"steppe share, high and middle only",34,600 km round 32 N 81 E,-9.48,0.138,4.58,0.06,0.22,0.56,,,
+date of mixing (generations),36,straight cut at 30 degrees,29.9,0.363,17.47,,,,0.04,0.16,0.5

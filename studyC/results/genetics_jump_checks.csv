@@ -1,0 +1,12 @@
+groups,n,smooth_part,best_line,jump_inside,chance_shuffled,likeness_of_neighbours,chance_smooth_random_maps
+all,73,distance,450 km round 32 N 79 E,-7.4,0.012,0.14,0.036
+all,73,"distance, curved",450 km round 32 N 77 E,-7.9,0.01,0.15,0.038
+all,73,"distance, curved twice",450 km round 32 N 77 E,-6.6,0.154,0.03,0.204
+all,73,a tilted plane,450 km round 32 N 79 E,-6.3,0.036,0.1,0.042
+all,73,a curved surface,straight cut at 15 degrees,-4.8,0.81,-0.02,0.812
+all,73,slope differs by class,450 km round 32 N 77 E,-9.0,0.006,0.15,0.008
+without the two groups from Pakistan,71,distance,300 km round 30 N 79 E,-5.4,0.118,0.11,0.16
+without the two groups from Pakistan,71,"distance, curved",300 km round 30 N 79 E,-5.5,0.096,0.1,0.132
+without the two groups from Pakistan,71,a curved surface,straight cut at 90 degrees,4.6,0.964,-0.02,0.952
+"castes only, without Pakistan",45,"distance, curved",600 km round 32 N 81 E,-6.6,0.485,0.07,0.451
+"castes only, without Pakistan",45,a curved surface,straight cut at 105 degrees,4.9,0.972,-0.04,0.972
