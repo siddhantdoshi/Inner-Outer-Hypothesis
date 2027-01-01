@@ -1,0 +1,40 @@
+# The auditor's own readings (rehearse_audit_reread.py, 32,000 histories to learn from, 1,200 to judge)
+today                                      none     auc 0.751 clear yes 0.157 false 0.0020 | raw 0.155 false 0.0000 | at 1% 0.228 41 s
+today + measured                           none     auc 0.758 clear yes 0.149 false 0.0033 | raw 0.157 false 0.0033 | at 1% 0.185 67 s
+today + kind                               none     auc 0.820 clear yes 0.236 false 0.0032 | raw 0.252 false 0.0033 | at 1% 0.302 94 s
+today + hoped                              none     auc 0.829 clear yes 0.253 false 0.0000 | raw 0.262 false 0.0000 | at 1% 0.355 122 s
+today                                      true     auc 0.823 clear yes 0.225 false 0.0050 | raw 0.235 false 0.0050 | at 1% 0.295 150 s
+   line numbers and frozen score only      true     auc 0.812 clear yes 0.237 false 0.0052 | raw 0.228 false 0.0017 | at 1% 0.382 172 s
+today + measured                           true     auc 0.828 clear yes 0.230 false 0.0050 | raw 0.243 false 0.0050 | at 1% 0.290 205 s
+   line numbers and frozen score only      true     auc 0.823 clear yes 0.234 false 0.0050 | raw 0.235 false 0.0050 | at 1% 0.383 230 s
+today + kind                               true     auc 0.873 clear yes 0.350 false 0.0015 | raw 0.370 false 0.0017 | at 1% 0.430 265 s
+today + hoped                              true     auc 0.908 clear yes 0.438 false 0.0067 | raw 0.448 false 0.0067 | at 1% 0.522 294 s
+   line numbers and frozen score only      true     auc 0.903 clear yes 0.421 false 0.0010 | raw 0.388 false 0.0000 | at 1% 0.542 316 s
+today                                      4 wrong  auc 0.792 clear yes 0.213 false 0.0033 | raw 0.208 false 0.0033 | at 1% 0.272 336 s
+   line numbers and frozen score only      4 wrong  auc 0.785 clear yes 0.192 false 0.0000 | raw 0.182 false 0.0000 | at 1% 0.293 354 s
+today + measured                           4 wrong  auc 0.801 clear yes 0.205 false 0.0043 | raw 0.210 false 0.0050 | at 1% 0.267 379 s
+   line numbers and frozen score only      4 wrong  auc 0.801 clear yes 0.188 false 0.0003 | raw 0.178 false 0.0000 | at 1% 0.293 399 s
+today + kind                               4 wrong  auc 0.852 clear yes 0.295 false 0.0045 | raw 0.300 false 0.0050 | at 1% 0.392 423 s
+today + hoped                              4 wrong  auc 0.882 clear yes 0.346 false 0.0045 | raw 0.363 false 0.0067 | at 1% 0.430 448 s
+   line numbers and frozen score only      4 wrong  auc 0.873 clear yes 0.334 false 0.0000 | raw 0.317 false 0.0000 | at 1% 0.458 468 s
+
+# The auditor's new histories (rehearse_audit_make.py, rehearse_audit_judge.py; 28,000 to learn from, 600 to judge). 'innrare' = rarely copied, 'inn' = new words faster but copying as for slow words, 'good' = 1.5 times faster, copied half as often, marked 1.5 times
+28000 600 300
+mean agreement {'borders': 0.54, 'slow': 0.679, 'hoped': 0.651, 'innrare': 0.521, 'good': 0.582, 'inn': 0.596, 'measured': 0.688}
+pairs: today                       none     auc 0.740 clear yes 0.168 false 0.0033 | raw 0.160 false 0.0033 | at 1% 0.243 81 s
+pairs: measured                    none     auc 0.747 clear yes 0.150 false 0.0033 | raw 0.167 false 0.0033 | at 1% 0.250 105 s
+pairs: inn                         none     auc 0.779 clear yes 0.207 false 0.0023 | raw 0.203 false 0.0000 | at 1% 0.340 133 s
+pairs: innrare                     none     auc 0.814 clear yes 0.239 false 0.0067 | raw 0.227 false 0.0067 | at 1% 0.390 161 s
+pairs: innrare:16                  none     auc 0.804 clear yes 0.224 false 0.0057 | raw 0.203 false 0.0000 | at 1% 0.307 188 s
+pairs: innrare:10                  none     auc 0.778 clear yes 0.200 false 0.0033 | raw 0.193 false 0.0000 | at 1% 0.267 215 s
+pairs: good                        none     auc 0.842 clear yes 0.290 false 0.0037 | raw 0.323 false 0.0100 | at 1% 0.333 243 s
+28000 600 300
+mean agreement {'borders': 0.54, 'slow': 0.679, 'hoped': 0.651, 'innrare': 0.521, 'good': 0.582, 'inn': 0.596, 'measured': 0.688}
+pairs: today                       true     auc 0.819 clear yes 0.241 false 0.0003 | raw 0.240 false 0.0000 | at 1% 0.370 124 s
+pairs: innrare                     true     auc 0.895 clear yes 0.420 false 0.0033 | raw 0.440 false 0.0033 | at 1% 0.547 152 s
+28000 600 300
+mean agreement {'borders': 0.54, 'slow': 0.679, 'hoped': 0.651, 'innrare': 0.521, 'good': 0.582, 'inn': 0.596, 'measured': 0.688}
+pairs: innrare:16                  4 wrong  auc 0.847 clear yes 0.279 false 0.0043 | raw 0.263 false 0.0000 | at 1% 0.340 72 s
+pairs: innrare                     4 wrong  auc 0.862 clear yes 0.316 false 0.0033 | raw 0.323 false 0.0033 | at 1% 0.377 84 s
+pairs: innrare:16                  true     auc 0.884 clear yes 0.370 false 0.0033 | raw 0.363 false 0.0033 | at 1% 0.503 122 s
+pairs: innrare                     true     auc 0.895 clear yes 0.420 false 0.0033 | raw 0.440 false 0.0033 | at 1% 0.547 134 s

@@ -48,6 +48,9 @@
 | The second version was taught and judged only on settings that suited all stories, which flattered it | The auditor | Rebuilt before any real word was scored (`23`) |
 | Try many lines and keep the one that gives the clearest answer | You | Tested: it mostly rewards luck (`24`) |
 | Look for the line using only the slow-changing words | You | Tested: slightly better than fast words, still too few to place it (`24`) |
+| Collect more endings and grammar words | You, from your side conversation with Claude | Tested before collecting: not enough on its own (`26-next-steps`) |
+| Go from 152 words to 300, 500 or 1,000 | You | Tested in simulation: 632 words give 24% clear answers against 17% (`26-next-steps`) |
+| Add genetics to the first round of checks | You | Done: can't tell one arrival from two (`26-next-steps`) |
 | Find the line from ancient texts, and weigh each piece of evidence by its strength | You | Tested: sound, and a small gain; too few places are recorded (`24`) |
 | Texts could settle the question for a line fixed beforehand, even though they can't find one | The auditor | Not done yet (`24`) |
 | Make the remaining histories with a faster method | You asked for it; worked out in your forked session | Traced backwards from today's words, and checked against the old way (`23`) |
@@ -181,6 +184,9 @@
 
 | Claim | Whose | Why |
 |---|---|---|
+| Endings change more slowly than words, so they would show an old split best | Claude | In three other families they change faster than slow words (`26-next-steps`) |
+| "Grammar adds nothing" | Claude | The rehearsal was unfair to grammar. Corrected, it adds 6 to 8 points, still short of the mark (`26-next-steps`) |
+| Painted Grey Ware fails because the researchers disagree | Claude | The rule was misread. It fails because nothing firm ties it to newcomers (`26-next-steps`) |
 | Southworth's grouping as a starting preference | You | You replaced it with "let the data decide" |
 | Marwari has *chhe* (from Wikipedia) | You withdrew it | Later heard by you in some Churu clips after all |
 | *chhe* goes with possessive *ko*, so two varieties were mixed | Claude | Caused by a repeated stock phrase |

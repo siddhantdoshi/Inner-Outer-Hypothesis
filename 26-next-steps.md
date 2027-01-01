@@ -3,17 +3,21 @@
 *1 January 2027. The plan and the rules for step 1 were written and published before any of its results were seen.*
 
 ## In short
-**Today's words can't tell one migration from two** ([note 25](25-result.md)). More words of the same kind would hardly help: in simulations, going from 152 to 632 raised clear answers only from 17% to 24%. So we look for better *kinds* of evidence.
+**We stopped before the final run, as the plan's own rule requires.** No evidence we could realistically add would give a clear answer often enough. The published answer to question 3 stays **"can't tell", 1.0 to 1** ([note 25](25-result.md)). This is not evidence for one migration or for two.
 
-| Step | What | When we stop |
+| Step | What we did | Outcome |
 |---|---|---|
-| **1** | Three cheap checks: grammar, archaeology, genetics | see below |
-| **2** | Decide which of them to use | neither grammar nor an outside line passes |
-| **3** | Collect the grammar items, if grammar passes | |
-| **4** | Rehearse on invented histories, with the real number and speed of items | fewer than a third of real old splits get a clear, correct answer, or false alarms reach 1% |
-| **5** | Audit, freeze, run once | |
+| **1** | Three cheap checks | **Grammar:** a weak pass. **Archaeology and genetics:** no usable dividing line, and neither can tell one arrival from two |
+| **2** | Chose the route | Grammar alone, with no outside line. We rehearsed it before collecting anything |
+| **3** | Collecting grammar items | Not done, because step 4 failed first |
+| **4** | Rehearsed on invented histories | **At most 24% of real old splits got a clear, correct answer with grammar as we measured it. The mark was 33%** |
+| **5** | Final run | **Not done. No real word was scored** |
 
-A final run is reported beside the published result, never instead of it. It would be a later look at partly the same evidence.
+**What would reopen it:** a nearly error-free line that owes nothing to our words, or ancient DNA from the plains between 2000 and 800 BCE.
+
+**Why we looked for new kinds of evidence:** more words of the same kind would hardly help. In simulations, going from 152 to 632 raised clear answers only from 17% to 24%.
+
+**The stopping rule,** fixed beforehand: stop if fewer than a third of real old splits get a clear, correct answer, or if false alarms reach 1%. A final run would have been reported beside the published result, never instead of it.
 
 ## Step 1A. Does grammar keep old splits as well as words do?
 **Why ask.** Endings are often said to be the most lasting part of a language. If so, they should show an old split better than words. If an old split marks endings only half as often as words, adding them makes our test worse.
@@ -127,7 +131,36 @@ A final run is reported beside the published result, never instead of it. It wou
 - **Caste and region are tangled:** 9 of Gujarat's 13 groups are tribal, and Uttar Pradesh has none. Bengal, Odisha and Assam have no figures in the main table.
 - *Files:* `studyC/results/genetics_report.md`, `genetics_jump.csv`, `genetics_jump_checks.csv`. The tables copied from the papers stay local; the report lists their sources.
 
-## For all three
+## Steps 2 to 5. Why we stopped
+**Step 2: the route.** Grammar passed and no outside line did, so the only route left was today's words plus grammar. Collecting grammar for 31 languages is slow, so we swapped the order and first rehearsed a best case: every slot filled, no gaps and no sorting mistakes.
+
+**Step 4: the rehearsal.** We made invented histories that resemble our real words, half of them with an old split. The method learnt from about 30,000 and was judged on others. A **clear yes** means odds of at least 20 to 1 for a split that is really there. An independent auditor then tried to beat our method. These are the auditor's figures, which are better than ours:
+
+| Evidence | No line | True line given | Line with 4 of 31 languages wrong |
+|---|---|---|---|
+| Today's words | 16% | 23% | 21% |
+| + 16 grammar items, as measured | 22% | 37% | 28% |
+| + 32 grammar items, as measured | 24% | 42% | 32% |
+| + 32 items on kinder terms: changing only 1.5 times faster than slow words, spreading half as often, and marked by the split 1.5 times as often | 29% | – | – |
+| + 32 items, three times *slower* than slow words (the original hope) | 25% | 44% | 35% |
+
+*False yes: 0.7% or less. Each figure can be off by 2 to 3 points.*
+
+- **Without a line, nothing reached 33%.** The nearest, 29%, needs 32 independent items. We have 10 to 19.
+- **With a perfect line, even 16 items would do.** With 4 languages on the wrong side they wouldn't. Step 1 found no line at all, so this route is closed for now.
+
+**Corrections from the audit**
+- **Our first rehearsal was unfair to grammar.** It gave 15%, as if grammar added nothing. We had made endings spread between neighbours two to four times faster, as well as change faster. Invented endings then agreed across languages as often as slow words (69% against 68%), while the real ones agree much less.
+- **The auditor's version lets endings change fast but spread rarely.** It fits better, but how rarely they spread is an assumption: step 1A didn't measure it.
+- **Our method also used the line too weakly:** 19% became 23% for today's words.
+- **None of this changes the decision.** Both versions stay below the mark.
+
+**Limits**
+- **These are not ceilings.** Learning from more histories helped, and a reader that looks at each item separately gained 2 to 4 points in a small trial with a true line. We haven't tested how much either would add without a line.
+- **The stop rests on the one-third mark,** which was our choice. At a mark of one fifth, grammar would have gone ahead, with about three in four real splits still missed.
+- *Files:* `studyC/code/rehearse_more.py`, `studyC/results/rehearse_more.csv` (ours); `studyC/code/rehearse_audit_*.py`, `studyC/results/rehearse_more_audit.txt` (the auditor's).
+
+## For all steps
 - **Both directions get the same checks.** "Nothing found" is not evidence for one migration unless the check could have found two.
 - **Everything tried is reported,** including what matches nothing.
 - **The stopping mark of one third** is Claude's suggestion, and Siddhant's to change.

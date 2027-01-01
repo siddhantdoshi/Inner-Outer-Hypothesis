@@ -13,7 +13,7 @@ The first two stand on their own: a similarity is worth recording whatever cause
 | Question | Where it stands |
 |---|---|
 | 1 and 2 | **Answered as far as our word lists allow** ([catalogue](21-outer-similarities.md)). There are a few clear outer similarities. Whether there are more than luck would give is not settled |
-| 3 | **The word maps can't tell: 1.0 to 1** ([result](25-result.md)). An earlier lean towards two no longer stands. Settling it needs evidence from outside today's words |
+| 3 | **The word maps can't tell: 1.0 to 1** ([result](25-result.md)). An earlier lean towards two no longer stands. We then checked grammar, archaeology and genetics: none could make the answer clear, so we stopped there by a rule fixed beforehand ([next steps](26-next-steps.md)) |
 
 ## Approach
 - **No groups are assumed.** Which languages count as "inner" or "outer", if any, is estimated from the data, with uncertainty. Published groupings are compared only at the end.
@@ -38,6 +38,7 @@ The first two stand on their own: a similarity is worth recording whatever cause
 - **It took two attempts.** The first was stopped by a rule fixed in advance, with no odds seen, because the real words looked unlike the invented ones ([method](23-new-method.md)).
 - **An old split and a later burst of new words leave almost the same map,** so words alone could at best show that a line exists. History would have to date it.
 - **Ancient texts help only a little,** because they speak for so few places ([tests](24-ancient-texts.md)).
+- **Better evidence was looked for, and isn't there yet.** Grammar changes faster than hoped. Archaeology and genetics give no usable dividing line, and can't tell one arrival from two ([checks and rehearsal](26-next-steps.md)).
 - **Two earlier leans were withdrawn:** one towards one migration, after an [audit](18-bias-audit.md), and one towards two, after an error was found ([old result](17-centre-and-dates.md)).
 
 ### Along the way
@@ -66,14 +67,14 @@ None of these is proof. They are what the evidence so far supports.
 | [16](16-border-difficulty.md) | How hard each border was to cross: scores from outside the language data, and their test on late loans |
 | [17](17-centre-and-dates.md) | Question 3, earlier result: a lean towards two, now replaced by [25](25-result.md) |
 | [18](18-bias-audit.md) | Audit: how the study was tilted towards one migration, and what was corrected |
-| [19](19-other-evidence.md) | **Proposal: testing the result with genes and archaeology** (not started) |
+| [19](19-other-evidence.md) | Proposal: testing the result with genes and archaeology. First checks are in [26](26-next-steps.md) |
 | [20](20-dynamic-model.pdf) ([LaTeX](20-dynamic-model.tex)) | Older design of a model with time in it, replaced by 23 |
 | [21](21-outer-similarities.md) | **Questions 1 and 2: catalogue of what the outer languages share.** With a [map for every form](studyC/results/outer_lookup.html) |
 | [22](22-word-sets-and-rates.md) | Which meanings teach the borders and which test question 3, and how fast words change |
 | [23](23-new-method.md) | **New method for question 3: how it works, its trial, and the rules for the real run** |
 | [24](24-ancient-texts.md) | Ancient texts: which can speak for which place, and the rules for using them |
 | [25](25-result.md) | **The result for question 3, and what could settle it** |
-| [26](26-next-steps.md) | Next steps: grammar, archaeology and genetics, with the rules |
+| [26](26-next-steps.md) | **Could grammar, archaeology or genetics settle question 3?** Rules, results, and why we stopped |
 | [27](27-paper-draft.md) | **First draft of the paper,** built around the three questions. Not yet reviewed by a specialist |
 | [26](26-better-evidence.md) | What could make a clear answer more likely: kinds of evidence and programs compared on invented histories |
 | [references](references/README.md) | Literature, what each source is for, and how far it was read |
