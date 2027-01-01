@@ -37,7 +37,25 @@ def bank(a,b,cases=False):
     import multiprocessing as mp; t0=time.time(); J=[(s,None) for s in range(a,b)] if not cases else [(s,k) for k in range(len(N.CASES)) for s in range(a+k*1000,a+k*1000+b)]
     with mp.Pool(int(os.environ.get('CORES','6'))) as p: F=[x for x in p.imap_unordered(world,J,chunksize=4) if x is not None]
     y=np.array([f[2] for f in F]); print(a,len(J),'asked,',len(F),'made; by story',[int(((y[:,1]==i)&((y[:,4]>0)==j)).sum()) for i in(0,1) for j in(0,1)],round(time.time()-t0),'s',flush=True); np.savez_compressed(f"data/{'v4s' if cases else 'v4'}_{a}.npz",X=np.stack([f[0] for f in F]),W=np.stack([f[1] for f in F]),y=y,Z=np.stack([f[3] for f in F]))
+def evidence(n):
+    """how often does each story look like the real words overall, per draw? This is what fixing the story first throws away. No map is scored. -> results/slow_evidence.csv"""
+    import multiprocessing as mp; t0=time.time()
+    with mp.Pool(int(os.environ.get('CORES','2'))) as p: F=[x for x in p.map(_odds,range(n),chunksize=4) if x is not None]
+    tr=np.array([f[0] for f in F]); k=np.array([f[1] for f in F]); f=np.array([f[2] for f in F]); two=k%2==1; T=target(); sb=np.array(['between borders' in w for w in Q.WHAT]); rows=[]; B=np.random.default_rng(0)
+    pair=lambda x:(lambda r:(x[~two].mean(),x[two].mean(),x[two].mean()/x[~two].mean(),*np.quantile([x[two][B.integers(two.sum(),size=two.sum())].mean()/x[~two][B.integers((~two).sum(),size=(~two).sum())].mean() for _ in range(1000)],[.025,.975])))(0)
+    rt=lambda m:m.sum()/tr[m].sum(); boot=np.quantile([(lambda a,b:(two.sum()/tr[two][a].sum())/((~two).sum()/tr[~two][b].sum()))(B.integers(two.sum(),size=two.sum()),B.integers((~two).sum(),size=(~two).sum())) for _ in range(1000)],[.025,.975]); rows.append(('border words match, per draw',rt(~two),rt(two),rt(two)/rt(~two),*boot))
+    for m in(1.,1.6):
+        for nm,use in(('ten figures',USE),('without spread between borders',USE&~sb)): rows.append((f'slow words match, given the border words, {nm}, tolerance x{m}',*pair((np.abs(f-T)[:,:,use]<=TOLS[use]*m).all(2).mean(1))))
+    o=pd.DataFrame(rows,columns='what one_migration two_migrations ratio_two_to_one low high'.split()).round(4); o.to_csv('results/slow_evidence.csv',index=False); print(len(F),'conditions',round(time.time()-t0),'s'); print(o.to_string(index=False))
+def _odds(s):
+    R=np.random.default_rng([s,88]); r=N.find(R,s%2,N.TOL*1.6,p_king=.75,p_wave=float(s//2%2))
+    if r is None: return None
+    c,x,E,t,tries=r; o=[]
+    for _ in range(20): d=draw(R); o.append(figs(N.run(R,c,59,d['s'],t,(),d['a'],d['tidy'])[0])[1])
+    return tries,s%4,np.array(o)
 if __name__=='__main__' and sys.argv[1]!='try':
+  if sys.argv[1]=='evidence': evidence(int(sys.argv[2]))
+  else:
     bank(int(sys.argv[2]),int(sys.argv[3]),sys.argv[1]=='stress')
 elif __name__=='__main__':
     import multiprocessing as mp; t0=time.time()

@@ -275,6 +275,15 @@ So "can't tell" was the usual ending, whatever had happened. The second version'
 4. Both questions are taught afresh: the frozen version's ("one or two migrations?", assuming no burst) and the second version's A, B and C. Then they are judged, stress-tested, audited and frozen as before.
 5. All the rules above stay, including rule 3. **The frozen version's own answer stays "no reading".** The new one is reported as a second attempt, not as the first.
 
+**Does matching the overall figures throw away evidence?** Each history's story is fixed first, so if one story matched the real words more easily, that evidence would be lost. Your fork raised this: in the old invented histories, very alike slow words went with one migration. Measured in the corrected ones:
+
+| Chance that a random draw looks like the real words overall | One migration | Two | Two ÷ one (95% range) |
+|---|---|---|---|
+| Border words | 3.3% | 3.5% | 1.08 (1.00–1.17) |
+| Slow words, once the border words match | 13.8% | 13.4% | 0.97 (0.90–1.05) |
+
+So the overall figures favour neither story, and almost nothing is lost. Leaving out "spread between borders", which a line might raise, changes nothing (0.97). This will be reported beside the odds (`studyC/results/slow_evidence.csv`).
+
 ## If a line is found: what history has to rule out
 **Evidence that owes nothing to our word maps has to say what could have made the line.** These rules are fixed before any real line is known.
 
