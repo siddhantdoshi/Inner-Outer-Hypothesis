@@ -284,6 +284,21 @@ So "can't tell" was the usual ending, whatever had happened. The second version'
 - **Endings and late loans** are labelled as outside what was tested.
 - **The freeze covers more:** networks, judging histories, code and word lists all get fingerprints.
 
+**How the reteached networks did,** on 1,200 new histories, 300 of each kind, before any real word was scored ("yes" at 20 to 1):
+
+| What really happened | Frozen kind: two migrations? (assumes no burst) | C. Any line? |
+|---|---|---|
+| Neither | 0.7% | 0.7% |
+| Burst only | 13% | 12% |
+| Split only | 9% | 9% |
+| Both | 19% | 19% |
+
+- **A and B still can't be settled:** neither reached 20 to 1 in any history.
+- **Centres, kingdoms, odd shapes and shared second words** don't fool it: with no line, it passed 20 to 1 in at most 0.7% of each of twelve stress cases.
+- **Lines along the coast are still missed:** 0% found.
+- **The sealed check** stops 1% to 5% of genuine histories, depending on the kind.
+- *Tables:* `studyC/results/attempt2_judge.csv`, `attempt2_calibration.csv`, `attempt2_stress.csv`.
+
 **A faster way to make the histories,** used for the judging set. Instead of playing out every word change, it starts from today's words and traces back only the changes they descend from. Your fork wrote it. It was compared with the old way on 260 settings and 1.5 million words, half of them stress cases: languages shared a word equally often, to within 0.0003 (`history_back.py`, `history_back_check.py`).
 
 ## If a line is found: what history has to rule out

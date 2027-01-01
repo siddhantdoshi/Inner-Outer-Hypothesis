@@ -1,0 +1,25 @@
+case,line,n,frozen kind over 20,frozen kind over 3,C over 20,C over 3
+as before,no,150,0.0,0.013,0.007,0.027
+as before,yes,150,0.2,0.307,0.18,0.387
+kingdoms come and go,no,150,0.0,0.013,0.007,0.053
+kingdoms come and go,yes,150,0.24,0.38,0.233,0.433
+one long kingdom round the middle,no,150,0.0,0.02,0.0,0.02
+one long kingdom round the middle,yes,150,0.227,0.387,0.24,0.427
+"the same, very strong",no,150,0.0,0.033,0.0,0.033
+"the same, very strong",yes,150,0.247,0.42,0.227,0.44
+one long kingdom anywhere,no,150,0.007,0.027,0.007,0.013
+one long kingdom anywhere,yes,150,0.207,0.313,0.193,0.387
+real dated states,no,150,0.0,0.007,0.0,0.007
+real dated states,yes,150,0.2,0.327,0.193,0.333
+"real dated states, strong",no,150,0.007,0.047,0.007,0.053
+"real dated states, strong",yes,150,0.147,0.307,0.18,0.38
+several strong centres at once,no,150,0.0,0.013,0.0,0.02
+several strong centres at once,yes,150,0.16,0.34,0.18,0.36
+grown lines,no,150,0.007,0.04,0.0,0.04
+grown lines,yes,150,0.227,0.407,0.273,0.527
+strips,no,150,0.007,0.013,0.007,0.02
+strips,yes,150,0.107,0.227,0.147,0.32
+a line along the coast,no,150,0.0,0.013,0.0,0.033
+a line along the coast,yes,150,0.0,0.02,0.0,0.04
+second words travel together,no,150,0.0,0.02,0.007,0.033
+second words travel together,yes,150,0.22,0.347,0.233,0.453

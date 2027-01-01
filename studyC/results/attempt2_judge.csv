@@ -1,0 +1,17 @@
+question,histories,n,yes at 20 to 1,yes at 3 to 1,no at 3 to 1,no at 20 to 1
+frozen kind,neither,300,0.0067,0.0233,0.1867,0.0
+frozen kind,burst only,300,0.1267,0.2767,0.0533,0.0
+frozen kind,split only,300,0.09,0.22,0.04,0.0
+frozen kind,both,300,0.1867,0.3467,0.03,0.0
+A old split,neither,300,0.0,0.0,0.2,0.0033
+A old split,burst only,300,0.0,0.0133,0.04,0.0
+A old split,split only,300,0.0,0.02,0.0433,0.0
+A old split,both,300,0.0,0.0433,0.0167,0.0
+B later burst,neither,300,0.0,0.0,0.2667,0.01
+B later burst,burst only,300,0.0,0.0133,0.05,0.0
+B later burst,split only,300,0.0,0.0167,0.0567,0.0
+B later burst,both,300,0.0,0.0367,0.02,0.0
+C any line,neither,300,0.0067,0.0333,0.4267,0.0267
+C any line,burst only,300,0.1233,0.34,0.1233,0.0
+C any line,split only,300,0.09,0.2867,0.1467,0.0
+C any line,both,300,0.19,0.4667,0.04,0.0
