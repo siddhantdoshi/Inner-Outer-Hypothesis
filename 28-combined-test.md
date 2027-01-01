@@ -68,7 +68,7 @@ Each source is allowed to be wrong: a culture may follow the line loosely or not
 - **Our first version was too weak in three ways.** It ignored that ancestry varies more in high castes than in tribal groups. It lost the plain question "is there any jump at all?" And it learnt from fewer histories than earlier readers did. The best version mends the first two and part of the third.
 - **Rule C1 was not fully kept.** Only 21 of 24 cultures went in: horse remains, new burial rites and cart burials were known at too few places.
 - **Rule C6 was not fully kept.** "Twice as strong" was applied to ancestry and dates, not to cultures.
-- **The anchor is looser than we wrote.** If neighbouring groups err together, 3.3 ± 1.3 points becomes roughly ± 1.7. Dravidian groups also live far to the south, so the figure depends on the distance curve. The guesses for dates and cultures have no anchor at all.
+- **The anchor is looser than we wrote.** If neighbouring groups err together, 3.3 ± 1.3 points becomes ± 1.5 (our figure) to ± 1.7 (the auditor's). Dravidian groups also live far to the south, so the figure depends on the distance curve. The guesses for dates and cultures have no anchor at all.
 
 ## What would reopen it
 **A line from outside all three sources,** or ancient DNA from the plains between 2000 and 800 BCE, which could give the line, the date and the movement of people together. We haven't yet tested how many mistakes in the line the combined test could stand.
