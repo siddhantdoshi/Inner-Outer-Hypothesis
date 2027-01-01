@@ -7,11 +7,14 @@
 
 - **What was asked:** do today's words for 59 slow-changing meanings, in 31 languages, show a very old line between two groups of languages? Such a line is what a second migration would leave.
 - **What "1.0 to 1" means:** maps like the real ones come up about equally often with and without an old line, in invented histories where the answer is known.
-- **What it doesn't mean:** it is not evidence for one migration. In the same test, half of the real old lines also gave an answer this low or lower.
+- **What it doesn't mean:** it is not evidence for one migration. This was always the likeliest outcome, whichever story is true: with a real old split and no burst, the method reached 20 to 1 in only 9% of invented histories, and 3 to 1 in 22%.
+- **How usual is an answer this low?** 49% of invented histories with an old split gave one this low or lower, and so did 80% of those with no line. Both figures assume no burst, and were worked out after the run.
 
 **This replaces the earlier "leaning towards two"** in [note 17](17-centre-and-dates.md). That came from a method with a known error, and late Persian and Arabic loans set it off as well.
 
 ## The numbers
+*The method averages several small neural networks, programs that learnt from invented histories what tells the stories apart. The range shows how far the answer moves when a tenth of the words is left out. It is not a confidence interval.*
+
 | Question | Odds for "yes" | Range when words are left out | Reading |
 |---|---|---|---|
 | **One migration or two?** (assuming no later burst of new words) | **1.0 to 1** | 0.9 to 1.2 | **can't tell** |
@@ -19,10 +22,15 @@
 | B. Was there a later burst? | 1.0 to 1 | 0.8 to 1.1 | can't tell |
 | C. Is there a line of any kind? | 0.7 to 1 | 0.4 to 0.8 | can't tell |
 
-**It is steady.**
-- Cleaning the words in four different ways gives 0.96 to 1.06 for the first question.
-- Two fresh sets of networks give 1.04 and 1.05.
-- Leaving out any single language gives 0.7 (without Kashmiri) to 1.7 (without Bengali).
+**No reading changes under any of the checks:**
+
+| Check | One migration or two? | C. Any line? |
+|---|---|---|
+| Cleaning the words in four different ways | 0.96 to 1.06 | 0.54 to 0.73 |
+| Two fresh sets of networks | 1.04 and 1.05 | 0.53 and 0.58 |
+| Leaving out any single language | 0.7 (without Kashmiri) to 1.7 (without Bengali) | 0.35 to 0.87 |
+
+*The first question assumes no later burst of new words.* Note 23 promised a table beside the odds, showing how the chance of a burst weakens a strong reading. It only covers readings above 3 to 1, so it has nothing to weaken here.
 
 *Tables:* `studyC/results/real_run_attempt2.csv`, `real_run_attempt2.json`.
 
@@ -40,19 +48,21 @@
 ## This was the second attempt
 1. **The first run gave no odds.** The real slow words were more alike everywhere than the invented ones, so a rule fixed in advance stopped it.
 2. **The mistake was in the invented histories,** which gave slow words too many brand-new words and too many one-off answers. It was corrected before anyone saw any odds.
-3. **The second attempt is weaker evidence than a clean first run would have been.** Its histories were matched to ten overall figures of the real slow words. To make up for that, a sealed check compared ten other properties. The real words passed.
+3. **The second attempt is weaker evidence than a clean first run would have been.** Its histories were matched to ten overall figures of the real slow words. As a partial safeguard, a sealed check compared ten other properties. The real words passed, which means that at most one of the ten was off. It is not a strict check: when the auditor fed it 400 histories of the old, mistaken kind, it stopped 62% of them.
 
 ## What the result rules out
-**Very little.** This table is for question C, and was worked out after the run. It compares lines of different strength with no line at all:
+**Very little.** This table was worked out after the run. It compares lines of different strength with no line at all. Above 1 means such a line fits our result better than no line does:
 
-| Share of the words that carried the line | How well it fits our result, against no line |
-|---|---|
-| 10–30% | 1.1 times (0.9–1.3) |
-| 30–50% | 0.9 times (0.7–1.1) |
-| 50–70% | 0.7 times (0.5–0.9) |
-| 70–90% | 0.8 times (0.6–1.0) |
+| Share of the words that carried the line | Old split (assuming no burst) | Line of either kind, old split or later burst |
+|---|---|---|
+| 10–30% | 1.1 (0.9–1.4) | 1.1 (0.9–1.3) |
+| 30–50% | 1.3 (1.0–1.5) | 0.9 (0.7–1.1) |
+| 50–70% | 0.9 (0.7–1.2) | 0.7 (0.5–0.9) |
+| 70–90% | 1.1 (0.9–1.4) | 0.8 (0.6–1.0) |
 
-A strong line is a little less likely than before, and a weak one is as likely as ever. *Table:* `studyC/results/what_is_left.csv`.
+- **For a second migration, no strength is ruled out or favoured.**
+- **A strong line of either kind** is a little less likely than before.
+- *Table:* `studyC/results/what_is_left.csv`.
 
 ## Two rough looks, not results
 Both lie outside what was tested, so they carry no weight.
@@ -68,7 +78,7 @@ Both lie outside what was tested, so they carry no weight.
 **No line was found, so no kingdom, empire or trade route was tested against one.** The 177 candidate causes stay on file (`studyC/results/causes.csv`).
 
 ## What could settle it
-1. **A line fixed beforehand from outside the words,** from archaeology, genetics or an earlier scholar's map. Then test that one line, with the ancient texts included. In the auditor's trial, this raised clear and correct answers from 3% to 25%.
+1. **A line fixed beforehand from outside the words,** from archaeology, genetics or an earlier scholar's map. Then test that one line, with the ancient texts included. In an auditor's trial this raised clear and correct answers from 3% to 25%, if the line was exactly right. With 4 of the 31 languages on the wrong side it was 16%, with about 3% clear mistakes.
 2. **Evidence from outside language** for two separate arrivals ([note 19](19-other-evidence.md)).
 3. **More slow-changing words and endings** for all 31 languages.
 

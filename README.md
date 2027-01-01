@@ -64,7 +64,7 @@ None of these is proof. They are what the evidence so far supports.
 | [14](14-test-results.md) | First result of the one-or-two test, before a centre was in the model |
 | [15](15-boundaries-and-reasons.md) | **Shaded map, own boundary and explanation for every form** |
 | [16](16-border-difficulty.md) | How hard each border was to cross: scores from outside the language data, and their test on late loans |
-| [17](17-centre-and-dates.md) | **Question 3 so far: one migration or two** (odds under correction) |
+| [17](17-centre-and-dates.md) | Question 3, earlier result: a lean towards two, now replaced by [25](25-result.md) |
 | [18](18-bias-audit.md) | Audit: how the study was tilted towards one migration, and what was corrected |
 | [19](19-other-evidence.md) | **Proposal: testing the result with genes and archaeology** (not started) |
 | [20](20-dynamic-model.pdf) ([LaTeX](20-dynamic-model.tex)) | Older design of a model with time in it, replaced by 23 |
