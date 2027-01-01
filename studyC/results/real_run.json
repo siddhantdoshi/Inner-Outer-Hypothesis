@@ -1,0 +1,203 @@
+{
+ "rule3": {
+  "main": {
+   "figures": {
+    "neighbours": 0.804696132596685,
+    "not neighbours, under 600 km": 0.808091286307054,
+    "600-900 km": 0.7342752962625342,
+    "900-1200 km": 0.6898111723052714,
+    "over 1200 km": 0.5905486324648002,
+    "spread between meanings": 0.23487191580080208,
+    "spread between languages": 0.07491813073225045,
+    "spread between borders": 0.10391696974068242,
+    "central borders minus edge borders": 0.11031249611309157,
+    "least connected language": 0.4946736194735139,
+    "different words per meaning": 4.711864406779661,
+    "words found in one language only, per meaning": 2.2711864406779663
+   },
+   "outside_frozen": [
+    "neighbours",
+    "not neighbours, under 600 km",
+    "different words per meaning",
+    "words found in one language only, per meaning"
+   ],
+   "outside_second": [
+    "neighbours",
+    "not neighbours, under 600 km",
+    "600-900 km",
+    "different words per meaning",
+    "words found in one language only, per meaning"
+   ]
+  },
+  "either": {
+   "figures": {
+    "neighbours": 0.8047619047619048,
+    "not neighbours, under 600 km": 0.805682216766047,
+    "600-900 km": 0.7317750520712798,
+    "900-1200 km": 0.6872378669862192,
+    "over 1200 km": 0.5872832369942197,
+    "spread between meanings": 0.2353243804174253,
+    "spread between languages": 0.07534419949099722,
+    "spread between borders": 0.10328416822473696,
+    "central borders minus edge borders": 0.10726949372281835,
+    "least connected language": 0.48957111093951533,
+    "different words per meaning": 4.694915254237288,
+    "words found in one language only, per meaning": 2.2542372881355934
+   },
+   "outside_frozen": [
+    "neighbours",
+    "not neighbours, under 600 km",
+    "different words per meaning",
+    "words found in one language only, per meaning"
+   ],
+   "outside_second": [
+    "neighbours",
+    "not neighbours, under 600 km",
+    "600-900 km",
+    "different words per meaning",
+    "words found in one language only, per meaning"
+   ]
+  },
+  "uncleaned": {
+   "figures": {
+    "neighbours": 0.8021828103683493,
+    "not neighbours, under 600 km": 0.8057455540355677,
+    "600-900 km": 0.7341144659756648,
+    "900-1200 km": 0.6916051301982122,
+    "over 1200 km": 0.5937898089171975,
+    "spread between meanings": 0.23128244066647646,
+    "spread between languages": 0.0734886503802379,
+    "spread between borders": 0.10231257695529823,
+    "central borders minus edge borders": 0.10630255220043405,
+    "least connected language": 0.49536969435868117,
+    "different words per meaning": 4.796610169491525,
+    "words found in one language only, per meaning": 2.3389830508474576
+   },
+   "outside_frozen": [
+    "neighbours",
+    "not neighbours, under 600 km",
+    "different words per meaning",
+    "words found in one language only, per meaning"
+   ],
+   "outside_second": [
+    "neighbours",
+    "not neighbours, under 600 km",
+    "600-900 km",
+    "900-1200 km",
+    "different words per meaning",
+    "words found in one language only, per meaning"
+   ]
+  },
+  "raw": {
+   "figures": {
+    "neighbours": 0.8019099590723056,
+    "not neighbours, under 600 km": 0.8057455540355677,
+    "600-900 km": 0.7341144659756648,
+    "900-1200 km": 0.6916051301982122,
+    "over 1200 km": 0.5937898089171975,
+    "spread between meanings": 0.23130613201849096,
+    "spread between languages": 0.0734743183727673,
+    "spread between borders": 0.10208935703535099,
+    "central borders minus edge borders": 0.1057275090721993,
+    "least connected language": 0.49536969435868117,
+    "different words per meaning": 4.813559322033898,
+    "words found in one language only, per meaning": 2.3728813559322033
+   },
+   "outside_frozen": [
+    "neighbours",
+    "not neighbours, under 600 km",
+    "different words per meaning",
+    "words found in one language only, per meaning"
+   ],
+   "outside_second": [
+    "neighbours",
+    "not neighbours, under 600 km",
+    "600-900 km",
+    "900-1200 km",
+    "different words per meaning",
+    "words found in one language only, per meaning"
+   ]
+  }
+ },
+ "verdicts": [
+  {
+   "words": "main",
+   "version": "frozen",
+   "question": "all",
+   "reading": "no odds reported: outside what was tested (rule 3)"
+  },
+  {
+   "words": "main",
+   "version": "second",
+   "question": "all",
+   "reading": "no odds reported: outside what was tested (rule 3)"
+  },
+  {
+   "words": "either",
+   "version": "frozen",
+   "question": "all",
+   "reading": "no odds reported: outside what was tested (rule 3)"
+  },
+  {
+   "words": "either",
+   "version": "second",
+   "question": "all",
+   "reading": "no odds reported: outside what was tested (rule 3)"
+  },
+  {
+   "words": "uncleaned",
+   "version": "frozen",
+   "question": "all",
+   "reading": "no odds reported: outside what was tested (rule 3)"
+  },
+  {
+   "words": "uncleaned",
+   "version": "second",
+   "question": "all",
+   "reading": "no odds reported: outside what was tested (rule 3)"
+  },
+  {
+   "words": "raw",
+   "version": "frozen",
+   "question": "all",
+   "reading": "no odds reported: outside what was tested (rule 3)"
+  },
+  {
+   "words": "raw",
+   "version": "second",
+   "question": "all",
+   "reading": "no odds reported: outside what was tested (rule 3)"
+  }
+ ],
+ "beside": {},
+ "mended": [
+  [
+   "A",
+   "mother",
+   "Chhattisgarhi",
+   "alone: dāī",
+   "alone: dāi"
+  ],
+  [
+   "A",
+   "good",
+   "Haryanvi",
+   "alone: cʰēl māṇas",
+   "alone: cʰēl māṇās"
+  ],
+  [
+   "A",
+   "why",
+   "Kumaoni",
+   "alone: kē lai",
+   "alone: kē lāī"
+  ],
+  [
+   "A",
+   "house",
+   "Braj",
+   "alone: bākʰarī",
+   "alone: bakʰărī"
+  ]
+ ]
+}
