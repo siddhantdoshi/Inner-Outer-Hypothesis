@@ -36,6 +36,28 @@ A final run is reported beside the published result, never instead of it. It wou
 - **G5. Verdict.** Grammar **fails** if R is below 0.6, or if the whole range is below 1. Otherwise it passes to step 3, and step 4 uses the measured speed and the measured share of items that a split marks.
 - **Known weakness:** some of these branches were first recognised partly from grammar. That favours grammar, so a fail is more trustworthy than a pass.
 
+### Result of 1A: a pass, but grammar isn't slow
+**Grammar shows the known branches about as well as slow words do: R = 0.92, range 0.66 to 1.31.** By rule G5 that is a pass. But it is a weak one, and it removes the main reason for choosing grammar.
+
+| Known split | Kind of item | Agree inside a branch | Agree across | Gap |
+|---|---|---|---|---|
+| Dravidian: north against the rest | endings | 37% | 33% | 4 |
+| | slow words | 64% | 47% | 17 |
+| Dravidian: Telugu group against Tamil group | endings | 52% | 40% | 12 |
+| | slow words | 71% | 61% | 11 |
+| Iranian: west against east | endings | 47% | 38% | 9 |
+| | slow words | 82% | 71% | 11 |
+| Munda: north against south | endings | 43% | 22% | 22 |
+| | slow words | 72% | 57% | 15 |
+
+*Gap is in percentage points: the bigger, the more clearly that kind of item shows the split.*
+
+- **Endings change about two to four times *faster* than slow words,** judging by how often languages of one branch still agree. The simulations that promised a large gain had assumed they change three times *slower*.
+- **So a grammar item is worth about as much as one more slow word,** not several. We can add about 30.
+- **It depends on the family.** Without Munda, R falls to 0.63. Without the northern Dravidian split it rises to 1.13. If two doubtful Munda plural markers are one and the same, it is 0.72.
+- **The blind sorters agreed** on 91% to 99% of pairs. Each felt surer about words (80% to 90%) than about endings (65% to 75%).
+- *Tables:* `studyC/results/grammar_keeps.csv`. *Check on planted answers:* `studyC/code/grammar_keeps_check.py`.
+
 ## Step 1B. What does archaeology show?
 **Two uses:** as evidence in its own right, and as the source of a line that owes nothing to our words.
 

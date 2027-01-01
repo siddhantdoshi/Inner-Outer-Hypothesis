@@ -1,0 +1,22 @@
+ratio,all grammar,slow words,0.918,0.661,1.309
+ratio,all grammar,all words,0.642,0.477,0.83
+ratio,endings only,slow words,0.86,0.571,1.282
+ratio,endings only,all words,0.601,0.412,0.824
+ratio,small words only,slow words,1.052,0.672,1.56
+ratio,small words only,all words,0.735,0.485,1.003
+split,Dravidian: north against the rest,ending,24,0.373,0.33
+split,Dravidian: north against the rest,small word,10,0.48,0.318
+split,Dravidian: north against the rest,slow word,33,0.644,0.472
+split,Dravidian: north against the rest,other word,38,0.363,0.109
+split,Dravidian: Telugu group against Tamil group,ending,24,0.524,0.404
+split,Dravidian: Telugu group against Tamil group,small word,11,0.515,0.432
+split,Dravidian: Telugu group against Tamil group,slow word,34,0.714,0.606
+split,Dravidian: Telugu group against Tamil group,other word,46,0.482,0.291
+split,Iranian: west against east,ending,24,0.466,0.379
+split,Iranian: west against east,small word,11,0.454,0.456
+split,Iranian: west against east,slow word,34,0.82,0.709
+split,Iranian: west against east,other word,50,0.603,0.488
+split,Munda: north against south,ending,24,0.434,0.216
+split,Munda: north against south,small word,11,0.352,0.023
+split,Munda: north against south,slow word,34,0.723,0.57
+split,Munda: north against south,other word,43,0.6,0.195
