@@ -1,0 +1,35 @@
+sources,guess,look_alikes,tells_apart,clear_yes_when_true,false_yes,clear_no_when_true,false_no,groups
+words + cultures,fair,1.0,0.7402,0.1147,0.0,0.0,0.0,930
+words + ancestry,fair,1.0,0.8048,0.1353,0.0007,0.001,0.0,930
+all three,fair,1.0,0.8049,0.1333,0.0007,0.0013,0.0,930
+"cultures + ancestry, no words",fair,1.0,0.6267,0.0,0.0,0.0,0.0,930
+"all three, told which guess is true",fair,1.0,0.8139,0.147,0.0007,0.0023,0.0003,930
+"CEILING: all three, told the exact line and the guess",fair,1.0,0.9142,0.4647,0.0037,0.093,0.0043,930
+"words alone, told the exact line",fair,1.0,0.8177,0.2433,0.0017,0.0033,0.0,930
+"all three, with another history's cultures and ancestry",fair,1.0,0.6988,0.102,0.0007,0.001,0.0,930
+"all three, swapped only between histories with the same answer",fair,1.0,0.7981,0.1107,0.0003,0.0017,0.0,930
+words + cultures,fair,2.0,0.7393,0.114,0.0003,0.0,0.0,930
+words + ancestry,fair,2.0,0.741,0.1337,0.0013,0.0,0.0,930
+all three,fair,2.0,0.7399,0.1363,0.002,0.0,0.0,930
+"cultures + ancestry, no words",fair,2.0,0.5637,0.0,0.0,0.0,0.0,930
+"all three, told which guess is true",fair,2.0,0.7152,0.2673,0.066,0.0,0.0003,930
+"CEILING: all three, told the exact line and the guess",fair,2.0,0.8577,0.5037,0.0537,0.0513,0.002,930
+"all three, with another history's cultures and ancestry",fair,2.0,0.7063,0.1233,0.0023,0.0,0.0,930
+"all three, swapped only between histories with the same answer",fair,2.0,0.7327,0.1283,0.0023,0.0,0.0,930
+words + cultures,hopeful,1.0,0.7413,0.1183,0.0,0.0,0.0,930
+words + ancestry,hopeful,1.0,0.9345,0.2133,0.0007,0.001,0.0,930
+all three,hopeful,1.0,0.9394,0.2217,0.0007,0.0013,0.0,930
+"cultures + ancestry, no words",hopeful,1.0,0.8587,0.0,0.0,0.0,0.0,930
+"all three, told which guess is true",hopeful,1.0,0.9757,0.587,0.0047,0.656,0.008,930
+"CEILING: all three, told the exact line and the guess",hopeful,1.0,0.9986,0.9267,0.0023,0.9447,0.0053,930
+"words alone, told the exact line",hopeful,1.0,0.8177,0.2433,0.0017,0.0033,0.0,930
+"all three, with another history's cultures and ancestry",hopeful,1.0,0.676,0.1177,0.0027,0.001,0.0,930
+"all three, swapped only between histories with the same answer",hopeful,1.0,0.9322,0.1427,0.0003,0.0017,0.0,930
+words + cultures,hopeful,2.0,0.7419,0.1197,0.0003,0.0,0.0,930
+words + ancestry,hopeful,2.0,0.7911,0.1647,0.0013,0.0,0.0,930
+all three,hopeful,2.0,0.7966,0.1747,0.002,0.0,0.0,930
+"cultures + ancestry, no words",hopeful,2.0,0.6319,0.0,0.0,0.0,0.0,930
+"all three, told which guess is true",hopeful,2.0,0.7901,0.7173,0.285,0.1317,0.002,930
+"CEILING: all three, told the exact line and the guess",hopeful,2.0,0.9778,0.863,0.0417,0.746,0.0127,930
+"all three, with another history's cultures and ancestry",hopeful,2.0,0.7018,0.131,0.003,0.0,0.0,930
+"all three, swapped only between histories with the same answer",hopeful,2.0,0.7814,0.1293,0.0023,0.0,0.0,930

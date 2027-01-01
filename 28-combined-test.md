@@ -1,6 +1,6 @@
 # Can language, archaeology and genetics answer together what none can alone?
 
-*1 January 2027. The rules below were written and published before the combined test was built or rehearsed.*
+*1 January 2027. The rules (C1 to C8) were written and published before the combined test was built or rehearsed. The result was added afterwards.*
 
 ## In short
 **The idea (Siddhant's):** each source is too weak alone, but together they may say more. Our [earlier plan](26-next-steps.md) judged each source by itself and dropped those that failed. That threw away the most useful question: *do all three point to the same line?*
@@ -10,7 +10,11 @@
 - **Archaeology** can tie a boundary to 2000–800 BCE.
 - **Genetics** can show that people moved, not only customs or words.
 
-**How we find out if it works:** we invent histories in which we know the answer, give each one words, cultures and ancestry, and count how often the combined test gets it right. Real data is compared only if this rehearsal passes.
+**How we tested the idea:** we invented histories in which we know the answer, gave each one words, cultures and ancestry, and counted how often the combined test got it right.
+
+**The result: it isn't enough, so by rule C6 we stopped.** Under the fair guess, at most about **16%** of real old splits got a clear, correct answer. The mark was 33%. No real words, cultures or ancestry were compared, and the published answer stays ["can't tell", 1.0 to 1](25-result.md).
+
+**What we learnt: the missing piece is the line.** If the exact line were known beforehand from some other source, the same three together would pass, with **42% to 44%**. Without it, too many lines fit the words.
 
 ## How the test works
 1. Take thousands of possible lines, of all shapes, and "no line".
@@ -39,3 +43,34 @@ Each source is allowed to be wrong: a culture may follow the line loosely or not
 - **C6. The mark is unchanged.** In the *fair* guess, at least a third of real old splits must get a clear, correct answer (20 to 1). False alarms must stay under 1% under every guess, and also when look-alikes are twice as common and twice as strong.
 - **C7. A check against fooling ourselves.** If each history is given another history's cultures and ancestry, the gain must vanish.
 - **C8. Then an independent audit.** If the rehearsal passes, the test is frozen before real data is compared, and it runs once. If it fails, we stop, and the published "can't tell" stands.
+
+## The result
+**Clear yes** means odds of at least 20 to 1 for a split that is really there. Each figure comes from 1,200 invented histories, half of them with a split. "Ours" is the test as first built; "best" is the auditor's improved version.
+
+| | Poor guess | Fair guess | Hopeful guess |
+|---|---|---|---|
+| Words alone (ours) | 12% | 12% | 12% |
+| All three (ours) | 11% | 12% | 14% |
+| **All three (best)** | 11% | **15–16%** | 29% |
+| Best, and told which guess is true | – | 15–16% | 42–49% |
+| Best, and also told the exact line | – | 42–44% | 88–90% |
+
+*False yes: 0.8% or less. Figures can be off by about 1.5 points. The auditor's are recalibrated for each guess, which flatters them slightly.*
+
+- **The sources do help each other.** Under the fair guess the best version ranks a split history above an unsplit one 79% of the time, against 74% for words alone. That is a real gain, but too small to give many clear answers.
+- **Rule C7 holds.** With another history's cultures and ancestry, our test falls back to 11%.
+- **Look-alikes cost a lot, but don't decide it.** With none at all, the fair guess would reach 27%.
+- **More present-day DNA wouldn't be enough.** With 930 evenly spread groups instead of 72, our version rises only from 12% to 13%. We haven't audited this last figure.
+- **What would reach the mark under the fair guess:** ancestry that always jumps by about 6 points. That is nearly twice what the known border with Dravidian speakers leaves.
+
+## Corrections and departures
+- **Our first "ceiling" was wrong.** We said that even the exact line would give only 33%. The auditor got 42% to 44%. With look-alikes doubled it is 28% to 34%.
+- **Our first version was too weak in three ways.** It ignored that ancestry varies more in high castes than in tribal groups. It lost the plain question "is there any jump at all?" And it learnt from fewer histories than earlier readers did. The best version mends the first two and part of the third.
+- **Rule C1 was not fully kept.** Only 21 of 24 cultures went in: horse remains, new burial rites and cart burials were known at too few places.
+- **Rule C6 was not fully kept.** "Twice as strong" was applied to ancestry and dates, not to cultures.
+- **The anchor is looser than we wrote.** If neighbouring groups err together, 3.3 ± 1.3 points becomes roughly ± 1.7. Dravidian groups also live far to the south, so the figure depends on the distance curve. The guesses for dates and cultures have no anchor at all.
+
+## What would reopen it
+**A line from outside all three sources,** or ancient DNA from the plains between 2000 and 800 BCE, which could give the line, the date and the movement of people together. We haven't yet tested how many mistakes in the line the combined test could stand.
+
+*Files, in `studyC/`:* `code/combine_make.py`, `combine_data.py`, `combine_test.py`, `combine_more_data.py`, `genes_anchor.py`, and the auditor's `code/combine_audit/`; `results/combined_rehearsal.csv`, `combined_more_data_*.csv`, `combined_audit.txt`.

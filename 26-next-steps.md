@@ -13,6 +13,8 @@
 | **4** | Rehearsed on invented histories | **At most 24% of real old splits got a clear, correct answer with grammar as we measured it. The mark was 33%** |
 | **5** | Final run | **Not done. No real word was scored** |
 
+**Judging each source alone was itself a weakness.** The three are combined in [note 28](28-combined-test.md), which also fell short.
+
 **What would reopen it:** a nearly error-free line that owes nothing to our words, or ancient DNA from the plains between 2000 and 800 BCE.
 
 **Why we looked for new kinds of evidence:** more words of the same kind would hardly help. In simulations, going from 152 to 632 raised clear answers only from 17% to 24%.
