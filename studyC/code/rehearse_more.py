@@ -34,8 +34,11 @@ def judge():
     import history_worlds as H,history_frozen as F,torch; from torch import nn; from sklearn.linear_model import LogisticRegression as LR; t0=time.time(); D=[np.load(f) for f in sorted(glob.glob('data/v5_*.npz'))]; X,y,Z=(np.concatenate([d[k] for d in D]) for k in 'XyZ'); Z=Z.astype(bool); strict=y[:,0]>=7_500_000; tr,te=np.flatnonzero(~strict),np.flatnonzero(strict); two=y[:,1]==1; I,J=iu; d=Q.D2[iu]/1000; print(len(tr),'to learn from,',len(te),'to judge, of them with a split',two[te].sum(),flush=True)
     B=np.c_[np.ones(465),d,d**2,np.exp(-d/.3)]; P=np.eye(465)-B@np.linalg.pinv(B); S=(H.Z[:,I]==H.Z[:,J]).astype(float); k=(S.sum(1)>2)&((1-S).sum(1)>2); S=S[k]; w=S/S.sum(1,keepdims=True)-(1-S)/(1-S).sum(1,keepdims=True); part={n:X[:,465*i:465*i+465] for i,n in enumerate(('borders','slow',*KINDS))}; con=lambda A:((A@P)@w.T).astype(np.float32); f={n:np.c_[a,con(a)*3] for n,a in part.items()}
     frozen=F.score(torch.load('data/a2_main.pt',weights_only=False)['frozen'],X[:,:930])[:,None].astype(np.float32); base=[frozen,f['borders'],f['slow']] # the published method's own answer is given to every version, so that all start from what 40,000 histories taught it
-    def given(L):
-        s=(L[:,I]==L[:,J]).astype(float); a,b=s/np.maximum(s.sum(1,keepdims=True),1),(1-s)/np.maximum((1-s).sum(1,keepdims=True),1); return lambda ks:np.concatenate([(((part[n]@P)*(a-b)).sum(1))[:,None]*10 for n in ks]+[L.sum(1)[:,None]/31.],1).astype(np.float32)
+    def given(L,hide=0):
+        kn=np.ones(L.shape,bool); r=np.random.default_rng(8)
+        if hide:
+            for i in range(len(L)): kn[i,r.permutation(V)[:hide]]=False # places whose side nobody knows
+        s=(L[:,I]==L[:,J]).astype(float); u=(kn[:,I]&kn[:,J]).astype(float); a,b=s*u/np.maximum((s*u).sum(1,keepdims=True),1),(1-s)*u/np.maximum(((1-s)*u).sum(1,keepdims=True),1); return lambda ks:np.concatenate([(((part[n]@P)*(a-b)).sum(1))[:,None]*10 for n in ks]+[(L&kn).sum(1)[:,None]/31.],1).astype(np.float32)
     def fit(Xs,n=5,ep=12):
         A=np.concatenate(Xs,1); mu,sd=A[tr].mean(0),A[tr].std(0)+1e-6; T=torch.tensor(((A-mu)/sd).astype(np.float32)).to('mps'); Y=torch.tensor(two.astype(np.float32)).to('mps'); o=[]
         for s in range(n):
@@ -56,8 +59,8 @@ def judge():
         r=pd.Series(s).rank().values; n=t.sum(); L=np.log(20); rows.append(dict(words=nm,line=line,tells_apart=(r[t].sum()-n*(n+1)/2)/n/(~t).sum(),clear_yes_when_true=(c[t]>L).mean(),clear_no_when_true=(c[~t]<-L).mean(),false_yes=(c[~t]>L).mean(),false_no=(c[t]<-L).mean(),found_if_1_percent_false=(s[t]>np.quantile(s[~t],.99)).mean())); print({k:v if isinstance(v,str) else round(float(v),3) for k,v in rows[-1].items()},round(time.time()-t0),'s',flush=True)
     tell('the published method as it is','none',frozen[te,0]); L=lines(y,Z,5,[tr,te]); W={'today':[],**{f'today + 32 grammar, {k}':[f[k]] for k in KINDS}}
     tell('only the shape of the proposed line (must be near 0.5)','true',fit([L.astype(np.float32)],2))
-    for ln,kk in(('none',None),('0 of 31 wrong',0),('4 of 31 wrong',4),('8 of 31 wrong',8)):
-        g=given(smudge(L,kk,6)) if kk is not None else None
+    for ln,kk in(('none',None),('0 of 31 wrong',0),('4 of 31 wrong',4),('11 of 31 unknown, 2 wrong',2)):
+        g=given(smudge(L,kk,6),11 if 'unknown' in ln else 0) if kk is not None else None
         for nm,e in W.items(): ks=('borders','slow',*([nm.split(', ')[1]] if e else [])); tell(nm,ln,fit([*base,*e,*([g(ks)] if g else [])]))
     pd.DataFrame(rows).round(4).to_csv('results/rehearse_more.csv',index=False)
 if __name__=='__main__' and MODE=='judge': judge()

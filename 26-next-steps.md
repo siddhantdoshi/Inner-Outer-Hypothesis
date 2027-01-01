@@ -37,7 +37,7 @@ A final run is reported beside the published result, never instead of it. It wou
 - **Known weakness:** some of these branches were first recognised partly from grammar. That favours grammar, so a fail is more trustworthy than a pass.
 
 ### Result of 1A: a pass, but grammar isn't slow
-**Grammar shows the known branches about as well as slow words do: R = 0.92, range 0.66 to 1.31.** By rule G5 that is a pass. But it is a weak one, and it removes the main reason for choosing grammar.
+**By rule G5 grammar passes, but weakly: R = 0.92.** R compares how clearly grammar and slow words show a known split: 1 means equally well, and 0.5 half as well. The range is 0.66 to 1.31 if items are treated as separate. It is **0.55 to 1.43** if whole verb and noun tables are (the auditor's fairer count, because endings in one table change together). **So we can't tell whether grammar is better or worse than slow words.**
 
 | Known split | Kind of item | Agree inside a branch | Agree across | Gap |
 |---|---|---|---|---|
@@ -52,9 +52,9 @@ A final run is reported beside the published result, never instead of it. It wou
 
 *Gap is in percentage points: the bigger, the more clearly that kind of item shows the split.*
 
-- **Endings change about two to four times *faster* than slow words,** judging by how often languages of one branch still agree. The simulations that promised a large gain had assumed they change three times *slower*.
-- **So a grammar item is worth about as much as one more slow word,** not several. We can add about 30.
-- **It depends on the family.** Without Munda, R falls to 0.63. Without the northern Dravidian split it rises to 1.13. If two doubtful Munda plural markers are one and the same, it is 0.72.
+- **Endings change roughly 1.5 to 4 times *faster* than slow words,** judging by how often languages of one branch still agree. The simulations that promised a large gain had assumed they change three times *slower*.
+- **So a grammar item is probably worth about one more slow word,** not several. The 35 slots come from about 19 separate tables and words, so they count as 10 to 19 independent items.
+- **It depends on the family and on one doubtful call.** Without Munda, R falls to 0.63. Without the northern Dravidian split it rises to 1.13. If two Munda plural markers (*-ko, -ki*) are one and the same, it is 0.72, with a range of 0.47 to 1.15.
 - **The blind sorters agreed** on 91% to 99% of pairs. Each felt surer about words (80% to 90%) than about endings (65% to 75%).
 - *Tables:* `studyC/results/grammar_keeps.csv`. *Check on planted answers:* `studyC/code/grammar_keeps_check.py`.
 
@@ -68,9 +68,11 @@ A final run is reported beside the published result, never instead of it. It wou
 - **A5. As evidence in its own right,** each finding is marked as favouring one arrival, two, or neither, with its strength and the best counter-argument. No odds are made up for it.
 
 ### Result of 1B: no line, and no verdict on one or two
-**No culture gives a usable line.** Rule A3 asks for agreement on 27 of the 31 places. The best, Painted Grey Ware, reaches 20, counting stray finds as present. The rest of the country has been dug too little to say where a culture was *absent*.
+**No culture gives a usable line.** Each fails rule A3(b): nothing but pottery, weak finds or the Vedic texts ties it to newcomers. Coverage is thin as well. Painted Grey Ware, the best, could place only 20 of the 31 languages on a side.
 
-| Culture | Places where both researchers agree (of 31) | Present | Absent |
+*Corrected after the audit:* this note first said the cultures fail rule A3(c), agreement on 27 places. As the rule was written, shared answers of "unexplored" count as agreement, and then Painted Grey Ware just passes with 27. So do Ochre-Coloured Pottery (29) and Malwa (28). The reason to reject them is (b).
+
+| Culture | Places both researchers put on the same side (of 31) | Present | Absent |
 |---|---|---|---|
 | Painted Grey Ware | 20 | 13 | 7 |
 | Neolithic-chalcolithic of Bihar, Bengal and Odisha | 19 | 9 | 10 |
@@ -83,9 +85,9 @@ A final run is reported beside the published result, never instead of it. It wou
 
 | Story | Strength | Why |
 |---|---|---|
-| **People arrived** | strong, in the far north-west | Ancient DNA from Swat dates the mixing to about 1900–1500 BCE |
+| **People arrived** | strong, but from DNA, not from digging | Ancient DNA from Swat dates the mixing to about 1900–1500 BCE. Present-day DNA shows that it spread into the plains. This is the same evidence as in step 1C, so it counts once |
 | **They came once** | not shown | An average date of mixing can't separate one wave from several |
-| **They came twice** | weak to moderate | Parpola's case rests on the cart burials at Sinauli: one cemetery, no horse bones, loose dates |
+| **They came twice** | weak to moderate | Parpola's case rests on the cart burials at Sinauli (one cemetery, no horse bones, loose dates), copper swords like one from Bactria, and a bull-cart from Daimabad |
 | **Nobody new** | fits most digs in the plains, but refuted in the north-west | The DNA shows that people can arrive and leave little trace in pots |
 
 - **Two well-known two-wave arguments don't count as independent evidence.** Allchin's starts from Grierson's and Hoernle's theories of the languages, and Parpola's is tied to the Vedic texts.
@@ -108,15 +110,19 @@ A final run is reported beside the published result, never instead of it. It wou
 |---|---|---|
 | Most groups fit a mixture with one steppe source | one | Two arrivals of similar people would fit as well |
 | Later steppe peoples are ruled out as main sources | one | That doesn't rule out two arrivals between 2000 and 800 BCE |
-| A single pulse of mixing is rejected in 8 of 11 groups | two or more | The test can't separate two pulses from gradual mixing, and covers more than steppe ancestry |
+| A single pulse of mixing is rejected in 8 of 11 groups | two or more | The authors call the test only suggestive: it can't separate two pulses from gradual mixing, and covers more than steppe ancestry |
 | At least three R1a founder lines | two or more | They probably came from one pool of people, and could have come together |
 | No ancient genomes from the plains, 2000–800 BCE | – | These are what could decide it |
 
-**Is there a jump in steppe ancestry?** We tested 73 Indo-Aryan-speaking groups from one study, compared within the same broad social class.
+**Is there a jump in steppe ancestry?** We tested 73 groups from one study (72 speak Indo-Aryan languages, and the Pathan speak an Iranian one), compared within the same broad social class.
 
 - **By the letter of rule N4, yes.** Groups within about 450 km of Himachal have 8 points *less* steppe ancestry than a smooth fall from the north-west predicts. Only 1.2% of shuffled maps did as well.
-- **We don't trust it.** It rests on two groups from Pakistan, the Kalash and the Pathan. Without them, chance does as well at least 10% of the time, whichever smooth curve is used. With them it passes under four simple curves and fails under the two most flexible ones (15% and 81%).
-- **So no line is taken from it.** This is a judgement made after seeing the result, and the independent auditor was asked to rule on it.
+- **So it passed the rule, but it isn't usable.** The auditor agreed, and gave better reasons than ours:
+  - *It depends on who is counted.* Without the mixed class "other" (religious, travelling and unplaced groups), chance does as well 22% of the time. With high and middle castes only, 14%.
+  - *The line won't stay put.* When groups are redrawn at random, more than a quarter of them change sides in 37% of the redraws.
+  - *A smooth curved surface predicts groups left out of the fit about as well* as a jump does.
+  - *It leans on the Kalash and the Pathan.* Without both, chance does as well 4% to 96% of the time, depending on the smooth curve. Without only one of them it still passes.
+- **This was decided after seeing the result,** which the rules should have prevented. The rules allowed a line that passed but didn't require its use.
 - **The opposite can't be claimed either.** The test finds a real jump of 5 points less than half the time, so it doesn't show a smooth slope.
 - **Caste and region are tangled:** 9 of Gujarat's 13 groups are tribal, and Uttar Pradesh has none. Bengal, Odisha and Assam have no figures in the main table.
 - *Files:* `studyC/results/genetics_report.md`, `genetics_jump.csv`, `genetics_jump_checks.csv`. The tables copied from the papers stay local; the report lists their sources.
