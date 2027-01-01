@@ -1,0 +1,869 @@
+culture,place,status,source
+Late Harappan (all),Hyderabad,E,Jhukar sites Amri and Chanhu-daro ring the place at c. 85-95 km; Mughal 1990 puts Jhukar sites from Jhukar to south of Amri [read]
+Late Harappan (all),Bhuj,P,"Desalpur, Kutch; 231 Late Harappan sites in Kutch and Saurashtra in Mughal 1990 [read]; Desalpur attribution [general]"
+Late Harappan (all),Ahmedabad,P,Lothal B; Mughal 1990 [read]
+Late Harappan (all),Pune,A,Outside the known range; nearest listed site Daimabad c. 140 km [inference]
+Late Harappan (all),Panaji,U,Little explored for this period; nearest listed site Daimabad c. 460 km [inference]
+Late Harappan (all),Cuttack,A,Outside the known range; nearest listed site Daimabad c. 1170 km [inference]
+Late Harappan (all),Krishnanagar,A,Outside the known range; nearest listed site Alamgirpur c. 1260 km [inference]
+Late Harappan (all),Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Alamgirpur c. 1700 km [inference]"
+Late Harappan (all),Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Alamgirpur c. 890 km [inference]"
+Late Harappan (all),Gaya,A,Outside the known range; nearest listed site Alamgirpur c. 880 km [inference]
+Late Harappan (all),Arrah,A,Outside the known range; nearest listed site Alamgirpur c. 750 km [inference]
+Late Harappan (all),Lucknow,A,Outside the known range; nearest listed site Alamgirpur c. 420 km [inference]
+Late Harappan (all),Rewa,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Alamgirpur c. 630 km [inference]"
+Late Harappan (all),Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daimabad c. 750 km [inference]"
+Late Harappan (all),Jhansi,U,Little explored for this period; nearest listed site Alamgirpur c. 410 km [inference]
+Late Harappan (all),Mathura,E,Edge of Late Harappan/OCP spread in the western doab [general]
+Late Harappan (all),Kannauj,E,"Only through OCP, if OCP is counted as Late Harappan (disputed) [general]"
+Late Harappan (all),Rohtak,P,Mitathal IIB; 297 Late Harappan sites in Haryana in Mughal 1990 [read]
+Late Harappan (all),Meerut,P,"Alamgirpur, Sinauli cemetery; 130 sites in Uttar Pradesh in Mughal 1990 [read]"
+Late Harappan (all),Amritsar,U,132 sites in Indian Punjab (Mughal 1990 [read]) but none confirmed for this district
+Late Harappan (all),Sargodha,U,Cemetery H sites known at Harappa and Cholistan only; no survey of this doab found [summary]
+Late Harappan (all),Jammu,P,"Manda, Akhnur: Late Harappan red ware in the upper Harappan level [summary]"
+Late Harappan (all),Srinagar,A,Outside the known range; nearest listed site Manda c. 130 km [inference]
+Late Harappan (all),Pauri,E,"Bahadrabad and Haridwar foothills c. 75 km, outside the hills [general]"
+Late Harappan (all),Almora,U,Little explored for this period; nearest listed site Alamgirpur c. 220 km [inference]
+Late Harappan (all),Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Alamgirpur c. 710 km [inference]"
+Late Harappan (all),Jodhpur,U,Little explored for this period; nearest listed site Mitathal c. 420 km [inference]
+Late Harappan (all),Jaipur,U,No certain site found; Ganeshwar-Jodhpura is its contemporary here [general]
+Late Harappan (all),Ujjain,A,Outside the known range; nearest listed site Lothal c. 370 km [inference]
+Late Harappan (all),Khargone,A,Outside the known range; nearest listed site Daimabad c. 270 km [inference]
+Late Harappan (all),Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Alamgirpur c. 1000 km [inference]"
+Cemetery H,Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Harappa c. 730 km [inference]"
+Cemetery H,Bhuj,A,Outside the known range; nearest listed site Harappa c. 880 km [inference]
+Cemetery H,Ahmedabad,A,Outside the known range; nearest listed site Harappa c. 850 km [inference]
+Cemetery H,Pune,A,Outside the known range; nearest listed site Harappa c. 1350 km [inference]
+Cemetery H,Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Harappa c. 1690 km [inference]"
+Cemetery H,Cuttack,A,Outside the known range; nearest listed site Sanghol c. 1490 km [inference]
+Cemetery H,Krishnanagar,A,Outside the known range; nearest listed site Sanghol c. 1450 km [inference]
+Cemetery H,Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Sanghol c. 1820 km [inference]"
+Cemetery H,Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Sanghol c. 1060 km [inference]"
+Cemetery H,Gaya,A,Outside the known range; nearest listed site Sanghol c. 1080 km [inference]
+Cemetery H,Arrah,A,Outside the known range; nearest listed site Sanghol c. 940 km [inference]
+Cemetery H,Lucknow,A,Outside the known range; nearest listed site Sanghol c. 620 km [inference]
+Cemetery H,Rewa,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Sanghol c. 850 km [inference]"
+Cemetery H,Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Sanghol c. 1180 km [inference]"
+Cemetery H,Jhansi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Sanghol c. 630 km [inference]"
+Cemetery H,Mathura,A,Outside the known range; nearest listed site Sanghol c. 390 km [inference]
+Cemetery H,Kannauj,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Sanghol c. 540 km [inference]"
+Cemetery H,Rohtak,E,Late Harappan here is mostly not true Cemetery H (Mughal 1990 [read])
+Cemetery H,Meerut,E,Some motifs and shapes only; Mughal 1990 separates the eastern sites [read]
+Cemetery H,Amritsar,U,No site confirmed; lies between Harappa and Sanghol (Mughal 1990 [read])
+Cemetery H,Sargodha,U,No site confirmed; Harappa c. 160 km; survey thin [summary]
+Cemetery H,Jammu,E,"Late Harappan ware at Manda, not clearly Cemetery H [summary]"
+Cemetery H,Srinagar,A,Outside the known range; nearest listed site Sanghol c. 400 km [inference]
+Cemetery H,Pauri,U,Little explored for this period; nearest listed site Sanghol c. 240 km [inference]
+Cemetery H,Almora,U,Little explored for this period; nearest listed site Sanghol c. 340 km [inference]
+Cemetery H,Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Sanghol c. 850 km [inference]"
+Cemetery H,Jodhpur,U,Nearest Cemetery H cluster is Cholistan; no survey found [summary]
+Cemetery H,Jaipur,A,Outside the known range; nearest listed site Sanghol c. 430 km [inference]
+Cemetery H,Ujjain,A,Outside the known range; nearest listed site Sanghol c. 850 km [inference]
+Cemetery H,Khargone,A,Outside the known range; nearest listed site Sanghol c. 960 km [inference]
+Cemetery H,Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Sanghol c. 1210 km [inference]"
+Jhukar,Hyderabad,E,"Amri and Chanhu-daro c. 85-95 km; Jhukar ware south to beyond Amri, Mughal 1990 [read]"
+Jhukar,Bhuj,E,"Jhukar-style pottery at Dholavira VI (c. 90 km), post-Harappan module [summary]"
+Jhukar,Ahmedabad,E,"Jhukar-style pottery in Lothal A, Mughal 1990 [read]"
+Jhukar,Pune,A,Outside the known range; nearest listed site Chanhu-daro c. 1020 km [inference]
+Jhukar,Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chanhu-daro c. 1320 km [inference]"
+Jhukar,Cuttack,A,Outside the known range; nearest listed site Chanhu-daro c. 1900 km [inference]
+Jhukar,Krishnanagar,A,Outside the known range; nearest listed site Chanhu-daro c. 2060 km [inference]
+Jhukar,Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jhukar c. 2600 km [inference]"
+Jhukar,Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jhukar c. 1750 km [inference]"
+Jhukar,Gaya,A,Outside the known range; nearest listed site Chanhu-daro c. 1680 km [inference]
+Jhukar,Arrah,A,Outside the known range; nearest listed site Chanhu-daro c. 1580 km [inference]
+Jhukar,Lucknow,A,Outside the known range; nearest listed site Jhukar c. 1250 km [inference]
+Jhukar,Rewa,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chanhu-daro c. 1320 km [inference]"
+Jhukar,Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chanhu-daro c. 1460 km [inference]"
+Jhukar,Jhansi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chanhu-daro c. 1030 km [inference]"
+Jhukar,Mathura,A,Outside the known range; nearest listed site Jhukar c. 920 km [inference]
+Jhukar,Kannauj,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jhukar c. 1150 km [inference]"
+Jhukar,Rohtak,A,Outside the known range; nearest listed site Jhukar c. 820 km [inference]
+Jhukar,Meerut,A,Outside the known range; nearest listed site Jhukar c. 930 km [inference]
+Jhukar,Amritsar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jhukar c. 780 km [inference]"
+Jhukar,Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jhukar c. 650 km [inference]"
+Jhukar,Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jhukar c. 850 km [inference]"
+Jhukar,Srinagar,A,Outside the known range; nearest listed site Jhukar c. 950 km [inference]
+Jhukar,Pauri,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jhukar c. 1060 km [inference]"
+Jhukar,Almora,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jhukar c. 1130 km [inference]"
+Jhukar,Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jhukar c. 1610 km [inference]"
+Jhukar,Jodhpur,U,Little explored for this period; nearest listed site Chanhu-daro c. 470 km [inference]
+Jhukar,Jaipur,A,Outside the known range; nearest listed site Jhukar c. 740 km [inference]
+Jhukar,Ujjain,A,Outside the known range; nearest listed site Chanhu-daro c. 820 km [inference]
+Jhukar,Khargone,A,Outside the known range; nearest listed site Chanhu-daro c. 860 km [inference]
+Jhukar,Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chanhu-daro c. 1740 km [inference]"
+Rangpur-Lustrous Red Ware,Hyderabad,U,Little explored for this period; nearest listed site Desalpur c. 220 km [inference]
+Rangpur-Lustrous Red Ware,Bhuj,P,"Rangpur-phase sites in Kutch, post-Harappan module [summary]; nearest site Desalpur [general]"
+Rangpur-Lustrous Red Ware,Ahmedabad,P,Lothal B; Rangpur c. 95 km; Mughal 1990 [read]
+Rangpur-Lustrous Red Ware,Pune,A,Outside the known range; nearest listed site Lothal c. 480 km [inference]
+Rangpur-Lustrous Red Ware,Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Rangpur c. 790 km [inference]"
+Rangpur-Lustrous Red Ware,Cuttack,A,Outside the known range; nearest listed site Lothal c. 1430 km [inference]
+Rangpur-Lustrous Red Ware,Krishnanagar,A,Outside the known range; nearest listed site Lothal c. 1670 km [inference]
+Rangpur-Lustrous Red Ware,Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Lothal c. 2310 km [inference]"
+Rangpur-Lustrous Red Ware,Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Lothal c. 1440 km [inference]"
+Rangpur-Lustrous Red Ware,Gaya,A,Outside the known range; nearest listed site Lothal c. 1320 km [inference]
+Rangpur-Lustrous Red Ware,Arrah,A,Outside the known range; nearest listed site Lothal c. 1260 km [inference]
+Rangpur-Lustrous Red Ware,Lucknow,A,Outside the known range; nearest listed site Lothal c. 1000 km [inference]
+Rangpur-Lustrous Red Ware,Rewa,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Lothal c. 950 km [inference]"
+Rangpur-Lustrous Red Ware,Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Lothal c. 980 km [inference]"
+Rangpur-Lustrous Red Ware,Jhansi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Lothal c. 720 km [inference]"
+Rangpur-Lustrous Red Ware,Mathura,A,Outside the known range; nearest listed site Lothal c. 780 km [inference]
+Rangpur-Lustrous Red Ware,Kannauj,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Lothal c. 920 km [inference]"
+Rangpur-Lustrous Red Ware,Rohtak,A,Outside the known range; nearest listed site Lothal c. 830 km [inference]
+Rangpur-Lustrous Red Ware,Meerut,A,Outside the known range; nearest listed site Lothal c. 900 km [inference]
+Rangpur-Lustrous Red Ware,Amritsar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Lothal c. 1050 km [inference]"
+Rangpur-Lustrous Red Ware,Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Desalpur c. 1010 km [inference]"
+Rangpur-Lustrous Red Ware,Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Desalpur c. 1160 km [inference]"
+Rangpur-Lustrous Red Ware,Srinagar,A,Outside the known range; nearest listed site Desalpur c. 1290 km [inference]
+Rangpur-Lustrous Red Ware,Pauri,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Lothal c. 1070 km [inference]"
+Rangpur-Lustrous Red Ware,Almora,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Lothal c. 1080 km [inference]"
+Rangpur-Lustrous Red Ware,Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Lothal c. 1380 km [inference]"
+Rangpur-Lustrous Red Ware,Jodhpur,U,No survey found [summary]
+Rangpur-Lustrous Red Ware,Jaipur,A,Outside the known range; nearest listed site Lothal c. 610 km [inference]
+Rangpur-Lustrous Red Ware,Ujjain,E,Stray Lustrous Red Ware reported in Malwa layers [general]
+Rangpur-Lustrous Red Ware,Khargone,E,Stray Lustrous Red Ware reported in Malwa layers [general]
+Rangpur-Lustrous Red Ware,Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Lothal c. 1340 km [inference]"
+Ochre-Coloured Pottery,Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jodhpura c. 800 km [inference]"
+Ochre-Coloured Pottery,Bhuj,A,Outside the known range; nearest listed site Jodhpura c. 800 km [inference]
+Ochre-Coloured Pottery,Ahmedabad,A,Outside the known range; nearest listed site Jodhpura c. 610 km [inference]
+Ochre-Coloured Pottery,Pune,A,Outside the known range; nearest listed site Jodhpura c. 1020 km [inference]
+Ochre-Coloured Pottery,Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Noh c. 1350 km [inference]"
+Ochre-Coloured Pottery,Cuttack,A,Outside the known range; nearest listed site Saipai c. 1000 km [inference]
+Ochre-Coloured Pottery,Krishnanagar,A,Outside the known range; nearest listed site Saipai c. 1030 km [inference]
+Ochre-Coloured Pottery,Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Saipai c. 1550 km [inference]"
+Ochre-Coloured Pottery,Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Saipai c. 690 km [inference]"
+Ochre-Coloured Pottery,Gaya,A,Outside the known range; nearest listed site Saipai c. 650 km [inference]
+Ochre-Coloured Pottery,Arrah,A,Outside the known range; nearest listed site Saipai c. 530 km [inference]
+Ochre-Coloured Pottery,Lucknow,E,"Nandigrama near Ayodhya reported [summary]; OCP traced thinly in the mid-Ganga, Kumar notes [read]"
+Ochre-Coloured Pottery,Rewa,U,Little explored for this period; nearest listed site Saipai c. 350 km [inference]
+Ochre-Coloured Pottery,Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Saipai c. 680 km [inference]"
+Ochre-Coloured Pottery,Jhansi,U,Nothing found either way [summary]
+Ochre-Coloured Pottery,Mathura,P,"Noh, c. 40 km; Kumar OCP notes [read]"
+Ochre-Coloured Pottery,Kannauj,E,Farrukhabad-Etawah zone; Saipai c. 95 km; nothing within 75 km confirmed [general]
+Ochre-Coloured Pottery,Rohtak,E,Mitathal IIB is Late Harappan with OCP affinity; Kumar OCP notes [read]
+Ochre-Coloured Pottery,Meerut,P,"Core area; Hastinapur I, Lal Qila; Kumar OCP notes [read]"
+Ochre-Coloured Pottery,Amritsar,U,"Claimed for Punjab in general, no site confirmed here [read]"
+Ochre-Coloured Pottery,Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Bahadrabad c. 570 km [inference]"
+Ochre-Coloured Pottery,Jammu,U,Little explored for this period; nearest listed site Bahadrabad c. 430 km [inference]
+Ochre-Coloured Pottery,Srinagar,A,Outside the known range; nearest listed site Bahadrabad c. 550 km [inference]
+Ochre-Coloured Pottery,Pauri,E,"Bahadrabad, Haridwar foothills, c. 75 km; Kumar notes [read]"
+Ochre-Coloured Pottery,Almora,U,Foothill edge only [general]
+Ochre-Coloured Pottery,Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Saipai c. 570 km [inference]"
+Ochre-Coloured Pottery,Jodhpur,U,No survey found [summary]
+Ochre-Coloured Pottery,Jaipur,P,"Jodhpura type site, c. 70-75 km [summary]"
+Ochre-Coloured Pottery,Ujjain,A,Outside the known range; nearest listed site Noh c. 480 km [inference]
+Ochre-Coloured Pottery,Khargone,A,Outside the known range; nearest listed site Noh c. 590 km [inference]
+Ochre-Coloured Pottery,Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Saipai c. 750 km [inference]"
+Copper Hoards,Hyderabad,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Mehsana c. 450 km [inference]
+Copper Hoards,Bhuj,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Mehsana c. 280 km [inference]
+Copper Hoards,Ahmedabad,E,Antennae sword from Mehsana (Allchin [read]); Lothal findspot [summary]
+Copper Hoards,Pune,E,"Daimabad bronzes c. 140 km, grouping disputed; Parpola 2020 [read]"
+Copper Hoards,Panaji,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Mehsana c. 910 km [inference]
+Copper Hoards,Cuttack,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Ranchi hoards c. 320 km [inference]
+Copper Hoards,Krishnanagar,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Ranchi hoards c. 330 km [inference]
+Copper Hoards,Sibsagar,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Ranchi hoards c. 1020 km [inference]
+Copper Hoards,Darbhanga,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Ranchi hoards c. 320 km [inference]
+Copper Hoards,Gaya,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Ranchi hoards c. 170 km [inference]
+Copper Hoards,Arrah,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Ranchi hoards c. 260 km [inference]
+Copper Hoards,Lucknow,P,Unnao and Hardoi finds [general]
+Copper Hoards,Rewa,E,"A hoard at Pondi is recalled from the literature, not checked [general]"
+Copper Hoards,Raipur,E,"Gungeria c. 155 km, outside the circle; nothing nearer confirmed [summary]"
+Copper Hoards,Jhansi,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Bithur c. 210 km [inference]
+Copper Hoards,Mathura,E,Between the Haryana and doab clusters; no findspot confirmed within 75 km [general]
+Copper Hoards,Kannauj,P,Fatehgarh and Bithur finds [general]
+Copper Hoards,Rohtak,P,"Hansi, south Haryana group, Yule via Wikipedia [summary]; Sinauli c. 70 km"
+Copper Hoards,Meerut,P,"Sinauli (antennae swords), Parpola 2020 [read]"
+Copper Hoards,Amritsar,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hansi c. 300 km [inference]
+Copper Hoards,Sargodha,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hansi c. 460 km [inference]
+Copper Hoards,Jammu,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hansi c. 420 km [inference]
+Copper Hoards,Srinagar,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hansi c. 560 km [inference]
+Copper Hoards,Pauri,E,Haridwar foothills only [general]
+Copper Hoards,Almora,E,Anthropomorphs from Pithoragarh district [general]
+Copper Hoards,Gorkha,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Bithur c. 460 km [inference]
+Copper Hoards,Jodhpur,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Mehsana c. 300 km [inference]
+Copper Hoards,Jaipur,E,"North Rajasthan group, Yule via Wikipedia [summary]; no findspot within 75 km confirmed"
+Copper Hoards,Ujjain,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Mehsana c. 350 km [inference]
+Copper Hoards,Khargone,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Mehsana c. 360 km [inference]
+Copper Hoards,Ranchi,P,"Most of the Roy collection comes from Ranchi district, Yule & Thiel-Horstmann 1985 [summary]; eastern type, probably a separate tradition"
+Ganeshwar-Jodhpura,Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Ganeshwar c. 780 km [inference]"
+Ganeshwar-Jodhpura,Bhuj,A,Outside the known range; nearest listed site Ganeshwar c. 790 km [inference]
+Ganeshwar-Jodhpura,Ahmedabad,A,Outside the known range; nearest listed site Ganeshwar c. 610 km [inference]
+Ganeshwar-Jodhpura,Pune,A,Outside the known range; nearest listed site Jodhpura c. 1020 km [inference]
+Ganeshwar-Jodhpura,Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jodhpura c. 1360 km [inference]"
+Ganeshwar-Jodhpura,Cuttack,A,Outside the known range; nearest listed site Jodhpura c. 1260 km [inference]
+Ganeshwar-Jodhpura,Krishnanagar,A,Outside the known range; nearest listed site Jodhpura c. 1330 km [inference]
+Ganeshwar-Jodhpura,Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jodhpura c. 1830 km [inference]"
+Ganeshwar-Jodhpura,Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jodhpura c. 980 km [inference]"
+Ganeshwar-Jodhpura,Gaya,A,Outside the known range; nearest listed site Jodhpura c. 940 km [inference]
+Ganeshwar-Jodhpura,Arrah,A,Outside the known range; nearest listed site Jodhpura c. 820 km [inference]
+Ganeshwar-Jodhpura,Lucknow,A,Outside the known range; nearest listed site Jodhpura c. 490 km [inference]
+Ganeshwar-Jodhpura,Rewa,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jodhpura c. 620 km [inference]"
+Ganeshwar-Jodhpura,Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jodhpura c. 890 km [inference]"
+Ganeshwar-Jodhpura,Jhansi,U,Little explored for this period; nearest listed site Jodhpura c. 340 km [inference]
+Ganeshwar-Jodhpura,Mathura,A,Outside the known range; nearest listed site Jodhpura c. 150 km [inference]
+Ganeshwar-Jodhpura,Kannauj,U,Little explored for this period; nearest listed site Jodhpura c. 380 km [inference]
+Ganeshwar-Jodhpura,Rohtak,E,Incised ware and copper links only [general]
+Ganeshwar-Jodhpura,Meerut,A,Outside the known range; nearest listed site Jodhpura c. 230 km [inference]
+Ganeshwar-Jodhpura,Amritsar,U,Little explored for this period; nearest listed site Ganeshwar c. 450 km [inference]
+Ganeshwar-Jodhpura,Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Ganeshwar c. 580 km [inference]"
+Ganeshwar-Jodhpura,Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Ganeshwar c. 570 km [inference]"
+Ganeshwar-Jodhpura,Srinagar,A,Outside the known range; nearest listed site Ganeshwar c. 720 km [inference]
+Ganeshwar-Jodhpura,Pauri,U,Little explored for this period; nearest listed site Jodhpura c. 390 km [inference]
+Ganeshwar-Jodhpura,Almora,U,Little explored for this period; nearest listed site Jodhpura c. 420 km [inference]
+Ganeshwar-Jodhpura,Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jodhpura c. 840 km [inference]"
+Ganeshwar-Jodhpura,Jodhpur,U,"Name is from Jodhpura near Jaipur, not this city; no survey found [summary]"
+Ganeshwar-Jodhpura,Jaipur,P,Jodhpura and many sites to the north [summary]; mostly before 2200-1900 BCE
+Ganeshwar-Jodhpura,Ujjain,A,Outside the known range; nearest listed site Jodhpura c. 480 km [inference]
+Ganeshwar-Jodhpura,Khargone,A,Outside the known range; nearest listed site Jodhpura c. 590 km [inference]
+Ganeshwar-Jodhpura,Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jodhpura c. 1030 km [inference]"
+Ahar-Banas,Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Ahar c. 550 km [inference]"
+Ahar-Banas,Bhuj,A,Outside the known range; nearest listed site Ahar c. 440 km [inference]
+Ahar-Banas,Ahmedabad,E,"Ceramic links with north Gujarat, not Ahar settlements; Kumar notes [read]"
+Ahar-Banas,Pune,A,Outside the known range; nearest listed site Ahar c. 670 km [inference]
+Ahar-Banas,Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Ahar c. 1010 km [inference]"
+Ahar-Banas,Cuttack,A,Outside the known range; nearest listed site Gilund c. 1300 km [inference]
+Ahar-Banas,Krishnanagar,A,Outside the known range; nearest listed site Gilund c. 1460 km [inference]
+Ahar-Banas,Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Gilund c. 2050 km [inference]"
+Ahar-Banas,Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Gilund c. 1170 km [inference]"
+Ahar-Banas,Gaya,A,Outside the known range; nearest listed site Gilund c. 1080 km [inference]
+Ahar-Banas,Arrah,A,Outside the known range; nearest listed site Gilund c. 1000 km [inference]
+Ahar-Banas,Lucknow,A,Outside the known range; nearest listed site Gilund c. 700 km [inference]
+Ahar-Banas,Rewa,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Gilund c. 710 km [inference]"
+Ahar-Banas,Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Gilund c. 860 km [inference]"
+Ahar-Banas,Jhansi,U,Little explored for this period; nearest listed site Gilund c. 440 km [inference]
+Ahar-Banas,Mathura,A,Outside the known range; nearest listed site Gilund c. 440 km [inference]
+Ahar-Banas,Kannauj,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Gilund c. 610 km [inference]"
+Ahar-Banas,Rohtak,A,Outside the known range; nearest listed site Gilund c. 490 km [inference]
+Ahar-Banas,Meerut,A,Outside the known range; nearest listed site Gilund c. 560 km [inference]
+Ahar-Banas,Amritsar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Gilund c. 740 km [inference]"
+Ahar-Banas,Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Gilund c. 800 km [inference]"
+Ahar-Banas,Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Gilund c. 860 km [inference]"
+Ahar-Banas,Srinagar,A,Outside the known range; nearest listed site Gilund c. 1010 km [inference]
+Ahar-Banas,Pauri,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Gilund c. 720 km [inference]"
+Ahar-Banas,Almora,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Gilund c. 740 km [inference]"
+Ahar-Banas,Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Gilund c. 1080 km [inference]"
+Ahar-Banas,Jodhpur,U,West of the Aravalli; no survey found [summary]
+Ahar-Banas,Jaipur,E,North-eastern edge of the Banas basin (Ajmer-Tonk) [summary]
+Ahar-Banas,Ujjain,P,"Ahar layers at Kayatha and Dangwada, INFLIBNET and Kumar notes [read]"
+Ahar-Banas,Khargone,E,White-painted Black-and-Red Ware in early Navdatoli [general]
+Ahar-Banas,Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Gilund c. 1140 km [inference]"
+Kayatha,Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kayatha c. 810 km [inference]"
+Kayatha,Bhuj,A,Outside the known range; nearest listed site Kayatha c. 650 km [inference]
+Kayatha,Ahmedabad,A,Outside the known range; nearest listed site Kayatha c. 350 km [inference]
+Kayatha,Pune,A,Outside the known range; nearest listed site Kayatha c. 570 km [inference]
+Kayatha,Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kayatha c. 890 km [inference]"
+Kayatha,Cuttack,A,Outside the known range; nearest listed site Kayatha c. 1060 km [inference]
+Kayatha,Krishnanagar,A,Outside the known range; nearest listed site Kayatha c. 1270 km [inference]
+Kayatha,Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kayatha c. 1920 km [inference]"
+Kayatha,Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kayatha c. 1050 km [inference]"
+Kayatha,Gaya,A,Outside the known range; nearest listed site Kayatha c. 930 km [inference]
+Kayatha,Arrah,A,Outside the known range; nearest listed site Kayatha c. 870 km [inference]
+Kayatha,Lucknow,A,Outside the known range; nearest listed site Kayatha c. 640 km [inference]
+Kayatha,Rewa,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kayatha c. 560 km [inference]"
+Kayatha,Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kayatha c. 620 km [inference]"
+Kayatha,Jhansi,U,No evidence found [summary]
+Kayatha,Mathura,A,Outside the known range; nearest listed site Kayatha c. 500 km [inference]
+Kayatha,Kannauj,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kayatha c. 580 km [inference]"
+Kayatha,Rohtak,A,Outside the known range; nearest listed site Kayatha c. 630 km [inference]
+Kayatha,Meerut,A,Outside the known range; nearest listed site Kayatha c. 660 km [inference]
+Kayatha,Amritsar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kayatha c. 940 km [inference]"
+Kayatha,Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kayatha c. 1040 km [inference]"
+Kayatha,Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kayatha c. 1060 km [inference]"
+Kayatha,Srinagar,A,Outside the known range; nearest listed site Kayatha c. 1210 km [inference]
+Kayatha,Pauri,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kayatha c. 820 km [inference]"
+Kayatha,Almora,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kayatha c. 800 km [inference]"
+Kayatha,Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kayatha c. 1010 km [inference]"
+Kayatha,Jodhpur,U,Little explored for this period; nearest listed site Kayatha c. 450 km [inference]
+Kayatha,Jaipur,A,Outside the known range; nearest listed site Kayatha c. 410 km [inference]
+Kayatha,Ujjain,P,"Kayatha and Dangwada; over 40 sites in Malwa, Kumar notes [read]"
+Kayatha,Khargone,E,Southern edge of the Malwa plateau; no excavated site confirmed [general]
+Kayatha,Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kayatha c. 950 km [inference]"
+Savalda,Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 760 km [inference]"
+Savalda,Bhuj,A,Outside the known range; nearest listed site Savalda c. 540 km [inference]
+Savalda,Ahmedabad,A,Outside the known range; nearest listed site Savalda c. 260 km [inference]
+Savalda,Pune,A,Daimabad c. 140 km; Inamgaon starts with Malwa [summary]
+Savalda,Panaji,U,Little explored for this period; nearest listed site Daimabad c. 460 km [inference]
+Savalda,Cuttack,A,Outside the known range; nearest listed site Daimabad c. 1170 km [inference]
+Savalda,Krishnanagar,A,Outside the known range; nearest listed site Savalda c. 1450 km [inference]
+Savalda,Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 2130 km [inference]"
+Savalda,Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 1270 km [inference]"
+Savalda,Gaya,A,Outside the known range; nearest listed site Savalda c. 1140 km [inference]
+Savalda,Arrah,A,Outside the known range; nearest listed site Savalda c. 1090 km [inference]
+Savalda,Lucknow,A,Outside the known range; nearest listed site Savalda c. 890 km [inference]
+Savalda,Rewa,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 780 km [inference]"
+Savalda,Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 740 km [inference]"
+Savalda,Jhansi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 610 km [inference]"
+Savalda,Mathura,A,Outside the known range; nearest listed site Savalda c. 740 km [inference]
+Savalda,Kannauj,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 830 km [inference]"
+Savalda,Rohtak,A,Outside the known range; nearest listed site Savalda c. 850 km [inference]
+Savalda,Meerut,A,Outside the known range; nearest listed site Savalda c. 900 km [inference]
+Savalda,Amritsar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 1130 km [inference]"
+Savalda,Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 1200 km [inference]"
+Savalda,Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 1250 km [inference]"
+Savalda,Srinagar,A,Outside the known range; nearest listed site Savalda c. 1400 km [inference]
+Savalda,Pauri,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 1060 km [inference]"
+Savalda,Almora,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 1040 km [inference]"
+Savalda,Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 1250 km [inference]"
+Savalda,Jodhpur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 560 km [inference]"
+Savalda,Jaipur,A,Outside the known range; nearest listed site Savalda c. 620 km [inference]
+Savalda,Ujjain,A,Outside the known range; nearest listed site Savalda c. 230 km [inference]
+Savalda,Khargone,E,Tapi valley core c. 120 km south-west [general]
+Savalda,Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Savalda c. 1130 km [inference]"
+Malwa,Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Nagda c. 750 km [inference]"
+Malwa,Bhuj,A,Outside the known range; nearest listed site Nagda c. 590 km [inference]
+Malwa,Ahmedabad,E,Malwa ware only as a minor ware in Gujarat [general]
+Malwa,Pune,P,"Inamgaon I, c. 70 km, INFLIBNET [summary]"
+Malwa,Panaji,U,Little explored for this period; nearest listed site Inamgaon c. 350 km [inference]
+Malwa,Cuttack,A,Outside the known range; nearest listed site Eran c. 890 km [inference]
+Malwa,Krishnanagar,A,Outside the known range; nearest listed site Eran c. 1050 km [inference]
+Malwa,Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Eran c. 1680 km [inference]"
+Malwa,Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Eran c. 810 km [inference]"
+Malwa,Gaya,A,Outside the known range; nearest listed site Eran c. 700 km [inference]
+Malwa,Arrah,A,Outside the known range; nearest listed site Eran c. 630 km [inference]
+Malwa,Lucknow,A,Outside the known range; nearest listed site Eran c. 410 km [inference]
+Malwa,Rewa,U,Little explored for this period; nearest listed site Eran c. 320 km [inference]
+Malwa,Raipur,U,Little explored for this period; nearest listed site Eran c. 480 km [inference]
+Malwa,Jhansi,E,"Eran c. 155 km; Betwa valley sites, none confirmed within 75 km [summary]"
+Malwa,Mathura,A,Outside the known range; nearest listed site Eran c. 380 km [inference]
+Malwa,Kannauj,U,Little explored for this period; nearest listed site Eran c. 370 km [inference]
+Malwa,Rohtak,A,Outside the known range; nearest listed site Eran c. 560 km [inference]
+Malwa,Meerut,A,Outside the known range; nearest listed site Eran c. 550 km [inference]
+Malwa,Amritsar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Eran c. 900 km [inference]"
+Malwa,Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Nagda c. 1000 km [inference]"
+Malwa,Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Eran c. 1010 km [inference]"
+Malwa,Srinagar,A,Outside the known range; nearest listed site Eran c. 1160 km [inference]
+Malwa,Pauri,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Eran c. 680 km [inference]"
+Malwa,Almora,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Eran c. 630 km [inference]"
+Malwa,Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Eran c. 780 km [inference]"
+Malwa,Jodhpur,U,Little explored for this period; nearest listed site Nagda c. 400 km [inference]
+Malwa,Jaipur,A,Outside the known range; nearest listed site Nagda c. 390 km [inference]
+Malwa,Ujjain,P,"Kayatha, Nagda, Dangwada, INFLIBNET [summary]"
+Malwa,Khargone,P,"Navdatoli-Maheshwar, INFLIBNET [summary]"
+Malwa,Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Eran c. 730 km [inference]"
+Jorwe,Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jorwe c. 890 km [inference]"
+Jorwe,Bhuj,A,Outside the known range; nearest listed site Jorwe c. 630 km [inference]
+Jorwe,Ahmedabad,A,Outside the known range; nearest listed site Jorwe c. 420 km [inference]
+Jorwe,Pune,P,"Inamgaon II-III, Chandoli, Theur, INFLIBNET [summary]"
+Jorwe,Panaji,U,Konkan hardly explored for this period; Deccan core c. 340 km [general]
+Jorwe,Cuttack,A,Outside the known range; nearest listed site Daimabad c. 1170 km [inference]
+Jorwe,Krishnanagar,A,Outside the known range; nearest listed site Daimabad c. 1490 km [inference]
+Jorwe,Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daimabad c. 2200 km [inference]"
+Jorwe,Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daimabad c. 1360 km [inference]"
+Jorwe,Gaya,A,Outside the known range; nearest listed site Daimabad c. 1210 km [inference]
+Jorwe,Arrah,A,Outside the known range; nearest listed site Daimabad c. 1190 km [inference]
+Jorwe,Lucknow,A,Outside the known range; nearest listed site Daimabad c. 1040 km [inference]
+Jorwe,Rewa,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daimabad c. 880 km [inference]"
+Jorwe,Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daimabad c. 750 km [inference]"
+Jorwe,Jhansi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daimabad c. 770 km [inference]"
+Jorwe,Mathura,A,Outside the known range; nearest listed site Daimabad c. 940 km [inference]
+Jorwe,Kannauj,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daimabad c. 990 km [inference]"
+Jorwe,Rohtak,A,Outside the known range; nearest listed site Daimabad c. 1060 km [inference]
+Jorwe,Meerut,A,Outside the known range; nearest listed site Daimabad c. 1100 km [inference]
+Jorwe,Amritsar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jorwe c. 1340 km [inference]"
+Jorwe,Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jorwe c. 1400 km [inference]"
+Jorwe,Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jorwe c. 1470 km [inference]"
+Jorwe,Srinagar,A,Outside the known range; nearest listed site Jorwe c. 1620 km [inference]
+Jorwe,Pauri,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daimabad c. 1250 km [inference]"
+Jorwe,Almora,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daimabad c. 1230 km [inference]"
+Jorwe,Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daimabad c. 1380 km [inference]"
+Jorwe,Jodhpur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jorwe c. 760 km [inference]"
+Jorwe,Jaipur,A,Outside the known range; nearest listed site Daimabad c. 830 km [inference]
+Jorwe,Ujjain,E,Stray Jorwe ware [general]
+Jorwe,Khargone,E,Jorwe ware in the last phase at Navdatoli [general]
+Jorwe,Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daimabad c. 1180 km [inference]"
+Chalcolithic Black-and-Red Ware (Ganges and east),Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jodhpura c. 800 km [inference]"
+Chalcolithic Black-and-Red Ware (Ganges and east),Bhuj,A,Outside the known range; nearest listed site Jodhpura c. 800 km [inference]
+Chalcolithic Black-and-Red Ware (Ganges and east),Ahmedabad,A,Outside the known range; nearest listed site Jodhpura c. 610 km [inference]
+Chalcolithic Black-and-Red Ware (Ganges and east),Pune,A,Outside the known range; nearest listed site Jodhpura c. 1020 km [inference]
+Chalcolithic Black-and-Red Ware (Ganges and east),Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Golbai Sasan c. 1340 km [inference]"
+Chalcolithic Black-and-Red Ware (Ganges and east),Cuttack,P,Golbai Sasan c. 60 km; Bharati Huda [summary]
+Chalcolithic Black-and-Red Ware (Ganges and east),Krishnanagar,P,"Purbasthali and Mangalkot, west of the Bhagirathi only, Banglapedia [summary]; none east of the river"
+Chalcolithic Black-and-Red Ware (Ganges and east),Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Mangalkot c. 780 km [inference]"
+Chalcolithic Black-and-Red Ware (Ganges and east),Darbhanga,P,"Panr, Samastipur, c. 55 km [summary]; one excavated site"
+Chalcolithic Black-and-Red Ware (Ganges and east),Gaya,P,"Taradih, Sonpur [summary]"
+Chalcolithic Black-and-Red Ware (Ganges and east),Arrah,P,"Chirand, Khairadih, Maner [summary]"
+Chalcolithic Black-and-Red Ware (Ganges and east),Lucknow,P,"Dadupur; Lahuradewa c. 75 km, Tewari 2003 [abstract]"
+Chalcolithic Black-and-Red Ware (Ganges and east),Rewa,E,"Koldihwa (Belan valley) c. 85 km, just outside [summary]"
+Chalcolithic Black-and-Red Ware (Ganges and east),Raipur,U,Padhan 2020 notes Neolithic-chalcolithic finds only far to the south [read]
+Chalcolithic Black-and-Red Ware (Ganges and east),Jhansi,U,Bundelkhand sites claimed in the press only [summary]
+Chalcolithic Black-and-Red Ware (Ganges and east),Mathura,P,Noh: plain Black-and-Red Ware between OCP and PGW [general]; different from the eastern ware
+Chalcolithic Black-and-Red Ware (Ganges and east),Kannauj,E,Atranjikhera c. 135 km; nearer sites not confirmed [summary]
+Chalcolithic Black-and-Red Ware (Ganges and east),Rohtak,A,Outside the known range; nearest listed site Jodhpura c. 160 km [inference]
+Chalcolithic Black-and-Red Ware (Ganges and east),Meerut,A,Hastinapur goes from OCP to PGW without a Black-and-Red Ware phase [general]
+Chalcolithic Black-and-Red Ware (Ganges and east),Amritsar,U,Little explored for this period; nearest listed site Jodhpura c. 470 km [inference]
+Chalcolithic Black-and-Red Ware (Ganges and east),Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jodhpura c. 610 km [inference]"
+Chalcolithic Black-and-Red Ware (Ganges and east),Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Jodhpura c. 590 km [inference]"
+Chalcolithic Black-and-Red Ware (Ganges and east),Srinagar,A,Outside the known range; nearest listed site Jodhpura c. 740 km [inference]
+Chalcolithic Black-and-Red Ware (Ganges and east),Pauri,U,Little explored for this period; nearest listed site Atranjikhera c. 270 km [inference]
+Chalcolithic Black-and-Red Ware (Ganges and east),Almora,U,Little explored for this period; nearest listed site Atranjikhera c. 230 km [inference]
+Chalcolithic Black-and-Red Ware (Ganges and east),Gorkha,U,No second-millennium site known in the valley [summary]
+Chalcolithic Black-and-Red Ware (Ganges and east),Jodhpur,U,Little explored for this period; nearest listed site Jodhpura c. 330 km [inference]
+Chalcolithic Black-and-Red Ware (Ganges and east),Jaipur,P,Jodhpura: thin phase between OCP and PGW [general]
+Chalcolithic Black-and-Red Ware (Ganges and east),Ujjain,E,"Black-and-Red Ware here belongs to Ahar, not to the Ganges group [general]"
+Chalcolithic Black-and-Red Ware (Ganges and east),Khargone,A,Outside the known range; nearest listed site Noh c. 590 km [inference]
+Chalcolithic Black-and-Red Ware (Ganges and east),Ranchi,E,Kabra Kala (Palamu) c. 150 km [summary]
+Painted Grey Ware,Hyderabad,E,"Lakhiyo Pir in Sindh, a lone outlier, Lal (UNESCO) [summary]; distance not checked"
+Painted Grey Ware,Bhuj,A,Outside the known range; nearest listed site Jodhpura c. 800 km [inference]
+Painted Grey Ware,Ahmedabad,A,Outside the known range; nearest listed site Jodhpura c. 610 km [inference]
+Painted Grey Ware,Pune,A,Outside the known range; nearest listed site Jodhpura c. 1020 km [inference]
+Painted Grey Ware,Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Noh c. 1350 km [inference]"
+Painted Grey Ware,Cuttack,A,Outside the known range; nearest listed site Kampil c. 1040 km [inference]
+Painted Grey Ware,Krishnanagar,A,Outside the known range; nearest listed site Kampil c. 1040 km [inference]
+Painted Grey Ware,Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kampil c. 1520 km [inference]"
+Painted Grey Ware,Darbhanga,E,Sporadic sherds claimed in north Bihar [general]
+Painted Grey Ware,Gaya,E,Sporadic sherds at most [general]
+Painted Grey Ware,Arrah,E,Sporadic sherds east of Kausambi [general]
+Painted Grey Ware,Lucknow,P,Lucknow-Unnao and Sravasti side [general]; rare at Ayodhya itself
+Painted Grey Ware,Rewa,E,Kausambi side only [general]
+Painted Grey Ware,Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kampil c. 750 km [inference]"
+Painted Grey Ware,Jhansi,E,Southern fringe; Gwalior-Chambal finds [general]
+Painted Grey Ware,Mathura,P,"Mathura, Sonkh, Noh [summary]"
+Painted Grey Ware,Kannauj,P,Kannauj and Kampil [general]
+Painted Grey Ware,Rohtak,P,"Dense in the eastern Ghaggar zone, Uesugi 2018 [summary]"
+Painted Grey Ware,Meerut,P,"Hastinapur, Alamgirpur [summary]"
+Painted Grey Ware,Amritsar,P,"Gharinda, c. 25 km, Lal (UNESCO) [summary]; single named site"
+Painted Grey Ware,Sargodha,U,"No PGW site reported in the Pakistani Punjab plain, but sites are expected, Uesugi 2018 [summary]"
+Painted Grey Ware,Jammu,P,"Tibba Nama Shah; a few sherds from two small cuttings, Latief 2026 [read]"
+Painted Grey Ware,Srinagar,A,Outside the known range; nearest listed site Gharinda c. 280 km [inference]
+Painted Grey Ware,Pauri,P,Thapli near Srinagar (Garhwal) [summary]; single site
+Painted Grey Ware,Almora,E,Foothills near Kashipur c. 80 km [general]
+Painted Grey Ware,Gorkha,U,"Terai only, nothing confirmed near [summary]"
+Painted Grey Ware,Jodhpur,U,No survey found [summary]
+Painted Grey Ware,Jaipur,P,"Jodhpura, Bairat [general]; north-east Rajasthan in Lal (UNESCO) [summary]"
+Painted Grey Ware,Ujjain,E,A few sherds only [general]
+Painted Grey Ware,Khargone,A,Outside the known range; nearest listed site Noh c. 590 km [inference]
+Painted Grey Ware,Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Kampil c. 770 km [inference]"
+Gandhara Graves,Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Swat graves c. 1110 km [inference]"
+Gandhara Graves,Bhuj,A,Outside the known range; nearest listed site Swat graves c. 1300 km [inference]
+Gandhara Graves,Ahmedabad,A,Outside the known range; nearest listed site Swat graves c. 1300 km [inference]
+Gandhara Graves,Pune,A,Outside the known range; nearest listed site Swat graves c. 1810 km [inference]
+Gandhara Graves,Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Swat graves c. 2150 km [inference]"
+Gandhara Graves,Cuttack,A,Outside the known range; nearest listed site Swat graves c. 2070 km [inference]
+Gandhara Graves,Krishnanagar,A,Outside the known range; nearest listed site Swat graves c. 2010 km [inference]
+Gandhara Graves,Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Swat graves c. 2290 km [inference]"
+Gandhara Graves,Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Swat graves c. 1610 km [inference]"
+Gandhara Graves,Gaya,A,Outside the known range; nearest listed site Swat graves c. 1640 km [inference]
+Gandhara Graves,Arrah,A,Outside the known range; nearest listed site Swat graves c. 1510 km [inference]
+Gandhara Graves,Lucknow,A,Outside the known range; nearest listed site Swat graves c. 1200 km [inference]
+Gandhara Graves,Rewa,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Swat graves c. 1430 km [inference]"
+Gandhara Graves,Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Swat graves c. 1750 km [inference]"
+Gandhara Graves,Jhansi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Swat graves c. 1190 km [inference]"
+Gandhara Graves,Mathura,A,Outside the known range; nearest listed site Swat graves c. 950 km [inference]
+Gandhara Graves,Kannauj,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Swat graves c. 1120 km [inference]"
+Gandhara Graves,Rohtak,A,Outside the known range; nearest listed site Swat graves c. 760 km [inference]
+Gandhara Graves,Meerut,A,Outside the known range; nearest listed site Swat graves c. 820 km [inference]
+Gandhara Graves,Amritsar,U,Little explored for this period; nearest listed site Swat graves c. 420 km [inference]
+Gandhara Graves,Sargodha,E,Related graves claimed in the Salt Range [summary]
+Gandhara Graves,Jammu,U,No cemetery survey found [summary]
+Gandhara Graves,Srinagar,E,Graves compared to this group are claimed in Kashmir [summary]
+Gandhara Graves,Pauri,E,Comparable graves claimed in Uttarakhand [summary]; link weak
+Gandhara Graves,Almora,E,Comparable graves claimed in Uttarakhand [summary]; link weak
+Gandhara Graves,Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Swat graves c. 1380 km [inference]"
+Gandhara Graves,Jodhpur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Swat graves c. 940 km [inference]"
+Gandhara Graves,Jaipur,A,Outside the known range; nearest listed site Swat graves c. 930 km [inference]
+Gandhara Graves,Ujjain,A,Outside the known range; nearest listed site Swat graves c. 1330 km [inference]
+Gandhara Graves,Khargone,A,Outside the known range; nearest listed site Swat graves c. 1430 km [inference]
+Gandhara Graves,Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Swat graves c. 1780 km [inference]"
+Northern Neolithic (Kashmir),Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Burzahom c. 1160 km [inference]"
+Northern Neolithic (Kashmir),Bhuj,A,Outside the known range; nearest listed site Burzahom c. 1320 km [inference]
+Northern Neolithic (Kashmir),Ahmedabad,A,Outside the known range; nearest listed site Burzahom c. 1260 km [inference]
+Northern Neolithic (Kashmir),Pune,A,Outside the known range; nearest listed site Burzahom c. 1740 km [inference]
+Northern Neolithic (Kashmir),Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Burzahom c. 2080 km [inference]"
+Northern Neolithic (Kashmir),Cuttack,A,Outside the known range; nearest listed site Burzahom c. 1870 km [inference]
+Northern Neolithic (Kashmir),Krishnanagar,A,Outside the known range; nearest listed site Burzahom c. 1790 km [inference]
+Northern Neolithic (Kashmir),Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Burzahom c. 2050 km [inference]"
+Northern Neolithic (Kashmir),Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Burzahom c. 1380 km [inference]"
+Northern Neolithic (Kashmir),Gaya,A,Outside the known range; nearest listed site Burzahom c. 1430 km [inference]
+Northern Neolithic (Kashmir),Arrah,A,Outside the known range; nearest listed site Burzahom c. 1290 km [inference]
+Northern Neolithic (Kashmir),Lucknow,A,Outside the known range; nearest listed site Burzahom c. 1000 km [inference]
+Northern Neolithic (Kashmir),Rewa,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Burzahom c. 1240 km [inference]"
+Northern Neolithic (Kashmir),Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Burzahom c. 1580 km [inference]"
+Northern Neolithic (Kashmir),Jhansi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Burzahom c. 1030 km [inference]"
+Northern Neolithic (Kashmir),Mathura,A,Outside the known range; nearest listed site Burzahom c. 790 km [inference]
+Northern Neolithic (Kashmir),Kannauj,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Burzahom c. 930 km [inference]"
+Northern Neolithic (Kashmir),Rohtak,A,Outside the known range; nearest listed site Burzahom c. 610 km [inference]
+Northern Neolithic (Kashmir),Meerut,A,Outside the known range; nearest listed site Burzahom c. 640 km [inference]
+Northern Neolithic (Kashmir),Amritsar,U,Little explored for this period; nearest listed site Burzahom c. 280 km [inference]
+Northern Neolithic (Kashmir),Sargodha,E,"Related material at Sarai Khola, c. 190 km, earlier [general]"
+Northern Neolithic (Kashmir),Jammu,U,Pir Panjal foothills little studied; stone tools claimed [general]
+Northern Neolithic (Kashmir),Srinagar,P,"Burzahom, Gufkral, Kanispur, Qasim Bagh [summary]"
+Northern Neolithic (Kashmir),Pauri,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Burzahom c. 570 km [inference]"
+Northern Neolithic (Kashmir),Almora,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Burzahom c. 680 km [inference]"
+Northern Neolithic (Kashmir),Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Burzahom c. 1150 km [inference]"
+Northern Neolithic (Kashmir),Jodhpur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Burzahom c. 900 km [inference]"
+Northern Neolithic (Kashmir),Jaipur,A,Outside the known range; nearest listed site Burzahom c. 810 km [inference]
+Northern Neolithic (Kashmir),Ujjain,A,Outside the known range; nearest listed site Burzahom c. 1230 km [inference]
+Northern Neolithic (Kashmir),Khargone,A,Outside the known range; nearest listed site Burzahom c. 1340 km [inference]
+Northern Neolithic (Kashmir),Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Burzahom c. 1570 km [inference]"
+Neolithic-chalcolithic of Bihar Bengal Odisha,Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Senuwar c. 1570 km [inference]"
+Neolithic-chalcolithic of Bihar Bengal Odisha,Bhuj,A,Outside the known range; nearest listed site Senuwar c. 1460 km [inference]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Ahmedabad,A,Outside the known range; nearest listed site Senuwar c. 1170 km [inference]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Pune,A,Outside the known range; nearest listed site Golbai Sasan c. 1240 km [inference]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Golbai Sasan c. 1340 km [inference]"
+Neolithic-chalcolithic of Bihar Bengal Odisha,Cuttack,P,Golbai Sasan; Suabarei dates c. 1890-1000 BCE (Puri) [summary]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Krishnanagar,P,"West of the Bhagirathi only, Banglapedia [summary]"
+Neolithic-chalcolithic of Bihar Bengal Odisha,Sibsagar,E,"Polished axes of the north-eastern type, not this culture [summary]"
+Neolithic-chalcolithic of Bihar Bengal Odisha,Darbhanga,P,Panr [summary]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Gaya,P,"Taradih [summary]; Sakas dated 1744-1054 cal BC lies c. 110 km west, 2024 [read]"
+Neolithic-chalcolithic of Bihar Bengal Odisha,Arrah,P,Chirand c. 25 km [summary]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Lucknow,E,Lahuradewa c. 75 km: related Ganges farming tradition [read]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Rewa,E,Belongs with the Vindhyan group instead [general]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Raipur,E,"Eight Neolithic sites in all Chhattisgarh, some in Raipur district, Padhan 2020 [read]"
+Neolithic-chalcolithic of Bihar Bengal Odisha,Jhansi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Senuwar c. 540 km [inference]"
+Neolithic-chalcolithic of Bihar Bengal Odisha,Mathura,A,Outside the known range; nearest listed site Senuwar c. 690 km [inference]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Kannauj,U,Little explored for this period; nearest listed site Senuwar c. 460 km [inference]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Rohtak,A,Outside the known range; nearest listed site Senuwar c. 850 km [inference]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Meerut,A,Outside the known range; nearest listed site Senuwar c. 760 km [inference]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Amritsar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Senuwar c. 1160 km [inference]"
+Neolithic-chalcolithic of Bihar Bengal Odisha,Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Senuwar c. 1360 km [inference]"
+Neolithic-chalcolithic of Bihar Bengal Odisha,Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Senuwar c. 1240 km [inference]"
+Neolithic-chalcolithic of Bihar Bengal Odisha,Srinagar,A,Outside the known range; nearest listed site Chirand c. 1340 km [inference]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Pauri,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chirand c. 770 km [inference]"
+Neolithic-chalcolithic of Bihar Bengal Odisha,Almora,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chirand c. 670 km [inference]"
+Neolithic-chalcolithic of Bihar Bengal Odisha,Gorkha,E,Stray polished axes in the valley [summary]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Jodhpur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Senuwar c. 1100 km [inference]"
+Neolithic-chalcolithic of Bihar Bengal Odisha,Jaipur,A,Outside the known range; nearest listed site Senuwar c. 840 km [inference]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Ujjain,A,Outside the known range; nearest listed site Senuwar c. 850 km [inference]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Khargone,A,Outside the known range; nearest listed site Senuwar c. 900 km [inference]
+Neolithic-chalcolithic of Bihar Bengal Odisha,Ranchi,E,"Many polished axes, hardly any dug or dated site [summary]"
+Vindhyan Neolithic-chalcolithic,Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Adwa valley c. 1370 km [inference]"
+Vindhyan Neolithic-chalcolithic,Bhuj,A,Outside the known range; nearest listed site Adwa valley c. 1260 km [inference]
+Vindhyan Neolithic-chalcolithic,Ahmedabad,A,Outside the known range; nearest listed site Adwa valley c. 970 km [inference]
+Vindhyan Neolithic-chalcolithic,Pune,A,Outside the known range; nearest listed site Adwa valley c. 1080 km [inference]
+Vindhyan Neolithic-chalcolithic,Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Adwa valley c. 1320 km [inference]"
+Vindhyan Neolithic-chalcolithic,Cuttack,A,Outside the known range; nearest listed site Senuwar c. 540 km [inference]
+Vindhyan Neolithic-chalcolithic,Krishnanagar,A,Outside the known range; nearest listed site Senuwar c. 490 km [inference]
+Vindhyan Neolithic-chalcolithic,Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Senuwar c. 1090 km [inference]"
+Vindhyan Neolithic-chalcolithic,Darbhanga,U,Little explored for this period; nearest listed site Senuwar c. 240 km [inference]
+Vindhyan Neolithic-chalcolithic,Gaya,E,Senuwar and Sakas c. 110 km [read]
+Vindhyan Neolithic-chalcolithic,Arrah,E,"Senuwar c. 95-100 km, Kaimur edge [read]"
+Vindhyan Neolithic-chalcolithic,Lucknow,A,Outside the known range; nearest listed site Koldihwa c. 210 km [inference]
+Vindhyan Neolithic-chalcolithic,Rewa,P,"Adwa valley, Rewa district, counted in the Vindhyan Neolithic group [summary]; Koldihwa c. 85 km"
+Vindhyan Neolithic-chalcolithic,Raipur,U,Little explored for this period; nearest listed site Adwa valley c. 380 km [inference]
+Vindhyan Neolithic-chalcolithic,Jhansi,U,Banda side only [summary]
+Vindhyan Neolithic-chalcolithic,Mathura,A,Outside the known range; nearest listed site Koldihwa c. 520 km [inference]
+Vindhyan Neolithic-chalcolithic,Kannauj,U,Little explored for this period; nearest listed site Koldihwa c. 320 km [inference]
+Vindhyan Neolithic-chalcolithic,Rohtak,A,Outside the known range; nearest listed site Koldihwa c. 700 km [inference]
+Vindhyan Neolithic-chalcolithic,Meerut,A,Outside the known range; nearest listed site Koldihwa c. 620 km [inference]
+Vindhyan Neolithic-chalcolithic,Amritsar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Koldihwa c. 1020 km [inference]"
+Vindhyan Neolithic-chalcolithic,Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Koldihwa c. 1210 km [inference]"
+Vindhyan Neolithic-chalcolithic,Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Koldihwa c. 1120 km [inference]"
+Vindhyan Neolithic-chalcolithic,Srinagar,A,Outside the known range; nearest listed site Koldihwa c. 1240 km [inference]
+Vindhyan Neolithic-chalcolithic,Pauri,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Koldihwa c. 670 km [inference]"
+Vindhyan Neolithic-chalcolithic,Almora,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Koldihwa c. 570 km [inference]"
+Vindhyan Neolithic-chalcolithic,Gorkha,U,Little explored for this period; nearest listed site Senuwar c. 340 km [inference]
+Vindhyan Neolithic-chalcolithic,Jodhpur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Adwa valley c. 910 km [inference]"
+Vindhyan Neolithic-chalcolithic,Jaipur,A,Outside the known range; nearest listed site Koldihwa c. 660 km [inference]
+Vindhyan Neolithic-chalcolithic,Ujjain,A,Outside the known range; nearest listed site Adwa valley c. 650 km [inference]
+Vindhyan Neolithic-chalcolithic,Khargone,A,Outside the known range; nearest listed site Adwa valley c. 700 km [inference]
+Vindhyan Neolithic-chalcolithic,Ranchi,U,Little explored for this period; nearest listed site Senuwar c. 230 km [inference]
+Cord-marked Neolithic of the north-east,Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daojali Hading c. 2470 km [inference]"
+Cord-marked Neolithic of the north-east,Bhuj,A,Outside the known range; nearest listed site Daojali Hading c. 2370 km [inference]
+Cord-marked Neolithic of the north-east,Ahmedabad,A,Outside the known range; nearest listed site Daojali Hading c. 2090 km [inference]
+Cord-marked Neolithic of the north-east,Pune,A,Outside the known range; nearest listed site Daojali Hading c. 2120 km [inference]
+Cord-marked Neolithic of the north-east,Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daojali Hading c. 2280 km [inference]"
+Cord-marked Neolithic of the north-east,Cuttack,A,Outside the known range; nearest listed site Daojali Hading c. 920 km [inference]
+Cord-marked Neolithic of the north-east,Krishnanagar,A,Outside the known range; nearest listed site Daojali Hading c. 510 km [inference]
+Cord-marked Neolithic of the north-east,Sibsagar,U,"Nearest dated site Daojali Hading c. 235 km, dated c. 2700 years ago [summary]"
+Cord-marked Neolithic of the north-east,Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daojali Hading c. 710 km [inference]"
+Cord-marked Neolithic of the north-east,Gaya,A,Outside the known range; nearest listed site Daojali Hading c. 810 km [inference]
+Cord-marked Neolithic of the north-east,Arrah,A,Outside the known range; nearest listed site Daojali Hading c. 840 km [inference]
+Cord-marked Neolithic of the north-east,Lucknow,A,Outside the known range; nearest listed site Daojali Hading c. 1090 km [inference]
+Cord-marked Neolithic of the north-east,Rewa,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daojali Hading c. 1180 km [inference]"
+Cord-marked Neolithic of the north-east,Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daojali Hading c. 1250 km [inference]"
+Cord-marked Neolithic of the north-east,Jhansi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daojali Hading c. 1450 km [inference]"
+Cord-marked Neolithic of the north-east,Mathura,A,Outside the known range; nearest listed site Daojali Hading c. 1540 km [inference]
+Cord-marked Neolithic of the north-east,Kannauj,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daojali Hading c. 1320 km [inference]"
+Cord-marked Neolithic of the north-east,Rohtak,A,Outside the known range; nearest listed site Daojali Hading c. 1670 km [inference]
+Cord-marked Neolithic of the north-east,Meerut,A,Outside the known range; nearest listed site Daojali Hading c. 1560 km [inference]
+Cord-marked Neolithic of the north-east,Amritsar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daojali Hading c. 1900 km [inference]"
+Cord-marked Neolithic of the north-east,Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daojali Hading c. 2110 km [inference]"
+Cord-marked Neolithic of the north-east,Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daojali Hading c. 1940 km [inference]"
+Cord-marked Neolithic of the north-east,Srinagar,A,Outside the known range; nearest listed site Daojali Hading c. 2000 km [inference]
+Cord-marked Neolithic of the north-east,Pauri,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daojali Hading c. 1490 km [inference]"
+Cord-marked Neolithic of the north-east,Almora,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daojali Hading c. 1390 km [inference]"
+Cord-marked Neolithic of the north-east,Gorkha,E,Stray polished axes [summary]
+Cord-marked Neolithic of the north-east,Jodhpur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daojali Hading c. 2000 km [inference]"
+Cord-marked Neolithic of the north-east,Jaipur,A,Outside the known range; nearest listed site Daojali Hading c. 1720 km [inference]
+Cord-marked Neolithic of the north-east,Ujjain,A,Outside the known range; nearest listed site Daojali Hading c. 1760 km [inference]
+Cord-marked Neolithic of the north-east,Khargone,A,Outside the known range; nearest listed site Daojali Hading c. 1810 km [inference]
+Cord-marked Neolithic of the north-east,Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Daojali Hading c. 810 km [inference]"
+Megalithic (Deccan and Vidarbha),Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Mahurjhari c. 1180 km [inference]"
+Megalithic (Deccan and Vidarbha),Bhuj,A,Outside the known range; nearest listed site Mahurjhari c. 980 km [inference]
+Megalithic (Deccan and Vidarbha),Ahmedabad,A,Outside the known range; nearest listed site Mahurjhari c. 690 km [inference]
+Megalithic (Deccan and Vidarbha),Pune,E,A few stone circles claimed [general]
+Megalithic (Deccan and Vidarbha),Panaji,E,"Chamber burials and megaliths reported, undated [summary]"
+Megalithic (Deccan and Vidarbha),Cuttack,U,"Odisha megaliths studied in the middle Mahanadi (Amudda, Behera 2017 [read]), not here"
+Megalithic (Deccan and Vidarbha),Krishnanagar,A,Outside the known range; nearest listed site Karkabhat c. 810 km [inference]
+Megalithic (Deccan and Vidarbha),Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Karkabhat c. 1530 km [inference]"
+Megalithic (Deccan and Vidarbha),Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Karkabhat c. 770 km [inference]"
+Megalithic (Deccan and Vidarbha),Gaya,A,Outside the known range; nearest listed site Karkabhat c. 600 km [inference]
+Megalithic (Deccan and Vidarbha),Arrah,A,Outside the known range; nearest listed site Karkabhat c. 640 km [inference]
+Megalithic (Deccan and Vidarbha),Lucknow,A,Outside the known range; nearest listed site Mahurjhari c. 660 km [inference]
+Megalithic (Deccan and Vidarbha),Rewa,U,Little explored for this period; nearest listed site Karkabhat c. 430 km [inference]
+Megalithic (Deccan and Vidarbha),Raipur,P,"Karkabhat group (Balod), c. 70 km [summary]; poorly dated"
+Megalithic (Deccan and Vidarbha),Jhansi,U,Little explored for this period; nearest listed site Mahurjhari c. 470 km [inference]
+Megalithic (Deccan and Vidarbha),Mathura,A,Outside the known range; nearest listed site Mahurjhari c. 710 km [inference]
+Megalithic (Deccan and Vidarbha),Kannauj,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Mahurjhari c. 660 km [inference]"
+Megalithic (Deccan and Vidarbha),Rohtak,A,Outside the known range; nearest listed site Mahurjhari c. 890 km [inference]
+Megalithic (Deccan and Vidarbha),Meerut,A,Outside the known range; nearest listed site Mahurjhari c. 870 km [inference]
+Megalithic (Deccan and Vidarbha),Amritsar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Mahurjhari c. 1230 km [inference]"
+Megalithic (Deccan and Vidarbha),Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Mahurjhari c. 1360 km [inference]"
+Megalithic (Deccan and Vidarbha),Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Mahurjhari c. 1340 km [inference]"
+Megalithic (Deccan and Vidarbha),Srinagar,A,Outside the known range; nearest listed site Mahurjhari c. 1490 km [inference]
+Megalithic (Deccan and Vidarbha),Pauri,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Mahurjhari c. 1000 km [inference]"
+Megalithic (Deccan and Vidarbha),Almora,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Mahurjhari c. 940 km [inference]"
+Megalithic (Deccan and Vidarbha),Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Karkabhat c. 880 km [inference]"
+Megalithic (Deccan and Vidarbha),Jodhpur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Mahurjhari c. 830 km [inference]"
+Megalithic (Deccan and Vidarbha),Jaipur,A,Outside the known range; nearest listed site Mahurjhari c. 710 km [inference]
+Megalithic (Deccan and Vidarbha),Ujjain,A,Outside the known range; nearest listed site Mahurjhari c. 390 km [inference]
+Megalithic (Deccan and Vidarbha),Khargone,A,West of the Vidarbha group [general]
+Megalithic (Deccan and Vidarbha),Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Karkabhat c. 510 km [inference]"
+Megalithic (Himalayan cists and menhirs),Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Burzahom c. 1160 km [inference]"
+Megalithic (Himalayan cists and menhirs),Bhuj,A,Outside the known range; nearest listed site Bankot c. 1260 km [inference]
+Megalithic (Himalayan cists and menhirs),Ahmedabad,A,Outside the known range; nearest listed site Bankot c. 1060 km [inference]
+Megalithic (Himalayan cists and menhirs),Pune,A,Outside the known range; nearest listed site Bankot c. 1390 km [inference]
+Megalithic (Himalayan cists and menhirs),Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Bankot c. 1710 km [inference]"
+Megalithic (Himalayan cists and menhirs),Cuttack,A,Outside the known range; nearest listed site Bankot c. 1180 km [inference]
+Megalithic (Himalayan cists and menhirs),Krishnanagar,A,Outside the known range; nearest listed site Bankot c. 1090 km [inference]
+Megalithic (Himalayan cists and menhirs),Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Bankot c. 1450 km [inference]"
+Megalithic (Himalayan cists and menhirs),Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Bankot c. 690 km [inference]"
+Megalithic (Himalayan cists and menhirs),Gaya,A,Outside the known range; nearest listed site Bankot c. 730 km [inference]
+Megalithic (Himalayan cists and menhirs),Arrah,A,Outside the known range; nearest listed site Bankot c. 590 km [inference]
+Megalithic (Himalayan cists and menhirs),Lucknow,A,Outside the known range; nearest listed site Bankot c. 330 km [inference]
+Megalithic (Himalayan cists and menhirs),Rewa,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Bankot c. 590 km [inference]"
+Megalithic (Himalayan cists and menhirs),Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Bankot c. 950 km [inference]"
+Megalithic (Himalayan cists and menhirs),Jhansi,U,Little explored for this period; nearest listed site Bankot c. 500 km [inference]
+Megalithic (Himalayan cists and menhirs),Mathura,A,Outside the known range; nearest listed site Bankot c. 340 km [inference]
+Megalithic (Himalayan cists and menhirs),Kannauj,U,Little explored for this period; nearest listed site Bankot c. 300 km [inference]
+Megalithic (Himalayan cists and menhirs),Rohtak,A,Outside the known range; nearest listed site Bankot c. 350 km [inference]
+Megalithic (Himalayan cists and menhirs),Meerut,A,Outside the known range; nearest listed site Bankot c. 250 km [inference]
+Megalithic (Himalayan cists and menhirs),Amritsar,U,Little explored for this period; nearest listed site Burzahom c. 280 km [inference]
+Megalithic (Himalayan cists and menhirs),Sargodha,U,Little explored for this period; nearest listed site Burzahom c. 310 km [inference]
+Megalithic (Himalayan cists and menhirs),Jammu,U,No survey found [summary]
+Megalithic (Himalayan cists and menhirs),Srinagar,P,"Burzahom and Gufkral menhirs, c. 1500-900 BCE [summary]"
+Megalithic (Himalayan cists and menhirs),Pauri,E,Malari cave burials c. 115 km and later [general]
+Megalithic (Himalayan cists and menhirs),Almora,P,"Kumaon cists, Agrawal et al. 1995 [abstract]; third-millennium dates only hinted"
+Megalithic (Himalayan cists and menhirs),Gorkha,U,No survey found [summary]
+Megalithic (Himalayan cists and menhirs),Jodhpur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Bankot c. 790 km [inference]"
+Megalithic (Himalayan cists and menhirs),Jaipur,A,Outside the known range; nearest listed site Bankot c. 520 km [inference]
+Megalithic (Himalayan cists and menhirs),Ujjain,A,Outside the known range; nearest listed site Bankot c. 840 km [inference]
+Megalithic (Himalayan cists and menhirs),Khargone,A,Outside the known range; nearest listed site Bankot c. 950 km [inference]
+Megalithic (Himalayan cists and menhirs),Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Bankot c. 880 km [inference]"
+Megalithic (Vindhya and Chota Nagpur),Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Adwa valley c. 1370 km [inference]"
+Megalithic (Vindhya and Chota Nagpur),Bhuj,A,Outside the known range; nearest listed site Adwa valley c. 1260 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Ahmedabad,A,Outside the known range; nearest listed site Adwa valley c. 970 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Pune,A,Outside the known range; nearest listed site Adwa valley c. 1080 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Adwa valley c. 1320 km [inference]"
+Megalithic (Vindhya and Chota Nagpur),Cuttack,A,Outside the known range; nearest listed site Ranchi hoards c. 320 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Krishnanagar,A,Outside the known range; nearest listed site Ranchi hoards c. 330 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Ranchi hoards c. 1020 km [inference]"
+Megalithic (Vindhya and Chota Nagpur),Darbhanga,U,Little explored for this period; nearest listed site Ranchi hoards c. 320 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Gaya,E,South Bihar plateau fringe [general]
+Megalithic (Vindhya and Chota Nagpur),Arrah,E,Kaimur-Sasaram side [summary]
+Megalithic (Vindhya and Chota Nagpur),Lucknow,A,Outside the known range; nearest listed site Adwa valley c. 240 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Rewa,P,"Adwa valley, 41 cemeteries; proposed 800-300 BCE on one burial date [summary]"
+Megalithic (Vindhya and Chota Nagpur),Raipur,U,See Deccan row [general]
+Megalithic (Vindhya and Chota Nagpur),Jhansi,U,No survey found [summary]
+Megalithic (Vindhya and Chota Nagpur),Mathura,A,Outside the known range; nearest listed site Adwa valley c. 530 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Kannauj,U,Little explored for this period; nearest listed site Adwa valley c. 340 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Rohtak,A,Outside the known range; nearest listed site Adwa valley c. 710 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Meerut,A,Outside the known range; nearest listed site Adwa valley c. 640 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Amritsar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Adwa valley c. 1040 km [inference]"
+Megalithic (Vindhya and Chota Nagpur),Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Adwa valley c. 1230 km [inference]"
+Megalithic (Vindhya and Chota Nagpur),Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Adwa valley c. 1130 km [inference]"
+Megalithic (Vindhya and Chota Nagpur),Srinagar,A,Outside the known range; nearest listed site Adwa valley c. 1260 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Pauri,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Adwa valley c. 690 km [inference]"
+Megalithic (Vindhya and Chota Nagpur),Almora,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Adwa valley c. 600 km [inference]"
+Megalithic (Vindhya and Chota Nagpur),Gorkha,U,Little explored for this period; nearest listed site Adwa valley c. 460 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Jodhpur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Adwa valley c. 910 km [inference]"
+Megalithic (Vindhya and Chota Nagpur),Jaipur,A,Outside the known range; nearest listed site Adwa valley c. 670 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Ujjain,A,Outside the known range; nearest listed site Adwa valley c. 650 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Khargone,A,Outside the known range; nearest listed site Adwa valley c. 700 km [inference]
+Megalithic (Vindhya and Chota Nagpur),Ranchi,E,"Many standing stones, a living custom, no early dates [general]"
+Early Northern Black Polished Ware (before c. 500 BCE),Hyderabad,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Ayodhya c. 1390 km [inference]"
+Early Northern Black Polished Ware (before c. 500 BCE),Bhuj,A,Reaches Gujarat later [general]
+Early Northern Black Polished Ware (before c. 500 BCE),Ahmedabad,A,Reaches Gujarat later [general]
+Early Northern Black Polished Ware (before c. 500 BCE),Pune,A,Reaches the Deccan later [general]
+Early Northern Black Polished Ware (before c. 500 BCE),Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Ayodhya c. 1530 km [inference]"
+Early Northern Black Polished Ware (before c. 500 BCE),Cuttack,E,"Late only, Sisupalgarh [general]"
+Early Northern Black Polished Ware (before c. 500 BCE),Krishnanagar,E,Late only [general]
+Early Northern Black Polished Ware (before c. 500 BCE),Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Juafardih c. 940 km [inference]"
+Early Northern Black Polished Ware (before c. 500 BCE),Darbhanga,E,Balirajgarh from c. 700 BCE claimed [summary]
+Early Northern Black Polished Ware (before c. 500 BCE),Gaya,P,"Juafardih, c. 60 km; layer below dated 1354 BCE, disputed [summary]"
+Early Northern Black Polished Ware (before c. 500 BCE),Arrah,P,"Chirand, Khairadih [general]"
+Early Northern Black Polished Ware (before c. 500 BCE),Lucknow,P,"Ayodhya; early dates (c. 1000 BCE) disputed, 7th century safer [summary]"
+Early Northern Black Polished Ware (before c. 500 BCE),Rewa,E,Kausambi side [general]
+Early Northern Black Polished Ware (before c. 500 BCE),Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Juafardih c. 580 km [inference]"
+Early Northern Black Polished Ware (before c. 500 BCE),Jhansi,E,"Ware reported, date unknown [general]"
+Early Northern Black Polished Ware (before c. 500 BCE),Mathura,E,"Ware present, mostly after 600 BCE [general]"
+Early Northern Black Polished Ware (before c. 500 BCE),Kannauj,E,"Ware present, mostly after 600 BCE [general]"
+Early Northern Black Polished Ware (before c. 500 BCE),Rohtak,E,Few and late [general]
+Early Northern Black Polished Ware (before c. 500 BCE),Meerut,E,"Hastinapur III, after c. 600 BCE [general]"
+Early Northern Black Polished Ware (before c. 500 BCE),Amritsar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Ayodhya c. 890 km [inference]"
+Early Northern Black Polished Ware (before c. 500 BCE),Sargodha,U,Taxila-Charsadda side has it; no survey here [summary]
+Early Northern Black Polished Ware (before c. 500 BCE),Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Ayodhya c. 970 km [inference]"
+Early Northern Black Polished Ware (before c. 500 BCE),Srinagar,E,"Semthan, late [general]"
+Early Northern Black Polished Ware (before c. 500 BCE),Pauri,E,"Ranihat, c. 600 BCE or later [summary]"
+Early Northern Black Polished Ware (before c. 500 BCE),Almora,U,Little explored for this period; nearest listed site Ayodhya c. 400 km [inference]
+Early Northern Black Polished Ware (before c. 500 BCE),Gorkha,U,Little explored for this period; nearest listed site Khairadih c. 220 km [inference]
+Early Northern Black Polished Ware (before c. 500 BCE),Jodhpur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Ayodhya c. 910 km [inference]"
+Early Northern Black Polished Ware (before c. 500 BCE),Jaipur,E,"Bairat, late [general]"
+Early Northern Black Polished Ware (before c. 500 BCE),Ujjain,E,"Ujjain II, c. 500 BCE [general]"
+Early Northern Black Polished Ware (before c. 500 BCE),Khargone,E,"Maheshwar, late [general]"
+Early Northern Black Polished Ware (before c. 500 BCE),Ranchi,U,Little explored for this period; nearest listed site Juafardih c. 200 km [inference]
+Cart or chariot burials,Hyderabad,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 970 km [inference]
+Cart or chariot burials,Bhuj,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 1000 km [inference]
+Cart or chariot burials,Ahmedabad,A,"Second-millennium graves dug at Lothal, none [general]"
+Cart or chariot burials,Pune,A,"Over 200 Inamgaon burials, none [general]; Daimabad cart is a bronze model, not a burial"
+Cart or chariot burials,Panaji,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 1560 km [inference]
+Cart or chariot burials,Cuttack,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 1300 km [inference]
+Cart or chariot burials,Krishnanagar,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 1290 km [inference]
+Cart or chariot burials,Sibsagar,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 1720 km [inference]
+Cart or chariot burials,Darbhanga,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 920 km [inference]
+Cart or chariot burials,Gaya,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 910 km [inference]
+Cart or chariot burials,Arrah,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 780 km [inference]
+Cart or chariot burials,Lucknow,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 450 km [inference]
+Cart or chariot burials,Rewa,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 650 km [inference]
+Cart or chariot burials,Raipur,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 980 km [inference]
+Cart or chariot burials,Jhansi,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 430 km [inference]
+Cart or chariot burials,Mathura,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 190 km [inference]
+Cart or chariot burials,Kannauj,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 350 km [inference]
+Cart or chariot burials,Rohtak,P,"Same single site, Sinauli, c. 70 km [read]"
+Cart or chariot burials,Meerut,P,"Sinauli c. 50 km; three vehicles, one site only, Parpola 2020 [read]"
+Cart or chariot burials,Amritsar,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 360 km [inference]
+Cart or chariot burials,Sargodha,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 540 km [inference]
+Cart or chariot burials,Jammu,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 460 km [inference]
+Cart or chariot burials,Srinagar,A,"Burzahom graves, none [general]"
+Cart or chariot burials,Pauri,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 190 km [inference]
+Cart or chariot burials,Almora,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 240 km [inference]
+Cart or chariot burials,Gorkha,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 730 km [inference]
+Cart or chariot burials,Jodhpur,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 520 km [inference]
+Cart or chariot burials,Jaipur,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 280 km [inference]
+Cart or chariot burials,Ujjain,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 680 km [inference]
+Cart or chariot burials,Khargone,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 790 km [inference]
+Cart or chariot burials,Ranchi,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 1030 km [inference]
+Horse remains before c. 800 BCE,Hyderabad,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Surkotada c. 320 km [inference]
+Horse remains before c. 800 BCE,Bhuj,E,"Surkotada c. 125 km, species disputed [summary]"
+Horse remains before c. 800 BCE,Ahmedabad,E,"Lothal tooth and figurine claims, disputed [summary]"
+Horse remains before c. 800 BCE,Pune,E,Claimed for Jorwe Inamgaon; absent from the main fauna list [summary]
+Horse remains before c. 800 BCE,Panaji,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Kayatha c. 890 km [inference]
+Horse remains before c. 800 BCE,Cuttack,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Kayatha c. 1060 km [inference]
+Horse remains before c. 800 BCE,Krishnanagar,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hastinapur c. 1230 km [inference]
+Horse remains before c. 800 BCE,Sibsagar,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hastinapur c. 1650 km [inference]
+Horse remains before c. 800 BCE,Darbhanga,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hastinapur c. 850 km [inference]
+Horse remains before c. 800 BCE,Gaya,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hastinapur c. 850 km [inference]
+Horse remains before c. 800 BCE,Arrah,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hastinapur c. 710 km [inference]
+Horse remains before c. 800 BCE,Lucknow,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hastinapur c. 390 km [inference]
+Horse remains before c. 800 BCE,Rewa,E,"Mahagara claim, disputed [general]"
+Horse remains before c. 800 BCE,Raipur,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Kayatha c. 620 km [inference]
+Horse remains before c. 800 BCE,Jhansi,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Kayatha c. 360 km [inference]
+Horse remains before c. 800 BCE,Mathura,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hastinapur c. 190 km [inference]
+Horse remains before c. 800 BCE,Kannauj,E,Atranjikhera PGW c. 135 km [general]
+Horse remains before c. 800 BCE,Rohtak,E,Bhagwanpura overlap level c. 130 km [summary]
+Horse remains before c. 800 BCE,Meerut,P,"Hastinapur PGW levels, after c. 1100 BCE [general]; none at Sinauli, Parpola 2020 [read]"
+Horse remains before c. 800 BCE,Amritsar,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hastinapur c. 410 km [inference]
+Horse remains before c. 800 BCE,Sargodha,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hastinapur c. 600 km [inference]
+Horse remains before c. 800 BCE,Jammu,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hastinapur c. 500 km [inference]
+Horse remains before c. 800 BCE,Srinagar,E,"Late levels only, unconfirmed [general]"
+Horse remains before c. 800 BCE,Pauri,E,Horse burials at Thapli claimed on a blog only [summary]
+Horse remains before c. 800 BCE,Almora,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hastinapur c. 170 km [inference]
+Horse remains before c. 800 BCE,Gorkha,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hastinapur c. 660 km [inference]
+Horse remains before c. 800 BCE,Jodhpur,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Surkotada c. 370 km [inference]
+Horse remains before c. 800 BCE,Jaipur,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Hastinapur c. 330 km [inference]
+Horse remains before c. 800 BCE,Ujjain,E,"Reported at Kayatha, Kumar notes [read]; species not verified"
+Horse remains before c. 800 BCE,Khargone,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Kayatha c. 120 km [inference]
+Horse remains before c. 800 BCE,Ranchi,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Kayatha c. 950 km [inference]
+Iron before c. 1000 BCE,Hyderabad,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 1260 km [inference]
+Iron before c. 1000 BCE,Bhuj,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 1200 km [inference]
+Iron before c. 1000 BCE,Ahmedabad,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 940 km [inference]
+Iron before c. 1000 BCE,Pune,A,Jorwe has none before c. 700 BCE [general]
+Iron before c. 1000 BCE,Panaji,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 1450 km [inference]
+Iron before c. 1000 BCE,Cuttack,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 860 km [inference]
+Iron before c. 1000 BCE,Krishnanagar,E,Bardhaman sites c. 1000 BCE [general]
+Iron before c. 1000 BCE,Sibsagar,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 1360 km [inference]
+Iron before c. 1000 BCE,Darbhanga,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 500 km [inference]
+Iron before c. 1000 BCE,Gaya,E,Taradih iron put at c. 600 BCE [summary]
+Iron before c. 1000 BCE,Arrah,E,"Senuwar, Malhar side [general]"
+Iron before c. 1000 BCE,Lucknow,P,"Dadupur, layers dated 1800-1000 BCE, Tewari 2003 [abstract]; contexts doubted by S. Bhan [summary]"
+Iron before c. 1000 BCE,Rewa,E,"Belan valley iron, dates uncertain [general]"
+Iron before c. 1000 BCE,Raipur,E,Megaliths undated [general]
+Iron before c. 1000 BCE,Jhansi,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 270 km [inference]
+Iron before c. 1000 BCE,Mathura,E,"Noh, dates uncertain [general]"
+Iron before c. 1000 BCE,Kannauj,E,Atranjikhera side [general]
+Iron before c. 1000 BCE,Rohtak,E,Bhagwanpura overlap has no iron [general]
+Iron before c. 1000 BCE,Meerut,E,PGW iron; most after 1000 BCE [general]
+Iron before c. 1000 BCE,Amritsar,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 800 km [inference]
+Iron before c. 1000 BCE,Sargodha,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 990 km [inference]
+Iron before c. 1000 BCE,Jammu,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 880 km [inference]
+Iron before c. 1000 BCE,Srinagar,E,"Megalithic phase, late [general]"
+Iron before c. 1000 BCE,Pauri,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 430 km [inference]
+Iron before c. 1000 BCE,Almora,E,Uleni date disputed [general]
+Iron before c. 1000 BCE,Gorkha,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 390 km [inference]
+Iron before c. 1000 BCE,Jodhpur,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 790 km [inference]
+Iron before c. 1000 BCE,Jaipur,E,"Jodhpura-Noh, dates uncertain [general]"
+Iron before c. 1000 BCE,Ujjain,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 650 km [inference]
+Iron before c. 1000 BCE,Khargone,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 740 km [inference]
+Iron before c. 1000 BCE,Ranchi,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Dadupur c. 580 km [inference]
+Bactria-Margiana or Pirak type finds,Hyderabad,E,Compartmented seals at Chanhu-daro c. 90 km [general]
+Bactria-Margiana or Pirak type finds,Bhuj,A,Outside the known range; nearest listed site Chanhu-daro c. 350 km [inference]
+Bactria-Margiana or Pirak type finds,Ahmedabad,A,Outside the known range; nearest listed site Chanhu-daro c. 550 km [inference]
+Bactria-Margiana or Pirak type finds,Pune,A,Outside the known range; nearest listed site Chanhu-daro c. 1020 km [inference]
+Bactria-Margiana or Pirak type finds,Panaji,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chanhu-daro c. 1320 km [inference]"
+Bactria-Margiana or Pirak type finds,Cuttack,A,Outside the known range; nearest listed site Chanhu-daro c. 1900 km [inference]
+Bactria-Margiana or Pirak type finds,Krishnanagar,A,Outside the known range; nearest listed site Chanhu-daro c. 2060 km [inference]
+Bactria-Margiana or Pirak type finds,Sibsagar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chanhu-daro c. 2610 km [inference]"
+Bactria-Margiana or Pirak type finds,Darbhanga,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chanhu-daro c. 1750 km [inference]"
+Bactria-Margiana or Pirak type finds,Gaya,A,Outside the known range; nearest listed site Chanhu-daro c. 1680 km [inference]
+Bactria-Margiana or Pirak type finds,Arrah,A,Outside the known range; nearest listed site Chanhu-daro c. 1580 km [inference]
+Bactria-Margiana or Pirak type finds,Lucknow,A,Outside the known range; nearest listed site Chanhu-daro c. 1260 km [inference]
+Bactria-Margiana or Pirak type finds,Rewa,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chanhu-daro c. 1320 km [inference]"
+Bactria-Margiana or Pirak type finds,Raipur,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chanhu-daro c. 1460 km [inference]"
+Bactria-Margiana or Pirak type finds,Jhansi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chanhu-daro c. 1030 km [inference]"
+Bactria-Margiana or Pirak type finds,Mathura,A,Outside the known range; nearest listed site Chanhu-daro c. 940 km [inference]
+Bactria-Margiana or Pirak type finds,Kannauj,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chanhu-daro c. 1160 km [inference]"
+Bactria-Margiana or Pirak type finds,Rohtak,A,Outside the known range; nearest listed site Pirak c. 840 km [inference]
+Bactria-Margiana or Pirak type finds,Meerut,A,Outside the known range; nearest listed site Pirak c. 950 km [inference]
+Bactria-Margiana or Pirak type finds,Amritsar,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Pirak c. 710 km [inference]"
+Bactria-Margiana or Pirak type finds,Sargodha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Pirak c. 540 km [inference]"
+Bactria-Margiana or Pirak type finds,Jammu,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Pirak c. 750 km [inference]"
+Bactria-Margiana or Pirak type finds,Srinagar,A,Outside the known range; nearest listed site Pirak c. 830 km [inference]
+Bactria-Margiana or Pirak type finds,Pauri,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Pirak c. 1050 km [inference]"
+Bactria-Margiana or Pirak type finds,Almora,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Pirak c. 1140 km [inference]"
+Bactria-Margiana or Pirak type finds,Gorkha,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chanhu-daro c. 1630 km [inference]"
+Bactria-Margiana or Pirak type finds,Jodhpur,U,Little explored for this period; nearest listed site Chanhu-daro c. 470 km [inference]
+Bactria-Margiana or Pirak type finds,Jaipur,A,Outside the known range; nearest listed site Chanhu-daro c. 750 km [inference]
+Bactria-Margiana or Pirak type finds,Ujjain,A,Outside the known range; nearest listed site Chanhu-daro c. 820 km [inference]
+Bactria-Margiana or Pirak type finds,Khargone,A,Outside the known range; nearest listed site Chanhu-daro c. 860 km [inference]
+Bactria-Margiana or Pirak type finds,Ranchi,U,"Far outside the known range, so very probably absent, but the area is little explored; nearest listed site Chanhu-daro c. 1740 km [inference]"
+New burial rite 2000-800 BCE,Hyderabad,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 970 km [inference]
+New burial rite 2000-800 BCE,Bhuj,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 1000 km [inference]
+New burial rite 2000-800 BCE,Ahmedabad,E,Lothal double burials are older than 1900 BCE [general]
+New burial rite 2000-800 BCE,Pune,P,"Child urn burials and adults without feet, Malwa-Jorwe, treated as local [general]"
+New burial rite 2000-800 BCE,Panaji,E,"Chamber burials, undated [summary]"
+New burial rite 2000-800 BCE,Cuttack,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 1300 km [inference]
+New burial rite 2000-800 BCE,Krishnanagar,E,Pandu Rajar Dhibi burials c. 85 km [general]
+New burial rite 2000-800 BCE,Sibsagar,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 1720 km [inference]
+New burial rite 2000-800 BCE,Darbhanga,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 920 km [inference]
+New burial rite 2000-800 BCE,Gaya,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 910 km [inference]
+New burial rite 2000-800 BCE,Arrah,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 780 km [inference]
+New burial rite 2000-800 BCE,Lucknow,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 450 km [inference]
+New burial rite 2000-800 BCE,Rewa,E,"Cairns and cists, 800-300 BCE proposed [summary]"
+New burial rite 2000-800 BCE,Raipur,E,"Stone circles, undated [summary]"
+New burial rite 2000-800 BCE,Jhansi,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 430 km [inference]
+New burial rite 2000-800 BCE,Mathura,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 190 km [inference]
+New burial rite 2000-800 BCE,Kannauj,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 350 km [inference]
+New burial rite 2000-800 BCE,Rohtak,P,Same single site c. 70 km [read]
+New burial rite 2000-800 BCE,Meerut,P,"Sinauli coffins, vehicles, weapons, Parpola 2020 [read]"
+New burial rite 2000-800 BCE,Amritsar,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 360 km [inference]
+New burial rite 2000-800 BCE,Sargodha,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 540 km [inference]
+New burial rite 2000-800 BCE,Jammu,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 460 km [inference]
+New burial rite 2000-800 BCE,Srinagar,P,Burials and menhirs at Burzahom [summary]
+New burial rite 2000-800 BCE,Pauri,E,Claims only [summary]
+New burial rite 2000-800 BCE,Almora,P,"Cists, Agrawal et al. 1995 [abstract]"
+New burial rite 2000-800 BCE,Gorkha,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 730 km [inference]
+New burial rite 2000-800 BCE,Jodhpur,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 520 km [inference]
+New burial rite 2000-800 BCE,Jaipur,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 280 km [inference]
+New burial rite 2000-800 BCE,Ujjain,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 680 km [inference]
+New burial rite 2000-800 BCE,Khargone,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 790 km [inference]
+New burial rite 2000-800 BCE,Ranchi,U,No find located; finds of this kind depend on chance or on graves and bones being dug; nearest listed site Sinauli c. 1030 km [inference]

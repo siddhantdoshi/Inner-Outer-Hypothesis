@@ -67,6 +67,32 @@ A final run is reported beside the published result, never instead of it. It wou
 - **A4. At most three lines are kept,** ranked by the strength of (b) before any word is compared with them. Lines drawn by linguists are not used, because they came from language.
 - **A5. As evidence in its own right,** each finding is marked as favouring one arrival, two, or neither, with its strength and the best counter-argument. No odds are made up for it.
 
+### Result of 1B: no line, and no verdict on one or two
+**No culture gives a usable line.** Rule A3 asks for agreement on 27 of the 31 places. The best, Painted Grey Ware, reaches 20, counting stray finds as present. The rest of the country has been dug too little to say where a culture was *absent*.
+
+| Culture | Places where both researchers agree (of 31) | Present | Absent |
+|---|---|---|---|
+| Painted Grey Ware | 20 | 13 | 7 |
+| Neolithic-chalcolithic of Bihar, Bengal and Odisha | 19 | 9 | 10 |
+| Early Northern Black Polished Ware | 18 | 15 | 3 |
+| Ochre-Coloured Pottery | 17 | 7 | 10 |
+| Copper Hoards | 12 | 12 | 0 |
+| Carts in burials | 5 | 2 | 3 |
+
+**As evidence in its own right, archaeology can't tell one arrival from two.** Both researchers reached this separately.
+
+| Story | Strength | Why |
+|---|---|---|
+| **People arrived** | strong, in the far north-west | Ancient DNA from Swat dates the mixing to about 1900–1500 BCE |
+| **They came once** | not shown | An average date of mixing can't separate one wave from several |
+| **They came twice** | weak to moderate | Parpola's case rests on the cart burials at Sinauli: one cemetery, no horse bones, loose dates |
+| **Nobody new** | fits most digs in the plains, but refuted in the north-west | The DNA shows that people can arrive and leave little trace in pots |
+
+- **Two well-known two-wave arguments don't count as independent evidence.** Allchin's starts from Grierson's and Hoernle's theories of the languages, and Parpola's is tied to the Vedic texts.
+- **The known cultures don't look like a middle with a ring round it.** Painted Grey Ware is one block in the north. Around it lie several unrelated cultures.
+- **Most entries are inferences.** About three quarters rest on distance or general knowledge, not on a source about that place. That is a further reason not to draw a line from them.
+- *Files:* `studyC/results/archaeology_places_1.csv`, `_2.csv`, `archaeology_report_1.md`, `_2.md`, `archaeology_line_rule.csv`.
+
 ## Step 1C. What does genetics show?
 - **N1. Published tables of groups only,** no individual genomes.
 - **N2. Three questions, from note 19.** Does ancestry from the steppe fall off smoothly from the north-west, or jump? Did mixture happen in one pulse or two? Do the male lines (R1a) have different branches in different regions?
