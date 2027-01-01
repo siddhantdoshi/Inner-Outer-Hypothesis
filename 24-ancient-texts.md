@@ -35,6 +35,18 @@
 
 So testing one line proposed by someone else, such as a published one, is a different and easier question than finding a line. It would need its own rules, real coverage of the texts and a fresh pass mark. It has not been done.
 
+**Could we try many lines and keep the best?** You asked this, so it was tested on the same 2,428 histories, with all the texts. "Found" means odds of at least 20 to 1:
+
+| How the line is chosen | Real second migration found | Found when there was none |
+|---|---|---|
+| Best of 200 lines | 47% | 22% |
+| Best line, then adjusted one language at a time | 93% | 80% |
+| Either of these, corrected for luck | 0.1% or less | 0% |
+| Average over the 200 lines | 0.5% | 0.1% |
+| Told the true line | 26% | 0.6% |
+
+The harder the search, the more often it finds a line that isn't there. The winning line is also hardly better than a random one: it typically misplaces 10 or 11 of the 31 languages, against 12. So the line has to come from somewhere other than the words being tested.
+
 **A first use for single words:** the Banaras text has *bais-* "sit" five times. *Baiṭh-* didn't turn up, which proves nothing about its absence. Today Bhojpuri has both, and Awadhi and Magahi have *baiṭh-*. So *bais-* was at home in 12th-century Banaras, which fits an old, wider spread of *bais-* before the middle turned to *baiṭh-* (`21`).
 
 ## The witnesses
