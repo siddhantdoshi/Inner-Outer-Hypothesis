@@ -1,0 +1,431 @@
+{
+ "rule3": {
+  "main": {
+   "frozen": [],
+   "second": []
+  },
+  "either": {
+   "frozen": [],
+   "second": []
+  },
+  "uncleaned": {
+   "frozen": [],
+   "second": []
+  },
+  "raw": {
+   "frozen": [],
+   "second": []
+  }
+ },
+ "sealed": {
+  "main": {
+   "frozen": "pass",
+   "second": "pass"
+  },
+  "either": {
+   "frozen": "pass",
+   "second": "pass"
+  },
+  "uncleaned": {
+   "frozen": "pass",
+   "second": "pass"
+  },
+  "raw": {
+   "frozen": "pass",
+   "second": "pass"
+  }
+ },
+ "verdicts": [
+  {
+   "words": "main",
+   "version": "frozen",
+   "question": "old split or any line",
+   "odds_for_yes": 1.012001395225525,
+   "low": 0.8766674399375916,
+   "high": 1.173533320426941,
+   "fresh": [
+    1.0505287647247314,
+    1.044747233390808
+   ],
+   "without_one_language": [
+    0.6686928272247314,
+    1.6889028549194336
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Bengali",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "main",
+   "version": "second",
+   "question": "A old split",
+   "odds_for_yes": 1.0166490077972412,
+   "low": 0.911043107509613,
+   "high": 1.0687226057052612,
+   "fresh": [
+    1.0219000577926636,
+    1.0202841758728027
+   ],
+   "without_one_language": [
+    0.8312339186668396,
+    1.2960211038589478
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Bengali",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "main",
+   "version": "second",
+   "question": "B later burst",
+   "odds_for_yes": 1.001052737236023,
+   "low": 0.797351062297821,
+   "high": 1.0800639390945435,
+   "fresh": [
+    0.9847913980484009,
+    0.9325632452964783
+   ],
+   "without_one_language": [
+    0.6678587198257446,
+    1.110127329826355
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Bengali",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "main",
+   "version": "second",
+   "question": "C any line",
+   "odds_for_yes": 0.6608126163482666,
+   "low": 0.4281870722770691,
+   "high": 0.8065522909164429,
+   "fresh": [
+    0.5827861428260803,
+    0.532086193561554
+   ],
+   "without_one_language": [
+    0.34816181659698486,
+    0.8670150637626648
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Bengali",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "either",
+   "version": "frozen",
+   "question": "old split or any line",
+   "odds_for_yes": 1.0617941617965698,
+   "low": 0.9093114733695984,
+   "high": 1.2876564264297485,
+   "fresh": [
+    1.100450038909912,
+    1.09465754032135
+   ],
+   "without_one_language": [
+    0.7187578082084656,
+    1.7561968564987183
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Bengali",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "either",
+   "version": "second",
+   "question": "A old split",
+   "odds_for_yes": 1.0436837673187256,
+   "low": 0.9464506506919861,
+   "high": 1.0996613502502441,
+   "fresh": [
+    1.0508979558944702,
+    1.0542346239089966
+   ],
+   "without_one_language": [
+    0.8797538876533508,
+    1.3025003671646118
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Bengali",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "either",
+   "version": "second",
+   "question": "B later burst",
+   "odds_for_yes": 1.038634181022644,
+   "low": 0.8346433639526367,
+   "high": 1.1225825548171997,
+   "fresh": [
+    1.02249276638031,
+    0.9737249612808228
+   ],
+   "without_one_language": [
+    0.7214045524597168,
+    1.1251916885375977
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Bengali",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "either",
+   "version": "second",
+   "question": "C any line",
+   "odds_for_yes": 0.7259527444839478,
+   "low": 0.4573363959789276,
+   "high": 0.9291372299194336,
+   "fresh": [
+    0.6428512334823608,
+    0.6018044352531433
+   ],
+   "without_one_language": [
+    0.3733162581920624,
+    0.9611186385154724
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Bagheli",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "uncleaned",
+   "version": "frozen",
+   "question": "old split or any line",
+   "odds_for_yes": 0.9622007012367249,
+   "low": 0.8393691778182983,
+   "high": 1.0741214752197266,
+   "fresh": [
+    1.008029580116272,
+    0.9922708868980408
+   ],
+   "without_one_language": [
+    0.6476051807403564,
+    1.504333257675171
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Bengali",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "uncleaned",
+   "version": "second",
+   "question": "A old split",
+   "odds_for_yes": 0.9710438847541809,
+   "low": 0.8578769564628601,
+   "high": 1.0332270860671997,
+   "fresh": [
+    0.9698330163955688,
+    0.9790859222412109
+   ],
+   "without_one_language": [
+    0.8098828196525574,
+    1.2252522706985474
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Bengali",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "uncleaned",
+   "version": "second",
+   "question": "B later burst",
+   "odds_for_yes": 0.9281799793243408,
+   "low": 0.7356215715408325,
+   "high": 1.0200587511062622,
+   "fresh": [
+    0.9065011739730835,
+    0.8714317083358765
+   ],
+   "without_one_language": [
+    0.6439241170883179,
+    1.0378104448318481
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Bengali",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "uncleaned",
+   "version": "second",
+   "question": "C any line",
+   "odds_for_yes": 0.5422179102897644,
+   "low": 0.3815394341945648,
+   "high": 0.6621745824813843,
+   "fresh": [
+    0.47019505500793457,
+    0.45137327909469604
+   ],
+   "without_one_language": [
+    0.3338814675807953,
+    0.6782367825508118
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Assamese",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "raw",
+   "version": "frozen",
+   "question": "old split or any line",
+   "odds_for_yes": 0.9626674652099609,
+   "low": 0.8398399353027344,
+   "high": 1.0733160972595215,
+   "fresh": [
+    1.0076534748077393,
+    0.9925504326820374
+   ],
+   "without_one_language": [
+    0.6489177942276001,
+    1.5033427476882935
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Bengali",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "raw",
+   "version": "second",
+   "question": "A old split",
+   "odds_for_yes": 0.9706761240959167,
+   "low": 0.8566051125526428,
+   "high": 1.0335605144500732,
+   "fresh": [
+    0.9688268899917603,
+    0.9793556332588196
+   ],
+   "without_one_language": [
+    0.8087631464004517,
+    1.2266346216201782
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Bengali",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "raw",
+   "version": "second",
+   "question": "B later burst",
+   "odds_for_yes": 0.9264313578605652,
+   "low": 0.733589231967926,
+   "high": 1.0188874006271362,
+   "fresh": [
+    0.9044967889785767,
+    0.870758593082428
+   ],
+   "without_one_language": [
+    0.6422867178916931,
+    1.037778615951538
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Bengali",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  },
+  {
+   "words": "raw",
+   "version": "second",
+   "question": "C any line",
+   "odds_for_yes": 0.5406203866004944,
+   "low": 0.3806283175945282,
+   "high": 0.6604041457176208,
+   "fresh": [
+    0.46838417649269104,
+    0.45158931612968445
+   ],
+   "without_one_language": [
+    0.3328203558921814,
+    0.6794230341911316
+   ],
+   "lowest_without": "Kashmiri",
+   "highest_without": "Assamese",
+   "raw_reading": "can't tell",
+   "stepped_down_because": [],
+   "reading": "can't tell"
+  }
+ ],
+ "beside": {
+  "endings": {
+   "meanings": 18,
+   "warning": "outside what was tested: a rough look only",
+   "odds": {
+    "frozen kind": 1.6319999694824219,
+    "A": 2.25600004196167,
+    "B": 1.9270000457763672,
+    "C": 5.072999954223633
+   }
+  },
+  "late_loans": {
+   "meanings": 34,
+   "warning": "outside what was tested: a rough look only",
+   "odds": {
+    "frozen kind": 1.4259999990463257,
+    "A": 1.6829999685287476,
+    "B": 1.6649999618530273,
+    "C": 3.4860000610351562
+   }
+  }
+ },
+ "side": {
+  "Sindhi": 0.325,
+  "Kutchi": 0.323,
+  "Gujarati": 0.401,
+  "Marathi": 0.366,
+  "Konkani": 0.29,
+  "Odia": 0.306,
+  "Bengali": 0.28,
+  "Assamese": 0.229,
+  "Maithili": 0.338,
+  "Magahi": 0.375,
+  "Bhojpuri": 0.435,
+  "Awadhi": 0.489,
+  "Bagheli": 0.558,
+  "Chhattisgarhi": 0.377,
+  "Bundeli": 0.661,
+  "Braj": 0.646,
+  "Kannauji": 0.623,
+  "Haryanvi": 0.557,
+  "Hindi-Urdu": 0.589,
+  "Punjabi": 0.406,
+  "Lahnda": 0.293,
+  "Dogri": 0.32,
+  "Kashmiri": 0.247,
+  "Garhwali": 0.439,
+  "Kumaoni": 0.509,
+  "Nepali": 0.372,
+  "Marwari": 0.548,
+  "Dhundari": 0.626,
+  "Malvi": 0.54,
+  "Nimadi": 0.465,
+  "Sadri": 0.341
+ }
+}
