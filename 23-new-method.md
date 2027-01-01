@@ -219,7 +219,21 @@ Smaller networks were taught on about 30,000 histories per column, so compare th
 
 **The second version asks separate questions of the same words:** (A) was there an old split, (B) was there a later burst, and (C) is there a line of either kind, beyond ordinary spread, centres and kingdoms?
 
-*An audit rejected its first form, before any real word was scored: it had been taught and judged only on settings that suited all four stories at once. It is being rebuilt with settings drawn separately for each history, and its scores will be given here.*
+*An audit rejected its first form, before any real word was scored: it had been taught and judged only on settings that suited all four stories at once. It was rebuilt with settings drawn separately for each history.*
+
+Judged on 1,200 new histories, 300 of each kind, "yes" at 20 to 1:
+
+| What really happened | A. Old split? | B. Later burst? | C. Any line? |
+|---|---|---|---|
+| Neither | 0% | 0% | **0.7%** |
+| Burst only | 0% | 0% | 11% |
+| Split only | 0% | 0% | 12% |
+| Both | 0% | 0% | 19% |
+
+- **A and B can't be settled from today's words,** whatever the real data say. C is the question words can sometimes answer, and history then has to date the line.
+- **Strong centres and kingdoms seldom fool it.** In twelve tests with no line, it passed 20 to 1 in at most 1% of cases, and 3 to 1 in 1% to 8%.
+- **It doesn't replace the frozen version,** which is a little better at telling a line from no line when there was no burst (`studyC/results/two_stress.csv`).
+- **Frozen on 1 January 2027.** Fingerprint: `69c1c21f61a1467c` (`data/two_net_today.pt`).
 
 **Rules for the run, fixed on 1 January 2027 before any test word was scored**
 1. Both versions follow the nine rules above, with six networks in the second version instead of ten. The five readings become "supports yes" to "supports no" for each question.

@@ -3,7 +3,7 @@ real_run.py prep           teaches the extra networks the rules ask for (two fre
 real_run.py rehearse N     the whole procedure on N invented histories, whose answers are known  -> results/real_rehearsal.csv
 real_run.py real           once: refuses if results/real_run.json exists"""
 import sys,os,json,time,hashlib; sys.path.insert(0,'code'); MODE=sys.argv[1]; ARG=sys.argv[2:]; import numpy as np,pandas as pd,torch; import history_real as Q,history_frozen as F,history_words as W,history_two as N,history_texts as T,history_gains as G; from history_real import iu,NM,V
-L20,L3=np.log(20),np.log(3); PRINT={'data/frozen_net.pt':'7b206450a14c55ac','data/frozen_line.pt':'f66abd1c38a5f0fb'}; TWO='data/two_net_today.pt'
+L20,L3=np.log(20),np.log(3); PRINT={'data/frozen_net.pt':'7b206450a14c55ac','data/frozen_line.pt':'f66abd1c38a5f0fb','data/two_net_today.pt':'69c1c21f61a1467c'}; TWO='data/two_net_today.pt'
 READ=['supports no','leans no',"can't tell",'leans yes','supports yes']; step=lambda s:0 if s<-L20 else 1 if s<-L3 else 2 if s<=L3 else 3 if s<=L20 else 4
 def rates(E,K): return ((E&K).sum(0)/np.maximum(K.sum(0),1)).astype(np.float32)
 def without(X,v): """blind to one language: its pairs become a constant"""; X=X.copy(); p=(iu[0]==v)|(iu[1]==v); X[:,np.r_[p,p]]=.5; return X
