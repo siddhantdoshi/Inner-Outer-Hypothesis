@@ -269,20 +269,20 @@ So "can't tell" was the usual ending, whatever had happened. The second version'
 **The mistake was mine, in the invented histories.** Slow words were made slower at everything: at taking up brand-new words *and* at borrowing from neighbours. But how alike languages end up depends on the balance between the two, so slow words came out as varied as fast ones. Nobody noticed, because only the border words had been compared with real data.
 
 **What is being changed, written before any score**
-1. Slow words get their own rate of brand-new words, from 5% to 120% of the fast words' rate, and their own rate of slips.
+1. Slow words get their own balance between brand-new words and borrowing (5% to 120% of the fast words' balance), and their own rate of slips. Both matter about equally: new words alone raise the share of fitting draws from 0.5% to 6%, fewer slips alone to 4%, both together to 14%.
 2. A history is kept only if its slow words also resemble the real ones on ten overall figures. They are the same for both stories. In a first trial, 80–90% of settings fit for each of the four kinds of history.
 3. The two figures that compare middle with edge, or single out a language, are left out of this and were not looked at.
 4. Both questions are taught afresh: the frozen version's ("one or two migrations?", assuming no burst) and the second version's A, B and C. Then they are judged, stress-tested, audited and frozen as before.
 5. All the rules above stay, including rule 3. **The frozen version's own answer stays "no reading".** The new one is reported as a second attempt, not as the first.
 
-**Does matching the overall figures throw away evidence?** Each history's story is fixed first, so if one story matched the real words more easily, that evidence would be lost. Your fork raised this: in the old invented histories, very alike slow words went with one migration. Measured in the corrected ones:
+**Does matching the overall figures throw away evidence?** Each history's story is fixed first, so if one story matched the real words more easily, that evidence would be lost. Your fork raised this. A first count found no preference, but it mixed histories with and without bursts. An auditor split them by question and found that an old split without a burst matches somewhat *more* easily than no line at all (about 1.3 times). It is being counted again with more histories (`studyC/results/slow_evidence.csv`).
 
-| Chance that a random draw looks like the real words overall | One migration | Two | Two ÷ one (95% range) |
-|---|---|---|---|
-| Border words | 3.3% | 3.5% | 1.08 (1.00–1.17) |
-| Slow words, once the border words match | 13.8% | 13.4% | 0.97 (0.90–1.05) |
-
-So the overall figures favour neither story, and almost nothing is lost. Leaving out "spread between borders", which a line might raise, changes nothing (0.97). This will be reported beside the odds (`studyC/results/slow_evidence.csv`).
+**A third audit, before the freeze** (1 January 2027), found no error that would reverse a conclusion, and asked for these changes. All were made before any score:
+- **A sealed check.** Rule 3 can hardly fail now, because the new histories were chosen to match ten of its twelve figures. So ten *other* properties of the slow words are compared too, such as how their agreement follows that of the border words. If two or more fall outside the middle 99%, no odds are reported. Some of these properties lean towards one story, so only "pass" or "stop" is ever shown (`sealed_check.py`).
+- **Evidence from matching is shown beside each answer,** question by question. It isn't folded into the odds, because it depends on how widely the settings were drawn. If it would move a reading over a threshold, the report says so.
+- **A new stress case.** In the real border words, languages that share a word often share its second word too (31% of cases, against at most 21% in the invented ones). Histories like that are now tested as well.
+- **Endings and late loans** are labelled as outside what was tested.
+- **The freeze covers more:** networks, judging histories, code and word lists all get fingerprints.
 
 **A faster way to make the histories,** used for the judging set. Instead of playing out every word change, it starts from today's words and traces back only the changes they descend from. Your fork wrote it. It was compared with the old way on 260 settings and 1.5 million words, half of them stress cases: languages shared a word equally often, to within 0.0003 (`history_back.py`, `history_back_check.py`).
 

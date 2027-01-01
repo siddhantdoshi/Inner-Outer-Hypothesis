@@ -3,6 +3,7 @@
 attempt2.py teach | judge | prep | rehearse N | real     -> data/a2_main.pt, data/a2_prep.pt, results/attempt2_*.csv, results/real_run_attempt2.json"""
 import sys,os,glob,json,time,hashlib; MODE=sys.argv[1]; ARG=sys.argv[2:]; sys.argv=['x','none']; sys.path.insert(0,'code'); import numpy as np,pandas as pd,torch; import real_run as R,history_two as N,history_frozen as F,history_words as W,history_real as Q,history_v2 as H,slow_words as SW; from history_real import iu,NM,V; G=R.G
 L20,L3=R.L20,R.L3; MAIN,PREP='data/a2_main.pt','data/a2_prep.pt'; PRINT={}
+NEED={MAIN,PREP,'data/v4_2000000.npz','code/real_run.py','code/clean_origins.py','code/sealed_check.py','code/history_two.py','code/history_frozen.py','code/history_words.py','results/word_sets.csv','results/word_origins.csv','results/word_origins_second_reader.csv'}
 def bank(lo,hi,kind='v4'):
     D=[np.load(f) for f in sorted(glob.glob(f'data/{kind}_[0-9]*.npz')) if lo<=int(f.split('_')[-1][:-4])<hi]; X,WW,y,Z=(np.concatenate([d[k] for d in D]) for k in 'XWyZ'); q=y[:,3]<=.3; return X[q],WW[q],y[q],Z[q]
 def quiet(y): return y[:,4]==0 # no later burst
@@ -21,7 +22,7 @@ def judge():
     for q,(t,g) in enumerate(((two,~bur),(two,two|True),(bur,two|True),(two|bur,two|True))): z=s[g,q]; u=t[g]; p=1/(1+np.exp(-z-np.log(u.mean()/(1-u.mean())))); c.append(pd.DataFrame(dict(b=pd.cut(z,[-40,-L20,-L3,0,L3,L20,40],labels=['under 1:20','1:20 to 1:3','1:3 to even','even to 3','3 to 20','over 20']),true=u,said=p)).groupby('b',observed=True).agg(n=('true','size'),true=('true','mean'),said=('said','mean')).round(3).assign(question=nm[q])); print(nm[q],'tells true from false:',auc(z,u).round(3))
     c=pd.concat(c); c.to_csv('results/attempt2_calibration.csv'); print(c.to_string()); z=N.score(M['second'],W.feats(X))[1]; hit=np.maximum(((z>.5)==Z[:,0]).mean(1),((z<=.5)==Z[:,0]).mean(1)); print('languages on the right side of a true old line',hit[two].mean().round(3))
     X,_,y,Z=bank(5_000_000,6_000_000,'v4s'); s=scores(M,X); o=[]; old=F.score(torch.load(F.OUT,weights_only=False),X)
-    for k,nme in enumerate(H.CASES):
+    for k,nme in enumerate([*H.CASES,'second words travel together']):
         for w in(0,1): g=(y[:,10]==k)&(y[:,1]==w); o.append(dict(case=nme,line='yes' if w else 'no',n=int(g.sum()),**{f'{a} over {b}':(v[g]>l).mean() for a,v in(('frozen kind',s[:,0]),('C',s[:,3])) for b,l in((20,L20),(3,L3))}))
     o=pd.DataFrame(o).round(3); o.to_csv('results/attempt2_stress.csv',index=False); print(o.to_string(index=False)); t=y[:,1]==1; g=y[:,10]<8; print('cases 1-8, telling line from no line: frozen kind',auc(s[g,0],t[g]).round(3),'C',auc(s[g,3],t[g]).round(3),'first frozen version',auc(old[g],t[g]).round(3))
 def figures_of(WW):
@@ -39,13 +40,13 @@ def rehearse(n):
         for v in P: o+=[dict(two=y[i,1],share=y[i,2],burst=y[i,4],**r) for r in R.verdict(v,P[v],E[:93],k[:93],E[93:],k[93:])]
     o=pd.DataFrame(o); o.to_csv('results/attempt2_rehearsal.csv',index=False); o['any']=(o.two==1)|(o.burst>0); print(o.groupby(['version','question','two','any']).reading.value_counts().unstack(fill_value=0).to_string())
 def real():
-    OUT='results/real_run_attempt2.json'; assert PRINT,'not frozen yet'; assert not os.path.exists(OUT),'already run'; P,Ha=parts(); out=dict(rule3={},verdicts=[],beside={})
+    OUT='results/real_run_attempt2.json'; assert set(PRINT)==NEED,'not frozen yet'; assert not os.path.exists(OUT),'already run'; P,Ha=parts(); out=dict(rule3={},sealed={},verdicts=[],beside={}); import sealed_check as SC; _,WW,yj,_=bank(2_000_000,3_000_000); HS=SC.invented(WW); HS={'frozen':HS[quiet(yj)],'second':HS}
     for kind in('main','either','uncleaned','raw'):
-        t,D,log=R.words(kind); Eb,Kb,nb=R.table(t,D,'borders'); Et,Kt,nt=R.table(t,D,'test'); f=R.figs(Et,Kt,nt); bad={v:R.outside(f,h) for v,h in Ha.items()}; out['rule3'][kind]=bad
-        for v in P: out['verdicts']+=[dict(words=kind,version=v,question='all',reading='no odds reported: outside what was tested (rule 3)')] if len(bad[v])>=2 else [dict(words=kind,**r) for r in R.verdict(v,P[v],Eb,Kb,Et,Kt)]
-        if kind=='main' and not any(len(b)>=2 for b in bad.values()):
+        t,D,log=R.words(kind); Eb,Kb,nb=R.table(t,D,'borders'); Et,Kt,nt=R.table(t,D,'test'); f=R.figs(Et,Kt,nt); bad={v:R.outside(f,h) for v,h in Ha.items()}; out['rule3'][kind]=bad; t_=t[t.set=='test']; pr=SC.properties(Eb,Kb,Et,Kt,[[D[l,m].get(v) or None for v in NM] for l,m in zip(t_.list,t_.meaning)]); halt={v:len(bad[v])>=2 or SC.stop(pr,HS[v]) for v in P}; out['sealed'][kind]={v:'stop' if SC.stop(pr,HS[v]) else 'pass' for v in P}; del pr
+        for v in P: out['verdicts']+=[dict(words=kind,version=v,question='all',reading='no odds reported: outside what was tested (rule 3 or the sealed check)')] if halt[v] else [dict(words=kind,**r) for r in R.verdict(v,P[v],Eb,Kb,Et,Kt)]
+        if kind=='main' and not any(halt.values()):
             Ee,Ke,_=R.table(t,D,'second test'); El,Kl=R.loans()
-            for nm,(e,k) in dict(endings=(Ee,Ke),late_loans=(El,Kl)).items(): out['beside'][nm]=dict(meanings=len(e),odds=dict(zip(['frozen kind','A','B','C'],np.exp(scores({v:P[v]['main'] for v in P},np.r_[R.rates(Eb,Kb),R.rates(e,k)][None])[0]).round(3).tolist())))
+            for nm,(e,k) in dict(endings=(Ee,Ke),late_loans=(El,Kl)).items(): out['beside'][nm]=dict(meanings=len(e),warning='outside what was tested: a rough look only',odds=dict(zip(['frozen kind','A','B','C'],np.exp(scores({v:P[v]['main'] for v in P},np.r_[R.rates(Eb,Kb),R.rates(e,k)][None])[0]).round(3).tolist())))
             x=np.r_[R.rates(Eb,Kb),R.rates(Et,Kt)][None]; out['side']=dict(zip(NM,N.score(P['second']['main'],W.feats(x))[1][0].round(3).tolist()))
-    json.dump(out,open(OUT+'.tmp','w'),indent=1,ensure_ascii=False); os.replace(OUT+'.tmp',OUT); v=pd.DataFrame(out['verdicts']); v.to_csv('results/real_run_attempt2.csv',index=False); print(json.dumps(out['rule3'],ensure_ascii=False)); print(v.to_string()); print(json.dumps(out['beside'],indent=1))
+    json.dump(out,open(OUT+'.tmp','w'),indent=1,ensure_ascii=False); os.replace(OUT+'.tmp',OUT); v=pd.DataFrame(out['verdicts']); v.to_csv('results/real_run_attempt2.csv',index=False); print(json.dumps(out['rule3'],ensure_ascii=False),out['sealed']); print(v.to_string()); print(json.dumps(out['beside'],indent=1))
 if __name__=='__main__': dict(teach=teach,judge=judge,prep=prep,rehearse=lambda:rehearse(int(ARG[0])),real=real)[MODE]()
