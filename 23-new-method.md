@@ -256,6 +256,25 @@ So "can't tell" was the usual ending, whatever had happened. The second version'
 
 **Separate shares for each class of word** were planned but not built: the second class has only 18 endings and phrases, too few to judge on their own. They are scored beside the main result, as rule 8 says.
 
+## The real run on 1 January 2027: stopped, no odds
+**Rule 3 stopped it.** The real slow words lie outside what the method had been tested on, for both versions and all four ways of cleaning the words. So no odds were worked out, and nobody has seen any (`studyC/results/real_run.json`).
+
+| | Real slow words | Invented slow words: typical (middle 99%) |
+|---|---|---|
+| Neighbours share a word | 81% | 68% (57–79%) |
+| Languages under 600 km apart, not neighbours | 81% | 65% (51–79%) |
+| Different words per meaning | 4.7 | 7.5 (5.1–10.3) |
+| Words found in one language only, per meaning | 2.3 | 4.9 (2.8–7.6) |
+
+**The mistake was mine, in the invented histories.** Slow words were made slower at everything: at taking up brand-new words *and* at borrowing from neighbours. But how alike languages end up depends on the balance between the two, so slow words came out as varied as fast ones. Nobody noticed, because only the border words had been compared with real data.
+
+**What is being changed, written before any score**
+1. Slow words get their own rate of brand-new words, from 5% to 120% of the fast words' rate, and their own rate of slips.
+2. A history is kept only if its slow words also resemble the real ones on ten overall figures. They are the same for both stories. In a first trial, 80–90% of settings fit for each of the four kinds of history.
+3. The two figures that compare middle with edge, or single out a language, are left out of this and were not looked at.
+4. Both questions are taught afresh: the frozen version's ("one or two migrations?", assuming no burst) and the second version's A, B and C. Then they are judged, stress-tested, audited and frozen as before.
+5. All the rules above stay, including rule 3. **The frozen version's own answer stays "no reading".** The new one is reported as a second attempt, not as the first.
+
 ## If a line is found: what history has to rule out
 **Evidence that owes nothing to our word maps has to say what could have made the line.** These rules are fixed before any real line is known.
 

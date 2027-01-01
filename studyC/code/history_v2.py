@@ -59,7 +59,10 @@ def config(R,force=None,p_king=0.,p_wave=0.):
     for k in ks:
         i=k['z']; m=np.where(i[:,None]&i[None],k['boost'],np.where(i[:,None]!=i[None],k['wall'],1.)); m[np.ix_(i,[k['cap']])]*=1+k['pull']; C[k['start']:k['start']+k['long']]*=m[None]
     if 'real' in f: S,K=states(); b,w=f['real']; C=C*np.exp(np.log(b)*S+np.log(w)*(K-S).clip(0))
-    C[:,np.arange(V),np.arange(V)]=0; r=C.sum(2); tot=(1+r)*c['v'][None]; c['go']=(np.cumsum(tot,1)/tot.sum(1)[:,None],np.cumsum(C/np.maximum(r,1e-12)[:,:,None],2),1/(1+r),tot.sum(1)); return burst(R,c,p_wave)
+    C[:,np.arange(V),np.arange(V)]=0; c['C']=C; c['go']=pace(c,1.); return burst(R,c,p_wave)
+def pace(c,a):
+    """a: how fast brand-new words arise, against borrowing from other languages (1 = as in the border words)"""
+    C=c['C']; r=C.sum(2); tot=(a+r)*c['v'][None]; return np.cumsum(tot,1)/tot.sum(1)[:,None],np.cumsum(C/np.maximum(r,1e-12)[:,:,None],2),a/(a+r),tot.sum(1)
 def burst(R,c,p_wave):
     """a later burst of new words: when, over which area, in which share of the meanings"""
     ks=c['kings']; c['wave']=0.
@@ -79,8 +82,9 @@ def go(seed,cumI,cumJ,q,tot,k,sp,a,b,X,new):
                 if np.random.random()<q[s,i]: X[w,i]=new; new+=1
                 else: X[w,i]=X[w,min(np.searchsorted(cumJ[s,i],np.random.random()),V-1)]
     return new
-def run(R,c,n,s,t,reads=()):
+def run(R,c,n,s,t,reads=(),a_new=1.,tidy=1.):
     """-> words today (two per language), what was said at the start of each slice in `reads`, which meanings carry the old line, speeds"""
+    pg=c['go'] if a_new==1. else pace(c,a_new) # slow words may take up brand-new words at a rate of their own; tidy: share of the usual slips and one-off answers
     X=np.zeros((n,V),np.int64); new=10; carry=R.random(n)<t; X[np.ix_(carry,c['z'])]=1; ms=c['ms'] # the only difference between the stories
     if c['dial']: q=R.random((n,c['groups']))<c['dial']; b=np.arange(new,new+n*c['groups']).reshape(n,-1); X=np.where(q[:,c['gr']],b[:,c['gr']],X); new+=n*c['groups']
     if c['patchy']: q=(R.random(n)<c['patchy'])[:,None]&(D2[R.integers(0,V,n)]<R.uniform(200,900,n)[:,None]); X=np.where(q,(new+np.arange(n))[:,None],X); new+=n
@@ -91,8 +95,8 @@ def run(R,c,n,s,t,reads=()):
             for q,j in c['mv']: X[:,q]=X[:,j]
             old=X.copy()
         if c['wave'] and a==c['when']: w=c['warea'][None] if not c['wsd'] else c['wd'][None]<np.exp(c['wsd']*R.standard_normal(n))[:,None]; X=np.where((R.random(n)<c['wave'])[:,None]&w,(new+np.arange(n))[:,None],X); new+=n
-        if b>a: new=go(int(R.integers(2**31-1)),*c['go'],k,sp,a,b,X,new)
-    q=(R.random(n)<c['late'])[:,None]&(D2[ms[2]][None]<R.uniform(250,1300,n)[:,None]); X=np.where(q,(new+np.arange(n))[:,None],X); new+=n; own=lambda m:new+m*n*V+np.arange(n*V).reshape(n,V); fz=np.minimum(R.gamma(c['fuzzy'],1/c['fuzzy'],n),6)[:,None]; X=np.where(R.random((n,V))<c['slip']*fz,own(0),X); Y=np.where(R.random((n,V))<.67,copies(R,c['Cs'][2],X,n),old); Y=np.where(R.random((n,V))<c['own'],own(1),Y); Y=np.where(R.random((n,V))<c['syn']*fz,Y,X); return np.stack([X,Y],2),snap,carry,sp
+        if b>a: new=go(int(R.integers(2**31-1)),*pg,k,sp,a,b,X,new)
+    q=(R.random(n)<c['late'])[:,None]&(D2[ms[2]][None]<R.uniform(250,1300,n)[:,None]); X=np.where(q,(new+np.arange(n))[:,None],X); new+=n; own=lambda m:new+m*n*V+np.arange(n*V).reshape(n,V); fz=np.minimum(R.gamma(c['fuzzy'],1/c['fuzzy'],n),6)[:,None]; X=np.where(R.random((n,V))<c['slip']*tidy*fz,own(0),X); Y=np.where(R.random((n,V))<.67,copies(R,c['Cs'][2],X,n),old); Y=np.where(R.random((n,V))<c['own']*tidy,own(1),Y); Y=np.where(R.random((n,V))<c['syn']*fz,Y,X); return np.stack([X,Y],2),snap,carry,sp
 def fits(x,lim): Kb=G.masks()['b']; E=same(x); return E,(np.abs(figures(E,known(Kb),Q._count(x,Kb))-Q.real())<=lim).all()
 def find(R,two,lim,th=(.1,.9),most=20000,**kw):
     """conditions whose border words resemble the real ones -> c, border words, their pair table, t"""
