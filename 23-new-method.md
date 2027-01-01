@@ -217,15 +217,9 @@ Smaller networks were taught on about 30,000 histories per column, so compare th
 - **Odd shapes hide a migration.** Along the coast it found 0.5% of real ones, against 21% for the usual shapes.
 - **It can't tell a burst from a split.** With only a later burst it still says "two" at 20 to 1 in 8% of cases. With neither, 0.5%.
 
-**The second version asks separate questions of the same words.** Judged on 2,428 histories:
+**The second version asks separate questions of the same words:** (A) was there an old split, (B) was there a later burst, and (C) is there a line of either kind, beyond ordinary spread, centres and kingdoms?
 
-| Question | Yes at 20 to 1, when true | Yes at 20 to 1, when false |
-|---|---|---|
-| A. Was there an old split? | 0% | 0% |
-| B. Was there a later burst? | 0% | 0% |
-| **C. Is there a line of either kind, beyond ordinary spread, centres and kingdoms?** | 4% (split only), 7% (burst only), 12% (both) | 0.2% |
-
-So A and B can't be settled from today's words, whatever the real data say. **C is the question words can sometimes answer,** and history then has to date the line.
+*An audit rejected its first form, before any real word was scored: it had been taught and judged only on settings that suited all four stories at once. It is being rebuilt with settings drawn separately for each history, and its scores will be given here.*
 
 **Rules for the run, fixed on 1 January 2027 before any test word was scored**
 1. Both versions follow the nine rules above, with six networks in the second version instead of ten. The five readings become "supports yes" to "supports no" for each question.

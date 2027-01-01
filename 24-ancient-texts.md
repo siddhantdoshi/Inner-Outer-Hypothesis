@@ -25,6 +25,16 @@
 - **False alarms stayed at or below 0.1%,** so the method says "can't tell" and rarely gets it wrong.
 - *Table:* `studyC/results/texts_try.csv`.
 
+**An independent audit accepts this result, with one limit.** It tried larger and smaller networks, more data and perfect texts, and none came near 10%. But it found that texts help much more **when the line is fixed beforehand**:
+
+| A reader that studies each word, with all texts | Clear and correct answers |
+|---|---|
+| Not told where the line runs | 3% |
+| Told the true line | 25% (11% from today's words alone) |
+| Told a line with 4 of 31 languages on the wrong side | 16%, with about 3% clear mistakes |
+
+So testing one line proposed by someone else, such as a published one, is a different and easier question than finding a line. It would need its own rules, real coverage of the texts and a fresh pass mark. It has not been done.
+
 **A first use for single words:** the Banaras text has *bais-* "sit" five times. *Baiṭh-* didn't turn up, which proves nothing about its absence. Today Bhojpuri has both, and Awadhi and Magahi have *baiṭh-*. So *bais-* was at home in 12th-century Banaras, which fits an old, wider spread of *bais-* before the middle turned to *baiṭh-* (`21`).
 
 ## The witnesses

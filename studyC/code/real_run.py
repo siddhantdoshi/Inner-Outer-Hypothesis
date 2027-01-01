@@ -10,7 +10,8 @@ def without(X,v): """blind to one language: its pairs become a constant"""; X=X.
 def old_bank(lo,hi): X,y=W.load(lo,hi,keys='Xy',kind='w5'); q=y[:,15]<=.3; return X[q],y[q]
 def fresh(X,y,Z,n,seed): return [N.teach(W.feats(X),y,Z,seed+i) for i in range(n)]
 def prep():
-    t=time.time(); X,WW,y,Z=T.load(1_000_000,2_000_000); Z=Z[:,0]; o=dict(sets=[fresh(X,y,Z,6,s) for s in (100,200)],drop=[fresh(without(X,v),y,Z,3,300) for v in range(V)]); torch.save(o,'data/real_prep_two.pt'); print('second version',round(time.time()-t),'s',flush=True)
+    t=time.time(); only=ARG[:1]==['second']; X,WW,y,Z=N.bank(1_000_000,2_000_000); Z=Z[:,0]; o=dict(sets=[fresh(X,y,Z,6,s) for s in (100,200)],drop=[fresh(without(X,v),y,Z,3,300) for v in range(V)]); torch.save(o,'data/real_prep_two.pt'); print('second version',round(time.time()-t),'s',flush=True)
+    if only: return
     X,y=old_bank(1_000_000,2_000_000); o=dict(sets=[[F.teach(X,y[:,1],s+i) for i in range(10)] for s in (100,200)]); print('frozen, fresh sets',round(time.time()-t),'s',flush=True); g=np.random.default_rng(0).permutation(len(X))[:60000]; o['drop']=[[F.teach(without(X[g],v),y[g,1],300+i) for i in range(3)] for v in range(V)]; torch.save(o,'data/real_prep_frozen.pt'); print('frozen, one language out',round(time.time()-t),'s')
 def figs(E,Kp,n): return Q.figures(E,Kp,n)
 def count(X,K): return Q._count(X.astype(np.int64),K)
@@ -18,7 +19,7 @@ def judged():
     """the 12 figures of the TEST words in the histories each version was judged on"""
     X,WW,y=W.load(2_000_000,3_000_000,kind='w5'); a=[]
     for w in WW[y[:,15]<=.3]: w=w[93:]; K=w[...,0]!=255; a.append(figs(Q.same(w.astype(np.int64)),K[:,iu[0]]&K[:,iu[1]],count(w,K)))
-    X,WW,y,_=T.load(2_000_000,3_000_000); K=G.masks()['t']; b=[]
+    X,WW,y,_=N.bank(2_000_000,3_000_000); K=G.masks()['t']; b=[]
     for w in WW: w=w[93:,:2].transpose(0,2,1).astype(np.int64); b.append(figs(Q.same(w),K[:,iu[0]]&K[:,iu[1]],count(w,K)))
     return np.array(a),np.array(b)
 def scorer(which,nets): return (lambda X:F.score(nets,X)[:,None]) if which=='frozen' else (lambda X:N.score(nets,W.feats(X))[0])
@@ -75,7 +76,7 @@ def real():
             x=np.r_[rates(Eb,Kb),rates(Et,Kt)][None]; import history_where as HW; out['line']=dict(frozen_apart=HW.sides(torch.load('data/frozen_line.pt',weights_only=False),x)[0].tolist(),second_side=dict(zip(NM,N.score(P['second']['main'],W.feats(x))[1][0].round(3).tolist())))
     json.dump(out,open('results/real_run.json','w'),indent=1,ensure_ascii=False); v=pd.DataFrame(out['verdicts']); v.to_csv('results/real_run.csv',index=False); print(json.dumps({k:{a:(b['outside_frozen'],b['outside_second']) for a,b in out['rule3'].items()} for k in ['rule3']},ensure_ascii=False)); print(v.to_string()); print(json.dumps(out['beside'],indent=1))
 def rehearse(n):
-    P=parts(); Ha,Hb=judged(); X,WW,y=W.load(2_000_000,3_000_000,kind='w5'); q=y[:,15]<=.3; X,WW,y=X[q],WW[q],y[q]; Xv,Wv,yv,_=T.load(2_000_000,3_000_000); R=np.random.default_rng(3); o=[]; Mb,Mt=G.masks()['b'],G.masks()['t']
+    P=parts(); Ha,Hb=judged(); X,WW,y=W.load(2_000_000,3_000_000,kind='w5'); q=y[:,15]<=.3; X,WW,y=X[q],WW[q],y[q]; Xv,Wv,yv,_=N.bank(2_000_000,3_000_000); R=np.random.default_rng(3); o=[]; Mb,Mt=G.masks()['b'],G.masks()['t']
     for w,H in (('frozen',Ha),('second',Hb)): z=np.array([len(outside(f,H)) for f in H]); print(w,': histories with two or more figures outside',(z>=2).mean().round(3))
     for i in R.choice(len(X),n,False):
         w=WW[i].astype(np.int64); K=w[...,0]!=255; k=K[:,iu[0]]&K[:,iu[1]]; E=Q.same(w)&k; x=np.r_[rates(E[:93],k[:93]),rates(E[93:],k[93:])]; assert np.abs(x-X[i]).max()<1e-5; o+=[dict(history='frozen judging',two=y[i,1],share=y[i,2],burst=0,**r) for r in verdict('frozen',P['frozen'],E[:93],k[:93],E[93:],k[93:])]

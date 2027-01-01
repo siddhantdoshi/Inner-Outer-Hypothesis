@@ -33,6 +33,9 @@ def score(S,Q):
         if zs: z=z*np.where((z*zs[0]).sum(1)<0,-1,1)[:,None]
         zs.append(z)
     return np.mean(o,0),1/(1+np.exp(-np.mean(zs,0)))
+def bank(lo,hi):
+    """histories that each found their own conditions (history_layers.py solo); late loans in at most 30% of the words"""
+    F=[np.load(f) for f in sorted(glob.glob('data/v3_[0-9]*.npz')) if lo<=int(f.split('_')[-1][:-4])<hi]; X,WW,y,Z=(np.concatenate([f[k] for f in F]) for k in 'XWyZ'); q=y[:,3]<=.3; return X[q],WW[q],y[q],Z[q]
 def inputs(X,WW,use,R):
     a=W.feats(X)
     if use: u,p=T.V0[use]; a=np.c_[a,T.extra(WW,T.read(WW,R,T.cover(phrases=p=='phrases'),worst=p=='worst'),u)]
@@ -43,9 +46,14 @@ def spread(hit,sd,n=1000):
 if __name__=='__main__':
     t0=time.time(); mode=sys.argv[1]
     if mode=='train':
-        use=sys.argv[3] if len(sys.argv)>3 and sys.argv[3]!='today' else None; tag='texts' if use else 'today'; X,WW,y,Z=T.load(1_000_000,2_000_000); Q=inputs(X,WW,use,np.random.default_rng(5)); S=[teach(Q,y,Z[:,0],i) for i in range(int(sys.argv[2]))]; torch.save(dict(nets=S,use=use),f'data/two_net_{tag}.pt'); print(len(X),'histories,',len(S),'networks, best pass',[s['best'] for s in S],'check',[round(s['check'],4) for s in S],round(time.time()-t0),'s')
+        use=sys.argv[3] if len(sys.argv)>3 and sys.argv[3]!='today' else None; tag='texts' if use else 'today'; X,WW,y,Z=bank(1_000_000,2_000_000); Q=inputs(X,WW,use,np.random.default_rng(5)); S=[teach(Q,y,Z[:,0],i) for i in range(int(sys.argv[2]))]; torch.save(dict(nets=S,use=use),f'data/two_net_{tag}.pt'); print(len(X),'histories,',len(S),'networks, best pass',[s['best'] for s in S],'check',[round(s['check'],4) for s in S],round(time.time()-t0),'s')
+    if mode=='stress': # kingdoms, centres and odd shapes, without bursts; C against the frozen classifier
+        import history_frozen as Fz,history_v2 as H; M=torch.load('data/two_net_today.pt',weights_only=False); D=[np.load(f) for f in sorted(glob.glob('data/v2s_[0-9]*.npz'))]; X=np.concatenate([d['X'] for d in D]); y=np.concatenate([d['y'] for d in D]); s=score(M['nets'],W.feats(X))[0][:,2]; f=Fz.score(torch.load(Fz.OUT,weights_only=False),X); o=[]
+        for k,nm in enumerate(H.CASES):
+            for w in (0,1): g=(y[:,3]==k)&(y[:,1]==w); o.append(dict(case=nm,line='yes' if w else 'no',n=int(g.sum()),second_over_20=(s[g]>L20).mean(),second_over_3=(s[g]>np.log(3)).mean(),frozen_over_20=(f[g]>L20).mean(),frozen_over_3=(f[g]>np.log(3)).mean()))
+        o=pd.DataFrame(o).round(3); o.to_csv('results/two_stress.csv',index=False); print(o.to_string(index=False)); g=lambda x,w:pd.Series(x).rank().values; n=(y[:,1]==0)&(y[:,3]<8); p=(y[:,1]==1)&(y[:,3]<8); auc=lambda x:(g(x[n|p],0)[p[n|p]].sum()-p.sum()*(p.sum()+1)/2)/(p.sum()*n.sum()); print('telling line from no line, cases 1-8: second',auc(s).round(3),'frozen',auc(f).round(3))
     if mode=='judge':
-        tag=sys.argv[2]; M=torch.load(f'data/two_net_{tag}.pt',weights_only=False); X,WW,y,Z=T.load(2_000_000,3_000_000); s,z=score(M['nets'],inputs(X,WW,M['use'],np.random.default_rng(6))); o=[]; two,bur,sd,th,wv=y[:,1]==1,y[:,4]>0,y[:,0],y[:,2],y[:,4]; print(len(y),'histories,',len(np.unique(sd)),'sets of conditions')
+        tag=sys.argv[2]; M=torch.load(f'data/two_net_{tag}.pt',weights_only=False); X,WW,y,Z=bank(2_000_000,3_000_000); s,z=score(M['nets'],inputs(X,WW,M['use'],np.random.default_rng(6))); o=[]; two,bur,sd,th,wv=y[:,1]==1,y[:,4]>0,y[:,0],y[:,2],y[:,4]; print(len(y),'histories,',len(np.unique(sd)),'sets of conditions')
         for q,(k,truth,size) in enumerate((('A old split',two,th),('B later burst',bur,wv),('C any line',two|bur,np.maximum(th,wv)))):
             G={'neither':~two&~bur,'burst only':~two&bur,'split only':two&~bur,'both':two&bur,**{f'true, share {a}-{b}':truth&(size>=a)&(size<b) for a,b in ((.1,.3),(.3,.5),(.5,.7),(.7,.91))}}
             for nm,g in G.items():

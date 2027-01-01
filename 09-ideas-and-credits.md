@@ -45,6 +45,8 @@
 | **Texts from 500–1000 CE are useful too** | You | Claude had only searched before 500 CE. Led to a 12th-century witness for Banaras (`24`) |
 | **A text's quality should count, and be judged rigorously** | You | Led to two separate graders, six checkable questions and a measured baseline error (`24`) |
 | The imitation of priestly style used the true line, which flattered the texts | The auditor | Fixed before any result was reported |
+| The second version was taught and judged only on settings that suited all stories, which flattered it | The auditor | Rebuilt before any real word was scored (`23`) |
+| Texts could settle the question for a line fixed beforehand, even though they can't find one | The auditor | Not done yet (`24`) |
 | Vedic prose of Haryana and the Doab as a witness for the middle | Claude, found by the source researcher | (`24`) |
 
 ## 2. Where the evidence comes from
