@@ -9,11 +9,11 @@ Do the Indo-Aryan languages at the edges of the region (such as Gujarati, Marath
 
 The first two stand on their own: a similarity is worth recording whatever caused it.
 
-## Status, 28 December 2026
+## Status, 1 January 2027
 | Question | Where it stands |
 |---|---|
 | 1 and 2 | **Answered as far as our word lists allow** ([catalogue](21-outer-similarities.md)). There are a few clear outer similarities. Whether there are more than luck would give is not settled |
-| 3 | **Leaning towards two, not established, and under correction.** An error made the published odds too high ([main result](17-centre-and-dates.md)). A new method has been built and tested on invented histories only ([trial](23-new-method.md)). It has not seen the real test words |
+| 3 | **The word maps can't tell: 1.0 to 1** ([result](25-result.md)). An earlier lean towards two no longer stands. Settling it needs evidence from outside today's words |
 
 ## Approach
 - **No groups are assumed.** Which languages count as "inner" or "outer", if any, is estimated from the data, with uncertainty. Published groupings are compared only at the end.
@@ -34,11 +34,11 @@ The first two stand on their own: a similarity is worth recording whatever cause
 - **"Is" in *chh-*** (*chhe*, *achhi*): shared by west and east today, but older records show it in the middle too ([evidence for 20 forms](11-verdicts-explained.md)).
 
 ### Question 3: one migration or two?
-- **It leans towards two, weakly.** After correcting an error, the odds from 62 words and endings are roughly 20 to 850 to 1. But late Persian and Arabic loanwords score far higher, and they came much too late for an ancient migration. So such a line can arise without one. The lean also needs migration words to have survived fairly well ([details](17-centre-and-dates.md)).
-- **A separate list of 71 modern words shows no preference,** which counts against the lean.
-- **An earlier "modest lean to one migration" was withdrawn** after an [audit](18-bias-audit.md).
-- **A new method** learns from invented histories. It rarely sees a second migration that isn't there, but often can't tell. It also can't separate an old split from a later burst of new words in the middle, so history has to rule that out ([trial](23-new-method.md)).
-- **Simulations of the old method:** 62 forms can reveal a strong second migration but not a modest one. Reading a gap in a dictionary as "this language lacks the word" can create strong false evidence for two.
+- **Today's words can't tell.** A method tested on thousands of invented histories gives 1.0 to 1, from 59 slow-changing meanings in 31 languages. That is no evidence for either story ([result](25-result.md)).
+- **It took two attempts.** The first was stopped by a rule fixed in advance, with no odds seen, because the real words looked unlike the invented ones ([method](23-new-method.md)).
+- **An old split and a later burst of new words leave almost the same map,** so words alone could at best show that a line exists. History would have to date it.
+- **Ancient texts help only a little,** because they speak for so few places ([tests](24-ancient-texts.md)).
+- **Two earlier leans were withdrawn:** one towards one migration, after an [audit](18-bias-audit.md), and one towards two, after an error was found ([old result](17-centre-and-dates.md)).
 
 ### Along the way
 - **Lists:** [62 words and endings, 15 sound patterns and 71 more words in 31 languages](13-word-lists-and-maps.md), all chosen by rule.
@@ -72,6 +72,7 @@ None of these is proof. They are what the evidence so far supports.
 | [22](22-word-sets-and-rates.md) | Which meanings teach the borders and which test question 3, and how fast words change |
 | [23](23-new-method.md) | **New method for question 3: how it works, its trial, and the rules for the real run** |
 | [24](24-ancient-texts.md) | Ancient texts: which can speak for which place, and the rules for using them |
+| [25](25-result.md) | **The result for question 3, and what could settle it** |
 | [references](references/README.md) | Literature, what each source is for, and how far it was read |
 | [studyC/code](studyC/code) | All scripts |
 | [studyC/results](studyC/results) | Tables, maps and simulation output |

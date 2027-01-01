@@ -1,6 +1,6 @@
 # The new method for question 3, and its trial on invented histories
 
-*28 December 2026. No real test word was scored. Running the method on real words needs your go-ahead.*
+*28 December 2026, extended 1 January 2027.* **The result is in [note 25](25-result.md): can't tell, 1.0 to 1.** *This note is about the method. Everything up to "The second version" describes the trial on invented histories, before any real run.*
 
 ## In short
 **The question:** can today's word maps tell one migration from two?

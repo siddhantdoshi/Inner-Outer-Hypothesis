@@ -2,6 +2,8 @@
 
 *Section 1 was rewritten on 2026-12-26 after an audit found errors that tilted the test (`18-bias-audit.md`). Sections 3 to 6 describe the earlier run and are kept as a record. Their odds are out of date.*
 
+> **Replaced on 1 January 2027 by [note 25](25-result.md): the word maps can't tell, 1.0 to 1.** The lean towards two in this note no longer stands.
+>
 > **Under correction (found 2026-12-27): the odds in this note are too high.** The two-migration story learnt its borders from more words than the one-migration story did, so the two were not compared on equal terms. With that put right in a trial run, the main list falls from about 100,000 to 1 to **roughly 20 to 850 to 1**, while the late loans barely move (7,000 to 140 million to 1). So the lean towards two is weaker than this note says, and the loans remain the stronger objection. The figures below are kept as a record. They will be replaced by a new model (`20`), not by a rerun of this one.
 
 ## 1. Overview

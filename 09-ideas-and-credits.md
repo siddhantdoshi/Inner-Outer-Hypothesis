@@ -50,6 +50,9 @@
 | Look for the line using only the slow-changing words | You | Tested: slightly better than fast words, still too few to place it (`24`) |
 | Find the line from ancient texts, and weigh each piece of evidence by its strength | You | Tested: sound, and a small gain; too few places are recorded (`24`) |
 | Texts could settle the question for a line fixed beforehand, even though they can't find one | The auditor | Not done yet (`24`) |
+| Make the remaining histories with a faster method | You asked for it; worked out in your forked session | Traced backwards from today's words, and checked against the old way (`23`) |
+| Fixing the story first could hide evidence against one of them | Your forked session | Counted for each question, and shown beside the odds (`23`, `25`) |
+| Matching the histories to the real slow words makes rule 3 toothless, so add a sealed check | The third auditor | Done before the run; the real words passed (`23`) |
 | Vedic prose of Haryana and the Doab as a witness for the middle | Claude, found by the source researcher | (`24`) |
 
 ## 2. Where the evidence comes from
