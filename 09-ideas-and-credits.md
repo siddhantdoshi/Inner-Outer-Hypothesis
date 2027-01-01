@@ -54,6 +54,9 @@
 | Fixing the story first could hide evidence against one of them | Your forked session | Counted for each question, and shown beside the odds (`23`, `25`) |
 | Matching the histories to the real slow words makes rule 3 toothless, so add a sealed check | The third auditor | Done before the run; the real words passed (`23`) |
 | Vedic prose of Haryana and the Doab as a witness for the middle | Claude, found by the source researcher | (`24`) |
+| **Look for a better way to tell one migration from two, without taking the present program as given, and try transformers** | You | Better evidence helps more than a better program (`26`) |
+| Use the age of each word, and the languages that left early | Claude | Helps mainly against a later burst (`26`) |
+| The proposed line gave the answer away, and slow items may not carry the old split | The auditor of this trial | Figures corrected; the slow-item assumption has to be tested first (`26`) |
 
 ## 2. Where the evidence comes from
 
