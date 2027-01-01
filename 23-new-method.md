@@ -231,7 +231,7 @@ Judged on 1,200 new histories, 300 of each kind, "yes" at 20 to 1:
 | Both | 0% | 0% | 19% |
 
 - **A and B can't be settled from today's words,** whatever the real data say. C is the question words can sometimes answer, and history then has to date the line.
-- **Strong centres and kingdoms seldom fool it.** In twelve tests with no line, it passed 20 to 1 in at most 1% of cases, and 3 to 1 in 1% to 8%.
+- **Strong centres and kingdoms seldom fool it.** In eleven tests with no line, it passed 20 to 1 in at most 1% of cases, and 3 to 1 in 1% to 8%.
 - **It doesn't replace the frozen version,** which is a little better at telling a line from no line when there was no burst (`studyC/results/two_stress.csv`).
 - **Frozen on 1 January 2027.** Fingerprint: `69c1c21f61a1467c` (`data/two_net_today.pt`).
 
