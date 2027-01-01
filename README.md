@@ -74,6 +74,7 @@ None of these is proof. They are what the evidence so far supports.
 | [24](24-ancient-texts.md) | Ancient texts: which can speak for which place, and the rules for using them |
 | [25](25-result.md) | **The result for question 3, and what could settle it** |
 | [26](26-next-steps.md) | Next steps: grammar, archaeology and genetics, with the rules |
+| [27](27-paper-draft.md) | **First draft of the paper,** built around the three questions. Not yet reviewed by a specialist |
 | [26](26-better-evidence.md) | What could make a clear answer more likely: kinds of evidence and programs compared on invented histories |
 | [references](references/README.md) | Literature, what each source is for, and how far it was read |
 | [studyC/code](studyC/code) | All scripts |
