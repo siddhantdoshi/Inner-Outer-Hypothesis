@@ -1,6 +1,9 @@
-what,one_migration,two_migrations,ratio_two_to_one,low,high
-"border words match, per draw",0.0327,0.0353,1.079,0.9967,1.1669
-"slow words match, given the border words, ten figures, tolerance x1.0",0.1376,0.1335,0.9697,0.8959,1.0494
-"slow words match, given the border words, without spread between borders, tolerance x1.0",0.1382,0.1346,0.9741,0.8981,1.0481
-"slow words match, given the border words, ten figures, tolerance x1.6",0.3956,0.3919,0.9905,0.9421,1.0392
-"slow words match, given the border words, without spread between borders, tolerance x1.6",0.3968,0.3932,0.9909,0.9419,1.04
+question,slow_word_tolerance,times_more_likely_to_match,low,high
+frozen kind: split only / neither,1.0,1.099,1.009,1.201
+A old split / no old split,1.0,1.008,0.944,1.074
+B burst / no burst,1.0,0.782,0.739,0.832
+C any line / none,1.0,0.913,0.854,0.982
+frozen kind: split only / neither,1.6,1.211,1.125,1.305
+A old split / no old split,1.6,1.035,0.985,1.086
+B burst / no burst,1.6,0.852,0.81,0.893
+C any line / none,1.6,1.032,0.978,1.095

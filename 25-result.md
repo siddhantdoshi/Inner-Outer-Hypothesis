@@ -26,6 +26,17 @@
 
 *Tables:* `studyC/results/real_run_attempt2.csv`, `real_run_attempt2.json`.
 
+**How easily each story matches the real words overall** is a separate, weaker kind of evidence. It isn't included in the odds, because it depends on how widely the settings were drawn. Including it would change no reading:
+
+| Question | Matches this many times more easily if "yes" (loose and strict matching) | Odds if included |
+|---|---|---|
+| **One migration or two?** | 1.1 to 1.2 | **1.1 to 1.2** |
+| A. Old split? | 1.0 | 1.0 to 1.1 |
+| B. Later burst? | 0.8 to 0.9 | 0.8 to 0.9 |
+| C. Any line? | 0.9 to 1.0 | 0.6 to 0.7 |
+
+*Counted on 8,000 settings, and finished shortly after the run:* `studyC/results/slow_evidence.csv`.
+
 ## This was the second attempt
 1. **The first run gave no odds.** The real slow words were more alike everywhere than the invented ones, so a rule fixed in advance stopped it.
 2. **The mistake was in the invented histories,** which gave slow words too many brand-new words and too many one-off answers. It was corrected before anyone saw any odds.
