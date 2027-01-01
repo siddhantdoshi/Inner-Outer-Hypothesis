@@ -1,0 +1,53 @@
+sources,guess,look_alikes,tells_apart,clear_yes_when_true,false_yes,clear_no_when_true,false_no
+words,poor,1.0,0.7405,0.1183,0.0,0.0,0.0
+words + cultures,poor,1.0,0.7391,0.114,0.0,0.0,0.0
+words + ancestry,poor,1.0,0.74,0.1157,0.0003,0.0,0.0
+all three,poor,1.0,0.7393,0.1117,0.0007,0.0,0.0
+"cultures + ancestry, no words",poor,1.0,0.518,0.0,0.0,0.0,0.0
+"all three, told which guess is true",poor,1.0,0.7387,0.1137,0.0003,0.0,0.0
+"CEILING: all three, told the exact line and the guess",poor,1.0,0.8224,0.25,0.0017,0.0047,0.0
+"words alone, told the exact line",poor,1.0,0.8177,0.2433,0.0017,0.0033,0.0
+"all three, with another history's cultures and ancestry",poor,1.0,0.7303,0.1113,0.0003,0.0,0.0
+"all three, swapped only between histories with the same answer",poor,1.0,0.7381,0.1113,0.0007,0.0,0.0
+words + cultures,poor,2.0,0.7384,0.1133,0.0003,0.0,0.0
+words + ancestry,poor,2.0,0.7256,0.12,0.001,0.0,0.0
+all three,poor,2.0,0.7226,0.1173,0.001,0.0,0.0
+"cultures + ancestry, no words",poor,2.0,0.503,0.0,0.0,0.0,0.0
+"all three, told which guess is true",poor,2.0,0.7303,0.118,0.0007,0.0,0.0
+"CEILING: all three, told the exact line and the guess",poor,2.0,0.8045,0.2697,0.0033,0.0027,0.0
+"all three, with another history's cultures and ancestry",poor,2.0,0.7258,0.1183,0.0007,0.0,0.0
+"all three, swapped only between histories with the same answer",poor,2.0,0.7232,0.121,0.0007,0.0,0.0
+words + cultures,fair,1.0,0.7402,0.1147,0.0,0.0,0.0
+words + ancestry,fair,1.0,0.758,0.1197,0.0003,0.0,0.0
+all three,fair,1.0,0.7577,0.118,0.0007,0.0,0.0
+"cultures + ancestry, no words",fair,1.0,0.5872,0.0,0.0,0.0,0.0
+"all three, told which guess is true",fair,1.0,0.7645,0.1223,0.0007,0.0003,0.0
+"CEILING: all three, told the exact line and the guess",fair,1.0,0.8791,0.3323,0.0027,0.0397,0.002
+"words alone, told the exact line",fair,1.0,0.8177,0.2433,0.0017,0.0033,0.0
+"all three, with another history's cultures and ancestry",fair,1.0,0.729,0.1103,0.0003,0.0,0.0
+"all three, swapped only between histories with the same answer",fair,1.0,0.7543,0.113,0.0007,0.0,0.0
+words + cultures,fair,2.0,0.7393,0.114,0.0003,0.0,0.0
+words + ancestry,fair,2.0,0.7349,0.1243,0.001,0.0,0.0
+all three,fair,2.0,0.7326,0.122,0.001,0.0,0.0
+"cultures + ancestry, no words",fair,2.0,0.5206,0.0,0.0,0.0,0.0
+"all three, told which guess is true",fair,2.0,0.7085,0.1847,0.0327,0.0,0.0
+"CEILING: all three, told the exact line and the guess",fair,2.0,0.8198,0.4073,0.0487,0.027,0.0017
+"all three, with another history's cultures and ancestry",fair,2.0,0.723,0.1187,0.0013,0.0,0.0
+"all three, swapped only between histories with the same answer",fair,2.0,0.7312,0.121,0.0007,0.0,0.0
+words + cultures,hopeful,1.0,0.7413,0.1183,0.0,0.0,0.0
+words + ancestry,hopeful,1.0,0.8397,0.1383,0.0003,0.0,0.0
+all three,hopeful,1.0,0.8418,0.1387,0.0007,0.0,0.0
+"cultures + ancestry, no words",hopeful,1.0,0.8059,0.0,0.0,0.0,0.0
+"all three, told which guess is true",hopeful,1.0,0.9161,0.3583,0.0013,0.0457,0.0017
+"CEILING: all three, told the exact line and the guess",hopeful,1.0,0.9914,0.8077,0.0033,0.813,0.0087
+"words alone, told the exact line",hopeful,1.0,0.8177,0.2433,0.0017,0.0033,0.0
+"all three, with another history's cultures and ancestry",hopeful,1.0,0.7196,0.1137,0.001,0.0,0.0
+"all three, swapped only between histories with the same answer",hopeful,1.0,0.8338,0.1187,0.0007,0.0,0.0
+words + cultures,hopeful,2.0,0.7419,0.1197,0.0003,0.0,0.0
+words + ancestry,hopeful,2.0,0.7663,0.135,0.001,0.0,0.0
+all three,hopeful,2.0,0.7699,0.1347,0.001,0.0,0.0
+"cultures + ancestry, no words",hopeful,2.0,0.6037,0.0,0.0,0.0,0.0
+"all three, told which guess is true",hopeful,2.0,0.7439,0.4757,0.1823,0.0117,0.0
+"CEILING: all three, told the exact line and the guess",hopeful,2.0,0.9518,0.785,0.0643,0.633,0.019
+"all three, with another history's cultures and ancestry",hopeful,2.0,0.7202,0.1203,0.001,0.0,0.0
+"all three, swapped only between histories with the same answer",hopeful,2.0,0.7655,0.1253,0.0007,0.0,0.0
