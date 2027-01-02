@@ -53,3 +53,23 @@
 - `evidence`: a few of your own words. No long quotations.
 - `how`: `read` (the source itself), `summary` (abstract or another work's summary), `memory`. Rows from memory will be thrown away, so look for a source.
 - Also one table of sites: `site, lat, lon, periods_dug, dated_by (radiocarbon, pottery, both), number_of_dates, size_of_dig, main_source, url, how`
+
+---
+
+# Change of source, before coding
+*2 January 2027. Made after a first try at collecting, and before any entry was read from the new source.*
+
+**Why:** in the first try, 158 of 162 rows from the western and northern places rested on summaries, often encyclopedias and course pages. That table isn't used.
+
+**New source:** *Indian Archaeology: A Review*, the yearly record of the Archaeological Survey of India. We have 47 volumes, 1953–54 to 2000–01 (1990–91 is missing).
+
+**What changes**
+- **Every reported dig counts,** not five chosen sites per place. An entry is kept if it reports a dig and names at least one early kind of find. Entries that mention only Northern Black Polished Ware or later finds are left out, so **P4 and T6 are under-counted and can't be used as "absent".**
+- **Area:** all districts outside the Dravidian-speaking south. Sites are matched to language areas afterwards.
+- **One row = one phase of one site, as the report describes it.** The reader lists the traits found, and which *kinds* of evidence were seen: pottery, graves, animal bones, plant remains, metal, houses.
+- **"Absent" is worked out by rule, not judged:** the kind of evidence was seen in that phase, and the trait isn't among the finds. It means "not reported", and is weaker than a true absence. The chance that a dig misses or omits a trait is estimated from sites dug in several seasons.
+- **Periods are assigned afterwards,** by one published table from phase names to dates, the same for every site. Dates given in the report are recorded separately.
+- **About one entry in ten is read twice,** by readers who don't know which.
+- **Outside India** (Sindh, western Punjab, Nepal) the yearly record says nothing. Those places need other sources or stay unknown.
+
+**Known weaknesses:** most entries are short first reports, and some were later corrected. A phase dated by its pottery can't then be used to date that pottery.
