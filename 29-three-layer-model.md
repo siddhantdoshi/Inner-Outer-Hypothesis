@@ -46,6 +46,26 @@ Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 langu
 - **L5. Borders are shared, their strength is not.** A kingdom's border may slow words, marriages and trade by different amounts, each drawn separately.
 - **L6. Numbers come from published measurements** wherever they exist: marriage distances, when castes closed, how fast traits such as iron spread. Each range is written down with its source before rehearsal. A number nobody has measured gets a wide range.
 
+### The measured ranges
+*Added on 2 January 2027, before anything was built.* Sources, and what argues against each range, are in [rates.md](studyC/rules/rates.md).
+
+| Quantity | Range used | How firm |
+|---|---|---|
+| Mother-to-child move per generation, in one direction | 12–50 km in the north and west, 3–20 km elsewhere | measured, 1900s |
+| Father-to-child move | 2–25 km | partly measured |
+| Long moves (100–300 km) | 0–5% of births | weak |
+| Castes close | around 1000 BCE–1000 CE, over 100–1,000 years | sources disagree |
+| Marriage across castes afterwards | 0.2–5% per generation | measured for a few groups |
+| Newcomers' share where they settle | 2–80% | from known arrivals elsewhere |
+| Steppe share among the newcomers | 20–100% | sources disagree |
+| Marriage across a kingdom's border | 10–100% of the rate inside | no ancient estimate exists |
+| Speed at which a trait spreads | 0.3–10 km a year | iron and polished ware only |
+| Arrivals that leave no visible trait | 30–60%; the rest bring 1–5 | judgement |
+
+**Two rules changed because of this**
+- **The starting map of ancestry** may have a sharp step as well as a smooth fall-off, and Indus ancestry may still be spreading after 2000 BCE. The smooth start assumed above isn't supported.
+- **The Ahoms are dropped from K1** for genes, because no published share of their ancestry was found. Munda speakers replace them: about 65% of their male lines but only 25–29% of their genome came from outside.
+
 ## What is visible
 - **V1. Real gaps are copied.** Invented groups and sites exist only where real ones do, with the same sizes, errors and missing entries.
 - **V2. "Absent" has to be earned.** A trait is absent at a site only if that period was dug *and* that kind of evidence was found. Without any graves, nothing is known about burial.
