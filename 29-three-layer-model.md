@@ -112,6 +112,43 @@ Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 langu
 - **K1. Known cases.** The model must reproduce what is known: the jump in steppe ancestry at the border with Dravidian speakers (3.3 points), the date at which steppe ancestry appears in Swat, and, if the data allow, the arrival of the Ahoms in Assam in the 1200s. Each known figure must lie inside the middle 90% of invented ones.
 - **K2. Likeness.** Invented data must resemble the real in overall figures that don't point to any line, such as average ancestry, its fall-off, its scatter, and how many traits a site has. These figures are listed before they are compared.
 
+## Choices made while building
+*Recorded on 2 January 2027, before any classifier was trained. Code: [words](studyC/code/joint_words.py), [genes and customs](studyC/code/joint_layers.py), [known cases](studyC/code/joint_known.py).*
+
+**Words**
+- **The word engine of note `25` is kept, with one change:** a split now has a date. In stories B and C one region takes other words in a share of meanings, in the century of the split.
+- **B and C are identical for words.** Only genes and customs can tell them apart.
+
+**Genes**
+- **Each area has three groups:** high (15%), other settled (55%) and forest (30%). They marry among themselves more and more strictly.
+- **Newcomers settle on one side of the line,** and in half the histories on the side away from the words' new region. In half of them some also reach the other side.
+- **A split inside India moves people in half the histories.** They come from inside the region, so they bring nothing new.
+- **Unrelated movements** happen in every story, 0.8 per history on average. Movements from outside that carry steppe ancestry come only after 800 BCE.
+
+**Customs**
+- **24 traits are followed.** Iron (A2) is left out, because every site that reports on it has it.
+- **Regional cultures** form in every story, one per history on average. In B the people who split off also have one.
+
+**Likeness (K2).** Each history is redrawn until these figures are close to the real ones. The story is fixed first, and the three stories fit about equally often.
+
+| Layer | Figure | Real | Allowed |
+|---|---|---|---|
+| **Genes** | Steppe share: high, other settled, forest groups | 20.8, 15.1, 9.0% | ±3.5, 3, 3 |
+| | Its fall per 1,000 km from the north-west | 4.5 points | ±3 |
+| | Scatter left after class and distance | 3.9 points | ±1.2 |
+| | Older Indian share, and its rise per 1,000 km | 32.9%, 10.7 points | ±8, 8 |
+| **Digs** | Share of traits found | 0.27 | ±0.08 |
+| | Likeness of neighbours, and of areas over 1,000 km apart | 0.36, −0.21 | ±0.15, 0.10 |
+| | Likeness of one period to the next | 0.64 | ±0.15 |
+| | Spread between areas | 0.21 | ±0.05 |
+| | Cells that are all or nothing | 0.55 | ±0.12 |
+
+- **My first ranges for customs gave digs too sparse and patchy,** so I widened them. I saw only these overall figures, never a map or a score.
+
+**Two levels of data**
+- **Perfect data:** the exact truth of every area, class and period, with no errors at all. This is a ceiling. If it fails, no amount of digging or sampling could rescue the method.
+- **Real gaps:** the real groups and sites, with their errors and blanks.
+
 ## Rehearsal and stopping
 - **R1. The mark.** At least a third of two-migration histories must get a clear, correct answer (20 to 1 against *one migration*, stories A and B together). False alarms must stay below 1% **in A and in B separately.**
 - **R2. Judged over the whole range** of how strong a mark an arrival leaves, including none. Results are also shown by strength.
