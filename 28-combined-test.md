@@ -16,6 +16,8 @@
 
 **What we learnt: the missing piece is the line.** If the exact line were known beforehand from some other source, the same three together would pass, with **42% to 44%**. Without it, too many lines fit the words.
 
+> **Added on 2 January 2027: this failure isn't reliable.** Siddhant questioned how genes and archaeology were invented, and was right. The figures below hold only under the crude assumptions listed in "What was wrong with the invented layers". A [second attempt](29-three-layer-model.md) evolves all three layers together. The published "can't tell" rests on words alone and isn't affected.
+
 ## How the test works
 1. Take thousands of possible lines, of all shapes, and "no line".
 2. For each line, ask each source: how much better does this line explain you than no line does?
@@ -69,6 +71,21 @@ Each source is allowed to be wrong: a culture may follow the line loosely or not
 - **Rule C1 was not fully kept.** Only 21 of 24 cultures went in: horse remains, new burial rites and cart burials were known at too few places.
 - **Rule C6 was not fully kept.** "Twice as strong" was applied to ancestry and dates, not to cultures.
 - **The anchor is looser than we wrote.** If neighbouring groups err together, 3.3 ± 1.3 points becomes ± 1.5 (our figure) to ± 1.7 (the auditor's). Dravidian groups also live far to the south, so the figure depends on the distance curve. The guesses for dates and cultures have no anchor at all.
+
+## What was wrong with the invented layers
+*Found on 2 January 2027, after the audit.*
+
+**Only the words evolved through time.** Genes and cultures were finished maps, added at the end.
+
+| Fault | Effect on the test |
+|---|---|
+| **Kingdoms created jumps in ancestry.** A border can keep a difference, not make one. Half of these kingdoms lasted 200 years or less | too harsh |
+| **Cultures had no dates.** Some, such as the Kashmir Neolithic, began long before 2000 BCE, so their beginning can't be a trace of a second migration | too harsh |
+| **The scatter was taken from real groups,** so it may contain a real jump | too harsh |
+| **Ancestry jumps didn't blur.** On the real map, with marriages 20 km apart, about 39% of a jump would be left after 125 generations (61% at 10 km, 25% at 30 km) | too kind |
+| **Related cultures counted as separate clues.** Real pairs overlap more (0.46) than invented ones (0.29) | too kind |
+
+**We can't tell which side wins.** Also, no group in the ancestry table lies nearest to 9 of the 31 places, among them those for Bengali, Odia, Assamese and Sindhi. That gap is real, and no model can fill it.
 
 ## What would reopen it
 **A line from outside all three sources,** or ancient DNA from the plains between 2000 and 800 BCE, which could give the line, the date and the movement of people together. We haven't yet tested how many mistakes in the line the combined test could stand.

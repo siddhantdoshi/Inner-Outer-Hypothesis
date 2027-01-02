@@ -1,0 +1,73 @@
+# One history, three layers: words, genes and archaeology evolved together
+
+*2 January 2027. These rules were written and published before the new features were collected and before any of the new model was built.*
+
+## In short
+**The idea (Siddhant's):** treat genes and archaeology the way we already treat words. Each has a list of features. Each feature has a starting map, which depends on whether there were one or two migrations. The maps then evolve by rules that leave room for many possible histories. A classifier sees only what would be visible today, and must say how the history began.
+
+**Why it was needed:** the [first combined test](28-combined-test.md) evolved only the words. Genes and cultures were finished maps added at the end, and kingdoms could create differences in ancestry, which no border can do.
+
+**What is new**
+- **One history drives all three.** Each invented history has one list of events: arrivals, routes, kingdoms. Words, genes and archaeology respond to the same events, each in its own way.
+- **Archaeology is seen at every period,** not only today, but through a small and uneven sample of digs.
+- **Three starting stories, not two.** An early split inside India leaves the same mark on words as a second migration. Only genes and dated sites might separate them.
+
+**This is a second attempt.** The first was rehearsed and failed. We have also already seen some real patterns (Painted Grey Ware forms a northern block; ancestry dips near Himachal), so this is not a blind design.
+
+## The shared history
+Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 language areas.
+
+| Story | What happens | Share of invented histories |
+|---|---|---|
+| **A** | One migration, no early split | 1/4 |
+| **B** | One migration; a split forms inside India before 800 BCE | 1/4 |
+| **C** | Two migrations, at least 200 years apart | 1/2 |
+
+- **S1. Dates.** The first arrival falls between 2000 and 1500 BCE, the second between 1800 and 800 BCE.
+- **S2. Same ranges for both arrivals.** Nothing may be assumed about the second that isn't allowed for the first: how many people came, what ancestry and customs they had, and how far they got.
+- **S3. Kingdoms** come and go in all three stories, as they already do for words. They act only while they last.
+- **S4. A line never comes with a label.** The same shapes of line are used for splits, arrivals and kingdoms.
+
+## How each layer evolves
+
+| | Words | Genes | Archaeology |
+|---|---|---|---|
+| **Features** | word for a meaning | shares of steppe, Indus and older Indian ancestry; branches of the male line (Y) | single traits, such as a pottery type, a burial rite, iron |
+| **Starting map** | as before | a smooth fall-off of Indus and older Indian ancestry; no steppe ancestry | traits present before 2000 BCE |
+| **New features** | coined or borrowed | ancestry only by arrival; Y branches by mutation | invented, or brought by arrivals |
+| **Spread** | copying from neighbours | marriage and movement | copying, trade or movement |
+| **Loss** | replacement | dilution; chance loss in small groups | replacement within the same kind of trait |
+| **Seen today** | today's words | today's groups, where real ones were sampled | every period, at dug sites only |
+
+- **L1. Genes are dye in water.** Arrivals pour it in, marriage spreads it, and a border only slows the spreading. **No kingdom, caste or border may create a difference.**
+- **L2. Castes are walls too.** Each place has several social groups. Marriage between them was common at first and mostly stopped at a date that varies between histories.
+- **L3. Men and women move differently,** so Y branches and overall ancestry have separate movement rates.
+- **L4. Pots are not people.** A trait can spread with no one moving, and people can arrive without leaving a trait. An arriving group brings between none and several traits.
+- **L5. Borders are shared, their strength is not.** A kingdom's border may slow words, marriages and trade by different amounts, each drawn separately.
+- **L6. Numbers come from published measurements** wherever they exist: marriage distances, when castes closed, how fast traits such as iron spread. Each range is written down with its source before rehearsal. A number nobody has measured gets a wide range.
+
+## What is visible
+- **V1. Real gaps are copied.** Invented groups and sites exist only where real ones do, with the same sizes, errors and missing entries.
+- **V2. "Absent" has to be earned.** A trait is absent at a site only if that period was dug *and* that kind of evidence was found. Without any graves, nothing is known about burial.
+- **V3. Dates are blurred** by the real uncertainty. 800–400 BCE is a single period, because radiocarbon can hardly tell dates within it apart.
+
+## Collecting the real features
+- **F1. The lists are fixed now:** [archaeology](studyC/rules/collect_archaeology.md) and [genetics](studyC/rules/collect_genetics.md). A feature may be dropped for poor coverage, never for its pattern.
+- **F2. The collectors aren't told the hypothesis** or what would favour it.
+- **F3. Every entry has a source,** and says whether it was read, seen in a summary, or remembered. Entries that rest only on memory are not used.
+- **F4. An overlap is collected twice** to measure agreement, and an independent auditor checks a random sample at its source.
+- **F5. No map is compared with our words,** or with any published grouping, while collecting.
+
+## Checks before any verdict
+- **K1. Known cases.** The model must reproduce what is known: the jump in steppe ancestry at the border with Dravidian speakers (3.3 points), the date at which steppe ancestry appears in Swat, and, if the data allow, the arrival of the Ahoms in Assam in the 1200s. Each known figure must lie inside the middle 90% of invented ones.
+- **K2. Likeness.** Invented data must resemble the real in overall figures that don't point to any line, such as average ancestry, its fall-off, its scatter, and how many traits a site has. These figures are listed before they are compared.
+
+## Rehearsal and stopping
+- **R1. The mark.** At least a third of two-migration histories must get a clear, correct answer (20 to 1 against *one migration*, stories A and B together). False alarms must stay below 1% **in A and in B separately.**
+- **R2. Judged over the whole range** of how strong a mark an arrival leaves, including none. Results are also shown by strength.
+- **R3. Generous data first.** The first rehearsal pretends that every area was sampled and dug in every period. If even that misses the mark, we stop.
+- **R4. Then the real gaps,** then twice as many kingdoms and unrelated movements.
+- **R5. What each layer adds** is reported, together with a control in which each history gets another history's genes and archaeology. The gain must vanish.
+- **R6. Ranges don't change after a rehearsal.** Errors may be corrected, and then both versions are reported.
+- **R7. An independent auditor** tries to beat the test and to break it. If it passes, it is frozen and run **once** on the real maps. The result is reported beside the published 1.0 to 1, not instead of it.
+- **R8. If it fails,** "can't tell" stands, and the real maps are not run.

@@ -9,11 +9,11 @@ Do the Indo-Aryan languages at the edges of the region (such as Gujarati, Marath
 
 The first two stand on their own: a similarity is worth recording whatever caused it.
 
-## Status, 1 January 2027
+## Status, 2 January 2027
 | Question | Where it stands |
 |---|---|
 | 1 and 2 | **Answered as far as our word lists allow** ([catalogue](21-outer-similarities.md)). There are a few clear outer similarities. Whether there are more than luck would give is not settled |
-| 3 | **The word maps can't tell: 1.0 to 1** ([result](25-result.md)). An earlier lean towards two no longer stands. We then checked grammar, archaeology and genetics: none could make the answer clear, alone ([checks](26-next-steps.md)) or combined ([combined test](28-combined-test.md)), so we stopped there by rules fixed beforehand |
+| 3 | **The word maps can't tell: 1.0 to 1** ([result](25-result.md)). An earlier lean towards two no longer stands. We then checked grammar, archaeology and genetics: none could make the answer clear, alone ([checks](26-next-steps.md)) or combined ([combined test](28-combined-test.md)). That combined test was too crude to trust, so a [second attempt](29-three-layer-model.md) has begun |
 
 ## Approach
 - **No groups are assumed.** Which languages count as "inner" or "outer", if any, is estimated from the data, with uncertainty. Published groupings are compared only at the end.
@@ -75,7 +75,8 @@ None of these is proof. They are what the evidence so far supports.
 | [24](24-ancient-texts.md) | Ancient texts: which can speak for which place, and the rules for using them |
 | [25](25-result.md) | **The result for question 3, and what could settle it** |
 | [26](26-next-steps.md) | **Could grammar, archaeology or genetics settle question 3?** Rules, results, and why we stopped |
-| [28](28-combined-test.md) | **Language, archaeology and genetics combined line by line:** rules, rehearsal, and why we stopped |
+| [28](28-combined-test.md) | **Language, archaeology and genetics combined line by line:** rules, rehearsal, why we stopped, and why that failure isn't reliable |
+| [29](29-three-layer-model.md) | **One history, three layers:** rules for evolving words, genes and archaeology together (in progress) |
 | [27](27-paper-draft.md) | **First draft of the paper,** built around the three questions. Not yet reviewed by a specialist |
 | [26](26-better-evidence.md) | What could make a clear answer more likely: kinds of evidence and programs compared on invented histories |
 | [references](references/README.md) | Literature, what each source is for, and how far it was read |
