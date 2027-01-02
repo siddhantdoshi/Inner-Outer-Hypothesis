@@ -43,7 +43,7 @@ Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 langu
 - **L2. Castes are walls too.** Each place has several social groups. Marriage between them was common at first and mostly stopped at a date that varies between histories.
 - **L3. Men and women move differently,** so Y branches and overall ancestry have separate movement rates.
 - **L4. Pots are not people.** A trait can spread with no one moving, and people can arrive without leaving a trait. An arriving group brings between none and several traits.
-- **L5. Borders are shared, their strength is not.** A kingdom's border may slow words, marriages and trade by different amounts, each drawn separately.
+- **L5. Borders are shared, and so, in part, is their strength.** A border may slow words, marriages and trade by different amounts. How closely the three amounts go together is set by L9. *(Changed on 2 January 2027: they were first drawn separately.)*
 - **L6. Numbers come from published measurements** wherever they exist: marriage distances, when castes closed, how fast traits such as iron spread. Each range is written down with its source before rehearsal. A number nobody has measured gets a wide range.
 
 ### The measured ranges
@@ -83,6 +83,18 @@ Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 langu
 - **The low end** comes from marriages across castes, about 5% of all marriages. A caste usually belongs to one language.
 - **Marriage within communities may be fairly recent.** In one genetic study, most small founding groups date to the last 600 to 1,000 years, with a full range of 120 to 3,500. Before that, mixing was widespread. So the wall may have come too late to protect a difference from 1500 BCE.
 - **A trap:** words and genes may both stop at a language border for the same everyday reason. So agreement between the two layers isn't by itself a sign of a migration, and invented histories must contain such borders.
+
+### Links between the layers
+*Added on 2 January 2027, before anything was built, after Siddhant asked whether the three layers can really evolve independently. They can't.*
+
+**Why it matters:** if a mountain range or an old kingdom slows words, marriages and trade alike, all three layers will show a line there, with no second migration. A model that treats them as independent would count that as three separate witnesses, and be too sure of itself.
+
+- **L9. Shared contact.** Each border has one underlying level of contact. Words, marriages and trade each depart from it by some amount. How closely they follow it is drawn anew for every history, evenly from *not at all* (0) to *almost completely* (0.95).
+- **L10. Marriage and trade carry words.** Some of the words copied across a border travel with spouses, and some with goods. In each history, each of the two carries between none and half of them. This changes *why* words cross, not how many: the total stays at the level learnt from the words.
+- **L11. All three layers are stepped together,** century by century. Language differences slow marriage (L7), and marriage in turn carries words (L10).
+- **L12. Same in every story.** These links are drawn from the same ranges for A, B and C, and never depend on the story.
+- **L13. One classifier sees all three layers at once.** Separate odds for words, genes and archaeology are never multiplied together, since that would assume independence.
+- **Extra check.** False alarms are also counted separately among the histories with the closest links, where a mistaken "two" is most likely. They must stay below 1% there too.
 
 ## What is visible
 - **V1. Real gaps are copied.** Invented groups and sites exist only where real ones do, with the same sizes, errors and missing entries.
