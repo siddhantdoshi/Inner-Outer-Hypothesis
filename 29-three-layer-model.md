@@ -73,7 +73,7 @@ Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 langu
   - before castes closed: **0.4 to 1**
   - after: **0.05 to 0.5**
 
-  It acts in all three stories. Like every wall, it can keep a difference but not make one. It is drawn separately from the wall for words, because the two can differ: in the much-studied village of Kupwar, grammars grew alike while families didn't intermarry.
+  It acts in all three stories. Like every wall, it can keep a difference but not make one. It follows the wall for words more or less closely (L9), because the two can differ: in the much-studied village of Kupwar, grammars grew alike while families didn't intermarry.
 - **L8. Communities are followed separately.** After castes close, each marries mostly within itself. Small ones drift apart by chance, which shows up strongly in male lines and hardly at all in overall ancestry shares. How strong that drift should be is set by a published table of about 300 Indian groups, some of them close to 27 of our 31 places.
 - **G4. How closely pairs of communities are related** would be the counterpart of how often two languages share a word. **The real data are too thin for now:** the largest open table that measures this directly has 12 Indo-Aryan groups. G4 is therefore used only in the rehearsal with generous data, to show whether better data would be worth getting.
 
