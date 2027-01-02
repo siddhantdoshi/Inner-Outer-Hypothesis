@@ -66,6 +66,14 @@ Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 langu
 - **The starting map of ancestry** may have a sharp step as well as a smooth fall-off, and Indus ancestry may still be spreading after 2000 BCE. The smooth start assumed above isn't supported.
 - **The Ahoms are dropped from K1** for genes, because no published share of their ancestry was found. Munda speakers replace them: about 65% of their male lines but only 25–29% of their genome came from outside.
 
+### Marriage within communities
+*Siddhant's point, added on 2 January 2027 before anything was built: most Indians have married within their community and among nearby villages, and hardly ever into another language.*
+
+- **L7. Language is a wall to marriage.** It starts weak, while neighbouring speech is still alike, and grows as the languages drift apart. It acts in all three stories. Like every wall, it can keep a difference but not make one.
+- **L8. Communities are followed separately.** After castes close, each marries mostly within itself. Small ones drift apart by chance, which shows up strongly in male lines and hardly at all in overall ancestry shares.
+- **G4. A new genetic feature: how closely pairs of communities are related,** the counterpart of how often two languages share a word. It will be used if published tables cover enough groups, and compared only within the same broad social class.
+- **A trap:** words and genes may both stop at a language border for the same everyday reason. So agreement between the two layers isn't by itself a sign of a migration, and invented histories must contain such borders.
+
 ## What is visible
 - **V1. Real gaps are copied.** Invented groups and sites exist only where real ones do, with the same sizes, errors and missing entries.
 - **V2. "Absent" has to be earned.** A trait is absent at a site only if that period was dug *and* that kind of evidence was found. Without any graves, nothing is known about burial.

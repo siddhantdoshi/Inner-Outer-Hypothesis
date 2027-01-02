@@ -52,6 +52,7 @@
 | Go from 152 words to 300, 500 or 1,000 | You | Tested in simulation: 632 words give 24% clear answers against 17% (`26-next-steps`) |
 | **Combine language, archaeology and genetics, since together they may say what none can alone** | You | Right in principle: they help each other, and with a known line they would pass. Without one, 15–16% clear answers against a mark of 33% (`28`) |
 | **Give genes and archaeology their own feature lists, starting maps and rules of change, and let them evolve like the words.** Archaeology is seen at every period, but only where people have dug | You | In progress (`29`). Claude added one shared history for all three layers, and the third story of a split inside India |
+| **Most Indians married within their community and nearby villages, and hardly ever into another language, so gene pools should reflect that** | You | Added to the rules (`29`, L7 and L8). Claude added relatedness between pairs of communities as a feature |
 | Add genetics to the first round of checks | You | Done: can't tell one arrival from two (`26-next-steps`) |
 | Find the line from ancient texts, and weigh each piece of evidence by its strength | You | Tested: sound, and a small gain; too few places are recorded (`24`) |
 | Texts could settle the question for a line fixed beforehand, even though they can't find one | The auditor | Not done yet (`24`) |
