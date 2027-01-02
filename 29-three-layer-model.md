@@ -121,7 +121,8 @@ Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 langu
 
 **Genes**
 - **Each area has three groups:** high (15%), other settled (55%) and forest (30%). They marry among themselves more and more strictly.
-- **Newcomers settle on one side of the line,** and in half the histories on the side away from the words' new region. In half of them some also reach the other side.
+- **Newcomers settle on one side of the line,** and in half the histories on the side away from the words' new region. In half of them some also reach the other side. The same holds for every other movement.
+- **Every movement has the same shape and ranges:** uneven, fading with distance, later further away, and stronger in some classes.
 - **A split inside India moves people in half the histories.** They come from inside the region, so they bring nothing new.
 - **Unrelated movements** happen in every story, 0.8 per history on average. Movements from outside that carry steppe ancestry come only after 800 BCE.
 
@@ -145,17 +146,35 @@ Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 langu
 
 - **My first ranges for customs gave digs too sparse and patchy,** so I widened them. I saw only these overall figures, never a map or a score.
 
-### Known cases: passed
-| Known case | Real | Middle 90% of invented |
-|---|---|---|
-| **Jump in steppe ancestry at the Dravidian border,** if as many newcomers came on both sides | 4.5 ± 1.5 points | −3.6 to 6.1 |
-| The same, if fewer came beyond the border | 4.5 ± 1.5 points | 0.3 to 11.8 |
-| **Average date of steppe mixing in the far north-west** | steppe ancestry is in Swat by about 1000 BCE | 1800 to 1000 BCE |
-| **Munda male lines from outside,** given 25–29% of the genome | 65% | 1 to 68% |
+### Known cases
+| Known case | Real | Middle 90% of invented | Result |
+|---|---|---|---|
+| **Steppe share in the far north-west, about 1000 BCE** (Swat) | 18–21% | 13–32% | Passes |
+| **Date of that mixing** (Swat) | about 1900–1480 BCE | 1870–1290 BCE | Overlaps |
+| **Jump in steppe ancestry at the Dravidian border,** as many newcomers on both sides | 4.5 ± 1.5 points | −3.6 to 7.3 | Passes, but weak |
+| The same, fewer newcomers beyond the border | 4.5 ± 1.5 points | 0.8 to 12.6 | Passes, but weak |
+| **Munda male lines from outside,** given 25–29% of the genome: one tribe after its own drift | 65% | 3–81% | Passes |
+| The same, all tribes together | 65% | 9–58% | **Just misses** |
 
-- **The jump is 4.5 here and 3.3 in note `28`,** because this check uses 55 Dravidian groups near seven added southern areas, and a slightly different distance curve. Both figures lie inside both ranges.
-- **The Munda case only just passes.** It needs a movement made up almost entirely of men.
-- **These are loose checks.** They would catch a badly wrong model, not a slightly wrong one.
+- **The jump is 4.5 here and 3.3 in note `28`,** because this check uses 55 Dravidian groups near seven added southern areas, and a slightly different distance curve. It is a weak check: the auditor removed the language wall and the range hardly moved.
+- **The Munda case needs luck as well as men.** In one wave, male lines can change at most twice as much as the genome. Reaching 65% takes some drift among few founders, which the model has only within single groups.
+- **These checks would catch a badly wrong model,** not a slightly wrong one.
+
+### What the auditor found, and what changed
+*An independent auditor read the code before any classifier was trained. The first batch of histories was thrown away.*
+
+| Fault | Would have made a second migration | Now |
+|---|---|---|
+| **Arrivals had a recognisable shape.** They were uneven and faded with distance, while other movements and regional cultures were perfectly flat. Given the same people, place and date, genes told them apart with a score of 0.84 (0.5 is a coin toss). | Too easy to find | **Fixed.** One shape for all. The score is 0.53 for genes and 0.52 for customs when both start from the same place. |
+| Male lines didn't drift | Too easy | Fixed |
+| People moved about 20% too fast, and long moves counted double | Too hard | Fixed |
+| The second arrival starts at full strength at its region's edge, the first at the far north-west | Slightly too easy | Kept, and stated here |
+
+**Two rules are met less fully than they are written above**
+- **L10, L11:** words are worked out first, and genes and customs then follow their borders century by century. Marriage and trade don't carry words back.
+- **L9:** the link between layers is a little stronger than an even draw from 0 to 0.95, because L10 adds to it.
+
+**The story is fixed before the likeness check.** So "how easily each story produces India's overall figures" isn't counted as evidence. The auditor found that two-migration histories match the gene figures about 1.6 times as often. That is no evidence we can use: it depends on ranges we chose.
 
 **Two levels of data**
 - **Perfect data:** the exact truth of every area, class and period, with no errors at all. This is a ceiling. If it fails, no amount of digging or sampling could rescue the method.
@@ -173,6 +192,8 @@ Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 langu
 
 ## What the collection found
 *Recorded on 2 January 2027, before building the model. Nothing here was compared with the words.*
+
+**A second audit found the dig table still not good enough for a verdict.** In a random sample, 6 of 50 "present" and 6 of 50 "absent" entries were wrong. The causes: 58 of 214 dated layers sit in a period that the report's own dates rule out, at least 133 entries come from surface surveys, and about 5 of 20 sites are more than 50 km off. It must be corrected before the real-gaps rehearsal. Until then it supplies only the overall figures of K2.
 
 **Archaeology: 342 dug sites in 28 of the 31 areas** ([table](studyC/results/digs_table.csv)), from 47 yearly volumes.
 

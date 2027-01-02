@@ -33,7 +33,7 @@ def shared(R,w,more=1.,rho=None):
         if K and u<.3: return K[R.integers(len(K))][0]
         if y[4]>0 and u<.5: return w['wz']
         z=N.line(R,{})[0]; return z if R.random()<.5 else ~z
-    s['moves']=[dict(z=area(),when=R.uniform(-1500,1500),f=L_(R,.02,.4),out=R.random()<.5) for _ in range(R.poisson(.8*more))]; s['regions']=[(area(),R.uniform(-2000,-200)) for _ in range(R.poisson(1.*more))]
+    s['moves']=[dict(z=area(),when=R.uniform(-1500,1500),f=L_(R,.02,.8),out=R.random()<.5) for _ in range(R.poisson(.8*more))]; s['regions']=[(area(),R.uniform(-2000,-200)) for _ in range(R.poisson(1.*more))]
     A=w['A'].astype(np.float32)/255; B=np.ones((7,V,V),np.float32); B[:,iu[0],iu[1]]=A; B[:,iu[1],iu[0]]=A; s['A']=B; return s
 def walls(s,which,sd,k):
     """multiplier on contact across each edge at century k: lasting ease of the border, and kingdoms while they last"""
@@ -58,12 +58,15 @@ class Blocks(dict):
         for a,v in old:
             if a==at: return v
         v=make(); b.mem[name]=((at,v),*old[:1]); return v
+def spread(r,z,d,cap=1000):
+    """S4: the one shape of every arrival, movement and regional culture: uneven, fading with distance from where it starts, later further away, stronger in some classes. d: km from the start. -> relative strength by area and class, delay in years"""
+    lam=L_(r,500,4000); b,b2=r.uniform(0,1.5),r.uniform(0,1.); lag=np.minimum(d/L_(r,.5,5),cap); h=z*np.exp(-d/lam)*np.exp(.3*np.random.default_rng(int(r.integers(2**62))).standard_normal(V)); return h[:,None]*np.array([1+b,1,1-b2]),lag
+def spill(r,z): return np.where(z>0,1.,0. if r.random()<.5 else r.uniform(0,.5)) # in half the cases some people or customs also reach the other side
+def males(r,st=1.): r1=st*r.uniform(.3,.95); return np.r_[r1*r.dirichlet(np.full(3,.6)),(1-r1)*r.dirichlet(np.full(8,.7))]
 def arrival(B,n,s):
-    """S2: the same ranges for both arrivals"""
-    first=n==1; r=B.of(f'size{n}'); f=L_(r,.02,.8); r=B.of(f'reach{n}'); lam=L_(r,500,4000); d=NW if first else np.where(s['z'],NW-NW[s['z']].min(),0); h=f*np.exp(-d/lam); leak=0. if r.random()<.5 else r.uniform(0,.5)
-    if not first: h=np.where(s['z'],h,f*leak*np.exp(-NW/lam))
-    h=h*np.exp(.3*B.of(f'uneven{n}').standard_normal(V)); r=B.of(f'mix{n}'); st=r.uniform(.2,1); aa=(1-st)*r.uniform(0,.3); r=B.of(f'class{n}'); b=r.uniform(0,1.5); b2=r.uniform(0,1.); r=B.of(f'men{n}'); men=r.uniform(.1,1); r1=r.uniform(.3,.95); yb=np.r_[r1*r.dirichlet(np.full(3,.6)),(1-r1)*r.dirichlet(np.full(8,.7))]
-    r=B.of(f'speed{n}'); when=(s['t1'] if first else s['t2'])+np.minimum(d/L_(r,.5,5),1000 if first else 500); return dict(h=np.clip(h[:,None]*np.array([1+b,1,1-b2]),0,.95),men=men,mix=np.array([st,1-st-aa,aa]),yb=yb,when=when,traits=bundle(B.of(f'traits{n}')))
+    """S2: the same ranges for both arrivals. Each starts at full strength where its people first settle: the far north-west, or the nearest edge of the second region"""
+    first=n==1; f=L_(B.of(f'size{n}'),.02,.8); r=B.of(f'reach{n}'); z=np.ones(V) if first else s['z']*1.; d=NW if first else np.where(s['z'],NW-NW[s['z']].min(),NW)
+    h,lag=spread(r,z if first else spill(r,z),d); r=B.of(f'mix{n}'); st=r.uniform(.2,1); aa=(1-st)*r.uniform(0,.3); r=B.of(f'men{n}'); men=r.uniform(.1,1); return dict(h=np.clip(f*h,0,.95),men=men,mix=np.array([st,1-st-aa,aa]),yb=males(r),when=(s['t1'] if first else s['t2'])+lag,traits=bundle(B.of(f'traits{n}')))
 def bundle(R): return [] if R.random()<R.uniform(.3,.6) else list(R.choice(KT,R.integers(1,6),False))
 @njit(cache=True)
 def flow(X,Q,Y,I,K,ek,eh,emix,eyb,emen,edate,esrc,mx,mt,wa,wy,withY):
@@ -119,22 +122,20 @@ def capped(w,cap=.5):
     """no place may exchange more than cap of its people with its neighbours in a century"""
     return w/np.maximum((w@INC).max(1)/cap,1.)[:,None]
 def _move(B):
-    r=B.of('move'); sf=np.where(WEST,L_(r,12,50),L_(r,3,20)); sm=L_(r,2,25); far2=r.uniform(0,.05)*200**2; e=lambda q:(q[EA[:,0]]+q[EA[:,1]])/2; return (e(sf**2)+sm**2)/2+far2,sm**2+far2*r.random()
+    r=B.of('move'); sf=np.where(WEST,L_(r,12,50),L_(r,3,20)); sm=L_(r,2,25); far2=r.uniform(0,.05)*200**2/2; e=lambda q:(q[EA[:,0]]+q[EA[:,1]])/2; return (e(sf**2)+sm**2)/2+far2,sm**2+far2*r.random()
 def _start(B):
     r=B.of('start'); a0,a1=r.uniform(.1,.5),r.uniform(.5,1); w0=L_(r,200,1500); c=r.uniform(300,1600); g=1/(1+np.exp(-(NW-c)/w0*2)); aasi=a0+(a1-a0)*g+.06*smooth(B.of('bumps'),1,500)[:,0]; r=B.of('step')
     if r.random()<.4: q=N.line(r,{})[0]; aasi=aasi+np.where(q,r.uniform(-.15,.15),0) # the starting map may have a sharp step
     b=B.of('start class').uniform(0,.2); aasi=np.clip(aasi[:,None]+np.array([-b,0,b]),.02,.99); return np.stack([np.zeros((V,3)),1-aasi,aasi],2)
 def _males(B): r=B.of('male start'); q=np.exp(r.uniform(.4,1.2)*smooth(r,YB,r.uniform(300,1200))+r.normal(0,1,YB)); q[:,:3]*=.03; return np.repeat((q/q.sum(1,keepdims=True))[:,None],3,1)
-def _enter(arr):
-    ev=[]
-    for a in arr:
-        ks=((a['when']-T0)//100).astype(int)
-        for k in np.unique(ks): ev.append((k,a['h']*(ks==k)[:,None],a['mix'],a['yb'],a['men'],T0+100*k+50,-1))
-    return ev
+def _slices(h,when,mix,yb,men,src=-1):
+    ks=np.clip((when-T0)//100,0,NS-1).astype(int); return [(k,h*(ks==k)[:,None],mix,yb,men,T0+100*k+50,src) for k in np.unique(ks)]
+def _enter(arr): return [e for a in arr for e in _slices(a['h'],a['when'],a['mix'],a['yb'],a['men'])]
 def _movers(B,s):
+    """movements that are not the two arrivals, in every story, with the same shape and ranges"""
     r=B.of('movers'); ev=[]
     for m in s['moves']+([dict(z=s['z'],when=s['t2'],f=L_(r,.02,.8),out=False,own=True)] if s['story']==1 and r.random()<.5 else []):
-        src=int(r.choice(np.flatnonzero(m['z']))) if m.get('own') else int(r.integers(V)); st=r.uniform(0,.7) if m['when']>-800 and r.random()<.6 else 0.; x=r.dirichlet([1,1]); k=int((m['when']-T0)//100); ev.append((k,np.repeat((m['f']*m['z'])[:,None],3,1),np.r_[st,(1-st)*x],np.r_[st*.5*r.dirichlet(np.full(3,.6)),(1-st*.5)*r.dirichlet(np.full(8,.5))],.6,T0+100*k+50,-1 if m['out'] else src))
+        at=int(r.choice(np.flatnonzero(m['z']))); src=-1 if m['out'] else at if m.get('own') else int(r.integers(V)); d=D2[at]; h,lag=spread(r,spill(r,m['z']),d); st=r.uniform(0,.7) if m['when']>-800 and r.random()<.6 else 0.; x=r.dirichlet([1,1]); ev+=_slices(np.clip(m['f']*h,0,.95),m['when']+lag,np.r_[st,(1-st)*x],males(r,st),r.uniform(.1,1),src)
     return ev
 YR=T0+100*np.arange(NS)+50
 def _close(B): r=B.of('close'); mid,wid=r.uniform(-1000,1000),L_(r,100,1000); return mid,1/(1+np.exp(-(YR-mid)/(wid/4)))
@@ -144,14 +145,14 @@ def _mix(B,shut): r=B.of('castes'); m0,m1=r.uniform(.1,.5),L_(r,.002,.05); r=B.o
 def drawgenes(B,s,arr,male=True):
     """every number the gene layer needs, drawn from the published ranges"""
     va,vy=B.keep('m',['move'],lambda:_move(B)); mid,shut=B.keep('c',['close'],lambda:_close(B)); wl,r1=B.keep('w',['walls','close','shared'],lambda:_walls(B,s,shut)); mv=B.keep('r',['rank'],lambda:_rank(B)); mx,mt=B.keep('x',['castes','forest','close'],lambda:_mix(B,shut)); X=B.keep('s',['start','bumps','step','start class'],lambda:_start(B)).copy()
-    Y=_males(B).copy() if male else np.zeros((V,3,YB)); ev=_enter(arr)+B.keep('v',['movers','shared'],lambda:_movers(B,s)); E=[np.array([x[i] for x in ev],dtype=(np.int64 if i in(0,6) else float)) for i in range(7)]; by=lambda v:np.stack([capped(np.minimum(4*v/2/DE**2*wl*q,.3)) for q in mv],2)
-    r=B.of('scatter'); return [X,np.zeros((V,3)),Y],[EA[:,0].astype(np.int64),EA[:,1].astype(np.int64),*E,mx,mt,B.keep('b',['move','rank','walls','close','shared'],lambda:by(va)),by(vy) if male else np.zeros((1,1,1))],dict(scatter=r.uniform(1.5,4.5),lag=r.uniform(0,900),F=L_(r,.02,.4),shut=mid,r1=r1)
+    Y=_males(B).copy() if male else np.zeros((V,3,YB)); ev=_enter(arr)+B.keep('v',['movers','shared'],lambda:_movers(B,s)); E=[np.array([x[i] for x in ev],dtype=(np.int64 if i in(0,6) else float)) for i in range(7)]; by=lambda v:np.stack([capped(np.minimum(4*v/2/DE**2*4/4.84*wl*q,.3)) for q in mv],2)
+    r=B.of('scatter'); return [X,np.zeros((V,3)),Y],[EA[:,0].astype(np.int64),EA[:,1].astype(np.int64),*E,mx,mt,B.keep('b',['move','rank','walls','close','shared'],lambda:by(va)),by(vy) if male else np.zeros((1,1,1))],dict(scatter=r.uniform(1.5,4.5),lag=r.uniform(0,900),F=L_(r,.01,.55),groups=L_(r,3,30),shut=mid,r1=r1)
 def play(st,ar,withY): a=[q.copy() for q in st]; flow(*a,*ar,withY); return a
 def realgenes(): d=GEN['d']; return d.v.values,d.aasi.values.astype(float)*100
 B_=np.c_[pd.get_dummies(gc).values.astype(float),far]; PI_=np.linalg.pinv(B_)
 def gfig(v,a): c=PI_@v; return np.array([*[v[gc==i].mean() for i in range(3)],c[3],(v-B_@c).std(),a.mean(),(PI_@a)[3]])
 GW='steppe high|steppe middle and low|steppe tribal|steppe fall per 1,000 km|scatter left|older Indian share|its rise per 1,000 km'.split('|'); GT=np.array([3.5,3.,3.,3.,1.2,8.,8.]); GR=gfig(*realgenes())
-AK='size reach uneven mix class men speed traits'.split()
+AK='size reach mix men traits'.split()
 def arrivals(B,s): return [B.keep(f'a{n}',[f'{k}{n}' for k in AK]+['shared'],lambda:arrival(B,n,s)) for n in ((1,2) if s['story']==2 else (1,))]
 def shared_(B,w,more,rho):
     k=B['shared'] # worked out anew only when its numbers change
@@ -175,7 +176,7 @@ def customs(R,s,arr):
     e=np.arange(KT); old=R.random(KT)<R.uniform(.4,.9); lim=1/(1+np.exp(-(R.normal(R.uniform(-1,1.),R.uniform(1,3),KT)+R.uniform(.5,5)*smooth(R,KT,R.uniform(300,2000))))); sp=np.exp(R.uniform(np.log(.3),np.log(10),KT)); take=1-np.exp(-sp*100/250*.5); life=np.where(e<8,np.exp(R.uniform(np.log(200),np.log(1000),KT)),np.exp(R.uniform(np.log(500),np.log(6000),KT))); lose=1-np.exp(-100/life)
     born=R.uniform(-2500,-300,KT); home=R.integers(V,size=KT); p=np.zeros((V,KT)); g=smooth(R,KT,R.uniform(300,2000)); p[:,old]=(lim*(g>R.normal(R.uniform(-1,.2),.6,KT)))[:,old]; fade=np.where(R.random(KT)<R.uniform(0,.4),R.uniform(-2300,0,KT),9e9) # some traits go out of use everywhere
     G=[(a['h'][:,1]/max(a['h'].max(),1e-9),a['when'],a['traits'],R.uniform(.3,1)) for a in arr]; 
-    for z,t in s['regions']+([(s['z'],s['t2'])] if s['story']==1 else []): G.append((z*1.,np.full(V,t),bundle(R),R.uniform(.3,1))) # a regional culture, or the customs of the people who split off
+    for z,t in s['regions']+([(s['z'],s['t2'])] if s['story']==1 else []): at=int(R.choice(np.flatnonzero(z))); h,lag=spread(R,spill(R,z),D2[at]); G.append((h[:,1]/h[:,1].max(),t+lag,bundle(R),R.uniform(.3,1))) # a regional culture, or the customs of the people who split off
     for h,w,tr,l in G:
         for t in tr: lim[:,t]=np.maximum(lim[:,t],np.where(h>.05,R.uniform(.3,.95),0))
     sd=R.uniform(.2,1.2); O=np.zeros((25,V,KT)); out=R.uniform(0,.15)
@@ -208,13 +209,16 @@ def fitcustoms(R,s,arr,tries=400):
         B=[dict(a,traits=bundle(R)) for a in arr]; C=customs(R,s,B); d=dfig(dig(R,C),NREAL)
         if (np.abs(d-DR)<=DT).all(): return C,B,q+1
     return None
+def drift(R,Y,F):
+    """L8: male lines wander by chance. Communities drift separately, so the average of an area's communities drifts less"""
+    c=(1-F)/F; g=R.gamma(np.maximum(Y,1e-4)*c+1e-3)+1e-12; return g/g.sum(-1,keepdims=True)
 def one(a):
     """-> the truth of one history (ancestry, mixing date, male lines, customs), the genes seen at the real groups, and what happened"""
     w,seed,more,rho=a; R=np.random.default_rng([seed,int(w['y'][0]),77]); r=fitgenes(R,w,more,rho)
     if r is None: return None
     X,Q,Yb,p,arr,n,s,B=r; c=fitcustoms(R,s,arr)
     if c is None: return None
-    C,arr,m=c; b=arr[1] if len(arr)>1 else None; rr=B.of('noise'); v=X[gs,gc,0]*100+p['scatter']*rr.standard_normal(len(gs)); aa=X[gs,gc,2]*100+1.3*p['scatter']*rr.standard_normal(len(gs)); dt=np.where(X[...,0]>.01,Q/np.maximum(X[...,0],1e-6),0); f=lambda q:q.astype(np.float16)
+    C,arr,m=c; b=arr[1] if len(arr)>1 else None; rr=B.of('noise'); v=X[gs,gc,0]*100+p['scatter']*rr.standard_normal(len(gs)); aa=X[gs,gc,2]*100+1.3*p['scatter']*rr.standard_normal(len(gs)); dt=np.where(X[...,0]>.01,Q/np.maximum(X[...,0],1e-6),0); Yb=drift(R,Yb,p['F']/p['groups']); f=lambda q:q.astype(np.float16)
     return dict(X=f(X[...,[0,2]]*100),T=f(dt/100),Y=f(Yb*100),C=f(C),K=dig(R,C).astype(np.uint8),v=f(v),a=f(aa),y=np.array([w['y'][0],s['story'],n,s['rho'],*s['link'],s['t1'],s['t2'],*((b['h'][s['z']].mean(),b['mix'][0],arr[0]['mix'][0],len(b['traits'])) if b else (0,)*4),p['scatter'],p['lag'],p['F'],p['shut'],len(s['moves']),s['z'].sum(),m],np.float32),z=s['z'])
 def batch(a):
     f,rows,seed,more,rho=a; z=np.load(f); D={k:z[k] for k in('X','y','z','wz','kz','kn','u','A')}; o=[(i,one((unpack(D,i),seed,more,rho))) for i in rows]; return [dict(x,W=D['X'][i]) for i,x in o if x is not None],[int(D['y'][i][1]) for i,x in o if x is None]

@@ -22,10 +22,22 @@ def replay(x):
         B=L.Blocks(np.random.default_rng(1)); B.update(keys); arr=L.arrivals(B,s)
         for q in arr: q['h']=np.where(fam[:,None],cut*q['h'],q['h'])
         st,ar,p=L.drawgenes(B,s,arr,False); X,Q,_=L.play(st,ar,False); out.append(jump(X[side,cls,0]*100+p['scatter']*R.standard_normal(len(side))))
-    nw=[L.NM.index(n) for n in('Lahnda','Kashmiri')]; T=-Q[nw,1]/np.maximum(X[nw,1,0],1e-6); return out+[X[nw,1,0].mean()*100,T.mean()]
+    nw=[L.NM.index(n) for n in('Lahnda','Kashmiri')]; cutoff=[ar[i][:16] if i in(9,10,11,12) else ar[i] for i in range(len(ar))]; X,Q,_=L.play(st,cutoff,False); T=-Q[nw,1]/np.maximum(X[nw,1,0],1e-6) # the far north-west as it stood about 1000 BCE
+    return out+[X[nw,1,0].mean()*100,T.mean()]
+def munda(w):
+    """newcomers settle among forest groups of the east about 1500 BCE and are followed through the whole gene engine, then one tribe drifts on its own"""
+    R=np.random.default_rng([8,int(w['y'][0])]); r=L.fitgenes(R,w,after=0)
+    if r is None: return []
+    B,s=r[7],r[6]; st,ar,p=L.drawgenes(B,s,r[4]); o=[]; at=L.NM.index('Sadri')
+    for q in range(60):
+        men,f=R.uniform(.1,1),L.L_(R,.1,.9); h=np.zeros((1,31,3)); d=L.D2[at]; h[0,:,2]=f*(d<350); X=np.zeros((31,3,3)); Y=np.zeros((31,3,11)); Y[...,5]=1; yb=np.zeros((1,11)); yb[0,0]=1
+        e=[np.array([10]),h,np.array([[1.,0,0]]),yb,np.array([men]),np.array([0.]),np.array([-1])]; X,_,Y=L.play([X,np.zeros((31,3)),Y],[ar[0],ar[1],*e,*ar[9:]],True); g=X[at,2,0]; m=Y[at,2,0]
+        if .25<=g<=.29: F=p['F']; o.append((m,R.beta(m*(1-F)/F+1e-6,(1-m)*(1-F)/F+1e-6)))
+    return o
 if __name__=='__main__':
     z=np.load('data/j_1000000.npz'); D={k:z[k] for k in z.files}; ids=[i for i in range(600) if D['y'][i,1]<2]
-    with mp.Pool(4) as p: F=[x for x in p.map(fitted,[L.unpack(D,i) for i in ids],chunksize=5) if x]
+    with mp.Pool(4) as p: F=[x for x in p.map(fitted,[L.unpack(D,i) for i in ids],chunksize=5) if x]; MU=p.map(munda,[L.unpack(D,i) for i in ids[:160]],chunksize=4)
     widen(); O=np.array([replay(x) for x in F]); print(len(O),'histories; real jump, measured the same way:',jump(val).round(1),'+-',se.round(1),'from',len(a),'Dravidian groups')
-    q=lambda x:np.quantile(x,[.05,.25,.5,.75,.95]).round(1); rows=[dict(case='Dravidian jump, same newcomers on both sides',real=jump(val),**dict(zip(('q05','q25','q50','q75','q95'),q(O[:,0]))))]; rows.append(dict(case='Dravidian jump, fewer newcomers beyond the border',real=jump(val),**dict(zip(('q05','q25','q50','q75','q95'),q(O[:,1]))))); rows.append(dict(case='average date of steppe mixing in the far north-west (BCE)',real=np.nan,**dict(zip(('q05','q25','q50','q75','q95'),q(O[:,3])))))
-    R=np.random.default_rng(3); n=200000; h=R.uniform(.25,.29,n); men=R.uniform(.1,1,n); F=np.exp(R.uniform(np.log(.02),np.log(.4),n)); m=np.minimum(2*h*men,.97); male=R.beta(m*(1-F)/F,(1-m)*(1-F)/F)*100; rows.append(dict(case='Munda male lines from outside, given 25-29% of the genome',real=65,**dict(zip(('q05','q25','q50','q75','q95'),q(male))))); d=pd.DataFrame(rows).round(1); print(d.to_string(index=False)); d.to_csv('results/joint_known.csv',index=False)
+    q=lambda x:np.quantile(x,[.05,.25,.5,.75,.95]).round(1); rows=[dict(case='Dravidian jump, same newcomers on both sides',real=jump(val),**dict(zip(('q05','q25','q50','q75','q95'),q(O[:,0]))))]; rows.append(dict(case='Dravidian jump, fewer newcomers beyond the border',real=jump(val),**dict(zip(('q05','q25','q50','q75','q95'),q(O[:,1]))))); rows.append(dict(case='date of steppe mixing in people living there about 1000 BCE',real=np.nan,**dict(zip(('q05','q25','q50','q75','q95'),q(O[:,3])))))
+    rows.append(dict(case='steppe share in the far north-west about 1000 BCE',real=np.nan,**dict(zip(('q05','q25','q50','q75','q95'),q(O[:,2]))))); M=np.array([y for x in MU for y in x])*100
+    rows.append(dict(case='Munda male lines from outside, all tribes together',real=65,**dict(zip(('q05','q25','q50','q75','q95'),q(M[:,0]))))); rows.append(dict(case='the same, one tribe after its own drift',real=65,**dict(zip(('q05','q25','q50','q75','q95'),q(M[:,1]))))); d=pd.DataFrame(rows).round(1); print(d.to_string(index=False)); d.to_csv('results/joint_known.csv',index=False)
