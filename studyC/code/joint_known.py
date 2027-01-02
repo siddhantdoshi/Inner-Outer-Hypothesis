@@ -17,7 +17,7 @@ def fitted(w):
     R=np.random.default_rng([5,int(w['y'][0])]); r=L.fitgenes(R,w); return None if r is None else (r[6],dict(r[7]),w)
 def replay(x):
     s,keys,w=x; out=[]; pad=lambda z:np.r_[z,np.zeros(V-V0,bool)]; R=np.random.default_rng(int(w['y'][0])); m=len(new); cross=fam[[i for i,_ in new]]!=fam[[j for _,j in new]]
-    s=dict(s,z=pad(s['z']),edge=[np.r_[e,R.standard_normal(m)-2*cross*l] for e,l in zip(s['edge'],s['link'])],kings=[(pad(z),*k) for z,*k in s['kings']],moves=[dict(q,z=pad(q['z'])) for q in s['moves']]); A=np.full((7,V,V),.05); A[:,:V0,:V0]=s['A']; A[:,V0:,V0:]=.6; s['A']=A
+    v=(NW[:V0]/np.maximum(s['when1']-s['t1'],1)).max(); more=lambda t:t+np.minimum(NW[V0:]/max(v,.5),1500); s=dict(s,z=pad(s['z']),when1=np.r_[s['when1'],more(s['t1'])],when2=np.r_[s['when2'],more(s['t2'] if s['story'] else 0.)],edge=[np.r_[e,R.standard_normal(m)-2*cross*l] for e,l in zip(s['edge'],s['link'])],kings=[(pad(z),*k) for z,*k in s['kings']],moves=[dict(q,z=pad(q['z'])) for q in s['moves']]); A=np.full((7,V,V),.05); A[:,:V0,:V0]=s['A']; A[:,V0:,V0:]=.6; s['A']=A
     for cut in(1.,R.uniform(0,1)):
         B=L.Blocks(np.random.default_rng(1)); B.update(keys); arr=L.arrivals(B,s)
         for q in arr: q['h']=np.where(fam[:,None],cut*q['h'],q['h'])
@@ -35,8 +35,8 @@ def munda(w):
         if .25<=g<=.29: F=p['F']; o.append((m,R.beta(m*(1-F)/F+1e-6,(1-m)*(1-F)/F+1e-6)))
     return o
 if __name__=='__main__':
-    z=np.load('data/j_1000000.npz'); D={k:z[k] for k in z.files}; ids=[i for i in range(600) if D['y'][i,1]<2]
-    with mp.Pool(4) as p: F=[x for x in p.map(fitted,[L.unpack(D,i) for i in ids],chunksize=5) if x]; MU=p.map(munda,[L.unpack(D,i) for i in ids[:160]],chunksize=4)
+    z=np.load('data/k_1200.npz'); D={k:z[k] for k in z.files}; ids=[i for i in range(480) if D['y'][i,1]<2]
+    with mp.Pool(4) as p: F=[x for x in p.map(fitted,[L.unpack(D,i) for i in ids],chunksize=5) if x]; MU=p.map(munda,[L.unpack(D,i) for i in ids],chunksize=4)
     widen(); O=np.array([replay(x) for x in F]); print(len(O),'histories; real jump, measured the same way:',jump(val).round(1),'+-',se.round(1),'from',len(a),'Dravidian groups')
     q=lambda x:np.quantile(x,[.05,.25,.5,.75,.95]).round(1); rows=[dict(case='Dravidian jump, same newcomers on both sides',real=jump(val),**dict(zip(('q05','q25','q50','q75','q95'),q(O[:,0]))))]; rows.append(dict(case='Dravidian jump, fewer newcomers beyond the border',real=jump(val),**dict(zip(('q05','q25','q50','q75','q95'),q(O[:,1]))))); rows.append(dict(case='date of steppe mixing in people living there about 1000 BCE',real=np.nan,**dict(zip(('q05','q25','q50','q75','q95'),q(O[:,3])))))
     rows.append(dict(case='steppe share in the far north-west about 1000 BCE',real=np.nan,**dict(zip(('q05','q25','q50','q75','q95'),q(O[:,2]))))); M=np.array([y for x in MU for y in x])*100

@@ -1,17 +1,21 @@
-"""Word histories for the three stories of note 29. The engine is history_back.py, with one change: a split has a date and a thickness.
-0: one people, one path.  1: one people that parted inside India.  2: separate groups, or cousins, that settled on opposite sides.
-How many words differ at the start follows from how long the two had been apart (T), at word replacement rates between the published ones and those of our own dated texts.
-joint_words.py FIRST LAST  -> data/k_FIRST.npz     seeds from 1,000,000 teach, from 2,000,000 judge (histories for judging must match the real overall figures more closely)
+"""Word histories for note 29: did two distinct groups settle India by different paths, or one?
+One path:   0 one people spreads step by step   1 several waves come by the same path and blend   2 a region switches to Indo-Aryan later
+Two paths:  3 two groups or cousins by different routes, together or up to 1,750 years apart   4 one people parts, stays apart for 300 years or more, then takes different routes
+Left out of the scoring:  5 one people parted 0-200 years before
+In all of them regions drift apart, and kingdoms, mountains, a strong centre and bursts of new words come and go.
+How many words differ between two groups follows from how long they had been apart, at rates between the published ones and those of our own dated texts.
+The engine is history_back.py with three additions: areas are settled one after another, groups arrive gradually, and their words keep their identity while they spread.
+joint_words.py FIRST LAST  -> data/k_FIRST.npz     seeds from 1,000,000 teach, 2,000,000 judge (closer match to the real overall figures), 3,000,000 are story 5
 joint_words.py check       -> must agree with the older engine when half the meanings differ from the start"""
 import sys,os,time; A_=sys.argv[:]; sys.argv=['x','none']; sys.path.insert(0,'code'); import numpy as np,multiprocessing as mp; from numba import njit
-import history_back as B0,history_v2 as N,slow_words as S,history_gains as G,history_real as Q; from history_real import V,XY,D2,EA,copies; from history_back import pace
-SL=35; K_MAX=6
+import history_back as B0,history_v2 as N,slow_words as S,history_gains as G,history_real as Q; from history_real import V,XY,D2,EA,copies; from history_back import pace; import genes_jump as GJ; from combine_data import LA,LO
+SL=35; K_MAX=6; NWD=np.array(GJ.km(LA,LO,33.,72.)).astype(float); ORDER=np.argsort(-NWD)
 @njit(cache=True)
-def trace(seed,lam,q,cumJ,k,sp,X0,ask,asked,when,hit,mvq,mvj,new):
+def trace(seed,lam,q,cumJ,k,sp,X0,ask,asked,when,grp,hit,settle,parent,order,mvq,mvj,new):
     """ask: n x A x V, whose word at date asked[A] is wanted (35 = today). -> forms, same shape (-1 where not asked)"""
     np.random.seed(seed); n,A,V=ask.shape; out=np.full((n,A,V),-1,np.int64); site=np.empty(V,np.int64); occ=np.empty(V,np.int64); pos=np.empty(V,np.int64); par=np.empty(A*V,np.int64); form=np.empty(A*V,np.int64); own=np.empty((A,V),np.int64)
     for w in range(n):
-        m=0; nn=0; site[:]=-1; own[:]=-1; f0=sp[w]*k
+        m=0; nn=0; site[:]=-1; own[:]=-1; gid=np.full(8,-1,np.int64); f0=sp[w]*k
         for s in range(SL,-1,-1):
             if s<SL and m: # one century
                 left=1.; R=0.
@@ -30,13 +34,19 @@ def trace(seed,lam,q,cumJ,k,sp,X0,ask,asked,when,hit,mvq,mvj,new):
                     else: m-=1; occ[x]=occ[m]; pos[occ[x]]=x
             for e in range(len(when)):
                 if when[e]!=s: continue
-                x=0; b=-1
+                x=0; b=gid[grp[e]]
                 while x<m:
                     i=occ[x]
                     if hit[e,w,i]:
-                        if b<0: b=new; new+=1
+                        if b<0: b=new; new+=1; gid[grp[e]]=b
                         form[site[i]]=b; site[i]=-1; m-=1; occ[x]=occ[m]; pos[occ[x]]=x
                     else: x+=1
+            for o_ in range(V): # areas not settled yet: the word goes back to where the settlers came from, furthest areas first
+                i=order[o_]
+                if settle[i]>=s and settle[i]>0 and site[i]>=0:
+                    j=parent[i]; x=pos[i]; nd=site[i]; site[i]=-1
+                    if site[j]>=0: par[nd]=site[j]; m-=1; occ[x]=occ[m]; pos[occ[x]]=x
+                    else: site[j]=nd; occ[x]=j; pos[j]=x
             for late in (1,0): # 24: words wanted after the moves (kept old forms), then the moves themselves; then texts
                 for a in range(A):
                     d=asked[a]
@@ -66,39 +76,57 @@ def run(R,c,n,s,t,reads=(),a_new=1.,tidy=1.):
         if 'bk' not in c: c['bk']=pace(c,1.)
         pg=c['bk']
     else: pg=pace(c,a_new)
-    X=np.zeros((n,V),np.int64); new=10; ms=c['ms']; sp=np.exp(R.normal(-c['spread']**2/2,c['spread'],n)); carry=R.random(n)<(1-np.exp(-2*c['rate'][int(s!=1.)]*c['T']*sp) if t is None or t==1 else t); when=[c['split']]; hits=[carry[:,None]&c['z'][None]] # the second story's words enter in the century of the split, not at the start
+    X=np.zeros((n,V),np.int64); new=10; ms=c['ms']; sp=np.exp(R.normal(-c['spread']**2/2,c['spread'],n)); carry=R.random(n)<(1-np.exp(-2*c['rate'][int(s!=1.)]*c['T']*sp) if t is None or t==1 else t); when,grp,hits=[],[],[]
+    for g,sl,z in c['ev']: # words that a group brings: its own word in the meanings where it had come to differ
+        q=carry if g==0 else R.random(n)<c['sub'] if g==1 else None; when.append(sl); grp.append(g); hits.append(q[:,None]&z[None])
+    if c['story']==1: # waves along one path: each new word gets some way and no further
+        reach=R.uniform(200,3000,n)[:,None]*np.exp(.25*R.standard_normal((n,V)))
+        for sl,z in c['waves']: when.append(sl); grp.append(0); hits.append(carry[:,None]&z[None]&(NWD[None]<reach))
     if c['dial']: q=R.random((n,c['groups']))<c['dial']; b=np.arange(new,new+n*c['groups']).reshape(n,-1); X=np.where(q[:,c['gr']],b[:,c['gr']],X); new+=n*c['groups']
     if c['patchy']: q=(R.random(n)<c['patchy'])[:,None]&(D2[R.integers(0,V,n)]<R.uniform(200,900,n)[:,None]); X=np.where(q,(new+np.arange(n))[:,None],X); new+=n
     k=c['L']*s/SL; 
-    if c['wave']: w=c['warea'][None] if not c['wsd'] else c['wd'][None]<np.exp(c['wsd']*R.standard_normal(n))[:,None]; when.append(c['when']); hits.append((R.random(n)<c['wave'])[:,None]&w)
+    if c['wave']: w=c['warea'][None] if not c['wsd'] else c['wd'][None]<np.exp(c['wsd']*R.standard_normal(n))[:,None]; when.append(c['when']); grp.append(2); hits.append((R.random(n)<c['wave'])[:,None]&w)
+    if not when: when,grp,hits=[-9],[0],[np.zeros((n,V),bool)]
     fz=np.minimum(R.gamma(c['fuzzy'],1/c['fuzzy'],n),6)[:,None]; two=R.random((n,V))<c['syn']*fz; cp=R.random((n,V))<.67 # which cells have a second word, and where it comes from
     ask=np.zeros((n,2+len(reads),V),bool); ask[:,0]=True; ask[:,1]=two&~cp; ask[:,2:]=True
-    o,new=trace(int(R.integers(2**31-1)),pg[0],pg[1],pg[2],k,sp,X,ask,np.array([SL,-24,*reads],np.int64),np.array(when,np.int64),np.stack(hits),np.array([m[0] for m in c['mv']],np.int64),np.array([m[1] for m in c['mv']],np.int64),new)
+    o,new=trace(int(R.integers(2**31-1)),pg[0],pg[1],pg[2],k,sp,X,ask,np.array([SL,-24,*reads],np.int64),np.array(when,np.int64),np.array(grp,np.int64),np.stack(hits),c['settle'],c['parent'],ORDER,np.array([m[0] for m in c['mv']],np.int64),np.array([m[1] for m in c['mv']],np.int64),new)
     X,old=o[:,0],o[:,1]; snap={d:o[:,2+i] for i,d in enumerate(reads)}
     q=(R.random(n)<c['late'])[:,None]&(D2[ms[2]][None]<R.uniform(250,1300,n)[:,None]); X=np.where(q,(new+np.arange(n))[:,None],X); new+=n; own=lambda m:new+m*n*V+np.arange(n*V).reshape(n,V); X=np.where(R.random((n,V))<c['slip']*tidy*fz,own(0),X)
     Y=np.where(cp,copies(R,c['Cs'][2],X,n),old); Y=np.where(R.random((n,V))<c['own']*tidy,own(1),Y); Y=np.where(two,Y,X); return np.stack([X,Y],2),snap,carry,sp
 
 N.run=run; N.pace=lambda c,a:None; _cfg=N.config
-def dates(R,story):
-    """-> first arrival; parting or second arrival (any time from the first to 800 BCE); how long the two had been apart by then, in 1000 years. Cousins share an ancestor no older than 2500 BCE, and have been apart for 300 years or more"""
-    a=R.uniform(-2000,-1500); b=R.uniform(a,-800)
-    if not story: return a,np.nan,0.
-    return a,b,R.uniform(0,.2) if story==1 else (b-R.uniform(-2500,min(a,b-300)))/1000
-def config(R,story=0,**kw): c=_cfg(R,**kw); c['t1'],c['t2'],c['T']=dates(R,story); r=np.exp(R.uniform(np.log(.08),np.log(.4))); c['rate']=(r*R.uniform(2,3),r); c['split']=0 if not story else int(np.clip(np.floor((c['t2']+1500)/100),0,SL-1)); return c
+slot=lambda yr:np.clip(np.floor((np.asarray(yr)+1500)/100),0,SL-1).astype(np.int64)
+def spreading(R,c,at,cap): return c+np.minimum(at/np.exp(R.uniform(np.log(.5),np.log(5))),cap)
+def config(R,story=0,**kw):
+    """the word engine's conditions, plus who settled where and when"""
+    c=_cfg(R,**kw); c['story']=story; r=np.exp(R.uniform(np.log(.08),np.log(.4))); c['rate']=(r*R.uniform(2,3),r); a=R.uniform(-2000,-1500); b=R.uniform(a+(300 if story==4 else 0),-250); z=c['z']
+    if story==2 and NWD[z].mean()<NWD[~z].mean(): z=~z # the region that switches later is the one further from where the language came in
+    c['z']=z; t=spreading(R,a,NWD,1500); parent=np.arange(V)
+    for i in range(V):
+        q=np.flatnonzero(NWD<NWD[i]); parent[i]=q[np.argmin(D2[i,q])] if len(q) else i
+    c['T']=0.; c['ev']=[]; c['waves']=[]; c['sub']=0.; when2=np.full(V,np.nan)
+    if story==1: when2=spreading(R,b,NWD,1500); c['waves']=[(int(k),slot(when2)==k) for k in np.unique(slot(when2))]
+    if story in(3,4,5): # the second group starts from its region's nearest edge, or from a core inside it, and takes up to 500 years to fill it
+        d=np.where(z,NWD-NWD[z].min(),0) if R.random()<.5 else D2[R.choice(np.flatnonzero(z))]; when2=np.where(z,spreading(R,b,d,500),np.nan); k2=slot(np.nan_to_num(when2,nan=0)); c['ev']=[(0,int(k),z&(k2==k)) for k in np.unique(k2[z])]
+    if story==2: b=R.uniform(-1200,1000); when2=np.where(z,spreading(R,b,np.where(z,NWD-NWD[z].min(),0),500),np.nan); t=np.where(z,when2,t); k2=slot(np.nan_to_num(when2,nan=0)); c['sub']=R.uniform(.0,.25); c['ev']=[(1,int(k),z&(k2==k)) for k in np.unique(k2[z])]
+    c['T']=0. if story in(0,2) else R.uniform(0,.2) if story==5 else (b-R.uniform(a,b-300))/1000 if story==4 else (b-R.uniform(-2300,min(a,b-300)))/1000 # cousins share an ancestor no older than 2300 BCE
+    c['settle']=slot(t); c['parent']=parent; c['years']=t; c['when2']=when2; c['t1'],c['t2']=a,(b if story else np.nan); c['split']=int(slot(b)) if story else 0; return c
 N.config=config
 def likeness(c,t,k=7):
     """expected share of words two languages have in common, at k moments (every 500 years from 1500 BCE): the drift apart of the languages, needed for the wall to marriage"""
-    A=np.ones((V,V)); h=c['L']/SL; o=[]; z=c['z']; off=~np.eye(V,dtype=bool); C=c['C']; v=c['v']
+    A=np.ones((V,V)); story=c['story']; h=c['L']/SL; o=[]; z=c['z']; off=~np.eye(V,dtype=bool); C=c['C']; v=c['v']
     for s in range(SL):
-        if t and s==c['split']: A=np.where(z[:,None]!=z[None],A*(1-t),A)
+        if story==2 and s<c['split']: A=np.where(z[:,None]!=z[None],np.minimum(A,.05),A) # another language until the switch
+        if story==2 and s==c['split']: A=np.where(z[:,None]!=z[None],.9,A)
+        if story in(3,4,5) and t and s==c['split']: A=np.where(z[:,None]!=z[None],A*(1-t),A)
         if s%5==0: o.append(A.copy())
         M=C[s]*v[:,None]; tot=(1+C[s].sum(1))*v; n=int(np.ceil(h*tot.max()/.25)); e=h/n; d=np.exp(-e*(tot[:,None]+tot[None])); g=(1-d)/(tot[:,None]+tot[None])
         for _ in range(min(n,400)): P=M@A; A=np.where(off,A*d+g*(P+P.T),1.)
     return np.array(o)
 def world(seed):
-    story=(0,1,2,2)[seed%4]; bur=seed//4%2; R=np.random.default_rng([seed,2929]); M=G.masks(); m=1. if seed>=2_000_000 else 1.6
+    story=5 if seed>=3_000_000 else (0,0,1,1,2,2,3,3,3,4,4,4)[seed%12]; bur=seed//12%2; R=np.random.default_rng([seed,2929]); M=G.masks(); m=1. if seed>=2_000_000 else 1.6
     for _ in range(60):
-        r=N.find(R,bool(story),N.TOL*m,(1,1),story=story,p_king=.75,p_wave=float(bur))
+        r=N.find(R,True,N.TOL*m,(1,1),story=story,p_king=.75,p_wave=float(bur))
         if r is None: return None
         c,x,E,t,_=r; q=S.slow(R,c,t,S.TOLS*m)
         if q is not None: break
@@ -110,13 +138,9 @@ def world(seed):
     kz=np.zeros((K_MAX,V),bool); kn=np.zeros((K_MAX,4),np.float32)
     for i,k in enumerate(c['kings'][:K_MAX]): kz[i]=k['z']; kn[i]=k['start'],k['long'],np.log(k['wall']),1
     w=c['wave']; iu=Q.iu
-    return dict(X=np.r_[rate(E,M['b']),rate(Et,M['t'])],y=np.array([seed,story,t,c['late'],w,c['when'] if w else -1,c['t1'],c['t2'],c['split'],c['ms'][0],c['T'],*c['rate']],np.float32),W=o,z=c['z'],wz=c['warea'] if w else np.zeros(V,bool),kz=kz,kn=kn,u=u.astype(np.float32),A=(likeness(c,1-np.exp(-2*c['rate'][0]*c['T']))[:,iu[0],iu[1]]*255).round().clip(0,255).astype(np.uint8))
+    return dict(X=np.r_[rate(E,M['b']),rate(Et,M['t'])],y=np.array([seed,story,bur,c['late'],w,c['when'] if w else -1,c['t1'],c['t2'],c['split'],c['ms'][0],c['T'],*c['rate']],np.float32),W=o,when1=c['years'].astype(np.float32),when2=c['when2'].astype(np.float32),z=c['z'],wz=c['warea'] if w else np.zeros(V,bool),kz=kz,kn=kn,u=u.astype(np.float32),A=(likeness(c,1-np.exp(-2*c['rate'][0]*c['T']))[:,iu[0],iu[1]]*255).round().clip(0,255).astype(np.uint8))
 def _same(s):
-    import copy; R=np.random.default_rng(s); c=_cfg(R,p_king=.75,p_wave=s%2); c['split']=0; iu=np.triu_indices(V,1); f=lambda o:(o[0][:,:,0][:,:,None]==o[0][:,:,0][:,None]).mean(0)[iu]; a,b,d=f(B0.run(R,c,1500,1.,.5)),f(B0.run(R,c,1500,1.,.5)),f(run(R,c,1500,1.,.5)); return np.abs(a-b).mean(),np.abs(a-d).mean(),(a-d).mean()
-def _like(s):
-    """the formula for likeness against played-out words (equal speeds, no extras)"""
-    R=np.random.default_rng(s); c=_cfg(R,p_king=.75); c.update(split=int(R.integers(0,8)),spread=1e-3,dial=0,patchy=0,mv=[],late=0,slip=0,syn=0); iu=np.triu_indices(V,1); o=run(R,c,3000,1.,.5)[0][:,:,0]; a=(o[:,:,None]==o[:,None]).mean(0)[iu]
-    global SL; A=likeness(dict(c,C=np.concatenate([c['C'],c['C'][-1:]])),.5); return a,A
+    import copy; R=np.random.default_rng(s); c=_cfg(R,p_king=.75,p_wave=s%2); c.update(split=0,story=9,ev=[(0,0,c['z'])],settle=np.zeros(V,np.int64),parent=np.arange(V),T=0,rate=(0,0),sub=0); iu=np.triu_indices(V,1); f=lambda o:(o[0][:,:,0][:,:,None]==o[0][:,:,0][:,None]).mean(0)[iu]; a,b,d=f(B0.run(R,c,1500,1.,.5)),f(B0.run(R,c,1500,1.,.5)),f(run(R,c,1500,1.,.5)); return np.abs(a-b).mean(),np.abs(a-d).mean(),(a-d).mean()
 if __name__=='__main__':
     t0=time.time(); P=int(os.environ.get('CORES','6'))
     if A_[1]=='check':
@@ -125,4 +149,4 @@ if __name__=='__main__':
     else:
         a,b=int(A_[1]),int(A_[2])
         with mp.Pool(P) as p: F=[x for x in p.imap_unordered(world,range(a,b),chunksize=4) if x is not None]
-        F.sort(key=lambda f:f['y'][0]); np.savez_compressed(f'data/k_{a}.npz',**{k:np.stack([f[k] for f in F]) for k in F[0]}); y=np.array([f['y'] for f in F]); print(a,b-a,'asked,',len(F),'made; A B C',[int((y[:,1]==i).sum()) for i in range(3)],round(time.time()-t0),'s',flush=True)
+        F.sort(key=lambda f:f['y'][0]); np.savez_compressed(f'data/k_{a}.npz',**{k:np.stack([f[k] for f in F]) for k in F[0]}); y=np.array([f['y'] for f in F]); print(a,b-a,'asked,',len(F),'made; by story',[int((y[:,1]==i).sum()) for i in range(6)],round(time.time()-t0),'s',flush=True)

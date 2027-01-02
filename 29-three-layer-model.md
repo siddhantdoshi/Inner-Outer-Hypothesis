@@ -14,17 +14,40 @@
 
 **This is a second attempt.** The first was rehearsed and failed. We have also already seen some real patterns (Painted Grey Ware forms a northern block; ancestry dips near Himachal), so this is not a blind design.
 
+## The question, corrected
+*Rewritten on 2 January 2027, after Siddhant's objections and a critic's report, and before any test of the new histories. Git keeps the earlier version.*
+
+**Did two distinct groups settle India by different paths, or did one?** The answer is yes or no.
+
+**What was wrong before**
+- **The question had drifted** to "did a second group arrive at least 200 years after the first?" That Indo-Aryan speakers came in several waves is a common view. The open question is which paths they took.
+- **Every line got the same thickness.** People who had just parted differed in as many words as groups long apart. That forced words to score 0% on their own.
+- **The audits missed both,** because they checked the code against these rules, not the rules themselves. A critic was then asked to attack the question, and found the missing cases below.
+
 ## The shared history
 Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 language areas.
 
-| Story | What happens | Share of invented histories |
-|---|---|---|
-| **A** | One migration, no early split | 1/4 |
-| **B** | One migration; a split forms inside India before 800 BCE | 1/4 |
-| **C** | Two migrations, at least 200 years apart | 1/2 |
+| Answer | Case | What happens | Share |
+|---|---|---|---|
+| **One path** | 0. Step by step | One people spreads from the far north-west, each area settled from its neighbour | 1/6 |
+| | 1. Waves | Another group comes later **by the same path** and blends. Each of its words gets some way and no further | 1/6 |
+| | 2. Late switch | One region keeps its own language, then switches to Indo-Aryan between 1200 BCE and 1000 CE, keeping up to a quarter of its words | 1/6 |
+| **Two paths** | 3. Two groups | Two groups or cousins enter by different routes, together or up to 1,750 years apart | 1/4 |
+| | 4. Early parting | One people parts, stays apart for at least 300 years, then takes different routes | 1/4 |
+| *Not scored* | 5. Just parted | One people that parted 0–200 years before. Too alike for a yes or no; reported separately | – |
 
-- **S1. Dates.** The first arrival falls between 2000 and 1500 BCE, the second between 1800 and 800 BCE.
-- **S2. Same ranges for both arrivals.** Nothing may be assumed about the second that isn't allowed for the first: how many people came, what ancestry and customs they had, and how far they got.
+- **In every case** regions drift apart where they are, and kingdoms, mountains, castes, a strong centre and bursts of new words come and go.
+- **S1. Dates.** The first people arrive between 2000 and 1500 BCE and take up to 1,500 years to reach the far east and south. The second group settles between then and 250 BCE, over up to 500 years.
+- **S1a. Thickness follows time apart.** Two groups apart for T thousand years differ in 1 − e^(−2rT) of their words. For slow words r is 0.08 to 0.4 per 1,000 years, from the published rate up to that of our own dated texts. Fast words change 2 to 3 times as fast. Cousins share an ancestor no older than 2300 BCE.
+- **S1b. Ancestry and customs may differ more the longer two groups were apart,** and may hardly differ at all. In case 4 the second group carries the ancestry of the far north-west.
+- **S1c. The new people usually live where the new words are:** in three quarters of histories. Otherwise they are on the other side of the line.
+- **S2. Same ranges for both groups:** how many people came and how far they got.
+- **The mark (R1):** find at least a third of two-path histories at 20 to 1, with false alarms under 1% **in each one-path case separately.** Cases 3 and 4 are also shown one by one, and by time apart.
+
+**Known to be missing, to be tried later as stress tests:** more than two groups, traces left along a route, dialects inside the second group, and a line that moves.
+
+**Later mentions of stories A, B and C** in this note refer to the earlier version, as do its first scores.
+
 - **S3. Kingdoms** come and go in all three stories, as they already do for words. They act only while they last.
 - **S4. A line never comes with a label.** The same shapes of line are used for splits, arrivals and kingdoms.
 
@@ -179,6 +202,21 @@ Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 langu
 **Two levels of data**
 - **Perfect data:** the exact truth of every area, class and period, with no errors at all. This is a ceiling. If it fails, no amount of digging or sampling could rescue the method.
 - **Real gaps:** the real groups and sites, with their errors and blanks.
+
+## Turning old histories into new ones (Siddhant's idea)
+**Keep a history's random draws, change the rule, and replay.** Each old history gets one new partner. If it no longer resembles real India, a few small steps repair it. Measured on 80 histories, genes only:
+
+| Rule changed | Fits at once | Steps to repair (median) | Seconds |
+|---|---|---|---|
+| Borders 1.5 times as strong | 89% | 0 | 0.06 |
+| Another wave on the same path | 16% | 38 | 0.34 |
+| A separate group with its own region | 21% | 74 | 0.51 |
+| A region switches language later | 4% | 248 | 0.79 |
+| *Starting from nothing* | | *345* | *1.08* |
+
+- **It pays most for small corrections.** Every history now saves its draws, so the next correction can use it.
+- **Each repaired history takes 100 further steps,** so the set doesn't fill up with borderline cases.
+- **It can't work backwards from finished maps,** because many pasts end in the same map.
 
 ## Rehearsal and stopping
 - **R1. The mark.** At least a third of two-migration histories must get a clear, correct answer (20 to 1 against *one migration*, stories A and B together). False alarms must stay below 1% **in A and in B separately.**

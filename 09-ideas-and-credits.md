@@ -55,6 +55,7 @@
 | The question is not how many waves came, but whether different groups took different paths inside India | You | The model had drifted to "a second arrival at least 200 years later". Being rebuilt (`29`) |
 | One people that parts leaves a much thinner line than separate groups would | You | The model gave both the same thickness. Now set by how long they had been apart (`29`) |
 | The groups may be cousins that were never one people, sharing only distant ancestors | You | Built in as groups long apart, each with its own ancestry (`29`) |
+| A map that turns the whole set of old histories into the new set when a rule changes | You | Claude's version: keep the draws, replay, repair. About 18 times cheaper for a small change (`29`) |
 | **Most Indians married within their community and nearby villages, and hardly ever into another language, so gene pools should reflect that** | You | Added to the rules (`29`, L7 and L8). Claude added relatedness between pairs of communities as a feature |
 | **Words, genes and archaeology depend on each other, so they can't be evolved independently** | You raised it | Claude proposed the links and a dependence that varies between histories (`29`, L9 to L13); you approved them |
 | Add genetics to the first round of checks | You | Done: can't tell one arrival from two (`26-next-steps`) |

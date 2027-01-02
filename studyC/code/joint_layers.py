@@ -22,10 +22,11 @@ def smooth(R,n,reach):
             try: _gp[r]=np.linalg.cholesky(M+j*np.eye(V)); break
             except np.linalg.LinAlgError: pass
     return _gp[r]@R.standard_normal((V,n))
-def unpack(f,i): return {k:f[k][i] for k in('X','y','z','wz','kz','kn','u','A')}
+def unpack(f,i): return {k:f[k][i] for k in('X','y','z','wz','kz','kn','u','A','when1','when2')}
 def shared(R,w,more=1.,rho=None):
     """everything that genes and customs have in common with words: who arrived when and where, kingdoms, and how closely marriage and trade follow the borders of the words"""
-    y=w['y']; story=int(y[1]); s=dict(story=story,t1=float(y[6]),t2=float(y[7]),z=w['z'] if R.random()<.5 else ~w['z']); s['rho']=rho=R.uniform(0,.95) if rho is None else rho; s['carry']=R.uniform(0,.5,2) # L9, L10
+    y=w['y']; story=int(y[1]); same=R.random()<.75 or story in(2,5); s=dict(story=story,t1=float(y[6]),t2=float(y[7]),T=float(y[10]),z=w['z'] if same else ~w['z'],same=same,when1=w['when1'].astype(float),when2=w['when2'].astype(float)); # three times in four the newcomers settle where the new words are, otherwise on the other side
+    s['rho']=rho=R.uniform(0,.95) if rho is None else rho; s['carry']=R.uniform(0,.5,2) # L9, L10
     s['link']=[rho+(1-rho)*c for c in s['carry']]; s['edge']=[l*w['u']+np.sqrt(1-l*l)*R.standard_normal(len(EA)) for l in s['link']]; K=[(w['kz'][i],*w['kn'][i][:3]) for i in range(len(w['kz'])) if w['kn'][i][3]>0]
     s['kings']=[(z,int(a)+10,int(l),[(b if R.random()<k else -R.uniform(0,2.))*1.15 for k in s['link']]) for z,a,l,b in K]
     def area():
@@ -63,10 +64,20 @@ def spread(r,z,d,cap=1000):
     lam=L_(r,500,4000); b,b2=r.uniform(0,1.5),r.uniform(0,1.); lag=np.minimum(d/L_(r,.5,5),cap); h=z*np.exp(-d/lam)*np.exp(.3*np.random.default_rng(int(r.integers(2**62))).standard_normal(V)); return h[:,None]*np.array([1+b,1,1-b2]),lag
 def spill(r,z): return np.where(z>0,1.,0. if r.random()<.5 else r.uniform(0,.5)) # in half the cases some people or customs also reach the other side
 def males(r,st=1.): r1=st*r.uniform(.3,.95); return np.r_[r1*r.dirichlet(np.full(3,.6)),(1-r1)*r.dirichlet(np.full(8,.7))]
+NWA=np.flatnonzero(NW<750)
 def arrival(B,n,s):
-    """S2: the same ranges for both arrivals. Each starts at full strength where its people first settle: the far north-west, or the nearest edge of the second region"""
-    first=n==1; f=L_(B.of(f'size{n}'),.02,.8); r=B.of(f'reach{n}'); z=np.ones(V) if first else s['z']*1.; d=NW if first else np.where(s['z'],NW-NW[s['z']].min(),NW)
-    h,lag=spread(r,z if first else spill(r,z),d); r=B.of(f'mix{n}'); st=r.uniform(.2,1); aa=(1-st)*r.uniform(0,.3); r=B.of(f'men{n}'); men=r.uniform(.1,1); return dict(h=np.clip(f*h,0,.95),men=men,mix=np.array([st,1-st-aa,aa]),yb=males(r),when=(s['t1'] if first else s['t2'])+lag,traits=bundle(B.of(f'traits{n}')))
+    """S2: the same ranges for both groups. The first spreads from the far north-west. Who comes second depends on the story: another wave along the same path (1), or a group with its own region (3, 4).
+    The longer two groups had been apart, the more their ancestry, male lines and customs MAY differ; they may also hardly differ at all"""
+    f=L_(B.of(f'size{n}'),.02,.8); r=B.of(f'reach{n}'); st=s['story']
+    if n==1 or st==1: h,_=spread(r,np.ones(V),NW); when=s['when1'] if n==1 else s['when2']
+    else: z=s['z']; h,lag=spread(r,spill(r,z),np.where(z,NW-NW[z].min(),NW),500); when=np.where(z&s['same'],np.nan_to_num(s['when2'],nan=s['t2']),s['t2']+lag)
+    if n==1 and st==2: h=h*np.where(s['z'],r.uniform(0,.7),1.)[:,None] # fewer newcomers reach the region that kept its own language for a while
+    m=[B.keep(f'who{q}',[f'mix{q}',f'men{q}',f'traits{q}'],lambda:people(B,q)) for q in range(1,n+1)]; men=m[-1][3]
+    mix,yb,tr,_=m[-1]
+    if n==2: r=B.of('apart'); g=min(1,s['T']/1.5)*r.uniform(0,1); mix=(1-g)*m[0][0]+g*mix; yb=(1-g)*m[0][1]+g*yb; tr=mingle(r,m[0][2],tr,g)
+    return dict(h=np.clip(f*h,0,.95),men=men,mix=mix,yb=yb,when=when,traits=tr,src=int(B.of('from').choice(NWA)) if n==2 and st==4 else -1)
+def people(B,q): r=B.of(f'mix{q}'); x=r.uniform(.2,1); aa=(1-x)*r.uniform(0,.3); r=B.of(f'men{q}'); men=r.uniform(.1,1); return np.array([x,1-x-aa,aa]),males(r),bundle(B.of(f'traits{q}')),men
+def mingle(r,a,b,g): return [t for t in a if r.random()>g]+[t for t in b if r.random()<g and t not in a]
 def bundle(R): return [] if R.random()<R.uniform(.3,.6) else list(R.choice(KT,R.integers(1,6),False))
 @njit(cache=True)
 def flow(X,Q,Y,I,K,ek,eh,emix,eyb,emen,edate,esrc,mx,mt,wa,wy,withY):
@@ -130,11 +141,11 @@ def _start(B):
 def _males(B): r=B.of('male start'); q=np.exp(r.uniform(.4,1.2)*smooth(r,YB,r.uniform(300,1200))+r.normal(0,1,YB)); q[:,:3]*=.03; return np.repeat((q/q.sum(1,keepdims=True))[:,None],3,1)
 def _slices(h,when,mix,yb,men,src=-1):
     ks=np.clip((when-T0)//100,0,NS-1).astype(int); return [(k,h*(ks==k)[:,None],mix,yb,men,T0+100*k+50,src) for k in np.unique(ks)]
-def _enter(arr): return [e for a in arr for e in _slices(a['h'],a['when'],a['mix'],a['yb'],a['men'])]
+def _enter(arr): return [e for a in arr for e in _slices(a['h'],a['when'],a['mix'],a['yb'],a['men'],a['src'])]
 def _movers(B,s):
     """movements that are not the two arrivals, in every story, with the same shape and ranges"""
     r=B.of('movers'); ev=[]
-    for m in s['moves']+([dict(z=s['z'],when=s['t2'],f=L_(r,.02,.8),out=False,own=True)] if s['story']==1 and r.random()<.5 else []):
+    for m in s['moves']+([dict(z=s['z'],when=s['t2'],f=L_(r,.02,.8),out=False,own=True)] if s['story']==5 and r.random()<.5 else []):
         at=int(r.choice(np.flatnonzero(m['z']))); src=-1 if m['out'] else at if m.get('own') else int(r.integers(V)); d=D2[at]; h,lag=spread(r,spill(r,m['z']),d); st=r.uniform(0,.7) if m['when']>-800 and r.random()<.6 else 0.; x=r.dirichlet([1,1]); ev+=_slices(np.clip(m['f']*h,0,.95),m['when']+lag,np.r_[st,(1-st)*x],males(r,st),r.uniform(.1,1),src)
     return ev
 YR=T0+100*np.arange(NS)+50
@@ -152,31 +163,37 @@ def realgenes(): d=GEN['d']; return d.v.values,d.aasi.values.astype(float)*100
 B_=np.c_[pd.get_dummies(gc).values.astype(float),far]; PI_=np.linalg.pinv(B_)
 def gfig(v,a): c=PI_@v; return np.array([*[v[gc==i].mean() for i in range(3)],c[3],(v-B_@c).std(),a.mean(),(PI_@a)[3]])
 GW='steppe high|steppe middle and low|steppe tribal|steppe fall per 1,000 km|scatter left|older Indian share|its rise per 1,000 km'.split('|'); GT=np.array([3.5,3.,3.,3.,1.2,8.,8.]); GR=gfig(*realgenes())
-AK='size reach mix men traits'.split()
-def arrivals(B,s): return [B.keep(f'a{n}',[f'{k}{n}' for k in AK]+['shared'],lambda:arrival(B,n,s)) for n in ((1,2) if s['story']==2 else (1,))]
+AK='size reach'.split(); AM=['mix1','men1','traits1','mix2','men2','traits2','apart','from']
+def arrivals(B,s): return [B.keep(f'a{n}',[f'{k}{n}' for k in AK]+AM[:3 if n==1 else 8]+['shared'],lambda:arrival(B,n,s)) for n in ((1,2) if s['story'] in(1,3,4) else (1,))]
 def shared_(B,w,more,rho):
     k=B['shared'] # worked out anew only when its numbers change
     if getattr(B,'at',None)!=k: B.at,B.s=k,shared(B.of('shared'),w,more,rho)
     return B.s
 def tryit(B,w,more,rho,male=False):
     s=shared_(B,w,more,rho); arr=arrivals(B,s); st,ar,p=drawgenes(B,s,arr,male); X,Q,_=play(st,ar,False); r=B.of('noise'); v=X[gs,gc,0]*100+p['scatter']*r.standard_normal(len(gs)); a=X[gs,gc,2]*100+1.3*p['scatter']*r.standard_normal(len(gs)); d=np.abs(gfig(v,a)-GR)/GT; return (np.maximum(d-1,0)**2).sum(),s,arr,st,ar,p
-def fitgenes(R,w,more=1.,rho=None,most=1500,after=60,hard=2.):
-    """conditions whose genes resemble the real ones in the overall figures. The story stays fixed. One group of numbers is redrawn at a time; a worse match is kept with a falling chance. After the first match it goes on for `after` more tries, so that the answer doesn't hang on the path"""
-    B=Blocks(R); now=tryit(B,w,more,rho); keys=[k for k in B if not k.startswith(('male','men','traits'))]; left=None
+SET='shared size1 reach1 mix1 men1 traits1 size2 reach2 mix2 men2 traits2 apart from move walls close castes forest rank start bumps step movers scatter noise'.split()+['start class','male start']
+def fitgenes(R,w,more=1.,rho=None,most=1500,after=100,hard=2.,start=None):
+    """conditions whose genes resemble the real ones in the overall figures. The story stays fixed. One group of numbers is redrawn at a time; a worse match is kept with a falling chance. After the first match it goes on for `after` more tries.
+    start: the settings of an earlier history that fitted (Siddhant's idea). It saves the search, and the longer walk afterwards takes the new history away from the old one"""
+    B=Blocks(R)
+    if start is not None: B.update(start)
+    now=tryit(B,w,more,rho); free=[k for k in B if not k.startswith(('male','men','traits'))]; left=None
     for n in range(most):
         if now[0]==0 and left is None: left=n+after
         if left is not None and n>=left and now[0]==0: break
-        k=keys[R.integers(len(keys))]; old=B[k]; B[k]=int(R.integers(2**62)); new=tryit(B,w,more,rho)
+        k=free[R.integers(len(free))]; old=B[k]; B[k]=int(R.integers(2**62)); new=tryit(B,w,more,rho)
         if R.random()<np.exp(min(hard*(now[0]-new[0]),0)): now=new
         else: B[k]=old
     if now[0]>0: return None
+    for k in list(B):
+        if k.startswith(('male','men','traits')): B[k]=int(R.integers(2**62)) # what the match doesn't use is drawn afresh
     _,s,arr,st,ar,p=tryit(B,w,more,rho,True); return (*play(st,ar,True),p,arr,n+1,s,B)
 def customs(R,s,arr):
     """share of a place's sites with each trait, every century from 2500 to 1 BCE"""
     e=np.arange(KT); old=R.random(KT)<R.uniform(.4,.9); lim=1/(1+np.exp(-(R.normal(R.uniform(-1,1.),R.uniform(1,3),KT)+R.uniform(.5,5)*smooth(R,KT,R.uniform(300,2000))))); sp=np.exp(R.uniform(np.log(.3),np.log(10),KT)); take=1-np.exp(-sp*100/250*.5); life=np.where(e<8,np.exp(R.uniform(np.log(200),np.log(1000),KT)),np.exp(R.uniform(np.log(500),np.log(6000),KT))); lose=1-np.exp(-100/life)
     born=R.uniform(-2500,-300,KT); home=R.integers(V,size=KT); p=np.zeros((V,KT)); g=smooth(R,KT,R.uniform(300,2000)); p[:,old]=(lim*(g>R.normal(R.uniform(-1,.2),.6,KT)))[:,old]; fade=np.where(R.random(KT)<R.uniform(0,.4),R.uniform(-2300,0,KT),9e9) # some traits go out of use everywhere
     G=[(a['h'][:,1]/max(a['h'].max(),1e-9),a['when'],a['traits'],R.uniform(.3,1)) for a in arr]; 
-    for z,t in s['regions']+([(s['z'],s['t2'])] if s['story']==1 else []): at=int(R.choice(np.flatnonzero(z))); h,lag=spread(R,spill(R,z),D2[at]); G.append((h[:,1]/h[:,1].max(),t+lag,bundle(R),R.uniform(.3,1))) # a regional culture, or the customs of the people who split off
+    for z,t in s['regions']+([(s['z'],s['t2'])] if s['story']==5 else []): at=int(R.choice(np.flatnonzero(z))); h,lag=spread(R,spill(R,z),D2[at]); G.append((h[:,1]/h[:,1].max(),t+lag,bundle(R),R.uniform(.3,1))) # a regional culture, or the customs of the people who split off
     for h,w,tr,l in G:
         for t in tr: lim[:,t]=np.maximum(lim[:,t],np.where(h>.05,R.uniform(.3,.95),0))
     sd=R.uniform(.2,1.2); O=np.zeros((25,V,KT)); out=R.uniform(0,.15)
@@ -191,7 +208,7 @@ def customs(R,s,arr):
     return np.stack([O[a:b].mean(0) for a,b in PER],1) # area x period x trait
 def realdigs():
     """-> sites that say anything about a trait, and sites that have it: area x period x trait"""
-    d=pd.read_csv('results/digs_table.csv'); d=d[d.area.isin(NM)&d.trait.isin(TR)]; n=np.zeros((V,6,KT),int); k=n.copy(); ix=([NM.index(a) for a in d.area],d.period.str[1].astype(int)-1,[TR.index(t) for t in d.trait]); np.add.at(n,ix,1); np.add.at(k,ix,(d.status=='P').values.astype(int)); st=pd.factorize(d.site+d.lat.astype(str)+d.trait)[0]; return n,k,[np.array(q) for q in ix]+[st]
+    d=pd.read_csv('results/digs_table_v3.csv'); d=d[d.area.isin(NM)&d.trait.isin(TR)]; n=np.zeros((V,6,KT),int); k=n.copy(); ix=([NM.index(a) for a in d.area],d.period.str[1].astype(int)-1,[TR.index(t) for t in d.trait]); np.add.at(n,ix,1); np.add.at(k,ix,(d.status=='P').values.astype(int)); st=pd.factorize(d.site+d.lat.astype(str)+d.trait)[0]; return n,k,[np.array(q) for q in ix]+[st]
 NREAL,KREAL,ROWS=realdigs();
 def dig(R,C):
     """invented digs at the real sites: a site whose periods were reported together tends to say the same thing for each"""
@@ -206,32 +223,37 @@ def dfig(k,n):
 DW='share of traits found|neighbours alike|far areas alike|one period like the next|spread between areas|all or nothing'.split('|'); DT=np.array([.08,.15,.1,.15,.05,.12]); DR=dfig(KREAL,NREAL)
 def fitcustoms(R,s,arr,tries=400):
     for q in range(tries):
-        B=[dict(a,traits=bundle(R)) for a in arr]; C=customs(R,s,B); d=dfig(dig(R,C),NREAL)
+        t=[bundle(R) for a in arr]; g=min(1,s['T']/1.5)*R.uniform(0,1); B=[dict(a,traits=t[0] if k==0 else mingle(R,t[0],t[1],g)) for k,a in enumerate(arr)]; C=customs(R,s,B); d=dfig(dig(R,C),NREAL)
         if (np.abs(d-DR)<=DT).all(): return C,B,q+1
     return None
 def drift(R,Y,F):
     """L8: male lines wander by chance. Communities drift separately, so the average of an area's communities drifts less"""
     c=(1-F)/F; g=R.gamma(np.maximum(Y,1e-4)*c+1e-3)+1e-12; return g/g.sum(-1,keepdims=True)
-def one(a):
-    """-> the truth of one history (ancestry, mixing date, male lines, customs), the genes seen at the real groups, and what happened"""
-    w,seed,more,rho=a; R=np.random.default_rng([seed,int(w['y'][0]),77]); r=fitgenes(R,w,more,rho)
+def one(a,start=None):
+    """-> the truth of one history (ancestry, mixing date, male lines, customs), the genes seen at the real groups, its settings, and what happened"""
+    w,seed,more,rho=a; R=np.random.default_rng([seed,int(w['y'][0]),77]); r=fitgenes(R,w,more,rho,start=start)
     if r is None: return None
     X,Q,Yb,p,arr,n,s,B=r; c=fitcustoms(R,s,arr)
     if c is None: return None
-    C,arr,m=c; b=arr[1] if len(arr)>1 else None; rr=B.of('noise'); v=X[gs,gc,0]*100+p['scatter']*rr.standard_normal(len(gs)); aa=X[gs,gc,2]*100+1.3*p['scatter']*rr.standard_normal(len(gs)); dt=np.where(X[...,0]>.01,Q/np.maximum(X[...,0],1e-6),0); Yb=drift(R,Yb,p['F']/p['groups']); f=lambda q:q.astype(np.float16)
-    return dict(X=f(X[...,[0,2]]*100),T=f(dt/100),Y=f(Yb*100),C=f(C),K=dig(R,C).astype(np.uint8),v=f(v),a=f(aa),y=np.array([w['y'][0],s['story'],n,s['rho'],*s['link'],s['t1'],s['t2'],*((b['h'][s['z']].mean(),b['mix'][0],arr[0]['mix'][0],len(b['traits'])) if b else (0,)*4),p['scatter'],p['lag'],p['F'],p['shut'],len(s['moves']),s['z'].sum(),m],np.float32),z=s['z'])
+    C,arr,m=c; b=arr[1] if len(arr)>1 else None; z=s['z'] if s['story']>1 else np.ones(V,bool); rr=B.of('noise'); v=X[gs,gc,0]*100+p['scatter']*rr.standard_normal(len(gs)); aa=X[gs,gc,2]*100+1.3*p['scatter']*rr.standard_normal(len(gs)); dt=np.where(X[...,0]>.01,Q/np.maximum(X[...,0],1e-6),0); Yb=drift(R,Yb,p['F']/p['groups']); f=lambda q:q.astype(np.float16)
+    return dict(X=f(X[...,[0,2]]*100),T=f(dt/100),Y=f(Yb*100),C=f(C),K=dig(R,C).astype(np.uint8),v=f(v),a=f(aa),y=np.array([w['y'][0],s['story'],n,s['rho'],*s['link'],s['t1'],s['t2'],*((b['h'][z].mean(),b['mix'][0],arr[0]['mix'][0],len(set(b['traits'])-set(arr[0]['traits']))) if b else (0,)*4),p['scatter'],p['lag'],p['F'],p['shut'],len(s['moves']),s['z'].sum(),m,s['T'],s['same'],*w['y'][11:13]],np.float32),z=w['z'],zg=s['z'],settings=np.array([B.get(k,-1) for k in SET],np.int64))
 def batch(a):
-    f,rows,seed,more,rho=a; z=np.load(f); D={k:z[k] for k in('X','y','z','wz','kz','kn','u','A')}; o=[(i,one((unpack(D,i),seed,more,rho))) for i in rows]; return [dict(x,W=D['X'][i]) for i,x in o if x is not None],[int(D['y'][i][1]) for i,x in o if x is None]
+    f,rows,seed,more,rho=a; Z=np.load(f); D={k:Z[k] for k in('X','W','y','z','wz','kz','kn','u','A','when1','when2')}; pool={}; out=[]; bad=[]; R=np.random.default_rng([seed,int(rows[0]),5])
+    for i in rows:
+        w=unpack(D,i); q=pool.setdefault(int(w['y'][1]),[]); x=one((w,seed,more,rho),q[R.integers(len(q))] if len(q)>1 else None)
+        if x is None: bad.append(int(w['y'][1])); continue
+        q.append({k:int(v) for k,v in zip(SET,x['settings']) if v>=0}); out.append(dict(x,W=D['X'][i],words=D['W'][i]))
+    return out,bad
 def make(tag,files,more=1.,rho=None,cores=6,seed=0,step=4,rows=None):
     """one file per batch of words, so that a stopped run can go on"""
-    t0=time.time(); bad=np.zeros(3,int)
+    t0=time.time(); bad=np.zeros(6,int)
     for f in files:
         to=f"data/jl_{tag}_{os.path.basename(f)[2:-4]}.npz"
         if os.path.exists(to): continue
         n=len(np.load(f)['y']); n=min(n,rows or n); F=[]
         with mp.Pool(cores) as p:
-            for o,b in p.imap(batch,[(f,np.arange(a,min(a+50,n)),seed,more,rho) for a in range(0,n,50)]): F+=o; bad+=np.bincount(b,minlength=3)
-        np.savez(to,**{k:np.stack([x[k] for x in F]) for k in F[0]}); print(to,len(F),'kept; never fitted so far, A B C',bad,round(time.time()-t0),'s',flush=True)
+            for o,b in p.imap(batch,[(f,np.arange(a,min(a+120,n)),seed,more,rho) for a in range(0,n,120)]): F+=o; bad+=np.bincount(b,minlength=6)
+        np.savez(to,**{k:np.stack([x[k] for x in F]) for k in F[0]}); print(to,len(F),'kept; never fitted so far, by story',bad,round(time.time()-t0),'s',flush=True)
 if __name__=='__main__':
     E=os.environ; 
     if A_[1]=='make': make(A_[2],A_[3:],cores=int(E.get('CORES','6')),more=float(E.get('MORE','1')),rho=float(E['RHO']) if 'RHO' in E else None,rows=int(E['ROWS']) if 'ROWS' in E else None)
