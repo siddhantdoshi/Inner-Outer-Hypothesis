@@ -2,6 +2,11 @@
 
 *1 January 2027. The method is in [note 23](23-new-method.md), and the tests of ancient texts in [note 24](24-ancient-texts.md).*
 
+> **Correction, 2 January 2027 (Siddhant's points).**
+> - **This note asked a narrower question than ours.** Our question is whether *different groups took different paths inside India*. The test below asks only whether there is a very old line in the words. People can also grow apart where they live, so a line alone would not have answered it.
+> - **The invented lines were often too thick.** In them, anywhere from a tenth to nine tenths of the test words differed from the start. People who have just parted share nearly all their words, and even groups long apart seldom differ that much. Realistic lines are thinner and harder to see, so the 9% and 22% below are probably too high.
+> - **"Can't tell" still stands,** and is if anything firmer. The model is being rebuilt around the real question ([note 29](29-three-layer-model.md)).
+
 ## The answer
 **The word maps can't tell. The odds are 1.0 to 1,** the same as before looking: a 50% chance of each, if you start from even.
 

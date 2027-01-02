@@ -52,6 +52,9 @@
 | Go from 152 words to 300, 500 or 1,000 | You | Tested in simulation: 632 words give 24% clear answers against 17% (`26-next-steps`) |
 | **Combine language, archaeology and genetics, since together they may say what none can alone** | You | Right in principle: they help each other, and with a known line they would pass. Without one, 15–16% clear answers against a mark of 33% (`28`) |
 | **Give genes and archaeology their own feature lists, starting maps and rules of change, and let them evolve like the words.** Archaeology is seen at every period, but only where people have dug | You | In progress (`29`). Claude added one shared history for all three layers, and the third story of a split inside India |
+| The question is not how many waves came, but whether different groups took different paths inside India | You | The model had drifted to "a second arrival at least 200 years later". Being rebuilt (`29`) |
+| One people that parts leaves a much thinner line than separate groups would | You | The model gave both the same thickness. Now set by how long they had been apart (`29`) |
+| The groups may be cousins that were never one people, sharing only distant ancestors | You | Built in as groups long apart, each with its own ancestry (`29`) |
 | **Most Indians married within their community and nearby villages, and hardly ever into another language, so gene pools should reflect that** | You | Added to the rules (`29`, L7 and L8). Claude added relatedness between pairs of communities as a feature |
 | **Words, genes and archaeology depend on each other, so they can't be evolved independently** | You raised it | Claude proposed the links and a dependence that varies between histories (`29`, L9 to L13); you approved them |
 | Add genetics to the first round of checks | You | Done: can't tell one arrival from two (`26-next-steps`) |
@@ -217,4 +220,5 @@
 | Odds of x118 or x111 would point to two migrations, once ordinary spread was ruled out | Claude | Late Persian and Arabic loans score just as high, and no migration carried them |
 | "Hindi-Urdu" in List A read as standard Hindi | Claude | It is Grierson's vernacular of the upper Doab. Found when *sē* and *nīce* came out as missing in Hindi (`13` section 1) |
 | "No single line fits all forms" | Claude | A shared line round the middle does appear |
+| "Words alone score 0%, as they have to" | Claude | True only because the model gave a split and a separate group the same line. You questioned it (`29`) |
 | Gujarati *orḍo* as a deśī word (Turner 2550) | The source you pasted | Turner has it under Sanskrit *apavaraka* (450) |
