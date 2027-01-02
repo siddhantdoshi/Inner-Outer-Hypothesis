@@ -99,3 +99,26 @@ Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 langu
 - **R6. Ranges don't change after a rehearsal.** Errors may be corrected, and then both versions are reported.
 - **R7. An independent auditor** tries to beat the test and to break it. If it passes, it is frozen and run **once** on the real maps. The result is reported beside the published 1.0 to 1, not instead of it.
 - **R8. If it fails,** "can't tell" stands, and the real maps are not run.
+
+## What the collection found
+*Recorded on 2 January 2027, before building the model. Nothing here was compared with the words.*
+
+**Archaeology: 342 dug sites in 28 of the 31 areas** ([table](studyC/results/digs_table.csv)), from 47 yearly volumes.
+
+| Coverage | Areas (number of sites) |
+|---|---|
+| **Good** | Marathi 44, Gujarati 35, Bhojpuri 30, Bundeli 21, Hindi-Urdu 18, Punjabi 18, Haryanvi 18, Kannauji 18, Malvi 16, Bengali 14, Nimadi 14, Awadhi 13, Magahi 13, Odia 10 |
+| **Some** | Kutchi 9, Dhundari 7, Kashmiri 6, Bagheli 6, Braj 5 |
+| **Little** | Marwari 4, Maithili 4, Garhwali 4, Chhattisgarhi 3, Sadri 3, Nepali 2, Kumaoni 2, Assamese 2, Dogri 1 |
+| **None** | Sindhi, Lahnda, Konkani |
+
+- **Time is patchier than space.** Only 98 of the 186 combinations of area and period have three sites or more. The east has almost nothing before 1600 BCE.
+- **Dates are rough.** Only 56 of 897 site-periods rest on a well-dated phase, and 275 rest on little better than a guess. Where a phase has its own radiocarbon date, our date agrees in 68 of 104 cases.
+- **Digs miss things.** A trait found in one season is reported again in another season of the same phase 74% of the time: metal 83%, houses and graves 78%, plants 72%, pottery 65%, bones 49%. Invented digs will miss things as often.
+- **Errors.** In the first version, 4 of 40 "present" marks and 2 of 40 "absent" marks were wrong, and more were poorly supported. The faults found were then corrected, but the new version hasn't had a full audit.
+
+**Male lines: 54 usable Indo-European-speaking groups.** A block of 46 groups in one paper was thrown out, because its figures can't be right. Only 5 of the 31 places have a group nearby with an exact location (Sindhi, Nepali, Hindi-Urdu, Haryanvi, Braj), or 7 on a looser count. Many others are known only to the state.
+
+**Overall ancestry:** 22 of the 31 places are nearest to at least one group. Hyderabad, Cuttack, Krishnanagar, Sibsagar, Mathura, Sargodha, Pauri, Almora and Ranchi have none. We found nothing new to fill them.
+
+**What this means for the test:** archaeology is the better-covered layer, and it covers the edges unevenly. The far north-west has no usable digs, and both the north-west and the east are thin in genes. Those are places where a second migration would matter most, which is why the rehearsal starts with generous data.

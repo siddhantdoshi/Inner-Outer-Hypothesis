@@ -73,3 +73,15 @@
 - **Outside India** (Sindh, western Punjab, Nepal) the yearly record says nothing. Those places need other sources or stay unknown.
 
 **Known weaknesses:** most entries are short first reports, and some were later corrected. A phase dated by its pottery can't then be used to date that pottery.
+
+---
+
+# Changes after the audit
+*2 January 2027. Made after an independent check of the table, before any comparison with words.*
+
+- **Digs that had been lost were read:** three whole volumes (1982–83 to 1984–85), others with misprinted headings or districts, and the ends of long entries.
+- **Digs that mention only Northern Black Polished Ware or later finds are now included.** Leaving them out made early wares look more common than they were, mostly in the east. Because those digs were chosen by that ware, they don't count towards P4. Elsewhere "absent" can now be used for P4 (800–1 BCE) and for 400–1 BCE.
+- **Dates: one exception to the single table.** Where a phase has no name the table knows, the report's own dates are used.
+- **Animals:** clay or painted bulls no longer count as cattle, and bones count as "seen" only if an animal is named.
+- **P7** counts only if the report names one of those cultures. Finds listed for a whole site are "doubtful" in each phase.
+
