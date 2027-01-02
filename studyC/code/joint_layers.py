@@ -233,7 +233,7 @@ def one(a,start=None):
     """-> the truth of one history (ancestry, mixing date, male lines, customs), the genes seen at the real groups, its settings, and what happened"""
     w,seed,more,rho=a; R=np.random.default_rng([seed,int(w['y'][0]),77]); r=fitgenes(R,w,more,rho,start=start)
     if r is None: return None
-    X,Q,Yb,p,arr,n,s,B=r; c=fitcustoms(R,s,arr)
+    X,Q,Yb,p,arr,n,s,B=r; R=np.random.default_rng([seed,int(w['y'][0]),78]); c=fitcustoms(R,s,arr) # a fresh start, so that customs can be replayed from the history's number and its saved settings
     if c is None: return None
     C,arr,m=c; b=arr[1] if len(arr)>1 else None; z=s['z'] if s['story']>1 else np.ones(V,bool); rr=B.of('noise'); v=X[gs,gc,0]*100+p['scatter']*rr.standard_normal(len(gs)); aa=X[gs,gc,2]*100+1.3*p['scatter']*rr.standard_normal(len(gs)); dt=np.where(X[...,0]>.01,Q/np.maximum(X[...,0],1e-6),0); Yb=drift(R,Yb,p['F']/p['groups']); f=lambda q:q.astype(np.float16)
     return dict(X=f(X[...,[0,2]]*100),T=f(dt/100),Y=f(Yb*100),C=f(C),K=dig(R,C).astype(np.uint8),v=f(v),a=f(aa),y=np.array([w['y'][0],s['story'],n,s['rho'],*s['link'],s['t1'],s['t2'],*((b['h'][z].mean(),b['mix'][0],arr[0]['mix'][0],len(set(b['traits'])-set(arr[0]['traits']))) if b else (0,)*4),p['scatter'],p['lag'],p['F'],p['shut'],len(s['moves']),s['z'].sum(),m,s['T'],s['same'],*w['y'][11:13]],np.float32),z=w['z'],zg=s['z'],settings=np.array([B.get(k,-1) for k in SET],np.int64))

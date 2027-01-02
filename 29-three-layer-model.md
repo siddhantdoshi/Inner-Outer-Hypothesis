@@ -214,7 +214,9 @@ Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 langu
 | A region switches language later | 4% | 248 | 0.79 |
 | *Starting from nothing* | | *345* | *1.08* |
 
-- **It pays most for small corrections.** Every history now saves its draws, so the next correction can use it.
+- **It pays most for small corrections,** so this set is saved for reuse (Siddhant's request). For every history we keep its number, the settings of its genes, and where the random numbers stood when its words were accepted. Everything else follows from these and the program.
+- **Rebuilding was tested.** 36 of 36 word histories came back exactly, in 0.02 seconds instead of 0.6. Genes and archaeology came back to within rounding in both histories tried.
+- **The program version is kept with the set** (`studyC/data/q_version.txt`), because the same draws mean something else under other rules.
 - **Each repaired history takes 100 further steps,** so the set doesn't fill up with borderline cases.
 - **It can't work backwards from finished maps,** because many pasts end in the same map.
 

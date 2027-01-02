@@ -123,22 +123,39 @@ def likeness(c,t,k=7):
         M=C[s]*v[:,None]; tot=(1+C[s].sum(1))*v; n=int(np.ceil(h*tot.max()/.25)); e=h/n; d=np.exp(-e*(tot[:,None]+tot[None])); g=(1-d)/(tot[:,None]+tot[None])
         for _ in range(min(n,400)): P=M@A; A=np.where(off,A*d+g*(P+P.T),1.)
     return np.array(o)
+def mark(R): q=R.bit_generator.state; m=(1<<64)-1; a,b=q['state']['state'],q['state']['inc']; return np.array([a>>64,a&m,b>>64,b&m,q['has_uint32'],q['uinteger']],np.uint64)
+def back(m): R=np.random.default_rng(0); q=R.bit_generator.state; v=[int(x) for x in m]; q['state']=dict(state=v[0]<<64|v[1],inc=v[2]<<64|v[3]); q['has_uint32'],q['uinteger']=v[4],v[5]; R.bit_generator.state=q; return R
+def find(R,lim,most=20000,**kw):
+    """as history_v2.find, but it notes where the random numbers stood when the accepted conditions were drawn, so that they can be rebuilt without the search"""
+    Kb=G.masks()['b']; T=Q.real()
+    for tries in range(most):
+        at=mark(R); c=config(R,**kw); R.uniform(1,1); f=N.figures(N.same(run(R,c,40,1.,1)[0]),N.known(Kb)[N.HALF],(0,0))
+        if (np.abs(f-T)[:5]>3*N.TOL[:5]).any(): continue
+        x=run(R,c,len(Kb),1.,1); E,ok=N.fits(x[0],lim)
+        if ok: return c,x,E,1,at
+def slow(R,c,lim,tries=40):
+    for _ in range(tries):
+        at=mark(R); d=S.draw(R); y=run(R,c,59,d['s'],1,(),d['a'],d['tidy']); E,f=S.figs(y[0])
+        if (np.abs(f-S.target())[S.USE]<=lim[S.USE]).all(): return y,E,d,at
+def rebuild(marks,story,bur):
+    """conditions and words of a saved history, in milliseconds. Change c between the two steps to apply a new rule to the same draws"""
+    R=back(marks[0]); c=config(R,story=story,p_king=.75,p_wave=float(bur)); R.uniform(1,1); run(R,c,40,1.,1); x=run(R,c,93,1.,1); R=back(marks[1]); d=S.draw(R); y=run(R,c,59,d['s'],1,(),d['a'],d['tidy']); return c,d,np.concatenate([x[0],y[0]])
 def world(seed):
     story=5 if seed>=3_000_000 else (0,0,1,1,2,2,3,3,3,4,4,4)[seed%12]; bur=seed//12%2; R=np.random.default_rng([seed,2929]); M=G.masks(); m=1. if seed>=2_000_000 else 1.6
     for _ in range(60):
-        r=N.find(R,True,N.TOL*m,(1,1),story=story,p_king=.75,p_wave=float(bur))
+        r=find(R,N.TOL*m,story=story,p_king=.75,p_wave=float(bur))
         if r is None: return None
-        c,x,E,t,_=r; q=S.slow(R,c,t,S.TOLS*m)
+        c,x,E,t,m1=r; q=slow(R,c,S.TOLS*m)
         if q is not None: break
     else: return None
-    y,Et,d=q; rate=lambda E,K:((E&Q.known(K)).sum(0)/np.maximum(Q.known(K).sum(0),1)).astype(np.float32)
+    y,Et,d,m2=q; rate=lambda E,K:((E&Q.known(K)).sum(0)/np.maximum(Q.known(K).sum(0),1)).astype(np.float32)
     W=np.concatenate([x[0],y[0]]).transpose(0,2,1); o=np.empty(W.shape,np.uint8)
     for i in range(len(W)): o[i]=np.unique(W[i],return_inverse=True)[1].reshape(W[i].shape)
     C=c['C'].mean(0); u=np.log(C[EA[:,0],EA[:,1]]+1e-9)+np.log(C[EA[:,1],EA[:,0]]+1e-9); u=(u-u.mean())/max(u.std(),1e-6)
     kz=np.zeros((K_MAX,V),bool); kn=np.zeros((K_MAX,4),np.float32)
     for i,k in enumerate(c['kings'][:K_MAX]): kz[i]=k['z']; kn[i]=k['start'],k['long'],np.log(k['wall']),1
     w=c['wave']; iu=Q.iu
-    return dict(X=np.r_[rate(E,M['b']),rate(Et,M['t'])],y=np.array([seed,story,bur,c['late'],w,c['when'] if w else -1,c['t1'],c['t2'],c['split'],c['ms'][0],c['T'],*c['rate']],np.float32),W=o,when1=c['years'].astype(np.float32),when2=c['when2'].astype(np.float32),z=c['z'],wz=c['warea'] if w else np.zeros(V,bool),kz=kz,kn=kn,u=u.astype(np.float32),A=(likeness(c,1-np.exp(-2*c['rate'][0]*c['T']))[:,iu[0],iu[1]]*255).round().clip(0,255).astype(np.uint8))
+    return dict(marks=np.stack([m1,m2]),X=np.r_[rate(E,M['b']),rate(Et,M['t'])],y=np.array([seed,story,bur,c['late'],w,c['when'] if w else -1,c['t1'],c['t2'],c['split'],c['ms'][0],c['T'],*c['rate']],np.float32),W=o,when1=c['years'].astype(np.float32),when2=c['when2'].astype(np.float32),z=c['z'],wz=c['warea'] if w else np.zeros(V,bool),kz=kz,kn=kn,u=u.astype(np.float32),A=(likeness(c,1-np.exp(-2*c['rate'][0]*c['T']))[:,iu[0],iu[1]]*255).round().clip(0,255).astype(np.uint8))
 def _same(s):
     import copy; R=np.random.default_rng(s); c=_cfg(R,p_king=.75,p_wave=s%2); c.update(split=0,story=9,ev=[(0,0,c['z'])],settle=np.zeros(V,np.int64),parent=np.arange(V),T=0,rate=(0,0),sub=0); iu=np.triu_indices(V,1); f=lambda o:(o[0][:,:,0][:,:,None]==o[0][:,:,0][:,None]).mean(0)[iu]; a,b,d=f(B0.run(R,c,1500,1.,.5)),f(B0.run(R,c,1500,1.,.5)),f(run(R,c,1500,1.,.5)); return np.abs(a-b).mean(),np.abs(a-d).mean(),(a-d).mean()
 if __name__=='__main__':
