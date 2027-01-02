@@ -69,9 +69,19 @@ Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 langu
 ### Marriage within communities
 *Siddhant's point, added on 2 January 2027 before anything was built: most Indians have married within their community and among nearby villages, and hardly ever into another language.*
 
-- **L7. Language is a wall to marriage.** It starts weak, while neighbouring speech is still alike, and grows as the languages drift apart. It acts in all three stories. Like every wall, it can keep a difference but not make one.
-- **L8. Communities are followed separately.** After castes close, each marries mostly within itself. Small ones drift apart by chance, which shows up strongly in male lines and hardly at all in overall ancestry shares.
-- **G4. A new genetic feature: how closely pairs of communities are related,** the counterpart of how often two languages share a word. It will be used if published tables cover enough groups, and compared only within the same broad social class.
+- **L7. Language is a wall to marriage.** Marriages across a language border are some fraction of those at the same distance inside it:
+  - before castes closed: **0.4 to 1**
+  - after: **0.05 to 0.5**
+
+  It acts in all three stories. Like every wall, it can keep a difference but not make one. It is drawn separately from the wall for words, because the two can differ: in the much-studied village of Kupwar, grammars grew alike while families didn't intermarry.
+- **L8. Communities are followed separately.** After castes close, each marries mostly within itself. Small ones drift apart by chance, which shows up strongly in male lines and hardly at all in overall ancestry shares. How strong that drift should be is set by a published table of about 300 Indian groups, some of them close to 27 of our 31 places.
+- **G4. How closely pairs of communities are related** would be the counterpart of how often two languages share a word. **The real data are too thin for now:** the largest open table that measures this directly has 12 Indo-Aryan groups. G4 is therefore used only in the rehearsal with generous data, to show whether better data would be worth getting.
+
+**How good are these figures?**
+- **Nobody has measured marriages across languages directly.** We found no census or survey table of couples' mother tongues.
+- **The nearest measurement** is a [study of the 2001 census](https://doi.org/10.1093/jeg/lbx045). Among women who moved for marriage, 71% stayed within their district and 7% crossed a state border. Sharing a language doubled women's moves between districts, which suggests a fraction near one half. Districts are coarse, so the true figure for settled villages is probably lower.
+- **The low end** comes from marriages across castes, about 5% of all marriages. A caste usually belongs to one language.
+- **Marriage within communities may be fairly recent.** In one genetic study, most small founding groups date to the last 600 to 1,000 years, with a full range of 120 to 3,500. Before that, mixing was widespread. So the wall may have come too late to protect a difference from 1500 BCE.
 - **A trap:** words and genes may both stop at a language border for the same everyday reason. So agreement between the two layers isn't by itself a sign of a migration, and invented histories must contain such borders.
 
 ## What is visible
