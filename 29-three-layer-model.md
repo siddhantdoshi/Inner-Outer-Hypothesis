@@ -145,6 +145,18 @@ Time runs from 2500 BCE to 2000 CE in steps of 100 years, over the same 31 langu
 
 - **My first ranges for customs gave digs too sparse and patchy,** so I widened them. I saw only these overall figures, never a map or a score.
 
+### Known cases: passed
+| Known case | Real | Middle 90% of invented |
+|---|---|---|
+| **Jump in steppe ancestry at the Dravidian border,** if as many newcomers came on both sides | 4.5 ± 1.5 points | −3.6 to 6.1 |
+| The same, if fewer came beyond the border | 4.5 ± 1.5 points | 0.3 to 11.8 |
+| **Average date of steppe mixing in the far north-west** | steppe ancestry is in Swat by about 1000 BCE | 1800 to 1000 BCE |
+| **Munda male lines from outside,** given 25–29% of the genome | 65% | 1 to 68% |
+
+- **The jump is 4.5 here and 3.3 in note `28`,** because this check uses 55 Dravidian groups near seven added southern areas, and a slightly different distance curve. Both figures lie inside both ranges.
+- **The Munda case only just passes.** It needs a movement made up almost entirely of men.
+- **These are loose checks.** They would catch a badly wrong model, not a slightly wrong one.
+
 **Two levels of data**
 - **Perfect data:** the exact truth of every area, class and period, with no errors at all. This is a ceiling. If it fails, no amount of digging or sampling could rescue the method.
 - **Real gaps:** the real groups and sites, with their errors and blanks.

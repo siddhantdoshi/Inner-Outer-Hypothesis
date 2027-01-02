@@ -21,11 +21,11 @@ def replay(x):
     for cut in(1.,R.uniform(0,1)):
         B=L.Blocks(np.random.default_rng(1)); B.update(keys); arr=L.arrivals(B,s)
         for q in arr: q['h']=np.where(fam[:,None],cut*q['h'],q['h'])
-        st,ar,p=L.drawgenes(B,s,arr); X,Q,_=L.play(st,ar,False); out.append(jump(X[side,cls,0]*100+p['scatter']*R.standard_normal(len(side))))
+        st,ar,p=L.drawgenes(B,s,arr,False); X,Q,_=L.play(st,ar,False); out.append(jump(X[side,cls,0]*100+p['scatter']*R.standard_normal(len(side))))
     nw=[L.NM.index(n) for n in('Lahnda','Kashmiri')]; T=-Q[nw,1]/np.maximum(X[nw,1,0],1e-6); return out+[X[nw,1,0].mean()*100,T.mean()]
 if __name__=='__main__':
-    z=np.load('data/j_1000000.npz'); D={k:z[k] for k in z.files}; ids=[i for i in range(900) if D['y'][i,1]<2]
-    with mp.Pool(3) as p: F=[x for x in p.map(fitted,[L.unpack(D,i) for i in ids],chunksize=5) if x]
+    z=np.load('data/j_1000000.npz'); D={k:z[k] for k in z.files}; ids=[i for i in range(600) if D['y'][i,1]<2]
+    with mp.Pool(4) as p: F=[x for x in p.map(fitted,[L.unpack(D,i) for i in ids],chunksize=5) if x]
     widen(); O=np.array([replay(x) for x in F]); print(len(O),'histories; real jump, measured the same way:',jump(val).round(1),'+-',se.round(1),'from',len(a),'Dravidian groups')
     q=lambda x:np.quantile(x,[.05,.25,.5,.75,.95]).round(1); rows=[dict(case='Dravidian jump, same newcomers on both sides',real=jump(val),**dict(zip(('q05','q25','q50','q75','q95'),q(O[:,0]))))]; rows.append(dict(case='Dravidian jump, fewer newcomers beyond the border',real=jump(val),**dict(zip(('q05','q25','q50','q75','q95'),q(O[:,1]))))); rows.append(dict(case='average date of steppe mixing in the far north-west (BCE)',real=np.nan,**dict(zip(('q05','q25','q50','q75','q95'),q(O[:,3])))))
     R=np.random.default_rng(3); n=200000; h=R.uniform(.25,.29,n); men=R.uniform(.1,1,n); F=np.exp(R.uniform(np.log(.02),np.log(.4),n)); m=np.minimum(2*h*men,.97); male=R.beta(m*(1-F)/F,(1-m)*(1-F)/F)*100; rows.append(dict(case='Munda male lines from outside, given 25-29% of the genome',real=65,**dict(zip(('q05','q25','q50','q75','q95'),q(male))))); d=pd.DataFrame(rows).round(1); print(d.to_string(index=False)); d.to_csv('results/joint_known.csv',index=False)

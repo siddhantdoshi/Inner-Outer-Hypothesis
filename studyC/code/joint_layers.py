@@ -14,8 +14,13 @@ CLS=dict(high=0,middle=1,low=1,other=1,unknown=1,tribal=2); gs=GEN['side']; gc=n
 L_=lambda R,a,b:float(np.exp(R.uniform(np.log(a),np.log(b))))
 _gp={}
 def smooth(R,n,reach):
-    r=min(_gp or [0],key=lambda q:abs(q-reach)) if len(_gp)>12 else round(reach,-2)
-    if r not in _gp: _gp[r]=np.linalg.cholesky(np.exp(-(D2/max(r,100))**1.5)+1e-6*np.eye(V))
+    """n random maps that change gradually over about `reach` km"""
+    r=max(round(reach,-2),100)
+    if r not in _gp:
+        M=np.exp(-(D2/r)**1.5)
+        for j in(1e-6,1e-3,1e-2,.05):
+            try: _gp[r]=np.linalg.cholesky(M+j*np.eye(V)); break
+            except np.linalg.LinAlgError: pass
     return _gp[r]@R.standard_normal((V,n))
 def unpack(f,i): return {k:f[k][i] for k in('X','y','z','wz','kz','kn','u','A')}
 def shared(R,w,more=1.,rho=None):
@@ -46,6 +51,13 @@ class Blocks(dict):
     def __init__(b,R): b.R=R
     def __missing__(b,k): b[k]=int(b.R.integers(2**62)); return b[k]
     def of(b,k): return np.random.Generator(np.random.PCG64(b[k]))
+    def keep(b,name,needs,make):
+        """make() again only when one of the groups it needs has been redrawn"""
+        if not hasattr(b,'mem'): b.mem={}
+        at=tuple(b[k] for k in needs); old=b.mem.get(name,())
+        for a,v in old:
+            if a==at: return v
+        v=make(); b.mem[name]=((at,v),*old[:1]); return v
 def arrival(B,n,s):
     """S2: the same ranges for both arrivals"""
     first=n==1; r=B.of(f'size{n}'); f=L_(r,.02,.8); r=B.of(f'reach{n}'); lam=L_(r,500,4000); d=NW if first else np.where(s['z'],NW-NW[s['z']].min(),0); h=f*np.exp(-d/lam); leak=0. if r.random()<.5 else r.uniform(0,.5)
@@ -106,28 +118,41 @@ INC=np.zeros((len(EA),V)); INC[np.arange(len(EA)),EA[:,0]]=1; INC[np.arange(len(
 def capped(w,cap=.5):
     """no place may exchange more than cap of its people with its neighbours in a century"""
     return w/np.maximum((w@INC).max(1)/cap,1.)[:,None]
-def drawgenes(B,s,arr,male=True):
-    """every number the gene layer needs, drawn from the published ranges"""
-    r=B.of('move'); sf=np.where(WEST,L_(r,12,50),L_(r,3,20)); sm=L_(r,2,25); far2=r.uniform(0,.05)*200**2; e=lambda q:(q[EA[:,0]]+q[EA[:,1]])/2; va=(e(sf**2)+sm**2)/2+far2; vy=sm**2+far2*r.random()
-    r=B.of('walls'); sd=r.uniform(.2,1.); r0,r1=r.uniform(.4,1),L_(r,.05,.5); r=B.of('close'); mid,wid=r.uniform(-1000,1000),L_(r,100,1000); r=B.of('castes'); m0,m1=r.uniform(.1,.5),L_(r,.002,.05); r=B.of('forest'); f0,f1=L_(r,.002,.2),L_(r,.0005,.01); r=B.of('rank'); mv=np.array([L_(r,1,6),1.,L_(r,.1,1)])
+def _move(B):
+    r=B.of('move'); sf=np.where(WEST,L_(r,12,50),L_(r,3,20)); sm=L_(r,2,25); far2=r.uniform(0,.05)*200**2; e=lambda q:(q[EA[:,0]]+q[EA[:,1]])/2; return (e(sf**2)+sm**2)/2+far2,sm**2+far2*r.random()
+def _start(B):
     r=B.of('start'); a0,a1=r.uniform(.1,.5),r.uniform(.5,1); w0=L_(r,200,1500); c=r.uniform(300,1600); g=1/(1+np.exp(-(NW-c)/w0*2)); aasi=a0+(a1-a0)*g+.06*smooth(B.of('bumps'),1,500)[:,0]; r=B.of('step')
     if r.random()<.4: q=N.line(r,{})[0]; aasi=aasi+np.where(q,r.uniform(-.15,.15),0) # the starting map may have a sharp step
-    b=B.of('start class').uniform(0,.2); aasi=np.clip(aasi[:,None]+np.array([-b,0,b]),.02,.99); X=np.stack([np.zeros((V,3)),1-aasi,aasi],2); r=B.of('male start'); q=np.exp(r.uniform(.4,1.2)*smooth(r,YB,r.uniform(300,1200))+r.normal(0,1,YB)); q[:,:3]*=.03; Y=np.repeat((q/q.sum(1,keepdims=True))[:,None],3,1).copy(); ev=[]
+    b=B.of('start class').uniform(0,.2); aasi=np.clip(aasi[:,None]+np.array([-b,0,b]),.02,.99); return np.stack([np.zeros((V,3)),1-aasi,aasi],2)
+def _males(B): r=B.of('male start'); q=np.exp(r.uniform(.4,1.2)*smooth(r,YB,r.uniform(300,1200))+r.normal(0,1,YB)); q[:,:3]*=.03; return np.repeat((q/q.sum(1,keepdims=True))[:,None],3,1)
+def _enter(arr):
+    ev=[]
     for a in arr:
         ks=((a['when']-T0)//100).astype(int)
         for k in np.unique(ks): ev.append((k,a['h']*(ks==k)[:,None],a['mix'],a['yb'],a['men'],T0+100*k+50,-1))
-    r=B.of('movers')
+    return ev
+def _movers(B,s):
+    r=B.of('movers'); ev=[]
     for m in s['moves']+([dict(z=s['z'],when=s['t2'],f=L_(r,.02,.8),out=False,own=True)] if s['story']==1 and r.random()<.5 else []):
         src=int(r.choice(np.flatnonzero(m['z']))) if m.get('own') else int(r.integers(V)); st=r.uniform(0,.7) if m['when']>-800 and r.random()<.6 else 0.; x=r.dirichlet([1,1]); k=int((m['when']-T0)//100); ev.append((k,np.repeat((m['f']*m['z'])[:,None],3,1),np.r_[st,(1-st)*x],np.r_[st*.5*r.dirichlet(np.full(3,.6)),(1-st*.5)*r.dirichlet(np.full(8,.5))],.6,T0+100*k+50,-1 if m['out'] else src))
-    yr=T0+100*np.arange(NS)+50; shut=1/(1+np.exp(-(yr-mid)/(wid/4))); cent=lambda a,b:1-(1-np.exp((1-shut)*np.log(a)+shut*np.log(b)))**4; al=s['A'][np.clip((yr+1500)//500,0,6).astype(int)][:,EA[:,0],EA[:,1]]; gap=np.clip((1-al)/.5,0,1)
-    wl=np.exp(gap*((1-shut)*np.log(r0)+shut*np.log(r1))[:,None])*wallall(s,0,sd); E=[np.array([x[i] for x in ev],dtype=(np.int64 if i in(0,6) else float)) for i in range(7)]; by=lambda v:np.stack([capped(np.minimum(4*v/2/DE**2*wl*q,.3)) for q in mv],2); r=B.of('scatter')
-    return [X,np.zeros((V,3)),Y],[EA[:,0].astype(np.int64),EA[:,1].astype(np.int64),*E,cent(m0,m1),cent(f0,f1),by(va),by(vy) if male else np.zeros((1,1,1))],dict(scatter=r.uniform(1.5,4.5),lag=r.uniform(0,900),F=L_(r,.02,.4),shut=mid,r1=r1)
+    return ev
+YR=T0+100*np.arange(NS)+50
+def _close(B): r=B.of('close'); mid,wid=r.uniform(-1000,1000),L_(r,100,1000); return mid,1/(1+np.exp(-(YR-mid)/(wid/4)))
+def _walls(B,s,shut): r=B.of('walls'); sd=r.uniform(.2,1.); r0,r1=r.uniform(.4,1),L_(r,.05,.5); al=s['A'][np.clip((YR+1500)//500,0,6).astype(int)][:,EA[:,0],EA[:,1]]; gap=np.clip((1-al)/.5,0,1); return np.exp(gap*((1-shut)*np.log(r0)+shut*np.log(r1))[:,None])*wallall(s,0,sd),r1
+def _rank(B): r=B.of('rank'); return np.array([L_(r,1,6),1.,L_(r,.1,1)])
+def _mix(B,shut): r=B.of('castes'); m0,m1=r.uniform(.1,.5),L_(r,.002,.05); r=B.of('forest'); f0,f1=L_(r,.002,.2),L_(r,.0005,.01); c=lambda a,b:1-(1-np.exp((1-shut)*np.log(a)+shut*np.log(b)))**4; return c(m0,m1),c(f0,f1)
+def drawgenes(B,s,arr,male=True):
+    """every number the gene layer needs, drawn from the published ranges"""
+    va,vy=B.keep('m',['move'],lambda:_move(B)); mid,shut=B.keep('c',['close'],lambda:_close(B)); wl,r1=B.keep('w',['walls','close','shared'],lambda:_walls(B,s,shut)); mv=B.keep('r',['rank'],lambda:_rank(B)); mx,mt=B.keep('x',['castes','forest','close'],lambda:_mix(B,shut)); X=B.keep('s',['start','bumps','step','start class'],lambda:_start(B)).copy()
+    Y=_males(B).copy() if male else np.zeros((V,3,YB)); ev=_enter(arr)+B.keep('v',['movers','shared'],lambda:_movers(B,s)); E=[np.array([x[i] for x in ev],dtype=(np.int64 if i in(0,6) else float)) for i in range(7)]; by=lambda v:np.stack([capped(np.minimum(4*v/2/DE**2*wl*q,.3)) for q in mv],2)
+    r=B.of('scatter'); return [X,np.zeros((V,3)),Y],[EA[:,0].astype(np.int64),EA[:,1].astype(np.int64),*E,mx,mt,B.keep('b',['move','rank','walls','close','shared'],lambda:by(va)),by(vy) if male else np.zeros((1,1,1))],dict(scatter=r.uniform(1.5,4.5),lag=r.uniform(0,900),F=L_(r,.02,.4),shut=mid,r1=r1)
 def play(st,ar,withY): a=[q.copy() for q in st]; flow(*a,*ar,withY); return a
 def realgenes(): d=GEN['d']; return d.v.values,d.aasi.values.astype(float)*100
 B_=np.c_[pd.get_dummies(gc).values.astype(float),far]; PI_=np.linalg.pinv(B_)
 def gfig(v,a): c=PI_@v; return np.array([*[v[gc==i].mean() for i in range(3)],c[3],(v-B_@c).std(),a.mean(),(PI_@a)[3]])
 GW='steppe high|steppe middle and low|steppe tribal|steppe fall per 1,000 km|scatter left|older Indian share|its rise per 1,000 km'.split('|'); GT=np.array([3.5,3.,3.,3.,1.2,8.,8.]); GR=gfig(*realgenes())
-def arrivals(B,s): return [arrival(B,1,s)]+([arrival(B,2,s)] if s['story']==2 else [])
+AK='size reach uneven mix class men speed traits'.split()
+def arrivals(B,s): return [B.keep(f'a{n}',[f'{k}{n}' for k in AK]+['shared'],lambda:arrival(B,n,s)) for n in ((1,2) if s['story']==2 else (1,))]
 def shared_(B,w,more,rho):
     k=B['shared'] # worked out anew only when its numbers change
     if getattr(B,'at',None)!=k: B.at,B.s=k,shared(B.of('shared'),w,more,rho)
